@@ -199,7 +199,7 @@ jobs:
     env:
       SYNC_V3_DEPLOYMENT: production
       AUTO_SYNC: 'false'
-      REHEARSAL_REVISION: 1471dd22470755dcd06f9921b4fb996527dee88e
+      REHEARSAL_REVISION: 5bc1126f80cb3ae05711d0df41e9c53179be57c2
     steps:
       - uses: actions/checkout@v4
         with:
