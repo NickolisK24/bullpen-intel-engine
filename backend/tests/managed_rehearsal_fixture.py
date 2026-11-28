@@ -6,6 +6,7 @@ from pathlib import Path
 import tempfile
 
 import psycopg2
+from psycopg2 import sql
 
 from scripts.managed_replacement_rehearsal import SOURCE_USER, cluster, rehearse
 from sync_v3.rehearse import isolated_cluster
@@ -19,7 +20,13 @@ def run():
             source = dict(host=host, port=5432, user='postgres', dbname='postgres')
             target = dict(source, host=target_owner.info.host)
             with closing(psycopg2.connect(**source)) as admin, admin, admin.cursor() as cur:
-                cur.execute('CREATE ROLE baseballos_v3_export LOGIN BYPASSRLS')
+                cur.execute('CREATE ROLE baseballos_v3_export LOGIN NOINHERIT NOBYPASSRLS')
+                cur.execute("SELECT tablename FROM pg_tables WHERE schemaname='public'")
+                for (name,) in cur.fetchall():
+                    table = sql.Identifier('public', name)
+                    cur.execute(sql.SQL('ALTER TABLE {} ENABLE ROW LEVEL SECURITY').format(table))
+                    cur.execute(sql.SQL('CREATE POLICY baseballos_v3_export_read ON {} FOR SELECT '
+                                        'TO baseballos_v3_export USING (true)').format(table))
                 for schema in ('public', 'roster_history_repair', 'transaction_history_repair'):
                     cur.execute(f'GRANT USAGE ON SCHEMA {schema} TO baseballos_v3_export')
                     cur.execute(f'GRANT SELECT ON ALL TABLES IN SCHEMA {schema} TO baseballos_v3_export')

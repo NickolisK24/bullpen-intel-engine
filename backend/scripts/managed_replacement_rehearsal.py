@@ -62,9 +62,22 @@ def copy(source, target, dest, directory, report):
         with exporter.cursor() as cur:
             cur.execute('SELECT pg_export_snapshot()')
             snapshot = cur.fetchone()[0]
+            # The comparison also uses this login. Reject filtered source tables
+            # before a partial dump could appear to match a partial source read.
+            cur.execute('''SELECT EXISTS (
+                SELECT FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
+                WHERE n.nspname=ANY(%s) AND c.relrowsecurity AND (
+                    NOT EXISTS (SELECT FROM pg_policy p WHERE p.polrelid=c.oid
+                        AND p.polname='baseballos_v3_export_read' AND p.polpermissive
+                        AND p.polcmd='r' AND p.polroles=ARRAY[current_user::regrole::oid]
+                        AND pg_get_expr(p.polqual,c.oid)='true')
+                    OR EXISTS (SELECT FROM pg_policy p WHERE p.polrelid=c.oid
+                        AND NOT p.polpermissive AND p.polcmd IN ('r','*'))))''', (SCHEMAS,))
+            if cur.fetchone()[0]:
+                raise ValueError('Incomplete source export policy coverage')
         report('dump')
         schemas = [arg for schema in SCHEMAS for arg in ('--schema', schema)]
-        subprocess.run(['pg_dump', '-Fc', '--no-password', '--lock-wait-timeout=30s',
+        subprocess.run(['pg_dump', '-Fc', '--enable-row-security', '--no-password', '--lock-wait-timeout=30s',
                         '--snapshot', snapshot, *schemas, '-f', archive], env=client_env(source), check=True)
         report('restore', archive_bytes=archive.stat().st_size)
         listing = subprocess.check_output(['pg_restore', '--list', archive], text=True)
