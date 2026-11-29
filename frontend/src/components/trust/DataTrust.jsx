@@ -1,3 +1,4 @@
+import { formatDateOnly } from '../../utils/dateDisplay'
 import { Link } from 'react-router-dom'
 import { useFetch } from '../../hooks/useFetch'
 import {
@@ -51,7 +52,7 @@ export default function DataTrust() {
 // a non-current state for sample, stale, fallback, or missing data). A usage-check
 // or sync failure never reaches this section, and a current claim is never shown
 // when the served view is anything other than live.
-function CurrentDataAnswer({ dashboard }) {
+function CurrentDataAnswer({ dashboard, historicalDate }) {
   if (dashboard.loading && !dashboard.data) {
     return <LoadingPane message="Checking whether the public bullpen picture is current..." />
   }
@@ -63,6 +64,18 @@ function CurrentDataAnswer({ dashboard }) {
         message="The current public data status could not be loaded."
         onRetry={dashboard.refetch}
       />
+    )
+  }
+
+  if (historicalDate) {
+    return (
+      <div>
+        <p className="text-lg text-chalk100">Current bullpen availability is unavailable.</p>
+        <p className="mt-2 text-sm text-chalk300">Last verified workload through {historicalDate}.</p>
+        <Link className="text-sm text-amber underline" to="/history/team/ARI">
+          View Arizona’s dated Team History
+        </Link>
+      </div>
     )
   }
 
@@ -123,6 +136,12 @@ export function DataTrustView({
   sync,
 }) {
   const servedFreshness = dashboard?.data?.freshness || null
+  const historicalDate = dashboard?.data?.status === 'snapshot_unavailable'
+    && dashboard.data.reason === 'dashboard_snapshot_freshness_fail_closed'
+    && !dashboard.error && !dashboard.staleWithError
+    && dashboard.data.historical_workload?.snapshot_id > 0
+    ? formatDateOnly(dashboard.data.historical_workload.data_through, { month: 'long' })
+    : null
   const servedDataThrough = freshnessDataThrough(servedFreshness)
 
   return (
@@ -147,7 +166,7 @@ export function DataTrustView({
           <h2 id="current-data" className="mb-3 font-display text-2xl tracking-wide text-chalk100">
             Is the public bullpen picture current?
           </h2>
-          <CurrentDataAnswer dashboard={dashboard} />
+          <CurrentDataAnswer dashboard={dashboard} historicalDate={historicalDate} />
         </section>
 
         {/* 2. What completed games, when checked, when updated. */}
@@ -180,6 +199,7 @@ export function DataTrustView({
             data={sync.data}
             loading={sync.loading}
             error={sync.staleWithError ? null : sync.error}
+            historicalDate={historicalDate}
             freshnessAuthority={servedFreshness}
             freshnessLoading={dashboard.loading && !dashboard.data}
             freshnessError={dashboard.staleWithError ? null : dashboard.error}

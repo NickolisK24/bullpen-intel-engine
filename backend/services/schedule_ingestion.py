@@ -51,7 +51,7 @@ def ingest_schedule(start_date, end_date, *, source=DEFAULT_SOURCE, app=None, co
     def _run():
         games = mlb_client.get_schedule(
             start_date=_iso(start_date), end_date=_iso(end_date))
-        return ingest_games(games or [], source=source, commit=commit)
+        return ingest_games(games, source=source, commit=commit)
 
     if app is not None:
         with app.app_context():

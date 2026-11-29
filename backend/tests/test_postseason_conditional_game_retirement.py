@@ -716,3 +716,24 @@ def test_a_published_edition_serves_the_retired_game_as_cancelled(app):
         )
         assert [g['game_pk'] for g in rebuilt['games']] == [990302]
         assert 'cancelled' not in rebuilt['summary']['games_by_state']
+
+
+@pytest.mark.parametrize(('response', 'expected_status'), [
+    ({'totalGames': 0, 'dates': []}, 'nothing_absent'),
+    (None, 'not_evaluated'),
+    ({'totalGames': 1, 'dates': []}, 'not_evaluated'),
+    ('unannotated', 'not_evaluated'),
+])
+def test_empty_schedule_entry_point_preserves_only_verified_absence(app, monkeypatch, response, expected_status):
+    client = schedule_ingestion.mlb_client
+    if response == 'unannotated':
+        monkeypatch.setattr(client, 'get_schedule', lambda **kwargs: [])
+    else:
+        monkeypatch.setattr(client, '_get', lambda *args, **kwargs: response)
+    summary = schedule_ingestion.ingest_schedule('2026-11-27', '2026-12-01')
+    receipt = summary['absence_reconciliation']
+    assert receipt['status'] == expected_status
+    assert receipt['response_consistent'] is (expected_status == 'nothing_absent')
+    if receipt['response_consistent']:
+        assert receipt['date_range'] == ['2026-11-27', '2026-12-01']
+    assert summary['game_pks_retired'] == []

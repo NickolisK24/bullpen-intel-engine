@@ -370,8 +370,10 @@ PACKAGE_MODIFIED_MODULES = {
     },
     'services/schedule_ingestion.py': {
         'digest_after':
-            '17de0e404dd627f86acb8aeab64a34ba892fd96251d709ee919a2a3287823ece',
+            'fd994e2e849790b4f76dd6d8094599b145b0a003ae467bc152363359f07eb073',
         'change': (
+            'Offseason repair (SyncRun 99147): preserve the original zero-game response '
+            'and its integrity metadata at the ingestion boundary. '
             'Schedule finality persistence (SyncRun 92585): ingest_games now '
             'declares transaction-local schedule ownership '
             '(baseballos.schedule_owners) for exactly the games in the MLB '
