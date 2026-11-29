@@ -33,10 +33,13 @@ def test(root):
         return run("psql", "-Xq", "-f", name, **kw)
 
     assert " 17." in run("pg_dump", "--version")
-    run("initdb", "-U", "postgres", "-D", str(root/"db"), "--no-locale")
+    run("initdb", "-U", "fixture_bootstrap", "-D", str(root/"db"), "--no-locale")
     run("pg_ctl", "-D", str(root/"db"), "-l", str(root/"log"), "-o",
         f"-c listen_addresses='' -k {root} -p 5441", "-w", "start")
     try:
+        sql("CREATE ROLE postgres LOGIN NOSUPERUSER CREATEROLE", user="fixture_bootstrap")
+        sql("ALTER DATABASE postgres OWNER TO postgres", user="fixture_bootstrap")
+        sql("GRANT pg_signal_backend TO postgres", user="fixture_bootstrap")
         sysid = sql("SELECT system_identifier FROM pg_control_system()")
         script("prepare.sql", error="Unexpected database or cluster")
         pin = source / "identity.sql"
@@ -72,6 +75,31 @@ def test(root):
         assert sql(f"SELECT to_regrole('{ROLE}') IS NULL") == "t"
         script("prepare.sql")
         assert sql(f"SELECT rolcanlogin FROM pg_roles WHERE rolname='{ROLE}'") == "f"
+        exporter_oid = int(sql(f"SELECT '{ROLE}'::regrole::oid"))
+        links = f"FROM pg_auth_members WHERE roleid={exporter_oid} OR member={exporter_oid}"
+        assert sql("SELECT member::regrole,grantor,admin_option,inherit_option,set_option " + links) == (
+            "postgres|10|t|f|f"
+        )
+        # Run each mutation and the real guard in a transaction. ON_ERROR_STOP
+        # disconnects on rejection, so even a revoked admin grant is rolled back.
+        sql("CREATE ROLE fixture_unexpected", user="fixture_bootstrap")
+        for mutation, reason in [
+            (f"GRANT {ROLE} TO fixture_unexpected", "membership"),
+            (f"GRANT fixture_unexpected TO {ROLE}", "membership"),
+            (f"GRANT {ROLE} TO postgres WITH INHERIT TRUE", "membership"),
+            (f"GRANT {ROLE} TO postgres WITH SET TRUE", "membership"),
+            (f"REVOKE ADMIN OPTION FOR {ROLE} FROM postgres", "membership"),
+            (f"REVOKE {ROLE} FROM postgres", "membership"),
+            (f"REVOKE {ROLE} FROM postgres; GRANT {ROLE} TO fixture_unexpected "
+             "WITH ADMIN TRUE, INHERIT FALSE, SET FALSE; SET ROLE fixture_unexpected; "
+             f"GRANT {ROLE} TO postgres WITH ADMIN TRUE, INHERIT FALSE, SET FALSE; RESET ROLE",
+             "membership"),
+            (f"GRANT INSERT ON public.alembic_version TO {ROLE}", "privileges"),
+            (f"ALTER ROLE {ROLE} BYPASSRLS", "privileges"),
+            (f"ALTER ROLE {ROLE} CONNECTION LIMIT -1", "privileges"),
+        ]:
+            run("psql", "-Xq", "-v", "ON_ERROR_STOP=1", user="fixture_bootstrap",
+                data=f"BEGIN; {mutation};\n\\ir privileges.sql\nROLLBACK;\n", error=reason)
         # Force actual SCRAM auth for the dedicated login, including every pg_dump process.
         hba = root/"db"/"pg_hba.conf"
         hba.write_text(f"local all {ROLE} scram-sha-256\n"+hba.read_text())
@@ -98,7 +126,7 @@ def test(root):
         run(*dump,user=ROLE,error="row-level security")
         run(*dump,"--enable-row-security",user=ROLE)
         # Restore the diagnostic archive and check every synthetic row and policy.
-        sql("CREATE DATABASE restored")
+        sql("CREATE DATABASE restored OWNER postgres", user="fixture_bootstrap")
         run("pg_restore","--exit-on-error","--single-transaction","--no-owner","-d","restored",
             "--clean","--if-exists",str(root/"sample.dump"))
         env["PGDATABASE"]="restored"
@@ -111,6 +139,7 @@ def test(root):
         script("remove.sql")
         snap.communicate()
         assert sql(f"SELECT to_regrole('{ROLE}') IS NULL")=="t"
+        assert sql("SELECT count(*) " + links) == "0"
         assert sql("SELECT count(*) FROM pg_policies")=="0"
         assert sql(f"SELECT count(*) FROM pg_stat_activity WHERE usename='{ROLE}'")=="0"
         print("PASS setup, contention rollback, SCRAM login, privileges, snapshot, denial checks, cleanup.")

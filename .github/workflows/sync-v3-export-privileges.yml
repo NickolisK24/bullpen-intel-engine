@@ -1,0 +1,27 @@
+name: Sync v3 source-export privileges
+on:
+  pull_request:
+    paths:
+      - 'ops/sync-v3/source-export/**'
+      - '.github/workflows/sync-v3-export-privileges.yml'
+permissions:
+  contents: read
+jobs:
+  restricted-export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Exercise the non-superuser operator lifecycle on PostgreSQL 17.12
+        run: |
+          docker run --rm -v "$PWD/ops/sync-v3/source-export:/package:ro" \
+            postgres:17.12-bookworm bash -euc '
+              if ! command -v python3 >/dev/null; then
+                apt-get update -qq
+                apt-get install -y --no-install-recommends python3
+              fi
+              postgres --version
+              exec gosu postgres python3 /package/test_disposable.py
+            '
