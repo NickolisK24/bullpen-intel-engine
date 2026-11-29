@@ -6,6 +6,7 @@ from flask import Blueprint, current_app, jsonify, request
 
 from api.bullpen import _freshness_reference_date
 from services.team_board_snapshot_read import latest_team_board_snapshot
+from services.mlb_club_directory import MLB_TEAM_IDS
 from services.game_context import build_team_game_context
 from services.public_serving_authority import build_published_team_board
 from services.public_team_relief_work import (
@@ -135,9 +136,10 @@ def _build_deferred_sections(team_id, board, snapshot):
 @team_board_v2_bp.route('/teams/<int:team_id>/board-v2/core', methods=['GET'])
 def get_team_board_core(team_id):
     snapshot, board, identity = _select_core_board(team_id)
-    if _team_missing(board):
+    missing_labels = _team_missing(board)
+    if missing_labels and team_id not in MLB_TEAM_IDS:
         return jsonify({'error': 'team_not_found'}), 404
-    if snapshot is None or identity is None:
+    if missing_labels or snapshot is None or identity is None:
         response = jsonify({
             'capability': 'team_board_answer_core',
             'status': 'snapshot_unavailable',
