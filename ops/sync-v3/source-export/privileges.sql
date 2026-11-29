@@ -2,8 +2,19 @@ DO $$
 DECLARE r pg_roles%ROWTYPE;
 BEGIN
   SELECT * INTO STRICT r FROM pg_roles WHERE rolname='baseballos_v3_export';
+  -- PG17 records a non-superuser creator's ADMIN grant under the bootstrap
+  -- superuser (fixed OID 10). Compare the entire set touching the exporter.
+  IF (SELECT count(*) FROM pg_auth_members WHERE roleid=r.oid OR member=r.oid) <> 1
+     OR NOT EXISTS (
+       SELECT FROM pg_auth_members m JOIN pg_roles operator ON operator.oid=m.member
+       WHERE m.roleid=r.oid AND operator.rolname='postgres'
+         AND operator.rolcreaterole AND NOT operator.rolsuper
+         AND m.grantor=10 AND m.admin_option AND NOT m.inherit_option AND NOT m.set_option
+     ) THEN
+    RAISE EXCEPTION 'Unexpected export role membership';
+  END IF;
   IF r.rolsuper OR r.rolinherit OR r.rolcreaterole OR r.rolcreatedb OR r.rolreplication
-     OR r.rolbypassrls OR EXISTS (SELECT FROM pg_auth_members WHERE member=r.oid OR roleid=r.oid)
+     OR r.rolbypassrls OR r.rolconnlimit <> 4
      OR has_database_privilege(r.oid,current_database(),'CREATE')
      OR EXISTS (SELECT FROM pg_namespace WHERE has_schema_privilege(r.oid,oid,'CREATE')
        AND nspname !~ '^pg_(toast_)?temp_')
