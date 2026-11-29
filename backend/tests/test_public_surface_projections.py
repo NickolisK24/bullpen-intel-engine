@@ -502,3 +502,40 @@ def test_league_reads_compact_frozen_rest_and_same_edition_movement(client):
     assert surfaces._league_orientation(selected, row)['movement'] is None
     row['team_state']['available'] = False
     assert surfaces._league_orientation(selected, row) is None
+
+
+def test_expired_trust_date_requires_matching_published_proof(client, monkeypatch):
+    from models.team_state_publication_proof import TeamStatePublicationProof
+
+    source = _snapshot()
+    run = SyncRun(job_name='daily_sync', status='success')
+    db.session.add(run)
+    db.session.flush()
+    snap = DashboardSnapshot(
+        snapshot_type=source.snapshot_type, sync_run_id=run.id, status='ready', is_published=True,
+        published_at=source.published_at, payload_version=source.payload_version,
+        data_through=source.data_through, availability_reference_date=source.availability_reference_date,
+        snapshot_generated_at=source.snapshot_generated_at, payload=source.payload,
+    )
+    db.session.add(snap)
+    db.session.flush()
+    run.published_dashboard_snapshot_id = snap.id
+    db.session.commit()
+    reason = 'dashboard_snapshot_freshness_fail_closed'
+    monkeypatch.setattr(bullpen_api, 'select_trusted_publication', lambda keys: (None, reason))
+    def read():
+        result = client.get('/api/bullpen/trust').get_json()
+        assert result['status'] == 'snapshot_unavailable'
+        assert result['snapshot']['snapshot_id'] is None
+        assert result['freshness']['is_current'] is False
+        return result['historical_workload']
+    assert read() is None
+    proof = TeamStatePublicationProof(snapshot_id=snap.id, sync_run_id=run.id,
+        data_through=snap.data_through, overall_verdict='PASS_WITH_INCONCLUSIVE',
+        captured_team_count=30, proof={'invariants': {'reference_date_alignment': {'result': 'PASS'}}})
+    db.session.add(proof)
+    db.session.commit()
+    assert read() == {'snapshot_id': snap.id, 'data_through': DATA_THROUGH.isoformat()}
+    proof.data_through = date(2026, 8, 1)
+    db.session.commit()
+    assert read() is None

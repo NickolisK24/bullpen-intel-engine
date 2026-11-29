@@ -295,3 +295,20 @@ test('Data & Trust does not render sync failure details before publication autho
   assert.equal(html.includes('Data Status:</span> Data Unavailable'), false)
   assert.equal(html.includes(rawException), false)
 })
+
+test('expired publication reports only the verified historical date', () => {
+  function expired(history) {
+    return render(React.createElement(DataTrustView, {
+      dashboard: fetchState({
+        status: 'snapshot_unavailable', reason: 'dashboard_snapshot_freshness_fail_closed',
+        freshness: { is_current: false, fail_closed: true }, historical_workload: history,
+      }),
+      backtest: fetchState(null), sync: fetchState(null),
+    }))
+  }
+  const html = expired({ snapshot_id: 5849, data_through: '2026-10-28' })
+  assert.match(html, /October 28, 2026/)
+  assert.match(html, /href="\/history\/team\/ARI"/)
+  assert.doesNotMatch(html, /no data loaded|picture is current\./i)
+  assert.doesNotMatch(expired(null), /October 28, 2026|Arizona’s dated Team History/)
+})

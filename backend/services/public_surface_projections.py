@@ -351,16 +351,49 @@ def build_stories_projection(
     return result
 
 
+def _last_verified_workload():
+    """Historical date only, backed by the published snapshot, its writer and its proof."""
+    from models.sync_run import SyncRun
+    from models.team_state_publication_proof import TeamStatePublicationProof as Proof
+
+    row = (
+        db.session.query(DashboardSnapshot.id, DashboardSnapshot.data_through)
+        .join(SyncRun, SyncRun.id == DashboardSnapshot.sync_run_id)
+        .join(Proof, Proof.snapshot_id == DashboardSnapshot.id)
+        .filter(
+            DashboardSnapshot.snapshot_type == dashboard_snapshot_service.SNAPSHOT_TYPE_BULLPEN_DASHBOARD,
+            DashboardSnapshot.payload_version == dashboard_snapshot_service.DASHBOARD_PAYLOAD_VERSION,
+            DashboardSnapshot.status == dashboard_snapshot_service.SNAPSHOT_STATUS_READY,
+            DashboardSnapshot.is_published.is_(True),
+            DashboardSnapshot.published_at.isnot(None),
+            SyncRun.published_dashboard_snapshot_id == DashboardSnapshot.id,
+            Proof.sync_run_id == SyncRun.id,
+            Proof.data_through == DashboardSnapshot.data_through,
+            Proof.captured_team_count == 30,
+            Proof.overall_verdict.in_(('PASS', 'PASS_WITH_INCONCLUSIVE')),
+            Proof.proof[('invariants', 'reference_date_alignment', 'result')].as_string() == 'PASS',
+        )
+        .order_by(DashboardSnapshot.snapshot_generated_at.desc(), DashboardSnapshot.id.desc())
+        .first()
+    )
+    if row is not None:
+        return {'snapshot_id': row.id, 'data_through': row.data_through.isoformat()}
+    return None
+
+
 def build_trust_projection(
     snapshot, *, unavailable_reason=None, freshness_builder=None,
 ):
     snapshot, reason = _validated_snapshot(snapshot, unavailable_reason)
-    return _base(
+    result = _base(
         TRUST_CAPABILITY,
         snapshot,
         reason=reason,
         freshness_builder=freshness_builder,
     )
+    if reason == 'dashboard_snapshot_freshness_fail_closed':
+        result['historical_workload'] = _last_verified_workload()
+    return result
 
 
 __all__ = [

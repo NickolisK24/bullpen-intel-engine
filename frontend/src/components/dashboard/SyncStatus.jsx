@@ -68,6 +68,7 @@ export function SyncStatusContent({
   loading,
   error,
   now,
+  historicalDate,
   freshnessAuthority,
   freshnessLoading = false,
   freshnessError = null,
@@ -77,6 +78,21 @@ export function SyncStatusContent({
   const authorityView = hasFreshnessAuthority
     ? getFreshnessAuthorityStatusView(freshnessAuthority, authorityIsCurrent)
     : null
+
+  if (historicalDate) {
+    const view = getSyncStatusView(data, { now, freshnessAuthority })
+    return (
+      <TrustStrip
+        dot="#4a5568"
+        status={DATA_STATUS_LABELS.UNAVAILABLE}
+        helper="The verified workload is outside the current availability window."
+        metrics={[
+          { label: LAST_CHECKED_LABEL, value: view.lastCheckedValue || 'Unavailable' },
+          { label: 'Last verified workload', value: historicalDate },
+        ]}
+      />
+    )
+  }
 
   if (freshnessLoading || (loading && !hasFreshnessAuthority)) {
     return (
