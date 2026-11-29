@@ -161,6 +161,14 @@ export default function TonightsBullpenBoard({
         </>
       ) : teamBoardV2State.loading ? (
         <TeamBoardSkeleton message="Building current bullpen board..." />
+      ) : !teamBoardV2State.error && teamBoardV2State.data?.status === 'snapshot_unavailable' ? (
+        <>
+          {teamSwitcher}
+          <EmptyState
+            title="Current bullpen availability is unavailable"
+            subtitle={`There is no current published Team Board for ${selectedTeamRecord?.team_name || 'this team'}.`}
+          />
+        </>
       ) : teamBoardV2State.error ? (
         <ErrorState message={teamBoardV2State.error} onRetry={teamBoardV2State.refetch} />
       ) : (

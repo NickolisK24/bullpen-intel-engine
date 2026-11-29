@@ -125,3 +125,35 @@ test('cache refuses unavailable payloads and evicts least-recently-used entries'
   clock = 151
   assert.equal(cache.get('home'), null)
 })
+
+test('Boston board recognizes only the explicit unpublished core response', async () => {
+  const unavailable = {
+    capability: 'team_board_answer_core',
+    status: 'snapshot_unavailable',
+    reason_code: 'trusted_team_board_unavailable',
+    publication_identity: null,
+  }
+  let response = new Response(JSON.stringify(unavailable), { status: 503 })
+  globalThis.fetch = async url => {
+    assert.match(url, /\/teams\/111\/board-v2\/core$/)
+    return response
+  }
+  assert.deepEqual(await api.getTeamBoardCore(111), unavailable)
+  for (const status of [503, 404]) {
+    response = new Response('{}', { status })
+    await assert.rejects(api.getTeamBoardCore(111, { silent: true }), error => error.status === status)
+  }
+})
+
+test('Arizona season history can finish after the snapshot deadline', async t => {
+  t.mock.timers.enable({ apis: ['setTimeout'] })
+  globalThis.fetch = async (url, { signal }) => {
+    assert.match(url, /\/teams\/AZ\/history\?season=2026$/)
+    await new Promise(resolve => setTimeout(resolve, 22000))
+    signal.throwIfAborted()
+    return jsonResponse({ status: 'available', coverage: { covered_date_count: 88 } })
+  }
+  const history = api.getTeamStateHistory('AZ', 2026)
+  t.mock.timers.tick(22000)
+  assert.equal((await history).coverage.covered_date_count, 88)
+})

@@ -2047,3 +2047,22 @@ def test_postgres_frozen_source_rechecks_selection_and_row_version(fenced_app, m
     historical = reader.exact_team_board_snapshot(original.id, 111, db.session)
     assert historical.payload == legacy
     assert receipt_value(historical, 111) == receipt_value(original, 111)
+
+
+def test_no_current_publication_distinguishes_known_clubs_from_unknown_ids(client, monkeypatch):
+    from services.mlb_club_directory import MLB_TEAM_IDS
+
+    monkeypatch.setattr(team_board_v2_api, 'latest_team_board_snapshot', lambda team_id: None)
+    for team_id in MLB_TEAM_IDS:
+        response = client.get(f'/api/bullpen/teams/{team_id}/board-v2/core')
+        assert response.status_code == 503
+        assert response.get_json() == {
+            'capability': 'team_board_answer_core',
+            'status': 'snapshot_unavailable',
+            'reason_code': 'trusted_team_board_unavailable',
+            'publication_identity': None,
+        }
+        assert 'no-store' in response.headers['Cache-Control']
+    unknown = client.get('/api/bullpen/teams/9999/board-v2/core')
+    assert unknown.status_code == 404
+    assert unknown.get_json() == {'error': 'team_not_found'}

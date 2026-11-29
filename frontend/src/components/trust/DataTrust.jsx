@@ -72,7 +72,7 @@ function CurrentDataAnswer({ dashboard, historicalDate }) {
       <div>
         <p className="text-lg text-chalk100">Current bullpen availability is unavailable.</p>
         <p className="mt-2 text-sm text-chalk300">Last verified workload through {historicalDate}.</p>
-        <Link className="text-sm text-amber underline" to="/history/team/ARI">
+        <Link className="text-sm text-amber underline" to="/history/team/AZ">
           View Arizona’s dated Team History
         </Link>
       </div>

@@ -14,6 +14,7 @@ const BASE = import.meta.env.VITE_API_BASE_URL
 const TONIGHT_INTELLIGENCE_TIMEOUT_MS = 12000
 const COMPACT_QUERY_TIMEOUT_MS = 8000
 const PUBLIC_SNAPSHOT_TIMEOUT_MS = 15000
+const SEASON_HISTORY_TIMEOUT_MS = 60000
 const DEFERRED_DETAIL_TIMEOUT_MS = 20000
 const CURRENT_ALIAS_TTL_MS = 30000
 const IMMUTABLE_SNAPSHOT_TTL_MS = 10 * 60 * 1000
@@ -365,6 +366,7 @@ function buildQuery(params = {}) {
 async function request(path, options = {}) {
   const {
     silent = false,
+    acceptUnavailable = null,
     authToken: _authToken,
     timeoutMs = 0,
     cachePolicy = null,
@@ -408,6 +410,10 @@ async function request(path, options = {}) {
       }
       const res = await fetch(`${BASE}${path}`, { ...requestOptions, headers })
       if (!res.ok) {
+        if (res.status === 503 && acceptUnavailable) {
+          const payload = await res.json().catch(() => null)
+          if (acceptUnavailable(payload)) return payload
+        }
         if (res.status === 401) clearAuthToken()
         const error = new Error(`API ${res.status}: ${res.statusText}`)
         error.status = res.status
@@ -545,7 +551,7 @@ export const getTeams          = (options = {}) => request('/bullpen/teams', {
 })
 export const getTeamStateHistory = (teamAbbreviation, season = 2026, options = {}) => (
   request(`/bullpen/teams/${encodeURIComponent(teamAbbreviation)}/history${buildQuery({ season })}`, {
-    timeoutMs: PUBLIC_SNAPSHOT_TIMEOUT_MS,
+    timeoutMs: SEASON_HISTORY_TIMEOUT_MS,
     cachePolicy: { ttlMs: CURRENT_ALIAS_TTL_MS },
     ...options,
   })
@@ -564,6 +570,10 @@ export const getTeamBullpenBoard = (teamId, params = {}) => {
 export const getTeamBoardV2 = (teamId) => request(`/bullpen/teams/${encodeURIComponent(teamId)}/board-v2`)
 export const getTeamBoardCore = (teamId, options = {}) => request(`/bullpen/teams/${encodeURIComponent(teamId)}/board-v2/core`, {
   timeoutMs: PUBLIC_SNAPSHOT_TIMEOUT_MS,
+  acceptUnavailable: payload => payload?.capability === 'team_board_answer_core'
+    && payload.status === 'snapshot_unavailable'
+    && payload.reason_code === 'trusted_team_board_unavailable'
+    && payload.publication_identity === null,
   cachePolicy: {
     ttlMs: CURRENT_ALIAS_TTL_MS,
     immutableTtlMs: IMMUTABLE_SNAPSHOT_TTL_MS,

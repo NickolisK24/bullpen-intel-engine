@@ -308,7 +308,20 @@ test('expired publication reports only the verified historical date', () => {
   }
   const html = expired({ snapshot_id: 5849, data_through: '2026-10-28' })
   assert.match(html, /October 28, 2026/)
-  assert.match(html, /href="\/history\/team\/ARI"/)
+  assert.match(html, /href="\/history\/team\/AZ"/)
   assert.doesNotMatch(html, /no data loaded|picture is current\./i)
   assert.doesNotMatch(expired(null), /October 28, 2026|Arizona’s dated Team History/)
+})
+
+test('an unpublished Boston board preserves club selection and withholds current reads', async () => {
+  const { default: TeamBoard } = await server.ssrLoadModule('/src/components/bullpen/board/TonightsBullpenBoard.jsx')
+  const html = render(React.createElement(TeamBoard, {
+    teams: { data: [{ team_id: 111, team_name: 'Boston Red Sox', team_abbreviation: 'BOS' }] },
+    requestedTeam: 'BOS',
+    teamBoardV2Payload: { status: 'snapshot_unavailable', publication_identity: null },
+  }))
+  assert.match(html, /Current bullpen availability is unavailable/)
+  assert.match(html, /no current published Team Board for Boston Red Sox/)
+  assert.match(html, /Select team for Team Board/)
+  assert.doesNotMatch(html, /Something went wrong|Rested options/i)
 })
