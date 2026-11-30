@@ -1,3 +1,4 @@
+import { PUBLIC_TEAM_ABBREVIATIONS } from '../src/utils/publicRouteMetadata.js'
 import assert from 'node:assert/strict'
 import test, { after } from 'node:test'
 import React from 'react'
@@ -324,4 +325,20 @@ test('an unpublished Boston board preserves club selection and withholds current
   assert.match(html, /no current published Team Board for Boston Red Sox/)
   assert.match(html, /Select team for Team Board/)
   assert.doesNotMatch(html, /Something went wrong|Rested options/i)
+})
+
+test('every known club retains its own History link when its current board is withheld', async () => {
+  const { default: TeamBoard } = await server.ssrLoadModule('/src/components/bullpen/board/TonightsBullpenBoard.jsx')
+  const clubs = PUBLIC_TEAM_ABBREVIATIONS.map((abbr, index) => ({
+    team_id: index + 1, team_abbreviation: abbr, team_name: abbr,
+  }))
+  assert.equal(clubs.length, 30)
+  for (const team of clubs) {
+    const html = render(React.createElement(TeamBoard, {
+      teams: { data: clubs }, requestedTeam: String(team.team_id),
+      teamBoardV2Payload: { status: 'snapshot_unavailable', publication_identity: null },
+    }))
+    assert.ok(html.includes(`href="/history/team/${team.team_abbreviation}"`), team.team_abbreviation)
+    assert.match(html, /Current bullpen availability is unavailable/)
+  }
 })

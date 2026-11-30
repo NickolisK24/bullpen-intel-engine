@@ -533,3 +533,15 @@ test('named rest preserves same-day use and withholds a missing appearance inter
   assert.match(arms[0], /0 days since last appearance/)
   assert.doesNotMatch(arms[1], /days? since last appearance/)
 })
+
+test('missing trusted publication has a research path without an inferred season or workload date', () => {
+  const unavailable = unavailablePayload({ withPublication: false })
+  for (const reason of ['trusted_dashboard_publication_unavailable', 'unknown']) {
+    const html = renderPage({ payload: { ...unavailable, reason_codes: [reason] } })
+    assert.match(html, /Choose a team to explore its retained history/)
+    assert.doesNotMatch(textOf(html), /season has concluded|workload has expired|latest publication/i)
+    if (reason === 'trusted_dashboard_publication_unavailable') {
+      assert.match(textOf(html), /There is no current trusted bullpen edition/)
+    }
+  }
+})
