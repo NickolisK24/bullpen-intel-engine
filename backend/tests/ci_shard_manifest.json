@@ -11,6 +11,10 @@
       "measured_seconds": 598.299,
       "files": [
         {
+          "path": "tests/test_rehearsal_pooler_preflight.py",
+          "measured_seconds": 0.0
+        },
+        {
           "path": "tests/test_availability_unavailable_experiment.py",
           "measured_seconds": 0.002
         },
