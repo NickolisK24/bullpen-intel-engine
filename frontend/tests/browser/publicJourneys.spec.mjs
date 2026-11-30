@@ -1106,3 +1106,32 @@ test('reader answers are visit-bound and omit search text and entered pitcher na
   expect(answers[1].outcome).toBe('unanswered_question')
   expect(JSON.stringify([...answers, ...views])).not.toMatch(/private-question|Fixture Reliever/)
 })
+
+for (const width of [390, 1440]) {
+  test(`unavailable board and season bookmarks preserve historical orientation at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    await installApiFixtures(page)
+    await page.route('**/teams/111/board-v2/core', route => route.fulfill({
+      status: 503, json: { capability: 'team_board_answer_core', status: 'snapshot_unavailable',
+        publication_identity: null, reason_code: 'trusted_team_board_unavailable' },
+    }))
+    await page.goto('/bullpen?view=board&team=BOS')
+    await page.getByRole('link', { name: 'View Boston Red Sox History' }).click()
+    await expect(page.getByText('History · 2026')).toBeVisible()
+    const historyRequests = []
+    page.on('request', request => {
+      if (request.url().includes('/api/bullpen/teams/BOS/history')) historyRequests.push(request.url())
+    })
+    for (const season of ['2025', 'abc', '', '2026&season=2025']) {
+      await page.goto('/history/team/BOS?season=' + season)
+      await expect(page.getByRole('heading', {
+        name: season === '2025' ? 'Team History is unavailable for 2025' : 'Invalid History season',
+      })).toBeVisible()
+      await expect(page.getByRole('link', { name: 'Open 2026 BOS History' })).toHaveAttribute('href', '/history/team/BOS')
+    }
+    expect(historyRequests).toEqual([])
+    await page.goto('/history/team/BOS?season=2026')
+    await expect(page.getByText('History · 2026')).toBeVisible()
+    expect(historyRequests.map(url => new URL(url).search)).toEqual(['?season=2026'])
+  })
+}

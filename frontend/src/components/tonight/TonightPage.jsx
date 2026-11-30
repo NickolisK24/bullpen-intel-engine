@@ -8,7 +8,7 @@ import LeagueChanges from './LeagueChanges'
 import TonightEmptyState, { TonightLoading } from './TonightEmptyState'
 import TonightHeader from './TonightHeader'
 import TonightSlate from './TonightSlate'
-import { classifyTonightResponse, unavailableDetail } from './tonightView'
+import { classifyTonightResponse, unavailableDetail, unavailableTitle } from './tonightView'
 
 // The game-link sentence describes rendered game cards, so it is shown only
 // when games are on the page; Browse Team Boards is always offered.
@@ -35,7 +35,7 @@ function TonightBody({ payload, loading, error, onRetry, completedInitiallyExpan
   if (error && !payload) return <TonightEmptyState variant="error" onRetry={onRetry} />
   const kind = classifyTonightResponse(payload)
   if (kind === 'unavailable') {
-    return <TonightEmptyState variant="unavailable" detail={unavailableDetail(payload)} />
+    return <TonightEmptyState variant="unavailable" unavailableHeading={unavailableTitle(payload)} detail={unavailableDetail(payload)} />
   }
   if (kind === 'quiet') {
     return (

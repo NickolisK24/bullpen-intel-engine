@@ -59,6 +59,7 @@ export default function TonightsBullpenBoard({
   const teamList = teams?.data || []
   const selectedTeam = initialSelectedTeam ?? resolveTeamId(teamList, requestedTeam)
   const selectedTeamRecord = teamList.find(team => Number(team.team_id) === Number(selectedTeam)) || boardPayload?.team || null
+  const historyHref = buildTeamHistoryHref(selectedTeamRecord?.team_abbreviation)
   const teamBoardCore = useFetch(
     options => (selectedTeam == null ? Promise.resolve(null) : getTeamBoardCore(selectedTeam, options)),
     [selectedTeam],
@@ -166,7 +167,16 @@ export default function TonightsBullpenBoard({
           {teamSwitcher}
           <EmptyState
             title="Current bullpen availability is unavailable"
-            subtitle={`There is no current published Team Board for ${selectedTeamRecord?.team_name || 'this team'}.`}
+            subtitle={(
+              <>
+                There is no current published Team Board for {selectedTeamRecord?.team_name || 'this team'}.
+                {historyHref && (
+                  <a href={historyHref} className="mx-auto flex min-h-11 w-fit items-center font-semibold text-brand-blue underline">
+                    View {selectedTeamRecord.team_name} History
+                  </a>
+                )}
+              </>
+            )}
           />
         </>
       ) : teamBoardV2State.error ? (

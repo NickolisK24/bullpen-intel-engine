@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { SkeletonBlock } from '../UI'
 import { TONIGHT_COPY } from './tonightView'
 
@@ -43,7 +44,7 @@ export function TonightLoading() {
 
 // Quiet day and unavailable are calm trust states (status). A failed request
 // is an error (alert) with one retry action that cannot fire twice.
-export default function TonightEmptyState({ variant, detail = null, onRetry = null }) {
+export default function TonightEmptyState({ variant, unavailableHeading = TONIGHT_COPY.unavailable, detail = null, onRetry = null }) {
   // The ref blocks a second activation synchronously (two clicks in one task
   // both see the pre-render state); the state disables the button visually.
   const retryStarted = useRef(false)
@@ -74,7 +75,7 @@ export default function TonightEmptyState({ variant, detail = null, onRetry = nu
       </section>
     )
   }
-  const title = variant === 'quiet' ? TONIGHT_COPY.quiet : TONIGHT_COPY.unavailable
+  const title = variant === 'quiet' ? TONIGHT_COPY.quiet : unavailableHeading
   return (
     <section
       className="mt-section border border-dirt bg-dugout/60 px-4 py-5"
@@ -82,6 +83,11 @@ export default function TonightEmptyState({ variant, detail = null, onRetry = nu
       data-testid={`tonight-${variant === 'quiet' ? 'quiet' : 'unavailable'}`}
     >
       <h2 className="text-lg leading-snug text-chalk100 sm:text-xl">{title}</h2>
+      {variant === 'unavailable' && (
+        <Link to="/bullpen" className="mt-2 inline-flex min-h-11 items-center font-semibold text-brand-blue underline">
+          Choose a team to explore its retained history
+        </Link>
+      )}
       {detail && <p className="mt-2 font-mono text-xs uppercase tracking-wider text-chalk300">{detail}</p>}
     </section>
   )

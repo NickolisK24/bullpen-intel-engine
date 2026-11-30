@@ -139,6 +139,14 @@ export function editionHeader(edition) {
   }
 }
 
+export function unavailableTitle(payload) {
+  if (payload?.contract === TONIGHT_CONTRACT && payload.status === 'unavailable'
+    && Array.isArray(payload.reason_codes) && payload.reason_codes.includes('trusted_dashboard_publication_unavailable')) {
+    return 'There is no current trusted bullpen edition.'
+  }
+  return TONIGHT_COPY.unavailable
+}
+
 export function unavailableDetail(payload) {
   const publication = isObject(payload?.current_publication) ? payload.current_publication : null
   const date = formatDateOnly(isoDate(publication?.availability_reference_date), { month: 'short' })
