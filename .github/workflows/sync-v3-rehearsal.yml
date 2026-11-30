@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - name: Check source route and optional destination TLS
+      - name: Check source and destination session-pooler routes
         env:
           EXPORT_URL: ${{ inputs.phase == 'source-snapshot' && secrets.BASEBALLOS_V3_EXPORT_URL || '' }}
           # Public production CAs from supabase/cli commit f57f691fa35d990b1108b0405798c4581d7ee2e3.
@@ -86,7 +86,9 @@ jobs:
           context = ssl.create_default_context()
           if ca:
               context.load_verify_locations(cadata=ca)
-          def probe(endpoint, address):
+          def probe(endpoint, user=None):
+              address = socket.getaddrinfo(endpoint, 5432, socket.AF_INET, socket.SOCK_STREAM)[0][4][0]
+              print(f"IPv4 DNS resolved {endpoint} to {address}", flush=True)
               with socket.create_connection((address, 5432), timeout=10) as sock:
                   print(f"TCP connected to {endpoint}:5432", flush=True)
                   sock.sendall(struct.pack("!II", 8, 80877103))
@@ -95,17 +97,24 @@ jobs:
                   with context.wrap_socket(sock, server_hostname=endpoint) as tls:
                       print(f"{tls.version()} certificate chain and hostname verified for {endpoint}", flush=True)
 
-          address = socket.getaddrinfo(host, 5432, socket.AF_INET, socket.SOCK_STREAM)[0][4][0]
-          print(f"IPv4 DNS resolved {host} to {address}", flush=True)
-          probe(host, address)
+                      if user:
+                          # Request authentication for this tenant and disconnect before sending a password.
+                          startup = struct.pack("!I", 196608) + b"user\0" + user.encode() + b"\0database\0postgres\0\0"
+                          tls.sendall(struct.pack("!I", len(startup) + 4) + startup)
+                          with tls.makefile("rb") as stream:
+                              if stream.read(1) != b"R":
+                                  raise SystemExit("Destination pooler rejected the project-qualified login.")
+                              length, method = struct.unpack("!II", stream.read(8))
+                              if length < 8 or method not in (3, 5, 10):
+                                  raise SystemExit("Expected a destination password challenge.")
+
+          probe(host)
           target = os.environ["TARGET_HOST"]
-          if target:
-              if not re.fullmatch(r"db\.[a-z0-9]{20}\.supabase\.co", target) or target == f"db.{ref}.supabase.co":
-                  raise SystemExit("Expected an independent destination direct hostname.")
-              probe(target, target)
-              print("Destination direct DNS and TLS passed.")
-          else:
-              print("Destination connectivity pending assignment of a project reference.")
+          destination_ref = "ulrloazmpxzbxbzvqhzc"
+          if target != f"db.{destination_ref}.supabase.co" or destination_ref == ref:
+              raise SystemExit("Expected the approved independent destination project.")
+          probe("aws-0-us-east-2.pooler.supabase.com", f"postgres.{destination_ref}")
+          print("Destination session-pooler IPv4, TLS and tenant challenge passed.")
 
           if os.environ["PHASE"] == "source-snapshot":
               url = urlsplit(os.environ["EXPORT_URL"])
