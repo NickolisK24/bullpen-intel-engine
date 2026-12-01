@@ -71,6 +71,8 @@ jobs:
             c22q6p2mdT9SaernCSRnWazXWisgpjv3H7Ex4S1DCYjJIwn3PUToGFv1r8YRN2/S
             O19yVSxxCIf64Sg=
             -----END CERTIFICATE-----
+          DESTINATION_REF: ${{ vars.BASEBALLOS_V3_REHEARSAL_REF }}
+          POOLER_HOST: ${{ vars.BASEBALLOS_V3_REHEARSAL_POOLER_HOST }}
           TARGET_HOST: ${{ vars.BASEBALLOS_V3_REHEARSAL_TARGET_HOST }}
           PHASE: ${{ inputs.phase }}
         run: |
@@ -108,12 +110,18 @@ jobs:
                               if length < 8 or method not in (3, 5, 10):
                                   raise SystemExit("Expected a destination password challenge.")
 
+          destination_ref = os.environ.get("DESTINATION_REF", "")
+          target = os.environ.get("TARGET_HOST", "")
+          pooler = os.environ.get("POOLER_HOST", "")
+          if not re.fullmatch(r"[a-z0-9]{20}", destination_ref) or destination_ref == ref:
+              raise SystemExit("Expected an independent destination project reference.")
+          if target != f"db.{destination_ref}.supabase.co":
+              raise SystemExit("Destination target hostname must match the project reference.")
+          if not re.fullmatch(r"aws-[0-9]+-us-east-2\.pooler\.supabase\.com", pooler):
+              raise SystemExit("Expected a us-east-2 session-pooler hostname.")
+
           probe(host)
-          target = os.environ["TARGET_HOST"]
-          destination_ref = "ulrloazmpxzbxbzvqhzc"
-          if target != f"db.{destination_ref}.supabase.co" or destination_ref == ref:
-              raise SystemExit("Expected the approved independent destination project.")
-          probe("aws-0-us-east-2.pooler.supabase.com", f"postgres.{destination_ref}")
+          probe(pooler, f"postgres.{destination_ref}")
           print("Destination session-pooler IPv4, TLS and tenant challenge passed.")
 
           if os.environ["PHASE"] == "source-snapshot":

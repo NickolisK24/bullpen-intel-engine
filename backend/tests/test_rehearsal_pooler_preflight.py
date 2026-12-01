@@ -12,16 +12,18 @@ import yaml
 
 WORKFLOW = Path(__file__).resolve().parents[2] / ".github/workflows/sync-v3-rehearsal.yml"
 SOURCE = "aws-1-us-east-2.pooler.supabase.com"
-DEST = "aws-0-us-east-2.pooler.supabase.com"
-REF = "ulrloazmpxzbxbzvqhzc"
+DEST = "aws-12-us-east-2.pooler.supabase.com"
+REF = "abcdefghijklmnopqrst"
 
 
 class PreflightTest(unittest.TestCase):
     def setUp(self):
         step = yaml.safe_load(WORKFLOW.read_text())["jobs"]["probe"]["steps"][0]
+        self.step_env = step["env"]
         self.script = step["run"].split("python3 - <<'PY'\n", 1)[1].split("\nPY\n", 1)[0]
         self.enterContext(patch.dict(os.environ, {
             "PHASE": "preflight", "TARGET_HOST": f"db.{REF}.supabase.co",
+            "DESTINATION_REF": REF, "POOLER_HOST": DEST,
             "ROOT_CA": step["env"]["ROOT_CA"],
         }))
         self.resolve = self.enterContext(patch("socket.getaddrinfo", return_value=[
@@ -49,12 +51,29 @@ class PreflightTest(unittest.TestCase):
         payload = struct.pack("!I", 196608) + f"user\0postgres.{REF}\0database\0postgres\0\0".encode()
         self.tls.sendall.assert_called_once_with(struct.pack("!I", len(payload) + 4) + payload)
 
-    def test_missing_or_wrong_destination_fails_closed(self):
-        for target in ("", "db.jbhzvzlqrledmlqrlzim.supabase.co", DEST):
-            with self.subTest(target=target), patch.dict(os.environ, TARGET_HOST=target):
-                with self.assertRaisesRegex(SystemExit, "independent destination"):
-                    self.run_probe()
-        self.tls.sendall.assert_not_called()
+    def test_repository_variable_bindings(self):
+        for env_name, suffix in (("DESTINATION_REF", "REF"), ("TARGET_HOST", "TARGET_HOST"),
+                                 ("POOLER_HOST", "POOLER_HOST")):
+            self.assertEqual(self.step_env[env_name], "${{ vars.BASEBALLOS_V3_REHEARSAL_" + suffix + " }}")
+
+    def test_invalid_configuration_fails_before_connecting(self):
+        production = "jbhzvzlqrledmlqrlzim"
+        cases = [
+            {"DESTINATION_REF": ""}, {"TARGET_HOST": ""}, {"POOLER_HOST": ""},
+            {"DESTINATION_REF": "short", "TARGET_HOST": "db.short.supabase.co"},
+            {"DESTINATION_REF": production, "TARGET_HOST": f"db.{production}.supabase.co"},
+            {"TARGET_HOST": "db.ulrloazmpxzbxbzvqhzc.supabase.co"},
+            {"TARGET_HOST": f"db.{REF}.supabase.co.example"},
+            {"POOLER_HOST": "aws-x-us-east-2.pooler.supabase.com"},
+            {"POOLER_HOST": "aws-0-us-east-1.pooler.supabase.com"},
+            {"POOLER_HOST": DEST + ".example"}, {"POOLER_HOST": DEST + ":5432"},
+        ]
+        for phase in ("preflight", "source-snapshot"):
+            for values in cases:
+                with self.subTest(phase=phase, values=values), patch.dict(os.environ, values, PHASE=phase):
+                    with self.assertRaises(SystemExit):
+                        self.run_probe()
+        self.resolve.assert_not_called()
 
     def test_pooler_rejection_fails_preflight(self):
         self.tls.makefile.return_value = io.BytesIO(b"E")
