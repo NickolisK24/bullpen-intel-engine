@@ -11,9 +11,11 @@ from psycopg2 import sql
 from scripts.managed_replacement_rehearsal import SOURCE_USER, cluster, rehearse
 from sync_v3.rehearse import isolated_cluster
 from tests.production_writer_rehearsal import REVISION, exercise
+from tests.restore_diagnostics_fixture import run as check_restore_diagnostics
 
 
 def run():
+    check_restore_diagnostics()
     bin_dir = os.environ['SYNC_V3_TEST_PG_BIN']
     with isolated_cluster(bin_dir) as (source_owner, _), isolated_cluster(bin_dir) as (target_owner, _):
         def restored_product(host):
