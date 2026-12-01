@@ -56,7 +56,7 @@ def client(monkeypatch):
     monkeypatch.setattr(
         team_board_v2_api,
         'latest_team_board_snapshot',
-        lambda team_id: _snapshot(),
+        lambda team_id, **kwargs: _snapshot(),
     )
     return app.test_client()
 TEAM_STATE = {
@@ -1477,7 +1477,7 @@ def test_answer_core_selects_one_publication_and_skips_every_optional_owner(
     selected = _snapshot(1900)
     calls = {'latest': 0, 'board': 0}
 
-    def latest(team_id):
+    def latest(team_id, **kwargs):
         calls['latest'] += 1
         return selected if calls['latest'] == 1 else _snapshot(1901)
 
@@ -2052,7 +2052,7 @@ def test_postgres_frozen_source_rechecks_selection_and_row_version(fenced_app, m
 def test_no_current_publication_distinguishes_known_clubs_from_unknown_ids(client, monkeypatch):
     from services.mlb_club_directory import MLB_TEAM_IDS
 
-    monkeypatch.setattr(team_board_v2_api, 'latest_team_board_snapshot', lambda team_id: None)
+    monkeypatch.setattr(team_board_v2_api, 'latest_team_board_snapshot', lambda team_id, **kwargs: None)
     for team_id in MLB_TEAM_IDS:
         response = client.get(f'/api/bullpen/teams/{team_id}/board-v2/core')
         assert response.status_code == 503
@@ -2066,3 +2066,64 @@ def test_no_current_publication_distinguishes_known_clubs_from_unknown_ids(clien
     unknown = client.get('/api/bullpen/teams/9999/board-v2/core')
     assert unknown.status_code == 404
     assert unknown.get_json() == {'error': 'team_not_found'}
+
+
+@pytest.mark.parametrize('case', ['expired', 'read_error', 'connection', 'missing',
+                                  'lookup_failure', 'wrong_date', 'missing_sync', 'evaluation_error'])
+def test_core_public_expiry_requires_a_successful_consistent_selector(case, monkeypatch):
+    from datetime import timedelta
+    from sqlalchemy.exc import OperationalError, SQLAlchemyError
+    from services import dashboard_snapshot as dashboards, team_board_snapshot_read as reader
+    from services.public_serving_authority import TEAM_BOARD_PACKAGE_CONTRACT
+    from utils.db import db
+
+    app = Flask(__name__)
+    app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite://'
+    app.register_blueprint(team_board_v2_api.team_board_v2_bp, url_prefix='/api/bullpen')
+    db.init_app(app)
+    with app.app_context():
+        through = dashboards.product_current_date() - timedelta(days=40)
+        day = through.isoformat()
+        snapshot = SimpleNamespace(id=7, sync_run_id=8, status='ready', is_published=True,
+            snapshot_type=dashboards.SNAPSHOT_TYPE_BULLPEN_DASHBOARD,
+            payload_version=dashboards.DASHBOARD_PAYLOAD_VERSION, data_through=through,
+            availability_reference_date=through, payload={
+                'freshness': {'data_through': day, 'availability_reference_date': day,
+                              'slate_coverage': {'slate_date': day, 'validations_passed': True,
+                                                 'complete_enough_to_publish': True}},
+                'trusted_team_boards': {'contract': TEAM_BOARD_PACKAGE_CONTRACT, 'data_through': day,
+                                        'by_team_id': {'109': {'team': {'team_id': 109}}}},
+            })
+        def read(*args):
+            if case == 'read_error':
+                raise SQLAlchemyError('private exception')
+            if case == 'connection':
+                raise OperationalError('private exception', None, None)
+            return None if case == 'missing' else snapshot
+
+        def fail(*args):
+            raise RuntimeError('private exception')
+
+        monkeypatch.setattr(db.session, 'get_bind', lambda: SimpleNamespace(dialect=SimpleNamespace(name='postgresql')))
+        monkeypatch.setattr(reader, '_read', read)
+        if case == 'lookup_failure':
+            monkeypatch.setattr(dashboards, '_latest_dashboard_snapshot_query', fail)
+        if case == 'evaluation_error':
+            monkeypatch.setattr(dashboards, 'snapshot_unavailable_reason', fail)
+        if case == 'wrong_date':
+            snapshot.payload['freshness']['availability_reference_date'] = None
+        if case == 'missing_sync':
+            snapshot.sync_run_id = None
+        response = app.test_client().get('/api/bullpen/teams/109/board-v2/core')
+        body = response.get_json(silent=True) or {}
+        assert b'private exception' not in response.data
+        if case == 'expired':
+            assert response.status_code == 503
+            assert response.headers['Cache-Control'] == 'no-store'
+            assert body['publication_identity'] is None
+            assert body['reason_code'] == 'trusted_team_board_unavailable'
+            assert body['freshness_refusal'] == dict(reason='dashboard_snapshot_freshness_fail_closed',
+                team_id=109, snapshot_id=7, sync_run_id=8, data_through=day, availability_reference_date=day)
+        else:
+            assert response.status_code in (503, 500)
+            assert 'freshness_refusal' not in body

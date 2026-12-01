@@ -108,18 +108,53 @@ def _read(query, team_id):
     return SimpleNamespace(**values, payload=payload)
 
 
-def latest_team_board_snapshot(team_id):
-    if db.session.get_bind().dialect.name != 'postgresql':
-        return dashboards.get_latest_valid_dashboard_snapshot()
+class ExpiredBoardPublication(Exception):
+    """A successful club selector read refused by the workload freshness gate."""
+
+    def __init__(self, snapshot, team_id):
+        self.evidence = {
+            'reason': 'dashboard_snapshot_freshness_fail_closed',
+            'team_id': team_id,
+            'snapshot_id': snapshot.id,
+            'sync_run_id': snapshot.sync_run_id,
+            'data_through': snapshot.data_through.isoformat(),
+            'availability_reference_date': snapshot.availability_reference_date.isoformat(),
+        }
+
+
+def latest_team_board_snapshot(team_id, *, explain_expiry=False):
+    from services.mlb_club_directory import MLB_TEAM_IDS
+    from services.public_serving_authority import TEAM_BOARD_PACKAGE_CONTRACT
+
     try:
-        snapshot = _read(dashboards._latest_dashboard_snapshot_query(
-            dashboards.SNAPSHOT_TYPE_BULLPEN_DASHBOARD,
-        ), team_id)
+        if db.session.get_bind().dialect.name == 'postgresql':
+            snapshot = _read(dashboards._latest_dashboard_snapshot_query(
+                dashboards.SNAPSHOT_TYPE_BULLPEN_DASHBOARD,
+            ), team_id)
+        else:
+            snapshot = dashboards.get_latest_dashboard_snapshot()
     except SQLAlchemyError as exc:
         db.session.rollback()
         current_app.logger.warning('Could not read Team Board snapshot: %s', exc)
         return None
-    return snapshot if dashboards.snapshot_current_enough(snapshot) else None
+
+    reason = dashboards.snapshot_unavailable_reason(snapshot)
+    if reason is None:
+        return snapshot
+    if explain_expiry and reason == 'dashboard_snapshot_freshness_fail_closed' and team_id in MLB_TEAM_IDS:
+        package = snapshot.payload.get('trusted_team_boards') or {}
+        through = snapshot.data_through
+        reference = snapshot.availability_reference_date
+        if (through and reference and reference >= through
+                and type(snapshot.id) is int and snapshot.id > 0
+                and type(snapshot.sync_run_id) is int and snapshot.sync_run_id > 0
+                and dashboards._data_through_from_payload(snapshot.payload) == through
+                and dashboards._availability_reference_date_from_payload(snapshot.payload) == reference
+                and package.get('contract') == TEAM_BOARD_PACKAGE_CONTRACT
+                and package.get('data_through') == through.isoformat()
+                and (package.get('by_team_id', {}).get(str(team_id), {}).get('team') or {}).get('team_id') == team_id):
+            raise ExpiredBoardPublication(snapshot, team_id)
+    return None
 
 
 def exact_team_board_snapshot(snapshot_id, team_id, session):
