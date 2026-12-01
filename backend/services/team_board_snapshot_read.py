@@ -112,7 +112,9 @@ class ExpiredBoardPublication(Exception):
     """A successful club selector read refused by the workload freshness gate."""
 
     def __init__(self, snapshot, team_id):
+        stale, unavailable = dashboards.sync_metadata.freshness_thresholds()
         self.evidence = {
+            'stale_after_days': stale, 'unavailable_after_days': unavailable,
             'reason': 'dashboard_snapshot_freshness_fail_closed',
             'team_id': team_id,
             'snapshot_id': snapshot.id,

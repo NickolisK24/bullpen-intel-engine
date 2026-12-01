@@ -2123,7 +2123,8 @@ def test_core_public_expiry_requires_a_successful_consistent_selector(case, monk
             assert body['publication_identity'] is None
             assert body['reason_code'] == 'trusted_team_board_unavailable'
             assert body['freshness_refusal'] == dict(reason='dashboard_snapshot_freshness_fail_closed',
-                team_id=109, snapshot_id=7, sync_run_id=8, data_through=day, availability_reference_date=day)
+                team_id=109, snapshot_id=7, sync_run_id=8, data_through=day, availability_reference_date=day,
+                stale_after_days=14, unavailable_after_days=30)
         else:
             assert response.status_code in (503, 500)
             assert 'freshness_refusal' not in body
