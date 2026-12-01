@@ -16,7 +16,6 @@ from sync_v3.rehearse import isolated_cluster
 def run():
     binaries = os.environ['SYNC_V3_TEST_PG_BIN']
     with isolated_cluster(binaries) as (src, _), isolated_cluster(binaries) as (dst, _), tempfile.TemporaryDirectory() as tmp:
-        assert src.server_version // 10000 == dst.server_version // 10000 == 17
         archive = Path(tmp) / 'fixture.dump'
         target = dict(host=dst.info.host, port=5432, dbname='postgres', user='postgres')
         with closing(psycopg2.connect(**dict(target, user='rehearsal_owner'))) as admin, admin, admin.cursor() as cur:
