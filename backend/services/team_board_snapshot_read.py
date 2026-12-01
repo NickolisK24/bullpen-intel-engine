@@ -5,6 +5,7 @@ and decoding the league document, never the lookup of the publication itself.
 """
 
 import json
+from datetime import datetime
 from types import SimpleNamespace
 from typing import NamedTuple
 
@@ -147,7 +148,12 @@ def latest_team_board_snapshot(team_id, *, explain_expiry=False):
         package = snapshot.payload.get('trusted_team_boards') or {}
         through = snapshot.data_through
         reference = snapshot.availability_reference_date
-        if (through and reference and reference >= through
+        from services.team_board_snapshot_team_state import receipt_value
+        from services.team_state_public_vocabulary import is_competition_withholding
+        present, state = receipt_value(snapshot, team_id)
+        if (present and state and (state.get('available') is True or is_competition_withholding(state))
+                and isinstance(snapshot.published_at, datetime) and isinstance(snapshot.snapshot_generated_at, datetime)
+                and through and reference and reference >= through
                 and type(snapshot.id) is int and snapshot.id > 0
                 and type(snapshot.sync_run_id) is int and snapshot.sync_run_id > 0
                 and dashboards._data_through_from_payload(snapshot.payload) == through

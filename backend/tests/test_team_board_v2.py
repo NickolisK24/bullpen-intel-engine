@@ -2069,9 +2069,12 @@ def test_no_current_publication_distinguishes_known_clubs_from_unknown_ids(clien
 
 
 @pytest.mark.parametrize('case', ['expired', 'read_error', 'connection', 'missing',
-                                  'lookup_failure', 'wrong_date', 'missing_sync', 'evaluation_error'])
+                                  'lookup_failure', 'wrong_date', 'missing_sync', 'evaluation_error',
+                                  'wrong_frozen_identity', 'missing_publication_time'])
 def test_core_public_expiry_requires_a_successful_consistent_selector(case, monkeypatch):
-    from datetime import timedelta
+    from datetime import datetime, timedelta
+    from services.team_board_snapshot_team_state import CONTRACT as receipt_contract
+    from services.team_state_vnext_production_proof import EXPECTED_METHOD_VERSION
     from sqlalchemy.exc import OperationalError, SQLAlchemyError
     from services import dashboard_snapshot as dashboards, team_board_snapshot_read as reader
     from services.public_serving_authority import TEAM_BOARD_PACKAGE_CONTRACT
@@ -2085,6 +2088,8 @@ def test_core_public_expiry_requires_a_successful_consistent_selector(case, monk
         through = dashboards.product_current_date() - timedelta(days=40)
         day = through.isoformat()
         snapshot = SimpleNamespace(id=7, sync_run_id=8, status='ready', is_published=True,
+            published_at=datetime.combine(through, datetime.min.time()),
+            snapshot_generated_at=datetime.combine(through, datetime.min.time()),
             snapshot_type=dashboards.SNAPSHOT_TYPE_BULLPEN_DASHBOARD,
             payload_version=dashboards.DASHBOARD_PAYLOAD_VERSION, data_through=through,
             availability_reference_date=through, payload={
@@ -2092,7 +2097,11 @@ def test_core_public_expiry_requires_a_successful_consistent_selector(case, monk
                               'slate_coverage': {'slate_date': day, 'validations_passed': True,
                                                  'complete_enough_to_publish': True}},
                 'trusted_team_boards': {'contract': TEAM_BOARD_PACKAGE_CONTRACT, 'data_through': day,
-                                        'by_team_id': {'109': {'team': {'team_id': 109}}}},
+                                        'by_team_id': {'109': {'team': {'team_id': 109}}},
+                                        'frozen_team_state_by_team_id': {'109': dict(contract=receipt_contract,
+                                            team_id=109, dashboard_snapshot_id=7, represented_date=day,
+                                            method_version=EXPECTED_METHOD_VERSION,
+                                            value=dict(available=False,outcome='season_complete',data_through=day))}},
             })
         def read(*args):
             if case == 'read_error':
@@ -2114,6 +2123,10 @@ def test_core_public_expiry_requires_a_successful_consistent_selector(case, monk
             snapshot.payload['freshness']['availability_reference_date'] = None
         if case == 'missing_sync':
             snapshot.sync_run_id = None
+        if case == 'missing_publication_time':
+            snapshot.published_at = None
+        if case == 'wrong_frozen_identity':
+            snapshot.payload['trusted_team_boards']['frozen_team_state_by_team_id']['109']['dashboard_snapshot_id'] = 6
         response = app.test_client().get('/api/bullpen/teams/109/board-v2/core')
         body = response.get_json(silent=True) or {}
         assert b'private exception' not in response.data
