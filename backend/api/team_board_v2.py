@@ -5,7 +5,7 @@ from hashlib import sha256
 from flask import Blueprint, current_app, jsonify, request
 
 from api.bullpen import _freshness_reference_date
-from services.team_board_snapshot_read import latest_team_board_snapshot
+from services.team_board_snapshot_read import ExpiredBoardPublication, latest_team_board_snapshot
 from services.mlb_club_directory import MLB_TEAM_IDS
 from services.game_context import build_team_game_context
 from services.public_serving_authority import build_published_team_board
@@ -47,9 +47,9 @@ def _team_missing(board):
     return team.get('team_name') is None and team.get('team_abbreviation') is None
 
 
-def _select_core_board(team_id, *, include_recent_usage_rest=False):
+def _select_core_board(team_id, *, include_recent_usage_rest=False, explain_expiry=False):
     """Select the trusted publication once and keep it for every core field."""
-    snapshot = latest_team_board_snapshot(team_id)
+    snapshot = latest_team_board_snapshot(team_id, explain_expiry=explain_expiry)
     if snapshot is None:
         return None, build_published_team_board(
             team_id, snapshot_override=snapshot,
@@ -135,7 +135,17 @@ def _build_deferred_sections(team_id, board, snapshot):
 
 @team_board_v2_bp.route('/teams/<int:team_id>/board-v2/core', methods=['GET'])
 def get_team_board_core(team_id):
-    snapshot, board, identity = _select_core_board(team_id)
+    try:
+        snapshot, board, identity = _select_core_board(team_id, explain_expiry=True)
+    except ExpiredBoardPublication as refused:
+        response = jsonify({
+            'capability': 'team_board_answer_core', 'status': 'snapshot_unavailable',
+            'reason_code': 'trusted_team_board_unavailable', 'publication_identity': None,
+            'freshness_refusal': refused.evidence,
+        })
+        response.status_code = 503
+        return apply_public_delivery_headers(response, resource='team_board_answer_core',
+                                             identity=None, available=False)
     missing_labels = _team_missing(board)
     if missing_labels and team_id not in MLB_TEAM_IDS:
         return jsonify({'error': 'team_not_found'}), 404
