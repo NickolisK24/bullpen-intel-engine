@@ -20,6 +20,7 @@ from psycopg2 import sql
 from sqlalchemy.engine import URL, make_url
 
 from scripts.check_live_replacement import check
+from scripts.restore_diagnostics import run_restore, toc_entries
 from scripts.verify_replacement_copy import SCHEMAS
 from sync_v3 import runtime_binding as binding
 from sync_v3.handoff_admin import API, prepare
@@ -55,6 +56,38 @@ def client_env(params):
                    for key, value in params.items()})
 
 
+def restore_archive(archive, target, dest, report):
+    try:
+        listing = subprocess.check_output(['pg_restore', '--list', archive], text=True, stderr=subprocess.DEVNULL)
+    except subprocess.CalledProcessError as exc:
+        report('restore_failed', phase='archive_list', category='archive_list', returncode=exc.returncode)
+        raise
+    toc = archive.with_name('restore.list')
+    toc.write_text(''.join(line for line in listing.splitlines(True)
+                           if not re.match(r'^\d+; \d+ \d+ SCHEMA - public ', line)))
+
+    def measurements():
+        result = {}
+        try:
+            result['runner_free_bytes'] = shutil.disk_usage(archive.parent).free
+        except OSError:
+            pass
+        try:
+            with dest, dest.cursor() as cur:
+                cur.execute("SET LOCAL statement_timeout = '3s'")
+                cur.execute("SELECT pg_database_size(current_database()), "
+                            "pg_wal_lsn_diff(pg_current_wal_lsn(), '0/0')::bigint")
+                result['destination_database_bytes'], result['cluster_wal_position_bytes'] = cur.fetchone()
+        except psycopg2.Error:
+            pass  # A disconnected or unavailable server cannot supply observations.
+        return result
+
+    report('restore_execute', **measurements())
+    run_restore(['pg_restore', '--verbose', '--use-list', toc, '--no-password', '--no-owner', '--role=postgres',
+                 '--single-transaction', '--exit-on-error', '-d', 'postgres', archive],
+                client_env(target), toc_entries(listing), measurements, report)
+
+
 def copy(source, target, dest, directory, report):
     archive = directory / 'product.dump'
     with closing(psycopg2.connect(**source)) as exporter:
@@ -80,13 +113,7 @@ def copy(source, target, dest, directory, report):
         subprocess.run(['pg_dump', '-Fc', '--enable-row-security', '--no-password', '--lock-wait-timeout=30s',
                         '--snapshot', snapshot, *schemas, '-f', archive], env=client_env(source), check=True)
         report('restore', archive_bytes=archive.stat().st_size)
-        listing = subprocess.check_output(['pg_restore', '--list', archive], text=True)
-        toc = directory / 'restore.list'
-        toc.write_text(''.join(line for line in listing.splitlines(True)
-                               if not re.match(r'^\d+; \d+ \d+ SCHEMA - public ', line)))
-        subprocess.run(['pg_restore', '--use-list', toc, '--no-password', '--no-owner', '--role=postgres',
-                        '--single-transaction', '--exit-on-error', '-d', 'postgres', archive],
-                       env=client_env(target), check=True)
+        restore_archive(archive, target, dest, report)
         report('compare')
         with closing(psycopg2.connect(**source)) as reader:
             sequences = check(reader, dest, snapshot, archive)
