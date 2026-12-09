@@ -59,7 +59,7 @@ function WorkloadResults({ result, profile, inspectLast }) {
           <WorkloadChart title="Recorded appearance timeline" work={{ data_through: filters.through,
             workload_series: timeline, absence_sentence: result.status === 'unavailable' ? 'Appearance evidence is incomplete for this selection.' : 'No qualifying appearances recorded in this window.' }} />
           <p className={note}>Each bar represents one official game. Unmarked dates have no confirmed rest observation.</p>
-          <Facts items={[[ 'Pitches per appearance', s.pitches_per_appearance ], ['Last appearance date', s.last_date], ['Official game on last date' + (s.last_date_games?.length > 1 ? ' (multiple)' : ''), s.last_date_games?.join(', ')]]} />
+          <Facts items={[[ 'Pitches per appearance', s.pitches_per_appearance ], ['Last appearance date', s.last_date]]} />
         </section>
         <section className={panel}><h3 className={heading}>Relief usage patterns</h3>
           <p className={note}>{p.relief_appearances} confirmed relief outings in the selected sample</p>
@@ -104,6 +104,7 @@ function WorkloadResults({ result, profile, inspectLast }) {
     <details className={panel}><summary className="cursor-pointer font-display text-lg text-chalk100">Sources, role evidence and limitations</summary>
       <p className={note}>MLB game logs and official schedules · {filters.start} through {filters.through}, inclusive. These recorded facts may change with official corrections. This reconstruction has no immutable publication identity.</p>
       <Facts items={[['Qualified / candidates', `${s.appearances} / ${coverage.candidates}`],
+        ...(s.last_date_games?.length ? [['Official game on last date' + (s.last_date_games?.length > 1 ? ' (multiple)' : ''), s.last_date_games?.join(', ')]] : []),
         ['Club attribution across candidates', ['resolved','unknown','conflict'].map(k => `${coverage.attribution[k] || 0} ${k}`).join(' · ')],
         ['Confirmed processing', `${coverage.processing_confirmed} of ${s.appearances}`],
         ...Object.entries(coverage.exclusions).map(([k,v]) => ['Excluded · ' + k.replaceAll('_',' '),v]),
