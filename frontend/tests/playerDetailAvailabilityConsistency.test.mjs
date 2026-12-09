@@ -162,7 +162,7 @@ test('final availability reasons use day-aware appearance wording', () => {
 
 test('PitcherDetail passes final availability workload signal and roster status to the summary', async () => {
   const source = await readFile(
-    new URL('../src/components/bullpen/PitcherDetail.jsx', import.meta.url),
+    new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url),
     'utf8',
   )
 
@@ -314,7 +314,7 @@ test('PitcherDetail leads with availability and workload facts instead of a blac
   assert.ok(htmlIncludes(html, 'Pitches / 7d'))
   assert.equal(htmlIncludes(html, 'Recent Workload Snapshot'), false)
   assert.ok(htmlIncludes(html, '61'))
-  assert.ok(htmlIncludes(html, 'Days Rest'))
+  assert.ok(htmlIncludes(html, 'Days since last appearance'))
 
   for (const forbidden of [
     'Workload Index',

@@ -37,11 +37,12 @@ function appearanceStats(line) {
   return stats
 }
 
-function RecentWorkSummary({ workload, inningsLastSevenDays }) {
+function RecentWorkSummary({ workload, inningsLastSevenDays, inningsRecordedAt }) {
   const window14 = workload?.window_14
   const facts = [
     {
       label: 'IP / 7d',
+      recorded: isFilled(inningsLastSevenDays) && inningsRecordedAt,
       value: isFilled(inningsLastSevenDays) ? fmtIP(inningsLastSevenDays) : '—',
     },
     { label: 'Appearances / 14d', value: displayValue(window14?.appearances) },
@@ -59,20 +60,21 @@ function RecentWorkSummary({ workload, inningsLastSevenDays }) {
   if (!hasSummary) return null
 
   return (
-    <div className="border-y border-dirt/70 py-3" aria-labelledby="recent-work-summary-title">
-      <h3 id="recent-work-summary-title" className="text-chalk600 text-[10px] font-mono uppercase tracking-wider">
+    <div className="border-b border-dirt/70 pb-2" aria-labelledby="recent-work-summary-title">
+      <h3 id="recent-work-summary-title" className="sr-only">
         Recent Work Summary
       </h3>
       <dl className="mt-2 grid grid-cols-3 gap-2">
-        {facts.map(({ label, value }) => (
+        {facts.map(({ label, value, recorded }) => (
           <div key={label} className="min-w-0 border-t border-dirt/70 pt-2">
-            <dt className="font-mono text-[10px] leading-tight text-chalk600">{label}</dt>
+            <dt className="text-xs leading-tight text-chalk400">{label}</dt>
             <dd className="mt-1 break-words font-mono text-sm font-semibold text-chalk200">{value}</dd>
+            {recorded && <dd className="mt-1 font-mono text-[11px] text-chalk400">Recorded {recorded}</dd>}
           </div>
         ))}
       </dl>
       {window14?.pitches_total == null && textValue(window14?.pitches_sentence) && (
-        <p className="mt-2 font-mono text-xs leading-relaxed text-chalk400">
+        <p className="mt-2 text-xs leading-normal text-chalk400">
           {window14.pitches_sentence}
         </p>
       )}
@@ -89,7 +91,7 @@ function RecentAppearanceLedger({ lines, absenceSentence }) {
         Recent Appearances
       </h3>
       {appearances.length === 0 ? (
-        <p className="mt-2 font-mono text-sm leading-relaxed text-chalk400">
+        <p className="mt-2 text-sm leading-normal text-chalk400">
           {textValue(absenceSentence) || 'No recent appearances are represented.'}
         </p>
       ) : (
@@ -134,6 +136,7 @@ export default function RecentWorkPanel({
   pitcherId,
   payload,
   inningsLastSevenDays,
+  inningsRecordedAt,
   loading: loadingOverride,
   error: errorOverride,
 }) {
@@ -164,13 +167,13 @@ export default function RecentWorkPanel({
   }
 
   return (
-    <section className="space-y-4" aria-labelledby="recent-work-title">
-      <h2 id="recent-work-title" className="font-display text-base tracking-wider text-chalk100">
+    <section className="space-y-2" aria-labelledby="recent-work-title">
+      <h2 id="recent-work-title" className="font-display text-xl tracking-wider text-chalk100">
         Recent Work
       </h2>
       <RecentWorkSummary
         workload={data?.workload}
-        inningsLastSevenDays={inningsLastSevenDays}
+        inningsLastSevenDays={inningsLastSevenDays} inningsRecordedAt={inningsRecordedAt}
       />
       <RecentAppearanceLedger
         lines={data?.recent_appearances}

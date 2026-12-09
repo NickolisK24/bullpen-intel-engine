@@ -23,7 +23,7 @@ const {
   normalizeV4ExplanationApiResponse,
 } = await server.ssrLoadModule('/src/utils/api.js')
 const pitcherDetailSource = await readFile(
-  new URL('../src/components/bullpen/PitcherDetail.jsx', import.meta.url),
+  new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url),
   'utf8',
 )
 

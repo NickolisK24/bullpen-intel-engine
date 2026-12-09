@@ -15,7 +15,7 @@ import { CURRENT_READ_AVAILABILITY_RELATIONSHIP } from '../../utils/bullpenConce
 
 function FactList({ items, emptyText, variant = 'reason' }) {
   if (!items.length) {
-    return <div className="text-chalk600 text-xs font-mono leading-relaxed">{emptyText}</div>
+    return <div className="text-chalk600 text-sm leading-normal">{emptyText}</div>
   }
 
   const bulletClass = variant === 'limitation'
@@ -25,7 +25,7 @@ function FactList({ items, emptyText, variant = 'reason' }) {
   return (
     <ol className="space-y-2">
       {items.map((item, index) => (
-        <li key={`${item}-${index}`} className="flex gap-2 text-xs font-mono leading-relaxed text-chalk200">
+        <li key={`${item}-${index}`} className="flex gap-2 text-sm leading-normal text-chalk200">
           <span
             className={`mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-semibold ${bulletClass}`}
             aria-hidden="true"
@@ -72,23 +72,23 @@ export default function AvailabilitySummary({
   const isCurrentData = summary.dataStateView.isCurrent === true
 
   return (
-    <section className="border-b border-dirt/70 pb-5 sm:pb-6" aria-labelledby="pitcher-availability-title">
+    <section className="border-b border-dirt/70 pb-2" aria-labelledby="pitcher-availability-title">
       <div className="min-w-0">
-        <h2 id="pitcher-availability-title" className="font-display text-base tracking-wider text-chalk100">
+        <h2 id="pitcher-availability-title" className="font-display text-xl tracking-wider text-chalk100">
           Availability
         </h2>
-        <p className="mt-2 max-w-xl text-xs font-mono leading-relaxed text-chalk400">
+        <p className="mt-2 max-w-xl text-sm leading-normal text-chalk400">
           {CURRENT_READ_AVAILABILITY_RELATIONSHIP}
         </p>
         <div className="mt-2 flex flex-wrap items-center gap-2">
           <AvailabilityBadge availability={availability} ariaLabelPrefix="Final availability" />
         </div>
-        <p className="mt-2 max-w-xl text-xs font-mono leading-relaxed text-chalk400">
+        <p className="mt-2 max-w-xl text-sm leading-normal text-chalk400">
           {summary.tone}
         </p>
       </div>
 
-      <dl className="mt-3 grid grid-cols-2 gap-x-3 gap-y-2 sm:grid-cols-3 sm:max-w-2xl">
+      <dl className="mt-3 grid grid-cols-3 gap-x-2 gap-y-1 sm:max-w-2xl">
         <MetadataFact label="Roster Status" value={resolvedRosterStatus?.label || 'Roster Unknown'} />
         <MetadataFact label={READ_CONFIDENCE_FIELD_LABEL} value={summary.confidenceLabel} />
         <MetadataFact
@@ -100,7 +100,7 @@ export default function AvailabilitySummary({
 
       <button
         type="button"
-        className="mt-3 inline-flex min-h-11 w-full items-center justify-between gap-3 rounded border border-dirt px-3 py-2 text-left font-mono text-xs font-semibold text-chalk300 hover:border-amber/60 hover:text-amber focus-visible:ring-2 focus-visible:ring-amber/70 sm:w-auto"
+        className="mt-3 inline-flex min-h-11 w-full items-center justify-between gap-3 rounded border border-dirt px-3 py-2 text-left text-xs font-semibold text-chalk300 hover:border-amber/60 hover:text-amber focus-visible:ring-2 focus-visible:ring-amber/70 sm:w-auto"
         aria-expanded={detailsOpen}
         aria-controls={detailsId}
         onClick={() => setDetailsOpen(current => !current)}
@@ -116,7 +116,7 @@ export default function AvailabilitySummary({
       >
         {detailsOpen && (
           <>
-            <div className={`rounded border px-3 py-2 text-xs font-mono leading-relaxed ${
+            <div className={`rounded border px-3 py-2 text-sm leading-normal ${
               isCurrentData
                 ? 'border-dirt bg-field/40 text-chalk400'
                 : 'border-amber/30 bg-amber/5 text-chalk200'
@@ -129,7 +129,7 @@ export default function AvailabilitySummary({
                 <div className="mb-2 text-chalk600 text-[10px] font-mono uppercase tracking-wider">Workload Signal</div>
                 <div className="flex flex-wrap items-center gap-3">
                   <AvailabilityBadge availability={workloadSignal} ariaLabelPrefix="Workload signal" />
-                  <div className="max-w-xl text-xs font-mono leading-relaxed text-chalk400">
+                  <div className="max-w-xl text-sm leading-normal text-chalk400">
                     Workload-only signal before roster-status adjustment.
                   </div>
                 </div>

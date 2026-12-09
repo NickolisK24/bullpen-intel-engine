@@ -186,8 +186,9 @@ test('Pitcher detail retains one eager owner request and no pattern fan-out', as
     'utf8',
   )
 
+  const overview = await readFile(new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url), 'utf8')
   assert.equal((detailSource.match(/getPitcherFatigue\(pitcherId, options\)/g) || []).length, 1)
-  assert.ok(detailSource.includes('<WorkloadPatterns workloadSignal={workloadSignal} />'))
+  assert.ok(overview.includes('<WorkloadPatterns workloadSignal={workloadSignal} />'))
   assert.equal(patternSource.includes('useFetch'), false)
   assert.equal(patternSource.includes('/api/'), false)
   assert.equal(patternSource.includes('fetch('), false)

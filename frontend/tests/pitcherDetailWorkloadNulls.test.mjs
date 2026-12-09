@@ -190,10 +190,11 @@ test('Pitcher detail uses one eager owner request and the composed recent-work p
     'utf8',
   )
 
+  const overview = await readFile(new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url), 'utf8')
   assert.equal((source.match(/getPitcherFatigue\(pitcherId, options\)/g) || []).length, 1)
   assert.equal(source.includes('getPitcherRecentWork'), false)
-  assert.ok(source.includes('payload={recentWork}'))
-  assert.ok(source.includes("recentWorkStatus?.status === 'unavailable'"))
+  assert.ok(overview.includes('payload={recentWork}'))
+  assert.ok(overview.includes("recentWorkStatus?.status === 'unavailable'"))
   assert.equal(source.includes('max-h-[calc(100vh-3rem)]'), false)
   assert.equal(source.includes('overflow-y-auto'), false)
   assert.equal(source.includes('sticky top-6'), false)
@@ -210,7 +211,7 @@ test('historical Murphy detail keeps recorded role and pitch count while withhol
     assert.match(html, /Recorded Bullpen Workload/)
     assert.match(html, /Setup Arm/)
     assert.match(html, /50 pitches/)
-    assert.equal(currentStateFactValue(html, 'Days Rest'), '—')
+    assert.equal(currentStateFactValue(html, 'Days since last appearance'), '—')
     assert.doesNotMatch(html, /Clean Option|Final availability: Available/)
   }
 })
@@ -257,5 +258,5 @@ test('history cites both ends of a published change and identifies a missing edi
 
 test('archived editions remain searchable when the current publication date is missing', () => {
   const html = renderData({ ...detailData(0), freshness: {} })
-  assert.ok(html.includes('Select a week to view archived editions.'))
+  assert.match(html, /aria-expanded="false" aria-controls="pitcher-published-history"/)
 })

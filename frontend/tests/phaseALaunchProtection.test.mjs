@@ -4,7 +4,7 @@ import test from 'node:test'
 
 test('Pitcher Detail source has no score-first chart or threshold framing', async () => {
   const source = await readFile(
-    new URL('../src/components/bullpen/PitcherDetail.jsx', import.meta.url),
+    new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url),
     'utf8',
   )
 

@@ -293,7 +293,7 @@ test('source guard blocks internal endpoint and private field references from th
     'utf8',
   )
   const detailSource = await readFile(
-    new URL('../src/components/bullpen/PitcherDetail.jsx', import.meta.url),
+    new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url),
     'utf8',
   )
   const source = `${panelSource}\n${detailSource}`
@@ -328,7 +328,7 @@ test('recent-work ledger stacks on mobile and aligns densely without horizontal 
 
 test('PitcherDetail mounts one composed recent-work section without duplicate presentations', async () => {
   const source = await readFile(
-    new URL('../src/components/bullpen/PitcherDetail.jsx', import.meta.url),
+    new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url),
     'utf8',
   )
   const summaryIndex = source.indexOf('<AvailabilitySummary')
