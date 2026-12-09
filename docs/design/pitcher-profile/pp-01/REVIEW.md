@@ -16,7 +16,7 @@ Overview uses the existing availability summary and explanation, recent work, wo
 
 For PP-02, register a lazy component in its existing slot and put its bounded reader inside that component. Pass the pitcher ID and the applicable publication identity from the data contract. A represented date alone does not identify an immutable publication. The future appearance ledger can serve multiple selected modules without placing any ledger query in this shell.
 
-## Request comparison
+## Original PP-01 request comparison
 
 Chromium loaded the locally built production frontend and PP-01 against the same saved December 9 public responses for Paul Blackburn, pitcher 722. Measurements count uncompressed JSON body bytes for pitcher API requests only.
 
@@ -28,6 +28,21 @@ Chromium loaded the locally built production frontend and PP-01 against the same
 For a cold asset load, local builds grew from 208,093 to 210,005 bytes for the gzipped main JavaScript and from 11,938 to 12,053 bytes for the gzipped CSS (gzip level 6 on both builds). This adds 2,027 compressed bytes across those two assets. API body figures above use a different, uncompressed measure.
 
 The profile response itself is identical. PP-01 defers the 401-byte archive read. The shared composite still contains the existing server-side sections. These measurements do not quantify production latency, database execution time or infrastructure savings.
+
+## Pre-deployment visual refinement
+
+The comparison baseline is the accepted PP-01 commit `065007171c779ca92e4c2ae3f10fee5edafe541a`. The updated screenshots below use the same inputs and viewports as the original captures.
+
+| Measure | Accepted PP-01 | Refined |
+| --- | ---: | ---: |
+| Full page height, 1440 px desktop | 2,446 px | 1,956 px |
+| Full page height, 390 px mobile | 4,064 px | 3,283 px |
+| Initial pitcher reads / uncompressed bytes, December 9 replay | 1 / 34,473 | 1 / 34,473 |
+| Cumulative reads / bytes after opening that week's archive | 2 / 34,874 | 2 / 34,874 |
+| Main JavaScript, gzip level 6 | 210,005 bytes | 210,609 bytes |
+| Main CSS, gzip level 6 | 12,053 bytes | 12,183 bytes |
+
+Four summary cells separate the governed read, observed role, recorded seven-day work and last appearance. Independent dashboard columns follow the content height. When performance is unavailable, the desktop layout uses the space underneath for source dates and limitations. The chart has a zero-based pitch axis and labels each recorded outing. Dense samples scroll within the chart. Performance denominators remain accessible in a local disclosure. The mobile and desktop captures measure the entire page, including the global footer.
 
 ## Review evidence
 

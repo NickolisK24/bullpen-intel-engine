@@ -8,7 +8,7 @@ import PitcherTrends, { WorkloadChart } from './PitcherTrends'
 import WorkloadPatterns from './WorkloadPatterns'
 import ObservedDeployment from './ObservedDeployment'
 
-const panel = 'card min-w-0 p-4 sm:p-5'
+const panel = 'card min-w-0 p-3 sm:p-4'
 
 export default function PitcherOverview({ data, pitcherId, current }) {
   const [historyOpen, setHistoryOpen] = useState(null)
@@ -20,34 +20,44 @@ export default function PitcherOverview({ data, pitcherId, current }) {
   const mostRecentAppearance = normalizeAppearance(lastWorkloadAppearance)
   const coverage = freshness?.slate_coverage
 
-  return <div className="grid min-w-0 gap-4 lg:grid-cols-2">
-    <div className={panel}>
-      {current && availability ? <AvailabilitySummary availability={availability} workloadSignal={workloadSignal}
-        rosterStatus={rosterStatus} freshness={freshness} lastAppearance={mostRecentAppearance}
-        fetchExplanation={pitcherId ? () => getAvailabilityExplanation(pitcherId) : null} />
-        : <section><h2 className="font-display text-xl text-chalk100">Availability</h2>
-          <p className="mt-2 text-sm text-chalk400">Current availability is not available for this pitcher yet.</p>
-        </section>}
-      {role?.reason && <div className="mt-4">
-        <h3 className="font-display text-lg text-chalk100">Observed role evidence</h3>
-        <p className="text-sm text-chalk300">{role.reason}</p>
-        {(role.evidence?.length > 0 || role.limitations?.length > 0) && <details className="mt-2 text-sm text-chalk400">
-          <summary className="cursor-pointer py-2 font-mono text-xs">Usage sample and limitations</summary>
-          <ul className="list-disc space-y-1 pl-5">{[...(role.evidence || []), ...(role.limitations || [])].map(line => <li key={line}>{line}</li>)}</ul>
-        </details>}
-      </div>}
+  const hasPerformance = Boolean(data.performance?.recent || data.performance?.season)
+
+  return <div className="grid items-start gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+    <div className={`grid min-w-0 gap-3 ${hasPerformance ? '' : 'lg:row-span-2'}`}>
+      <div className={panel}>
+        {current && availability ? <AvailabilitySummary availability={availability} workloadSignal={workloadSignal}
+          rosterStatus={rosterStatus} freshness={freshness} lastAppearance={mostRecentAppearance}
+          fetchExplanation={pitcherId ? () => getAvailabilityExplanation(pitcherId) : null} />
+          : <section><h2 className="font-display text-xl text-chalk100">Availability</h2>
+            <p className="mt-2 text-sm text-chalk400">Current availability is not available for this pitcher yet.</p>
+          </section>}
+        {role?.reason && <div className="mt-2">
+          <h3 className="font-display text-lg text-chalk100">Observed role evidence</h3>
+          <p className="text-sm text-chalk300">{role.reason}</p>
+          {(role.evidence?.length > 0 || role.limitations?.length > 0) && <details className="mt-2 text-sm text-chalk400">
+            <summary className="cursor-pointer py-2 text-sm">Usage sample and limitations</summary>
+            <ul className="list-disc space-y-1 pl-5">{[...(role.evidence || []), ...(role.limitations || [])].map(line => <li key={line}>{line}</li>)}</ul>
+          </details>}
+        </div>}
+      </div>
+      <div className={panel}><RecentWorkPanel pitcherId={pitcherId} payload={recentWork} inningsLastSevenDays={cf?.innings_last_7_days}
+        inningsRecordedAt={cf?.calculated_at?.slice(0, 10)}
+        error={!recentWork || recentWorkStatus?.status === 'unavailable' ? 'recent_work_unavailable' : null} /></div>
     </div>
-    <div className={panel}><WorkloadChart work={recentWork} /></div>
-    <div className={panel}><RecentWorkPanel pitcherId={pitcherId} payload={recentWork} inningsLastSevenDays={cf?.innings_last_7_days}
-      inningsRecordedAt={cf?.calculated_at?.slice(0, 10)}
-      error={!recentWork || recentWorkStatus?.status === 'unavailable' ? 'recent_work_unavailable' : null} /></div>
-    <div className="card min-w-0"><PitcherPerformance performance={data.performance} /></div>
-    <div className={panel}><WorkloadPatterns workloadSignal={workloadSignal} /></div>
-    <div className={panel}><ObservedDeployment context={deploymentContext} /></div>
-    <div className="lg:col-span-2"><PitcherTrends pitches={data.season_pitch_characteristics} deployment={data.published_deployment} /></div>
-    <section className={panel}>
+    <div className="grid min-w-0 gap-3">
+      <div className={panel}><WorkloadChart work={recentWork} /></div>
+      <div className="card min-w-0"><PitcherPerformance performance={data.performance} /></div>
+    </div>
+    <div className="card divide-y divide-dirt px-3 sm:px-4 lg:col-span-2">
+      <div className="grid items-start gap-x-5 py-1 sm:grid-cols-2">
+        <WorkloadPatterns workloadSignal={workloadSignal} />
+        <ObservedDeployment context={deploymentContext} />
+      </div>
+      <PitcherTrends pitches={data.season_pitch_characteristics} deployment={data.published_deployment} />
+    </div>
+    <section className={`${panel} ${hasPerformance ? 'lg:col-span-2' : 'lg:col-start-2 lg:row-start-2'}`}>
       <h2 className="font-display text-xl text-chalk100">Sources and freshness</h2>
-      <dl className="mt-2 grid gap-2 text-xs">
+      <dl className="mt-2 grid gap-x-5 gap-y-1 text-xs sm:grid-cols-2">
         {[
           ['Workload through', freshness?.data_through],
           ['Availability reference', freshness?.availability_reference_date],
@@ -59,13 +69,13 @@ export default function PitcherOverview({ data, pitcherId, current }) {
         </div>)}
       </dl>
       {freshness?.limitations?.map(line => <p key={line} className="mt-2 text-xs text-chalk400">{line}</p>)}
+      {pitcherId && <div className="mt-2 border-t border-dirt">
+        <button type="button" aria-expanded={historyOpen === true} aria-controls="pitcher-published-history"
+          className="inline-flex min-h-11 items-center gap-3 font-display text-xl text-chalk100 hover:text-amber"
+          onClick={() => setHistoryOpen(open => !open)}>Published role and arm reads <span aria-hidden="true">{historyOpen ? '−' : '+'}</span></button>
+        <div id="pitcher-published-history" hidden={!historyOpen}>{historyOpen !== null &&
+          <PitcherPublicationHistory key={freshness?.data_through} pitcherId={pitcherId} latest={freshness?.data_through} />}</div>
+      </div>}
     </section>
-    {pitcherId && <div className={panel}>
-      <button type="button" aria-expanded={historyOpen === true} aria-controls="pitcher-published-history"
-        className="inline-flex min-h-11 items-center gap-3 font-display text-xl text-chalk100 hover:text-amber"
-        onClick={() => setHistoryOpen(open => !open)}>Published role and arm reads <span aria-hidden="true">{historyOpen ? '−' : '+'}</span></button>
-      <div id="pitcher-published-history" hidden={!historyOpen}>{historyOpen !== null &&
-        <PitcherPublicationHistory key={freshness?.data_through} pitcherId={pitcherId} latest={freshness?.data_through} />}</div>
-    </div>}
   </div>
 }

@@ -96,7 +96,7 @@ export default function ObservedDeployment({ context }) {
           <dl className="mt-3 grid min-w-0 grid-cols-2 gap-x-3 gap-y-3 xl:grid-cols-3">
             {view.facts.map(({ key, label, value, dateTime }) => (
               <div key={key} className="min-w-0 border-t border-dirt/70 pt-2">
-                <dt className="break-words font-mono text-[10px] leading-tight text-chalk600">{label}</dt>
+                <dt className="break-words text-xs leading-tight text-chalk600">{label}</dt>
                 <dd className="mt-1 break-words font-mono text-sm font-semibold text-chalk200">
                   {dateTime ? <time dateTime={dateTime}>{value}</time> : value}
                 </dd>
@@ -106,7 +106,7 @@ export default function ObservedDeployment({ context }) {
           {view.limitations.length > 0 && (
             <ul className="mt-3 space-y-1 border-t border-dirt/70 pt-2" aria-label="Observed deployment limitations">
               {view.limitations.map((limitation, index) => (
-                <li key={`${limitation}-${index}`} className="break-words font-mono text-xs leading-relaxed text-chalk500">
+                <li key={`${limitation}-${index}`} className="break-words text-xs leading-normal text-chalk500">
                   {limitation}
                 </li>
               ))}
@@ -114,11 +114,11 @@ export default function ObservedDeployment({ context }) {
           )}
         </>
       ) : view.state === 'quiet' ? (
-        <p className="mt-2 font-mono text-sm leading-relaxed text-chalk400" role="status">
+        <p className="text-sm leading-normal text-chalk400" role="status">
           No relief deployment is represented in this window.
         </p>
       ) : (
-        <p className="mt-2 font-mono text-sm leading-relaxed text-chalk400" role="status">
+        <p className="text-sm leading-normal text-chalk400" role="status">
           Observed deployment is unavailable.
         </p>
       )}

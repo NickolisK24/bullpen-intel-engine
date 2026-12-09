@@ -207,11 +207,11 @@ test('standalone Pitcher hierarchy keeps one dominant answer and responsive supp
   const patterns = readFileSync(new URL('../src/components/bullpen/WorkloadPatterns.jsx', import.meta.url), 'utf8')
   const deployment = readFileSync(new URL('../src/components/bullpen/ObservedDeployment.jsx', import.meta.url), 'utf8')
 
-  assert.ok(detail.includes('lg:grid-cols-2'))
+  assert.ok(detail.includes('lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]'))
   assert.ok(detail.includes('<WorkloadChart work={recentWork} />'))
   assert.ok(detail.includes('<PitcherPerformance performance={data.performance} />'))
-  assert.ok(availability.includes('border-b border-dirt/70 pb-5'))
-  assert.ok(recentWork.includes('border-y border-dirt/70 py-3'))
+  assert.ok(availability.includes('aria-labelledby="pitcher-availability-title"'))
+  assert.ok(recentWork.includes('aria-labelledby="recent-work-summary-title"'))
   assert.ok(patterns.includes('className="min-w-0 py-1"'))
   assert.ok(deployment.includes('className="min-w-0 py-1"'))
 

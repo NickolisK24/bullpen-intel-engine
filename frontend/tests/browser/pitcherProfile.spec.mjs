@@ -80,6 +80,28 @@ test('Overview loads once, keeps identity across tab URLs and retrieves archived
   await expect(page).toHaveURL(/bullpen\?view=board&team=BOS/)
 })
 
+test('dense workload stays inside the chart and keeps same-day, zero and unknown observations distinct', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  const series = Array.from({ length: 12 }, (_, index) => ({
+    game_pk: index + 1, date: '2026-09-01', opponent: 'NYY', pitches: index === 1 ? null : index,
+  }))
+  const requests = await fixture(page, { ...active, recent_work: { ...active.recent_work, workload_series: series } })
+  await page.goto('/pitcher/101')
+  const plot = page.getByRole('region', { name: 'Pitch counts by appearance' })
+  await expect(plot.getByRole('listitem')).toHaveCount(series.length)
+  await expect(plot.getByRole('listitem').nth(0)).toContainText('0 pitches')
+  await expect(plot.getByRole('listitem').nth(1)).toContainText('Pitch count unavailable')
+  await expect(plot.locator('time[datetime="2026-09-01"]')).toHaveCount(series.length)
+  expect(await plot.evaluate(el => el.scrollWidth > el.clientWidth)).toBe(true)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await plot.focus()
+  await page.keyboard.press('ArrowRight')
+  await expect.poll(() => plot.evaluate(el => el.scrollLeft)).toBeGreaterThan(0)
+  await page.getByText('Sample coverage and denominators').click()
+  await expect(page.getByText('3/3 with inputs · 12 batters faced').first()).toBeVisible()
+  expect(requests.filter(path => path.includes('/bullpen/'))).toEqual(['/api/bullpen/fatigue/101'])
+})
+
 test('request error can retry and partial sections leave identity intact', async ({ page }) => {
   let release
   const gate = new Promise(resolve => { release = resolve })

@@ -54,13 +54,13 @@ export default function WorkloadPatterns({ workloadSignal }) {
         <dl className="mt-3 grid min-w-0 grid-cols-2 gap-x-3 gap-y-3 xl:grid-cols-4">
           {view.facts.map(({ key, label, value }) => (
             <div key={key} className="min-w-0 border-t border-dirt/70 pt-2">
-              <dt className="break-words font-mono text-[10px] leading-tight text-chalk600">{label}</dt>
+              <dt className="break-words text-xs leading-tight text-chalk600">{label}</dt>
               <dd className="mt-1 break-words font-mono text-sm font-semibold text-chalk200">{value}</dd>
             </div>
           ))}
         </dl>
       ) : (
-        <p className="mt-2 font-mono text-sm leading-relaxed text-chalk400" role="status">
+        <p className="text-sm leading-normal text-chalk400" role="status">
           Workload patterns are unavailable.
         </p>
       )}
