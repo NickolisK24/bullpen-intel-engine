@@ -1,0 +1,124 @@
+{
+  "pitcher": {
+    "active": true,
+    "age": 32,
+    "full_name": "Paul Blackburn",
+    "id": 722,
+    "jersey_number": "58",
+    "mlb_id": 621112,
+    "position": "P",
+    "roster_status": "ACTIVE",
+    "roster_status_raw_code": "A",
+    "roster_status_raw_description": "Active",
+    "roster_status_source": "mlb_stats_api:roster_sync:active",
+    "roster_status_updated_at": "2026-12-06T14:45:07.328705",
+    "team_abbreviation": "NYY",
+    "team_assignment_source": "mlb_stats_api:team_assignment_sync:active",
+    "team_assignment_status": "ASSIGNED",
+    "team_assignment_updated_at": "2026-10-29T12:00:00",
+    "team_id": 147,
+    "team_name": "New York Yankees",
+    "throws": "R"
+  },
+  "pitcher_labels": {
+    "read": {
+      "key": "limited_read",
+      "kind": "read",
+      "label": "Limited Read",
+      "source": "backend:limited_data"
+    },
+    "role": {
+      "key": "limited_read",
+      "kind": "role",
+      "label": "Role Unclear",
+      "source": "backend:weak_role_confidence"
+    }
+  },
+  "freshness": {
+    "data_through": "2026-10-28",
+    "product_current_date": "2026-12-09",
+    "availability_reference_date": "2026-10-29",
+    "is_current": false,
+    "is_stale": true,
+    "fail_closed": true,
+    "label": "Unavailable: baseball data through 2026-10-28 is older than the 30-day threshold."
+  },
+  "arm_context": {
+    "data_through": "2026-10-28",
+    "days_rest": null,
+    "mode": "historical"
+  },
+  "roster_status": {
+    "confidence": "high",
+    "current_assignment_unresolved": false,
+    "evidence": [
+      "Stored roster status: Active MLB."
+    ],
+    "is_active_mlb": true,
+    "is_authoritative": true,
+    "is_inactive_context": false,
+    "label": "Active MLB",
+    "limitations": [],
+    "raw_status": "ACTIVE",
+    "raw_status_code": "A",
+    "raw_status_description": "Active",
+    "source": "mlb_stats_api:roster_sync:active",
+    "status": "ACTIVE",
+    "updated_at": "2026-12-06T14:45:07.328705"
+  },
+  "current_fatigue": {
+    "appearances_last_14": 1,
+    "appearances_last_7": 0,
+    "calculated_at": "2026-10-23T10:07:29.023688",
+    "days_since_last_appearance": 13,
+    "innings_last_7_days": 0.0,
+    "pitches_last_7_days": 0
+  },
+  "last_workload_appearance": {
+    "game_date": "2026-10-07",
+    "pitches": 7
+  },
+  "public_role_read": {
+    "confidence": "low",
+    "evidence": [
+      "4 appearances in the recent window",
+      "Average recent IP: 1.1",
+      "1 of 4 outings above 1.0 IP",
+      "4 non-regular-season appearances excluded from the relief-role read"
+    ],
+    "headline": "Role Unclear",
+    "key": "limited_read",
+    "kind": "public_role_read",
+    "label": "Role Unclear",
+    "limitations": [
+      "Role is inferred from recent workload patterns only.",
+      "Does not include manager intent.",
+      "Does not include matchup context.",
+      "Latest usage data is outside the active freshness window.",
+      "Save, hold, and leverage data were not available; role is based on innings and appearance counts only.",
+      "Non-regular-season appearances are excluded from the observed relief role."
+    ],
+    "reason": "Recent usage does not support one clear bullpen role.",
+    "source": "backend:weak_role_confidence"
+  },
+  "role": {
+    "confidence": "low",
+    "evidence": [
+      "4 appearances in the recent window",
+      "Average recent IP: 1.1",
+      "1 of 4 outings above 1.0 IP",
+      "4 non-regular-season appearances excluded from the relief-role read"
+    ],
+    "limitations": [
+      "Role is inferred from recent workload patterns only.",
+      "Does not include manager intent.",
+      "Does not include matchup context.",
+      "Latest usage data is outside the active freshness window.",
+      "Save, hold, and leverage data were not available; role is based on innings and appearance counts only.",
+      "Non-regular-season appearances are excluded from the observed relief role."
+    ],
+    "role": "Middle Relief Pattern",
+    "role_key": "middle_relief",
+    "short_reason": "Recent usage shows regular, shorter outings."
+  }
+}

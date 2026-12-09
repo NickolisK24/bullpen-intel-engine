@@ -10,7 +10,7 @@ import ObservedDeployment from './ObservedDeployment'
 
 const panel = 'card min-w-0 p-3 sm:p-4'
 
-export default function PitcherOverview({ data, pitcherId, current }) {
+export default function PitcherOverview({ data, pitcherId, current, onSelect }) {
   const [historyOpen, setHistoryOpen] = useState(null)
   const { current_fatigue: cf, availability, workload_signal: representedWorkload,
     roster_status: rosterStatus, freshness, last_workload_appearance: lastWorkloadAppearance,
@@ -45,7 +45,8 @@ export default function PitcherOverview({ data, pitcherId, current }) {
         error={!recentWork || recentWorkStatus?.status === 'unavailable' ? 'recent_work_unavailable' : null} /></div>
     </div>
     <div className="grid min-w-0 gap-3">
-      <div className={panel}><WorkloadChart work={recentWork} /></div>
+      <div className={panel}><WorkloadChart work={recentWork} />
+        {onSelect && <button type="button" className="mt-2 min-h-10 text-sm text-amber hover:underline" onClick={() => onSelect('workload')}>Explore workload and deployment →</button>}</div>
       <div className="card min-w-0"><PitcherPerformance performance={data.performance} /></div>
     </div>
     <div className="card divide-y divide-dirt px-3 sm:px-4 lg:col-span-2">
