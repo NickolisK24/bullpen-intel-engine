@@ -1,5 +1,7 @@
 # PP-02 implementation report
 
+For the subsequent release decision, CI correction and production observations, see the [production closeout](PRODUCTION_CLOSEOUT.md).
+
 **Decision for founder review, December 9, 2026.** Use one recorded-game selector for future pitcher analytics. It reads the existing PostgreSQL game logs, groups official schedule sides by game, reconciles available processing evidence, and returns one bounded page plus population coverage. The caller can bind subsequent reads to the same result or receive a conflict after a correction. PP-01 continues to load its original Overview.
 
 ## Source and release authority

@@ -1,5 +1,7 @@
 # Verification and performance
 
+For the subsequent release decision, CI correction and production observations, see the [production closeout](PRODUCTION_CLOSEOUT.md).
+
 **Evidence date December 9, 2026.** Tests and timings are local. The confirmed production revisions identify the baselines. No PP-02 endpoint was deployed or exercised in production.
 
 ## Results
