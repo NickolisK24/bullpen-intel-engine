@@ -1,4 +1,4 @@
-import { Suspense } from 'react'
+import { lazy, Suspense } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { useFetch } from '../../hooks/useFetch'
 import { getPitcherFatigue } from '../../utils/api'
@@ -9,7 +9,7 @@ import PitcherOverview from './PitcherOverview'
 // Register a component (React.lazy for optional modules) when its bounded reader ships.
 const modules = [
   { id: 'overview', label: 'Overview', Component: PitcherOverview },
-  { id: 'workload', label: 'Workload & Deployment' },
+  { id: 'workload', label: 'Workload & Deployment', Component: lazy(() => import('./PitcherWorkload')) },
   { id: 'performance', label: 'Performance' },
   { id: 'arsenal', label: 'Arsenal' },
   { id: 'game-log', label: 'Game Log' },
@@ -62,7 +62,7 @@ export function PitcherDetailContent({ data, pitcherId, tab, onSelect }) {
     </div>
     <div role="tabpanel" tabIndex={0} id={`pitcher-panel-${active.id}`} aria-labelledby={`pitcher-tab-${active.id}`}>
       <Suspense fallback={<LoadingPane message={`Loading ${active.label}…`} />}>
-        <Content key={active.id} pitcherId={pitcherId} data={data} current={current} />
+        <Content key={active.id} pitcherId={pitcherId} data={data} current={current} onSelect={onSelect} />
       </Suspense>
     </div>
   </PitcherProfileShell>

@@ -1,0 +1,134 @@
+{
+  "club_options": {
+    "108": "LAA",
+    "109": "AZ",
+    "110": "BAL",
+    "111": "BOS",
+    "112": "CHC",
+    "113": "CIN",
+    "114": "CLE",
+    "115": "COL",
+    "116": "DET",
+    "117": "HOU",
+    "118": "KC",
+    "119": "LAD",
+    "120": "WSH",
+    "121": "NYM",
+    "133": "ATH",
+    "134": "PIT",
+    "135": "SD",
+    "136": "SEA",
+    "137": "SF",
+    "138": "STL",
+    "139": "TB",
+    "140": "TEX",
+    "141": "TOR",
+    "142": "MIN",
+    "143": "PHI",
+    "144": "ATL",
+    "145": "CWS",
+    "146": "MIA",
+    "147": "NYY",
+    "158": "MIL"
+  },
+  "context": {
+    "immutable_publication_id": null,
+    "kind": "recorded_game_facts",
+    "selection_id": "a447a03b835b059794f3c36603420b786bef8ec134ff3fd7ce8779447ea4fe00"
+  },
+  "contract": "recorded_workload_v1",
+  "coverage": {
+    "attribution": {},
+    "candidates": 0,
+    "exclusions": {},
+    "processing_confirmed": 0
+  },
+  "deployment": {
+    "entry_inning": {
+      "appearances": 0,
+      "by_inning": [],
+      "eighth_or_later_appearances": 0,
+      "extra_inning_appearances": 0,
+      "known_appearances": 0,
+      "reason_codes": [
+        "entry_event_missing_or_incomplete"
+      ],
+      "status": "unavailable"
+    },
+    "leverage": {
+      "appearances": 0,
+      "basis": "recorded_game_log_leverage_index_only",
+      "high": 0,
+      "known_appearances": 0,
+      "low": 0,
+      "middle": 0,
+      "reason_codes": [
+        "recorded_leverage_index_missing"
+      ],
+      "status": "unavailable"
+    },
+    "pitcher_id": 722,
+    "score_context": {
+      "appearances": 0,
+      "known_appearances": 0,
+      "leading": 0,
+      "reason_codes": [
+        "entry_score_missing_or_incomplete"
+      ],
+      "status": "unavailable",
+      "tied": 0,
+      "trailing": 0
+    }
+  },
+  "filters": {
+    "anchor_snapshot_id": null,
+    "competition": "competitive",
+    "recent": null,
+    "scope": "all",
+    "season": null,
+    "sort": "date_desc",
+    "start": "2026-10-15",
+    "team_id": null,
+    "through": "2026-10-28",
+    "window": 14
+  },
+  "inherited": {
+    "covered": 0,
+    "runners": null,
+    "sample": 0,
+    "scored": null
+  },
+  "movement": null,
+  "patterns": {
+    "back_to_back": null,
+    "four_in_six": null,
+    "high_pitch": 0,
+    "longest_recorded_streak": 0,
+    "multi_inning": 0,
+    "pitch_counts_known": 0,
+    "relief_appearances": 0,
+    "three_in_four": null
+  },
+  "pitcher": {
+    "id": 722,
+    "mlb_id": 621112
+  },
+  "status": "empty",
+  "summary": {
+    "appearances": 0,
+    "batters_faced": null,
+    "innings": null,
+    "known": {
+      "batters_faced": 0,
+      "outs": 0,
+      "pitches": 0
+    },
+    "last_date": null,
+    "last_date_games": [],
+    "outs": null,
+    "pitches": null,
+    "pitches_per_appearance": null,
+    "pitching_days": 0
+  },
+  "timeline": []
+}

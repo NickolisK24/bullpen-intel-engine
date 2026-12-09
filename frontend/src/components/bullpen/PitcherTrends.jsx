@@ -24,13 +24,13 @@ function Chart({ title, caption, rows, empty }) {
   )
 }
 
-export function WorkloadChart({ work }) {
+export function WorkloadChart({ work, title = '30-day workload' }) {
   const outings = work?.workload_series || []
   const peak = Math.max(1, ...outings.map(outing => Number.isFinite(outing.pitches) ? outing.pitches : 0))
   const step = [1, 2, 5, 10, 20, 25, 50].find(unit => unit * 4 >= peak) ?? Math.ceil(peak / 4)
   const ceiling = step * 4
   return <figure className="min-w-0">
-    <figcaption className="font-display text-xl tracking-wide text-chalk100">30-day workload</figcaption>
+    <figcaption className="font-display text-xl tracking-wide text-chalk100">{title}</figcaption>
     {work?.data_through && <p className="text-xs text-chalk400">Pitches per recorded outing through {work.data_through}</p>}
     {outings.length ? <div className="mt-3 overflow-x-auto" tabIndex={outings.length > 5 ? 0 : undefined}
       role="region" aria-label="Pitch counts by appearance">
@@ -54,7 +54,7 @@ export function WorkloadChart({ work }) {
                 </span>
               </div>
               <time dateTime={outing.date} className="mt-1.5 block text-chalk200">{formatDateOnly(outing.date, { month: 'short' })?.split(',')[0] ?? '—'}</time>
-              <span className="text-chalk400">{outing.opponent}</span>
+              <span className="text-chalk400">{outing.opponent}</span>{outing.game_pk && <span className="sr-only">Game {outing.game_pk}</span>}
             </li>)}
           </ol>
         </div>

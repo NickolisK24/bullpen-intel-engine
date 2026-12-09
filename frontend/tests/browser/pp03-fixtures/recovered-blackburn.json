@@ -1,0 +1,212 @@
+{
+  "club_options": {
+    "108": "LAA",
+    "109": "AZ",
+    "110": "BAL",
+    "111": "BOS",
+    "112": "CHC",
+    "113": "CIN",
+    "114": "CLE",
+    "115": "COL",
+    "116": "DET",
+    "117": "HOU",
+    "118": "KC",
+    "119": "LAD",
+    "120": "WSH",
+    "121": "NYM",
+    "133": "ATH",
+    "134": "PIT",
+    "135": "SD",
+    "136": "SEA",
+    "137": "SF",
+    "138": "STL",
+    "139": "TB",
+    "140": "TEX",
+    "141": "TOR",
+    "142": "MIN",
+    "143": "PHI",
+    "144": "ATL",
+    "145": "CWS",
+    "146": "MIA",
+    "147": "NYY",
+    "158": "MIL"
+  },
+  "context": {
+    "immutable_publication_id": null,
+    "kind": "recorded_game_facts",
+    "selection_id": "25f37cdcc7f87d41ae45e4a46ada1c60fc48a8ff2fbd7c2d5b1c3329db1221d0"
+  },
+  "contract": "recorded_workload_v1",
+  "coverage": {
+    "attribution": {
+      "resolved": 6
+    },
+    "candidates": 6,
+    "exclusions": {},
+    "processing_confirmed": 0
+  },
+  "deployment": {
+    "entry_inning": {
+      "appearances": 6,
+      "by_inning": [],
+      "eighth_or_later_appearances": 0,
+      "extra_inning_appearances": 0,
+      "known_appearances": 0,
+      "reason_codes": [
+        "entry_event_missing_or_incomplete"
+      ],
+      "status": "unknown"
+    },
+    "leverage": {
+      "appearances": 6,
+      "basis": "recorded_game_log_leverage_index_only",
+      "high": 0,
+      "known_appearances": 0,
+      "low": 0,
+      "middle": 0,
+      "reason_codes": [
+        "recorded_leverage_index_missing"
+      ],
+      "status": "unknown"
+    },
+    "pitcher_id": 722,
+    "score_context": {
+      "appearances": 6,
+      "known_appearances": 0,
+      "leading": 0,
+      "reason_codes": [
+        "entry_score_missing_or_incomplete"
+      ],
+      "status": "unknown",
+      "tied": 0,
+      "trailing": 0
+    }
+  },
+  "filters": {
+    "anchor_snapshot_id": null,
+    "competition": "competitive",
+    "recent": null,
+    "scope": "all",
+    "season": null,
+    "sort": "date_desc",
+    "start": "2025-08-29",
+    "team_id": 147,
+    "through": "2025-09-27",
+    "window": 30
+  },
+  "inherited": {
+    "covered": 0,
+    "runners": null,
+    "sample": 6,
+    "scored": null
+  },
+  "movement": {
+    "contract": "observed_role_movement_v1",
+    "method_version": "observed_role_movement_v1",
+    "movement": null,
+    "prior_window": {
+      "appearances": 2,
+      "eighth_or_later_appearances": 0,
+      "high_leverage_appearances": 0,
+      "known_entry_appearances": 0,
+      "known_leverage_appearances": 0,
+      "season_phase": "regular_season",
+      "start_date": "2025-09-14",
+      "through_date": "2025-09-20",
+      "window_days": 7
+    },
+    "public_label": null,
+    "reason_code": "insufficient_recent_appearances",
+    "recent_window": {
+      "appearances": 2,
+      "eighth_or_later_appearances": 0,
+      "high_leverage_appearances": 0,
+      "known_entry_appearances": 0,
+      "known_leverage_appearances": 0,
+      "season_phase": "regular_season",
+      "start_date": "2025-09-21",
+      "through_date": "2025-09-27",
+      "window_days": 7
+    },
+    "season_phase": null,
+    "signals": [],
+    "status": "unavailable"
+  },
+  "patterns": {
+    "back_to_back": null,
+    "four_in_six": null,
+    "high_pitch": 4,
+    "longest_recorded_streak": 1,
+    "multi_inning": 4,
+    "pitch_counts_known": 6,
+    "relief_appearances": 6,
+    "three_in_four": null
+  },
+  "pitcher": {
+    "id": 722,
+    "mlb_id": 621112
+  },
+  "status": "partial",
+  "summary": {
+    "appearances": 6,
+    "batters_faced": null,
+    "innings": "10.0",
+    "known": {
+      "batters_faced": 0,
+      "outs": 6,
+      "pitches": 6
+    },
+    "last_date": "2025-09-27",
+    "last_date_games": [
+      776162
+    ],
+    "outs": 30,
+    "pitches": 144,
+    "pitches_per_appearance": 24.0,
+    "pitching_days": 6
+  },
+  "timeline": [
+    {
+      "date": "2025-09-02",
+      "full_dates_between": null,
+      "game_pk": 776489,
+      "outs": 6,
+      "pitches": 30
+    },
+    {
+      "date": "2025-09-09",
+      "full_dates_between": 6,
+      "game_pk": 776398,
+      "outs": 6,
+      "pitches": 36
+    },
+    {
+      "date": "2025-09-14",
+      "full_dates_between": 4,
+      "game_pk": 776330,
+      "outs": 3,
+      "pitches": 16
+    },
+    {
+      "date": "2025-09-18",
+      "full_dates_between": 3,
+      "game_pk": 776278,
+      "outs": 6,
+      "pitches": 26
+    },
+    {
+      "date": "2025-09-24",
+      "full_dates_between": 5,
+      "game_pk": 776199,
+      "outs": 3,
+      "pitches": 10
+    },
+    {
+      "date": "2025-09-27",
+      "full_dates_between": 2,
+      "game_pk": 776162,
+      "outs": 6,
+      "pitches": 26
+    }
+  ]
+}
