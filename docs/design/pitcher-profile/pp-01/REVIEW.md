@@ -70,3 +70,27 @@ The competitive fixture exercises three outings, 44 pitches, nine recorded outs 
 - Browser journeys and accessibility: `cd frontend && npm run test:browser`. The PP-01 spec covers direct entry, tab URL history and persistent identity, keyboard selection, retry, section-level unavailability, request cancellation on departure, archive reads, offseason dates and desktop/mobile layout.
 - Backend contract regressions ran against temporary local PostgreSQL databases. At the application baseline, the performance/history, public recent-work and pitcher-role suites passed (64 tests). Against the deployed API revision, those suites and pitcher-public-label tests passed (80 tests).
 - Production frontend build and `git diff --check` passed. The existing Vite main-chunk size warning remains.
+
+## Production closeout · December 9, 2026
+
+GitHub merged the approved frontend head `68d0f7cb3d8c1813aa4b5d14680d844154be545a` at 17:50:24 UTC. The resulting production revision is **`96af8142ebce57a8c2337a1414659cc43f739a3f`**. Its Git tree matches the approved head. The 23-file release diff consists of 10 pitcher frontend components, nine frontend test files and four PP-01 review files. The previous production revision was `eaf20df8a7a1a0db65f81ccc387fb25faed75269`. [Release PR #1032](https://github.com/NickolisK24/bullpen-intel-engine/pull/1032)
+
+Both the branch and pull-request CI workflows succeeded before merge, including the four isolated PostgreSQL shards, migration test, collection accounting, dependency audit, frontend tests and browser quality. GitHub reported 20 successful checks including Vercel, and one skipped optional Supabase Preview. [Branch CI](https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/48363066037) · [PR CI](https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/48363121915)
+
+Vercel resolved the public alias `baseballos.app` to production deployment `dpl_3Xj3cf2XvK4Yyz1URVo48QGuo8cQ`, READY at the merge SHA. GitHub independently reported a successful Vercel deployment on that commit. [Vercel deployment](https://vercel.com/nickolisk24s-projects/baseballos/3Xj3cf2XvK4Yyz1URVo48QGuo8cQ)
+
+| Live Chromium check | Desktop, 1440 × 1000 | Mobile, 390 × 844 |
+| --- | --- | --- |
+| Direct entry, HTTP 200 | [Paul Blackburn · 722](https://baseballos.app/pitcher/722) | [Aroldis Chapman · 78](https://baseballos.app/pitcher/78) |
+| Team Board handoff | NYY, board heading rendered | BOS, board heading rendered |
+| Official roster as of | December 6 | December 6 |
+| Seven-day counts recorded | October 23 | October 14 |
+| Baseball data through | October 28 | October 28 |
+| Current arm read / days since last appearance | Withheld / — | Withheld / — |
+| Screenshot | [Desktop](offseason-desktop.png) | [Mobile](production-mobile.png) |
+
+Both fresh browser sessions loaded Overview as the only published tab with one initial pitcher GET. Keyboard selection, Back and Forward retained the same header DOM node and request count. Opening the archive added one successful publication-history GET. Collapsing and reopening it reused the response. Both layouts fit the viewport, and both journeys completed with zero uncaught page errors or observed API error responses. The screenshots were visually reviewed. The fresh desktop capture matched the existing offseason image byte for byte.
+
+All profile and archive responses came from production. The browser harness suppressed page-view telemetry POSTs to keep verification read-only. The production observations establish offseason behavior. Positive competitive-season rendering remains covered by the qualified fixture.
+
+Render reported the same live deployment IDs and release SHA before and after the frontend release. The API remained at `dep-dcbkdijrjlhs73fts9k0` and the Continuous Updates writer at `dep-dcbkdiuk1f9s738nib5g`, both on `300e846642b5644a133bfd904ce3caf7d74247fc`. Both services point to the private Sync V3 execution repository with automatic deployment off. No backend release, database operation, acquisition or sync change was performed for PP-01. [API](https://dashboard.render.com/web/srv-d7qp8na8qa3s73d149sg) · [Writer](https://dashboard.render.com/cron/crn-daaer0e7bikc7388ghag)
