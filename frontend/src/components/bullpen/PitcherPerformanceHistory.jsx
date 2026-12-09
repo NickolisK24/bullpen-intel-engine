@@ -8,25 +8,25 @@ const metrics = [
 ]
 
 export function PitcherPerformance({ performance }) {
-  return <section aria-label="Individual relief performance" className="border-t border-dirt p-4 sm:p-5">
+  return <section aria-label="Individual relief performance" className="p-4 sm:p-5">
     <h2 className="font-display text-lg text-chalk100">Individual relief performance</h2>
-    {performance ? <>
+    {performance?.season || performance?.recent ? <>
       <p className="my-2 text-sm text-chalk400">Recorded regular-season relief outings across all clubs. Each rate requires inputs for every outing in its window. K−BB% uses batters faced.</p>
       <table className="w-full text-left text-sm">
         <thead><tr><th scope="col">Metric</th>{['recent', 'season'].map(key => {
           const window = performance[key]
           return <th scope="col" key={key} className="p-2">{key === 'recent' ? 'Last 30 days' : 'Season to date'}
-            <span className="block text-xs font-normal">{window.start} – {window.through} · {window.outings} outings</span>
+            <span className="block text-xs font-normal">{window ? `${window.start} – ${window.through} · ${window.outings} outings` : 'Unavailable'}</span>
           </th>
         })}</tr></thead>
         <tbody>{metrics.map(([key, label]) => <tr key={key} className="border-t border-dirt">
           <th scope="row">{label}</th>{['recent', 'season'].map(period => {
             const window = performance[period]
-            const metric = window.metrics[key]
-            return <td key={period} className="p-2 font-mono">{metric.value ?? 'Withheld'}
-              {key === 'k_bb_percent' && metric.value != null && '%'}
-              <span className="block text-xs text-chalk400">{metric.covered}/{window.outings} with inputs
-                {metric.denominator != null && ` · ${metric.denominator} ${metric.unit}`}</span></td>
+            const metric = window?.metrics?.[key]
+            return <td key={period} className="p-2 font-mono">{metric?.value ?? 'Withheld'}
+              {key === 'k_bb_percent' && metric?.value != null && '%'}
+              {metric && <span className="block text-xs text-chalk400">{metric.covered}/{window.outings} with inputs
+                {metric.denominator != null && ` · ${metric.denominator} ${metric.unit}`}</span>}</td>
           })}
         </tr>)}</tbody>
       </table>

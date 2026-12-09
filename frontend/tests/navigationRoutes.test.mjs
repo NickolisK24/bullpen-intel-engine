@@ -196,20 +196,20 @@ test('standalone Pitcher shell owns one request and never mounts Team Board depe
     assert.equal(page.includes(forbidden), false, forbidden)
   }
   assert.ok(page.includes('Pitcher unavailable'))
-  assert.ok(page.includes('<PitcherDetail pitcherId={pitcherId} />'))
+  assert.ok(page.includes('<PitcherDetail key={pitcherId} pitcherId={pitcherId} />'))
   assert.ok(route.includes('<Navigate to={destination} replace />'))
 })
 
 test('standalone Pitcher hierarchy keeps one dominant answer and responsive supporting context', () => {
-  const detail = readFileSync(new URL('../src/components/bullpen/PitcherDetail.jsx', import.meta.url), 'utf8')
+  const detail = readFileSync(new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url), 'utf8')
   const availability = readFileSync(new URL('../src/components/bullpen/AvailabilitySummary.jsx', import.meta.url), 'utf8')
   const recentWork = readFileSync(new URL('../src/components/bullpen/RecentWorkPanel.jsx', import.meta.url), 'utf8')
   const patterns = readFileSync(new URL('../src/components/bullpen/WorkloadPatterns.jsx', import.meta.url), 'utf8')
   const deployment = readFileSync(new URL('../src/components/bullpen/ObservedDeployment.jsx', import.meta.url), 'utf8')
 
-  assert.ok(detail.includes('border border-amber/30 bg-field/70'))
-  assert.ok(detail.includes('lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]'))
-  assert.ok(detail.includes('lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0'))
+  assert.ok(detail.includes('lg:grid-cols-2'))
+  assert.ok(detail.includes('<WorkloadChart work={recentWork} />'))
+  assert.ok(detail.includes('<PitcherPerformance performance={data.performance} />'))
   assert.ok(availability.includes('border-b border-dirt/70 pb-5'))
   assert.ok(recentWork.includes('border-y border-dirt/70 py-3'))
   assert.ok(patterns.includes('className="min-w-0 py-1"'))

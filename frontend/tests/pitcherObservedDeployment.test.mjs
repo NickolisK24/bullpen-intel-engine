@@ -206,9 +206,9 @@ test('deployment failure leaves PIT-01 through PIT-04 healthy', () => {
     'Current Bullpen Situation',
     'Availability',
     'Recent Work',
+    'Individual relief performance',
     'Workload Patterns',
     'Observed Deployment',
-    'Individual relief performance',
     'Published role and arm reads',
   ].map(label => html.indexOf(label))
   assert.ok(sectionOrder.every(index => index >= 0))
@@ -225,8 +225,9 @@ test('Observed Deployment adds no request or frontend baseball authority', async
     'utf8',
   )
 
+  const overview = await readFile(new URL('../src/components/bullpen/PitcherOverview.jsx', import.meta.url), 'utf8')
   assert.equal((detailSource.match(/getPitcherFatigue\(pitcherId, options\)/g) || []).length, 1)
-  assert.ok(detailSource.includes('<ObservedDeployment context={deploymentContext} />'))
+  assert.ok(overview.includes('<ObservedDeployment context={deploymentContext} />'))
   for (const requestToken of ['useFetch', '/api/', 'fetch(', 'getTeamBoard']) {
     assert.equal(source.includes(requestToken), false, requestToken)
   }

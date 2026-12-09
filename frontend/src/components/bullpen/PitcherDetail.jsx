@@ -1,187 +1,69 @@
+import { Suspense } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { useFetch } from '../../hooks/useFetch'
-import { getAvailabilityExplanation, getPitcherFatigue } from '../../utils/api'
+import { getPitcherFatigue } from '../../utils/api'
 import { LoadingPane, ErrorState } from '../UI'
-import {
-  normalizeAppearance,
-  productCurrentDateFromFreshness,
-  workloadAppearanceDetailLabel,
-} from '../../utils/appearanceLanguage'
-import AvailabilitySummary from './AvailabilitySummary'
-import RecentWorkPanel from './RecentWorkPanel'
-import { PitcherPerformance, PitcherPublicationHistory } from './PitcherPerformanceHistory'
-import PitcherTrends from './PitcherTrends'
-import WorkloadPatterns from './WorkloadPatterns'
-import ObservedDeployment from './ObservedDeployment'
-import { buildTeamBoardHref } from '../../utils/evidenceLinks'
-import { DATA_THROUGH_LABEL } from '../../utils/bullpenConcepts'
+import PitcherProfileShell from './PitcherProfileShell'
+import PitcherOverview from './PitcherOverview'
+
+// Register a component (React.lazy for optional modules) when its bounded reader ships.
+const modules = [
+  { id: 'overview', label: 'Overview', Component: PitcherOverview },
+  { id: 'workload', label: 'Workload & Deployment' },
+  { id: 'performance', label: 'Performance' },
+  { id: 'arsenal', label: 'Arsenal' },
+  { id: 'game-log', label: 'Game Log' },
+  { id: 'history', label: 'History & Evidence' },
+]
+const published = modules.filter(module => module.Component)
 
 export default function PitcherDetail({ pitcherId }) {
+  const [params, setParams] = useSearchParams()
   const { data, loading, error, refetch } = useFetch(
-    options => getPitcherFatigue(pitcherId, options),
-    [pitcherId],
+    options => getPitcherFatigue(pitcherId, options), [pitcherId],
   )
+  if (loading) return <div className="card min-h-80"><h1 className="sr-only">Pitcher</h1><LoadingPane message="Loading pitcher..." /></div>
+  if (error || !data?.pitcher) return <div className="card min-h-80"><h1 className="sr-only">Pitcher unavailable</h1>
+    <ErrorState message={error || 'Pitcher identity unavailable.'} onRetry={refetch} /></div>
 
-  if (loading) return (
-    <div className="card min-h-80">
-      <h1 className="sr-only">Pitcher</h1>
-      <LoadingPane message="Loading pitcher..." />
-    </div>
-  )
-  if (error) return (
-    <div className="card min-h-80">
-      <h1 className="sr-only">Pitcher unavailable</h1>
-      <ErrorState message={error} onRetry={refetch} />
-    </div>
-  )
-
-  return <PitcherDetailContent data={data} pitcherId={pitcherId} />
+  function selectTab(id) {
+    setParams(previous => {
+      const next = new URLSearchParams(previous)
+      next.set('tab', id)
+      return next
+    }, { preventScrollReset: true })
+  }
+  return <PitcherDetailContent data={data} pitcherId={pitcherId} tab={params.get('tab')} onSelect={selectTab} />
 }
 
-export function PitcherDetailContent({ data, pitcherId }) {
-  const {
-    pitcher,
-    current_fatigue: cf,
-    arm_context: armContext,
-    availability,
-    workload_signal: representedWorkload,
-    roster_status: rosterStatus,
-    freshness,
-    last_workload_appearance: lastWorkloadAppearance,
-    pitcher_labels: pitcherLabels,
-    recent_work: recentWork,
-    recent_work_status: recentWorkStatus,
-    deployment_context: deploymentContext,
-  } = data || {}
-  const current = armContext?.mode === 'current'
-  const workloadSignal = current ? representedWorkload : null
-  const productCurrentDate = productCurrentDateFromFreshness(freshness)
-  const workloadAppearance = normalizeAppearance(lastWorkloadAppearance)
-  const mostRecentAppearance = workloadAppearance
-  const mostRecentAppearanceLabel = workloadAppearanceDetailLabel(mostRecentAppearance, current ? productCurrentDate : null)
-  const hasPitcherEvidence = Boolean(cf || availability || pitcherLabels || mostRecentAppearance || recentWork || deploymentContext)
-  const teamReference = pitcher?.team_abbreviation || pitcher?.team_name
-  const teamBoardHref = teamReference ? buildTeamBoardHref(teamReference) : null
-  const rosterUnavailable = rosterStatus?.is_authoritative && rosterStatus.is_inactive_context
-    && pitcherLabels?.read?.key === 'unavailable'
-  const currentStateFacts = [
-    { label: current ? 'Current Role' : 'Observed Role', value: pitcherLabels?.role?.label },
-    { label: 'Current Read', value: current || rosterUnavailable ? pitcherLabels?.read?.label : 'Withheld' },
-    { label: 'Last Used', value: mostRecentAppearanceLabel },
-    { label: 'Days Rest', value: current && armContext.days_rest != null ? `${armContext.days_rest}d` : null },
-    { label: 'Appearances / 7d', value: cf?.appearances_last_7 },
-    { label: 'Pitches / 7d', value: cf?.pitches_last_7_days },
-  ]
+export function PitcherDetailContent({ data, pitcherId, tab, onSelect }) {
+  const active = published.find(module => module.id === tab) || published[0]
+  const Content = active.Component
+  function navigate(event, index) {
+    const offsets = { ArrowLeft: -1, ArrowRight: 1, Home: -index, End: published.length - 1 - index }
+    if (!(event.key in offsets)) return
+    event.preventDefault()
+    const next = (index + offsets[event.key] + published.length) % published.length
+    event.currentTarget.parentElement.children[next].focus()
+    if (published[next].id !== active.id) onSelect?.(published[next].id)
+  }
 
-  return (
-    <article className="card w-full min-w-0 max-w-full">
-      {/* Header */}
-      <div className="card-header gap-3 bg-field/25">
-        <div className="min-w-0">
-          <div className="text-chalk400 font-mono text-xs mb-1">{pitcher?.team_name}</div>
-          <h1 className="font-display text-2xl tracking-wider text-chalk100 break-words">{pitcher?.full_name}</h1>
-          <div className="flex flex-wrap gap-x-3 gap-y-1 mt-1 font-mono text-xs text-chalk400">
-            <span>{pitcher?.position}</span>
-            {['L', 'R', 'S', 'B'].includes(pitcher?.throws) && <><span>·</span><span>Throws {pitcher.throws}</span></>}
-            {pitcher?.age && <><span>·</span><span>Age {pitcher.age}</span></>}
-            {pitcher?.jersey_number && <><span>·</span><span>#{pitcher.jersey_number}</span></>}
-          </div>
-        </div>
-      </div>
-
-      {hasPitcherEvidence ? (
-        <div className="min-w-0 p-4 sm:p-5 lg:p-6">
-          <section
-            className="rounded border border-amber/30 bg-field/70 p-3 shadow-sm sm:p-4"
-            aria-labelledby="pitcher-current-state-title"
-          >
-            <div className="flex flex-wrap items-start justify-between gap-2">
-              <div>
-                <h2 id="pitcher-current-state-title" className="font-display text-lg tracking-wider text-chalk100">
-                  {current ? 'Current Bullpen Situation' : 'Recorded Bullpen Workload'}
-                </h2>
-                <div className="mt-1 font-mono text-xs text-chalk400">
-                  {rosterStatus?.label || 'Roster status unavailable'}
-                </div>
-              </div>
-              {freshness?.data_through && (
-                <div className="font-mono text-[11px] text-chalk500">
-                  {DATA_THROUGH_LABEL} <span className="text-chalk300">{freshness.data_through}</span>
-                </div>
-              )}
-            </div>
-
-            {!current && cf?.calculated_at && (
-              <p className="mt-2 font-mono text-xs text-chalk400">Workload counts recorded {cf.calculated_at.slice(0, 10)}</p>
-            )}
-
-            <dl className="mt-3 grid grid-cols-2 gap-x-3 gap-y-3 sm:grid-cols-3">
-              {currentStateFacts.map(({ label, value }) => (
-                <div key={label} className="min-w-0 border-t border-dirt/70 pt-2">
-                  <dt className="font-mono text-[10px] uppercase tracking-wider text-chalk600">{label}</dt>
-                  <dd className="mt-1 break-words font-mono text-sm font-semibold text-chalk200">
-                    {value ?? '—'}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-
-            {teamBoardHref && (
-              <a
-                href={teamBoardHref}
-                className="mt-3 inline-flex min-h-11 items-center rounded border border-dirt px-3 font-mono text-xs font-semibold text-chalk300 hover:border-amber/60 hover:text-amber focus-visible:ring-2 focus-visible:ring-amber/70"
-              >
-                Open {pitcher?.team_name || pitcher?.team_abbreviation} Team Board
-              </a>
-            )}
-          </section>
-
-          <div className="mt-6 space-y-5 border-t border-dirt/70 pt-5 sm:mt-7 sm:space-y-6 sm:pt-6">
-            {current && availability ? (
-              <AvailabilitySummary
-                availability={availability}
-                workloadSignal={workloadSignal}
-                rosterStatus={rosterStatus}
-                freshness={freshness}
-                lastAppearance={mostRecentAppearance}
-                fetchExplanation={pitcherId ? () => getAvailabilityExplanation(pitcherId) : null}
-              />
-            ) : (
-              <section className="border-b border-dirt/70 pb-5 sm:pb-6" aria-labelledby="pitcher-availability-title">
-                <h2 id="pitcher-availability-title" className="font-display text-base tracking-wider text-chalk100">
-                  Availability
-                </h2>
-                <p className="mt-2 text-sm font-mono leading-relaxed text-chalk400">
-                  Current availability is not available for this pitcher yet.
-                </p>
-              </section>
-            )}
-
-            <RecentWorkPanel
-              pitcherId={pitcherId}
-              payload={recentWork}
-              inningsLastSevenDays={cf?.innings_last_7_days}
-              error={recentWorkStatus?.status === 'unavailable' ? 'recent_work_unavailable' : null}
-            />
-          </div>
-
-          <PitcherTrends work={recentWork} pitches={data?.season_pitch_characteristics} deployment={data?.published_deployment} />
-
-          <div className="mt-7 grid min-w-0 gap-5 border-t border-dirt/70 pt-5 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-6 lg:pt-6">
-            <WorkloadPatterns workloadSignal={workloadSignal} />
-            <div className="min-w-0 border-t border-dirt/70 pt-5 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
-              <ObservedDeployment context={deploymentContext} />
-            </div>
-          </div>
-        </div>
-      ) : (
-        <div className="p-8 text-center text-chalk400 font-mono text-sm">
-          No recent workload read is available yet.
-        </div>
-      )}
-      <PitcherPerformance performance={data?.performance} />
-      {pitcherId && <PitcherPublicationHistory
-        key={`${pitcherId}-${freshness?.data_through}`} pitcherId={pitcherId} latest={freshness?.data_through}
-      />}
-    </article>
-  )
+  const current = data.arm_context?.mode === 'current' && data.freshness?.is_current !== false
+    && !data.freshness?.fail_closed && !data.freshness?.is_stale
+  return <PitcherProfileShell data={data} current={current}>
+    <div role="tablist" aria-label="Pitcher profile" className="flex border-b border-dirt">
+      {published.map((module, index) => <button type="button" role="tab" key={module.id}
+        id={`pitcher-tab-${module.id}`} aria-controls={`pitcher-panel-${module.id}`} aria-selected={module === active}
+        tabIndex={module === active ? 0 : -1} onKeyDown={event => navigate(event, index)}
+        onClick={() => { if (tab !== module.id) onSelect?.(module.id) }}
+        className="min-h-11 border-b-2 border-transparent px-4 font-mono text-sm text-chalk300 aria-selected:border-amber aria-selected:text-amber focus-visible:ring-2 focus-visible:ring-amber">
+        {module.label}
+      </button>)}
+    </div>
+    <div role="tabpanel" tabIndex={0} id={`pitcher-panel-${active.id}`} aria-labelledby={`pitcher-tab-${active.id}`}>
+      <Suspense fallback={<LoadingPane message={`Loading ${active.label}…`} />}>
+        <Content key={active.id} pitcherId={pitcherId} data={data} current={current} />
+      </Suspense>
+    </div>
+  </PitcherProfileShell>
 }

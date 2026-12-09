@@ -37,11 +37,12 @@ function appearanceStats(line) {
   return stats
 }
 
-function RecentWorkSummary({ workload, inningsLastSevenDays }) {
+function RecentWorkSummary({ workload, inningsLastSevenDays, inningsRecordedAt }) {
   const window14 = workload?.window_14
   const facts = [
     {
       label: 'IP / 7d',
+      recorded: isFilled(inningsLastSevenDays) && inningsRecordedAt,
       value: isFilled(inningsLastSevenDays) ? fmtIP(inningsLastSevenDays) : '—',
     },
     { label: 'Appearances / 14d', value: displayValue(window14?.appearances) },
@@ -64,10 +65,11 @@ function RecentWorkSummary({ workload, inningsLastSevenDays }) {
         Recent Work Summary
       </h3>
       <dl className="mt-2 grid grid-cols-3 gap-2">
-        {facts.map(({ label, value }) => (
+        {facts.map(({ label, value, recorded }) => (
           <div key={label} className="min-w-0 border-t border-dirt/70 pt-2">
             <dt className="font-mono text-[10px] leading-tight text-chalk600">{label}</dt>
             <dd className="mt-1 break-words font-mono text-sm font-semibold text-chalk200">{value}</dd>
+            {recorded && <dd className="mt-1 font-mono text-[11px] text-chalk400">Recorded {recorded}</dd>}
           </div>
         ))}
       </dl>
@@ -134,6 +136,7 @@ export default function RecentWorkPanel({
   pitcherId,
   payload,
   inningsLastSevenDays,
+  inningsRecordedAt,
   loading: loadingOverride,
   error: errorOverride,
 }) {
@@ -170,7 +173,7 @@ export default function RecentWorkPanel({
       </h2>
       <RecentWorkSummary
         workload={data?.workload}
-        inningsLastSevenDays={inningsLastSevenDays}
+        inningsLastSevenDays={inningsLastSevenDays} inningsRecordedAt={inningsRecordedAt}
       />
       <RecentAppearanceLedger
         lines={data?.recent_appearances}
