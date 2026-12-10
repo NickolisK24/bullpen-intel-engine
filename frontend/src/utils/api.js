@@ -539,6 +539,10 @@ export const getPitcherPublicationHistory = (id, through, options = {}) => reque
   `/bullpen/pitchers/${encodeURIComponent(id)}/publication-history${buildQuery({ through })}`,
   { timeoutMs: DEFERRED_DETAIL_TIMEOUT_MS, ...options },
 )
+export const getPitcherAppearanceFilters = (id, params, options = {}) => request(
+  `/bullpen/pitchers/${encodeURIComponent(id)}/appearance-filters${buildQuery(params)}`,
+  { timeoutMs: DEFERRED_DETAIL_TIMEOUT_MS, ...options },
+)
 export const getPitcherWorkload = (id, params, options = {}) => request(
   `/bullpen/pitchers/${encodeURIComponent(id)}/workload${buildQuery(params)}`,
   { timeoutMs: DEFERRED_DETAIL_TIMEOUT_MS, ...options },
