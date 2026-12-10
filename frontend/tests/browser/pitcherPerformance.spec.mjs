@@ -142,3 +142,17 @@ test('offseason shell keeps its current identity through a recorded postseason s
     await page.screenshot({ path: resolve(process.env.PP05_SCREENSHOTS, 'offseason-blackburn.png') })
   }
 })
+
+test('qualified postseason components keep inherited evidence and season coverage distinct', async ({ page }) => {
+  const existing = load('./pp05-fixtures/blackburn-postseason.json')
+  const qualified = { ...existing.response, ...load('./pp05-fixtures/blackburn-round-components.json') }
+  await page.route('**/api/**', route => {
+    const part = new URL(route.request().url()).pathname.split('/').at(-1)
+    return route.fulfill({ json: part === 'performance' ? qualified
+      : part === 'appearance-filters' ? existing.catalog : load('./pp04-fixtures/example-722.json').shell })
+  })
+  await page.goto('/pitcher/722?tab=performance&perfCompetition=postseason')
+  await expect(page.getByRole('table', { name: 'Pooled rates' }).getByRole('row', { name: /ERA/ })).toContainText('0.00')
+  await expect(page.getByText('4/4 selected relief outings with reconciled runner counts.')).toBeVisible()
+  await expect(page.getByRole('combobox', { name: 'Season', exact: true })).toHaveAccessibleDescription('Completeness unverified')
+})

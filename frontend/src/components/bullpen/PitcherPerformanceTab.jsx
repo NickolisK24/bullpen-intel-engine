@@ -260,6 +260,11 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
   const b = d.baseline,
     r = d.recent,
     ir = d.inherited
+  const roundEvidence = d.component_authority === 'individual_round_source_v1'
+  const authorityDescription = {
+    individual_round_source_v1: 'Recorded MLB lines with individual evidence for each selected competition and postseason round',
+    individual_regular_source_v1: 'Recorded MLB lines with qualified final-game or individual regular-season evidence',
+  }[d.component_authority] || 'Recorded MLB game lines and qualified final-game receipts'
   const displayedRates = Object.entries(rates).filter(
     ([k]) => b.rates[k].value != null || r.rates[k].value != null,
   )
@@ -397,13 +402,13 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
               <section className={card}>
                 <h3 className={title}>Inherited runners</h3>
                 <p className={note}>
-                  {ir.covered}/{ir.sample} regular-season relief outings with reconciled runner counts.
+                  {ir.covered}/{ir.sample} {roundEvidence ? 'selected' : 'regular-season'} relief outings with reconciled runner counts.
                 </p>
                 {ir.runners == null ? (
                   <p className="mt-2 text-sm">
                     {ir.sample
                       ? 'Incomplete runner evidence for this selection.'
-                      : 'No eligible regular-season relief outings.'}
+                      : 'No eligible relief outings in this sample.'}
                   </p>
                 ) : (
                   <p className="mt-2 text-sm">
@@ -420,7 +425,7 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
       <details className={card}>
         <summary className="cursor-pointer text-sm">Sources, denominators and limitations</summary>
         <p className={'my-2 ' + note}>
-          Recorded MLB game lines and qualified final-game receipts, calculated with {d.method}. Season
+          {authorityDescription}, calculated with {d.method}. Season
           coverage describes appearances. Each rate requires its own inputs across every selected outing and a
           positive denominator. A dash indicates insufficient evidence. Differences describe the two
           overlapping samples.
