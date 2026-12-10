@@ -12,7 +12,7 @@ const modules = [
   { id: 'workload', label: 'Workload & Deployment', Component: lazy(() => import('./PitcherWorkload')) },
   { id: 'performance', label: 'Performance' },
   { id: 'arsenal', label: 'Arsenal' },
-  { id: 'game-log', label: 'Game Log' },
+  { id: 'game-log', label: 'Game Log', Component: lazy(() => import('./PitcherGameLog')) },
   { id: 'history', label: 'History & Evidence' },
 ]
 const published = modules.filter(module => module.Component)
@@ -56,7 +56,7 @@ export function PitcherDetailContent({ data, pitcherId, tab, onSelect }) {
         id={`pitcher-tab-${module.id}`} aria-controls={`pitcher-panel-${module.id}`} aria-selected={module === active}
         tabIndex={module === active ? 0 : -1} onKeyDown={event => navigate(event, index)}
         onClick={() => { if (tab !== module.id) onSelect?.(module.id) }}
-        className="min-h-11 border-b-2 border-transparent px-4 font-mono text-sm text-chalk300 aria-selected:border-amber aria-selected:text-amber focus-visible:ring-2 focus-visible:ring-amber">
+        className="min-h-11 border-b-2 border-transparent px-2 sm:px-4 font-mono text-xs sm:text-sm text-chalk300 aria-selected:border-amber aria-selected:text-amber focus-visible:ring-2 focus-visible:ring-amber">
         {module.label}
       </button>)}
     </div>
