@@ -1,9 +1,8 @@
 import { PitchMix, BatterSequence, PitchSequence } from './GameLogTables'
 import './gameLogDetail.css'
 import { Fragment, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
-import { getPitcherAppearanceFilters, getPitcherAppearances, getPitcherAppearance } from '../../utils/api'
-import { appearanceFilterOptions } from '../../utils/pitcherAppearanceFilters'
+import AppearanceFilters, { Select } from './AppearanceFilters'
+import { getPitcherAppearances, getPitcherAppearance } from '../../utils/api'
 import { useFetch } from '../../hooks/useFetch'
 import { LoadingPane, ErrorState } from '../UI'
 
@@ -38,31 +37,7 @@ const labels = {
   W: 'World Series',
 }
 const keys = ['Season', 'Club', 'From', 'Through', 'Competition', 'Scope', 'Opponent', 'Venue', 'Sort']
-const officialDate = (s) =>
-  /^\d{4}-\d{2}-\d{2}$/.test(s) &&
-  Number.isFinite(Date.parse(s)) &&
-  new Date(s).toISOString().slice(0, 10) === s
 const display = (v) => v ?? '—'
-function Select({ label, value, options, onChange, disabled, describedBy }) {
-  return (
-    <label>
-      {label}
-      <select
-        aria-describedby={describedBy}
-        className={field}
-        value={value}
-        disabled={disabled}
-        onChange={(e) => onChange(e.target.value)}
-      >
-        {options.map(([id, text]) => (
-          <option key={id} value={id}>
-            {text}
-          </option>
-        ))}
-      </select>
-    </label>
-  )
-}
 function Facts({ items }) {
   return (
     <dl className="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
@@ -76,173 +51,7 @@ function Facts({ items }) {
   )
 }
 export default function PitcherGameLog({ pitcherId }) {
-  const [url, setUrl] = useSearchParams()
-  const val = (k) => url.get('log' + k) ?? ''
-  const competition = val('Competition') || 'competitive',
-    scope = val('Scope') || 'all'
-  function change(key, value, clear = []) {
-    setUrl(
-      (prev) => {
-        const next = new URLSearchParams(prev)
-        for (const k of clear) next.delete('log' + k)
-        if (key) {
-          if (value) next.set('log' + key, value)
-          else next.delete('log' + key)
-        }
-        return next
-      },
-      { preventScrollReset: true },
-    )
-  }
-  const reset = () => change(null, null, keys)
-  const catalog = useFetch(
-    (opts) => getPitcherAppearanceFilters(pitcherId, { competition, scope }, opts),
-    [pitcherId, competition, scope],
-  )
-  const resetBtn = (
-    <button className={button} onClick={reset}>
-      Reset Game Log filters
-    </button>
-  )
-  if (catalog.error)
-    return (
-      <>
-        {resetBtn}
-        <ErrorState message={catalog.error} onRetry={catalog.refetch} />
-      </>
-    )
-  const data = catalog.data
-  if (
-    catalog.loading ||
-    data?.pitcher?.id !== Number(pitcherId) ||
-    data.competition !== competition ||
-    data.scope !== scope
-  )
-    return <LoadingPane message="Loading recorded seasons…" />
-  const club = val('Club'),
-    years = appearanceFilterOptions(data, '', club).seasons
-  const season = val('Season') || String(years[0]?.year ?? '')
-  const byDate = season === 'dates'
-  const bounds = appearanceFilterOptions(data, byDate ? '' : season, club)
-  const end = val('Through') || bounds.last,
-    sort = val('Sort') || 'date_desc'
-  const latestStart =
-    byDate && officialDate(end) ? new Date(Date.parse(end) - 29 * 86400000).toISOString().slice(0, 10) : ''
-  const start = val('From') || (latestStart > bounds.first ? latestStart : bounds.first)
-  const opponent = val('Opponent'),
-    venue = val('Venue')
-  const invalid =
-    [...url.keys()].some(
-      (k) => k.startsWith('log') && (!keys.includes(k.slice(3)) || url.getAll(k).length !== 1),
-    ) ||
-    (club && !bounds.clubs[club]) ||
-    (season && !byDate && !years.some((s) => String(s.year) === season)) ||
-    ((start || end) &&
-      (!officialDate(start) ||
-        !officialDate(end) ||
-        start > end ||
-        Date.parse(end) - Date.parse(start) >= 366 * 86400000 ||
-        start < bounds.first ||
-        end > bounds.last)) ||
-    !['date_asc', 'date_desc'].includes(sort) ||
-    (opponent && !/^[1-9]\d{0,9}$/.test(opponent)) ||
-    (venue && !['home', 'away'].includes(venue))
-  if (invalid) return <section className={panel}>Unsupported Game Log filters. {resetBtn}</section>
-  const query = {
-    season: byDate ? '' : season,
-    competition,
-    scope,
-    team_id: club,
-    from: start,
-    through: end,
-    sort,
-    opponent_id: opponent,
-    venue,
-  }
-  return (
-    <div className="space-y-2">
-      <section className={panel}>
-        <h2 className={heading}>Game Log</h2>
-        <div className="mt-2 grid grid-cols-2 gap-2 text-xs text-chalk300 md:grid-cols-3 xl:grid-cols-6">
-          <div>
-            <Select
-              describedBy={!byDate && season ? 'gl-season-coverage' : undefined}
-              label="Season"
-              value={season}
-              disabled={!years.length}
-              options={[['dates', 'By date'], ...years.map((s) => [s.year, s.year])]}
-              onChange={(v) => change('Season', v, ['From', 'Through', 'Opponent', 'Venue'])}
-            />
-            {!byDate && season && (
-              <p id="gl-season-coverage" className={'mt-1 ' + hint}>
-                {years.find((s) => String(s.year) === season)?.coverage}
-              </p>
-            )}
-          </div>
-          <Select
-            label="Competition"
-            value={competition}
-            options={Object.entries({
-              competitive: 'All competitive',
-              regular: 'Regular season',
-              postseason: 'Postseason',
-            })}
-            onChange={(v) => change('Competition', v, keys)}
-          />
-          <Select
-            label="Appearances"
-            value={scope}
-            options={[
-              ['all', 'All outings'],
-              ['relief', 'Relief only'],
-            ]}
-            onChange={(v) =>
-              change(
-                'Scope',
-                v,
-                keys.filter((k) => k !== 'Competition'),
-              )
-            }
-          />
-          <Select
-            label="Club at appearance"
-            value={club}
-            options={[['', 'All clubs'], ...Object.entries(bounds.clubs)]}
-            onChange={(v) => change('Club', v, ['From', 'Through', 'Opponent', 'Venue'])}
-          />
-          {[
-            ['From', start],
-            ['Through', end],
-          ].map(([k, v]) => (
-            <label key={k}>
-              {k}
-              <input
-                type="date"
-                className={field + ' pitcher-workload-date'}
-                style={{ colorScheme: 'dark' }}
-                value={v || ''}
-                min={k === 'From' ? bounds.first : start}
-                max={k === 'From' ? end : bounds.last}
-                disabled={!bounds.first}
-                onChange={(e) => {
-                  if (e.target.validity.valid) change(k, e.target.value, ['Opponent', 'Venue'])
-                }}
-              />
-            </label>
-          ))}
-        </div>
-      </section>
-      {bounds.first ? (
-        <Ledger
-          key={JSON.stringify([pitcherId, query])}
-          {...{ pitcherId, query, change, reset }}
-          clubs={data.clubs}
-        />
-      ) : (
-        <p className={panel}>No qualified appearance history for this selection.</p>
-      )}
-    </div>
-  )
+  return <AppearanceFilters pitcherId={pitcherId} prefix="log" title="Game Log" keys={keys} Content={Ledger} />
 }
 function Ledger({ pitcherId, query, clubs, change, reset }) {
   const [pages, setPages] = useState(['']),

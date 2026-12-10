@@ -54,7 +54,7 @@ test('Overview loads once, keeps identity across tab URLs and retrieves archived
   await expect(title).toBeVisible()
   const header = await title.elementHandle()
   const tab = page.getByRole('tab', { name: 'Overview' })
-  await expect(page.getByRole('tab')).toHaveCount(3)
+  await expect(page.getByRole('tab')).toHaveCount(4)
   await expect(page.getByRole('tabpanel')).toContainText('3.00')
   await tab.focus()
   await page.keyboard.press('Enter')
