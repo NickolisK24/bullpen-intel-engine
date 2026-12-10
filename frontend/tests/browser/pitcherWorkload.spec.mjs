@@ -183,3 +183,39 @@ test('complete coverage is explicitly bounded to the verified date', async ({pag
   await page.goto('/pitcher/101?tab=workload&workCompetition=regular')
   await expect(page.getByRole('option',{name:'2026 · Complete through 2026-09-02'})).toHaveCount(1)
 })
+
+test('native through date centers the selected text at mobile width', async ({ page }) => {
+  await page.setViewportSize({width:390,height:844})
+  await intercept(page,fixture('offseason-shell'),route => route.fulfill({json:fixture('recovered-blackburn')}))
+  await page.goto('/pitcher/722?tab=workload&workThrough=2025-09-27&workWindow=30&workClub=147')
+  const date = page.getByLabel('Through date')
+  await expect(date).toHaveValue('2025-09-27')
+  await expect(date).toHaveAttribute('type','date')
+  await expect(date).toHaveCSS('text-align','left')
+  await page.evaluate(() => document.fonts.ready)
+  const png = (await date.screenshot()).toString('base64')
+  // Measure the bright date glyphs in the left half, away from borders and picker icon.
+  const centerOffset = await page.evaluate(async data => {
+    const image = new Image()
+    image.src = 'data:image/png;base64,' + data
+    await image.decode()
+    const canvas = document.createElement('canvas')
+    canvas.width = image.width
+    canvas.height = image.height
+    const ctx = canvas.getContext('2d')
+    ctx.drawImage(image,0,0)
+    const pixels = ctx.getImageData(0,0,image.width,image.height).data
+    const rows = []
+    for (let y = 2; y < image.height - 2; y++) {
+      for (let x = 5; x < image.width / 2; x++) {
+        const i = (y * image.width + x) * 4
+        if (Math.min(pixels[i],pixels[i+1],pixels[i+2]) >= 100) {
+          rows.push(y)
+          break
+        }
+      }
+    }
+    return Math.abs((rows[0] + rows.at(-1) + 1) / 2 - image.height / 2)
+  },png)
+  expect(centerOffset).toBeLessThanOrEqual(2)
+})

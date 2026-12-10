@@ -30,7 +30,7 @@
 
 **Errors and caching.** Invalid or duplicate parameters use the PP-02 validation rules and HTTP 400. Unsupported keys including arbitrary date starts, page controls and immutable editions receive 400. A missing pitcher yields 404. A missing/changed required anchor or identity race yields 409. All responses use Cache-Control: no-store. The tab fetches on entry and filter change, cancels superseded requests, and compares returned filters and pitcher before displaying results. Browser history restores parameters and can issue a fresh bounded read. No full career, pitch sequence, full publication payload or provider response body is returned.
 
-## Evidence-backed historical filters (review branch)
+## Evidence-backed historical filters
 
 `GET /api/bullpen/pitchers/{id}/appearance-filters` supplies navigation metadata for pitcher tabs. It accepts the PP-02 `competition` and `scope` parameters, defaulting to `competitive` and `all`. Unknown or duplicate parameters and invalid populations return 400. An unknown pitcher returns 404. Responses use `no-store`.
 
@@ -42,4 +42,10 @@ On tab entry the frontend reads the catalog, then the bounded workload. It rerea
 
 The controls offer seasons with at least one qualifying outing for the current scope and club. Season/club selection defaults to the latest qualifying date in that intersection. Before the user chooses an explicit date, clubs support navigation across the selected season. After date selection, the workload window supplies club choices. The date picker spans the first and last qualified appearances, including intervening dates that may yield empty windows. The default By date view can still show the governed profile cutoff outside the recorded span, with a link back to the latest qualified appearance. An unsupported historical link offers a reset. A pitcher without qualified history has no historical season or club choices and a disabled date picker.
 
-Two bounded review reads ran the candidate handler locally against retained production evidence on December 9, 2026. Blackburn returned three seasons (2024–2026), five season/club groups and a 778-byte response. Chapman returned three seasons, three groups and 544 bytes. Each used two SQL statements. Both readings used a read-only connection. The production API role has SELECT access to the existing receipt table. The frontend requires the new private API reader for deployment.
+Two bounded review reads ran the candidate handler locally against retained production evidence on December 9, 2026. Blackburn returned three seasons (2024–2026), five season/club groups and a 778-byte response. Chapman returned three seasons, three groups and 544 bytes. Each used two SQL statements. Both readings used a read-only connection. The production API role has SELECT access to the existing receipt table. The frontend reads this contract from the private API.
+
+### Reuse across pitcher tabs
+
+Use the pitcher’s appearance-filter catalog as the common navigation contract. Read it on demand for the selected pitcher, competition and appearance scope. Season and club choices, first and last qualified game dates, and the dated coverage receipt describe the recorded appearance population. Keep the current roster and publication context in the persistent shell when the historical selection changes.
+
+Each consuming tab must qualify its own measurements against those selected pitcher/game identities and report its own denominator. For example, a pitch characteristic requires a matched pitch and coverage for that specific measurement. A performance rate requires qualified counts for its numerator and denominator. An archived read requires its original publication identity. An appearance marked complete through a date supplies none of those additional proofs by itself.

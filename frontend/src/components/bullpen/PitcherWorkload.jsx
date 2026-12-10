@@ -199,7 +199,7 @@ function WorkloadSelection({ data, pitcherId, current, bounds, through, season, 
       <label>Season<select className={field} value={season} onChange={e => set('workSeason',e.target.value)}>
         <option value="">By date</option>
         {bounds.seasons.map(s => <option key={s.year} value={s.year}>{s.year} · {s.coverage}</option>)}</select></label>
-      <label>Through date<input type="date" style={{colorScheme: 'dark'}} value={inputDate} min={bounds.first} max={bounds.last} disabled={!bounds.first} className={field}
+      <label>Through date<input type="date" style={{colorScheme: 'dark'}} value={inputDate} min={bounds.first} max={bounds.last} disabled={!bounds.first} className={`${field} pitcher-workload-date`}
         onChange={e => { if (e.target.validity.valid) set('workThrough',e.target.value) }} /></label>
       <label>Competition<select value={competition} onChange={e => set('workCompetition',e.target.value)} className={field}>
         <option value="competitive">All competitive</option><option value="regular">Regular season</option><option value="postseason">Postseason</option></select></label>

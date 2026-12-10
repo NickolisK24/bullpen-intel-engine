@@ -51,6 +51,16 @@
 }
 
 @layer components {
+  input.pitcher-workload-date {
+    display: flex;
+    align-items: center;
+    text-align: left;
+  }
+  input.pitcher-workload-date::-webkit-date-and-time-value {
+    margin: 0;
+    text-align: left;
+  }
+
   .skip-link {
     @apply fixed left-4 top-4 z-50 -translate-y-24 rounded-sm border border-line-focus bg-surface-base px-4 py-3 font-board text-sm font-semibold text-text-primary shadow-xl transition-transform;
   }
