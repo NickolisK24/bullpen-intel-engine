@@ -1,0 +1,136 @@
+round,field,eligible_appearances,explicit_source_values,source_zeros,persisted_values,source_stored_conflicts,live_usable,isolated_usable,unit
+F,outs,155,155,4,155,0,155,155,appearances
+F,innings,155,155,4,155,0,155,155,appearance count; innings derived from outs
+F,pitches,155,155,0,155,0,155,155,appearances
+F,batters_faced,155,155,0,155,0,155,155,appearances
+F,hits,155,155,53,155,0,155,155,appearances
+F,runs,155,155,97,155,0,58,58,appearances
+F,earned_runs,155,155,99,155,0,56,155,appearances
+F,home_runs,155,155,129,155,0,26,155,appearances
+F,walks,155,155,100,155,0,155,155,appearances
+F,intentional_walks,155,155,152,0,0,0,0,appearances
+F,hit_batters,155,155,141,155,0,155,155,appearances
+F,strikeouts,155,155,53,155,0,102,155,appearances
+F,wild_pitches,155,155,148,155,0,155,155,appearances
+F,games_started,155,155,126,155,0,155,155,appearances
+F,save,155,155,145,155,0,10,10,appearances
+F,hold,155,155,140,155,0,15,15,appearances
+F,blown_save,155,155,151,155,0,4,4,appearances
+F,inherited_runners,126,126,79,126,0,0,126,relief appearances with paired count
+F,inherited_runners_scored,126,126,114,126,0,0,126,relief appearances with paired count
+F,era,155,,,,,0,155,appearances with all rate inputs
+F,hr9,155,,,,,0,155,appearances with all rate inputs
+F,k9,155,,,,,0,155,appearances with all rate inputs
+F,bb9,155,,,,,0,155,appearances with all rate inputs
+F,k_percent,155,,,,,0,155,appearances with all rate inputs
+F,bb_percent,155,,,,,0,155,appearances with all rate inputs
+F,k_bb_percent,155,,,,,0,155,appearances with all rate inputs
+F,whip,155,,,,,155,155,appearances with all rate inputs
+D,outs,324,324,4,324,0,324,324,appearances
+D,innings,324,324,4,324,0,324,324,appearance count; innings derived from outs
+D,pitches,324,324,0,324,0,324,324,appearances
+D,batters_faced,324,324,0,324,0,324,324,appearances
+D,hits,324,324,138,324,0,324,324,appearances
+D,runs,324,324,215,324,0,109,109,appearances
+D,earned_runs,324,324,222,324,0,102,324,appearances
+D,home_runs,324,324,280,324,0,44,324,appearances
+D,walks,324,324,189,324,0,324,324,appearances
+D,intentional_walks,324,324,313,0,0,0,0,appearances
+D,hit_batters,324,324,301,324,0,324,324,appearances
+D,strikeouts,324,324,106,324,0,218,324,appearances
+D,wild_pitches,324,324,310,324,0,324,324,appearances
+D,games_started,324,324,269,324,0,324,324,appearances
+D,save,324,324,298,324,0,26,26,appearances
+D,hold,324,324,278,324,0,46,46,appearances
+D,blown_save,324,324,315,324,0,9,9,appearances
+D,inherited_runners,269,269,156,269,0,0,269,relief appearances with paired count
+D,inherited_runners_scored,269,269,240,269,0,0,269,relief appearances with paired count
+D,era,324,,,,,0,324,appearances with all rate inputs
+D,hr9,324,,,,,0,324,appearances with all rate inputs
+D,k9,324,,,,,0,324,appearances with all rate inputs
+D,bb9,324,,,,,0,324,appearances with all rate inputs
+D,k_percent,324,,,,,0,324,appearances with all rate inputs
+D,bb_percent,324,,,,,0,324,appearances with all rate inputs
+D,k_bb_percent,324,,,,,0,324,appearances with all rate inputs
+D,whip,324,,,,,324,324,appearances with all rate inputs
+L,outs,203,203,2,203,0,203,203,appearances
+L,innings,203,203,2,203,0,203,203,appearance count; innings derived from outs
+L,pitches,203,203,0,203,0,203,203,appearances
+L,batters_faced,203,203,1,203,0,203,203,appearances
+L,hits,203,203,73,203,0,203,203,appearances
+L,runs,203,203,121,203,0,82,82,appearances
+L,earned_runs,203,203,125,203,0,78,203,appearances
+L,home_runs,203,203,170,203,0,33,203,appearances
+L,walks,203,203,115,203,0,203,203,appearances
+L,intentional_walks,203,203,195,0,0,0,0,appearances
+L,hit_batters,203,203,192,203,0,203,203,appearances
+L,strikeouts,203,203,56,203,0,147,203,appearances
+L,wild_pitches,203,203,193,203,0,203,203,appearances
+L,games_started,203,203,169,203,0,203,203,appearances
+L,save,203,203,191,203,0,12,12,appearances
+L,hold,203,203,175,203,0,28,28,appearances
+L,blown_save,203,203,196,203,0,7,7,appearances
+L,inherited_runners,169,169,107,169,0,0,169,relief appearances with paired count
+L,inherited_runners_scored,169,169,145,169,0,0,169,relief appearances with paired count
+L,era,203,,,,,0,203,appearances with all rate inputs
+L,hr9,203,,,,,0,203,appearances with all rate inputs
+L,k9,203,,,,,0,203,appearances with all rate inputs
+L,bb9,203,,,,,0,203,appearances with all rate inputs
+L,k_percent,203,,,,,0,203,appearances with all rate inputs
+L,bb_percent,203,,,,,0,203,appearances with all rate inputs
+L,k_bb_percent,203,,,,,0,203,appearances with all rate inputs
+L,whip,203,,,,,203,203,appearances with all rate inputs
+W,outs,138,138,4,138,0,138,138,appearances
+W,innings,138,138,4,138,0,138,138,appearance count; innings derived from outs
+W,pitches,138,138,0,138,0,138,138,appearances
+W,batters_faced,138,138,0,138,0,138,138,appearances
+W,hits,138,138,54,138,0,138,138,appearances
+W,runs,138,138,90,138,0,48,48,appearances
+W,earned_runs,138,138,93,138,0,45,138,appearances
+W,home_runs,138,138,120,138,0,18,138,appearances
+W,walks,138,138,78,138,0,138,138,appearances
+W,intentional_walks,138,138,130,0,0,0,0,appearances
+W,hit_batters,138,138,122,138,0,138,138,appearances
+W,strikeouts,138,138,45,138,0,93,138,appearances
+W,wild_pitches,138,138,131,138,0,138,138,appearances
+W,games_started,138,138,117,138,0,138,138,appearances
+W,save,138,138,134,138,0,4,4,appearances
+W,hold,138,138,126,138,0,12,12,appearances
+W,blown_save,138,138,131,138,0,7,7,appearances
+W,inherited_runners,117,117,74,117,0,0,117,relief appearances with paired count
+W,inherited_runners_scored,117,117,103,117,0,0,117,relief appearances with paired count
+W,era,138,,,,,0,138,appearances with all rate inputs
+W,hr9,138,,,,,0,138,appearances with all rate inputs
+W,k9,138,,,,,0,138,appearances with all rate inputs
+W,bb9,138,,,,,0,138,appearances with all rate inputs
+W,k_percent,138,,,,,0,138,appearances with all rate inputs
+W,bb_percent,138,,,,,0,138,appearances with all rate inputs
+W,k_bb_percent,138,,,,,0,138,appearances with all rate inputs
+W,whip,138,,,,,138,138,appearances with all rate inputs
+all,outs,820,820,14,820,0,820,820,appearances
+all,innings,820,820,14,820,0,820,820,appearance count; innings derived from outs
+all,pitches,820,820,0,820,0,820,820,appearances
+all,batters_faced,820,820,1,820,0,820,820,appearances
+all,hits,820,820,318,820,0,820,820,appearances
+all,runs,820,820,523,820,0,297,297,appearances
+all,earned_runs,820,820,539,820,0,281,820,appearances
+all,home_runs,820,820,699,820,0,121,820,appearances
+all,walks,820,820,482,820,0,820,820,appearances
+all,intentional_walks,820,820,790,0,0,0,0,appearances
+all,hit_batters,820,820,756,820,0,820,820,appearances
+all,strikeouts,820,820,260,820,0,560,820,appearances
+all,wild_pitches,820,820,782,820,0,820,820,appearances
+all,games_started,820,820,681,820,0,820,820,appearances
+all,save,820,820,768,820,0,52,52,appearances
+all,hold,820,820,719,820,0,101,101,appearances
+all,blown_save,820,820,793,820,0,27,27,appearances
+all,inherited_runners,681,681,416,681,0,0,681,relief appearances with paired count
+all,inherited_runners_scored,681,681,602,681,0,0,681,relief appearances with paired count
+all,era,820,,,,,0,820,appearances with all rate inputs
+all,hr9,820,,,,,0,820,appearances with all rate inputs
+all,k9,820,,,,,0,820,appearances with all rate inputs
+all,bb9,820,,,,,0,820,appearances with all rate inputs
+all,k_percent,820,,,,,0,820,appearances with all rate inputs
+all,bb_percent,820,,,,,0,820,appearances with all rate inputs
+all,k_bb_percent,820,,,,,0,820,appearances with all rate inputs
+all,whip,820,,,,,820,820,appearances with all rate inputs

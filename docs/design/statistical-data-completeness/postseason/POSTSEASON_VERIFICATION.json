@@ -1,0 +1,443 @@
+{
+  "rounds": {
+    "D": {
+      "appearances": 324,
+      "relief": 269,
+      "starts": 55,
+      "credited_ir": 179,
+      "credited_irs": 37,
+      "with_box": 207
+    },
+    "F": {
+      "appearances": 155,
+      "relief": 126,
+      "starts": 29,
+      "credited_ir": 80,
+      "credited_irs": 21,
+      "with_box": 126
+    },
+    "W": {
+      "appearances": 138,
+      "relief": 117,
+      "starts": 21,
+      "credited_ir": 71,
+      "credited_irs": 21,
+      "with_box": 83
+    },
+    "L": {
+      "appearances": 203,
+      "relief": 169,
+      "starts": 34,
+      "credited_ir": 99,
+      "credited_irs": 31,
+      "with_box": 128
+    }
+  },
+  "verified_postseason_samples": {
+    "samples": 225,
+    "appearances": 820,
+    "bb9": 224,
+    "bb_percent": 225,
+    "era": 224,
+    "hr9": 224,
+    "k9": 224,
+    "k_bb_percent": 225,
+    "k_percent": 225,
+    "whip": 224,
+    "defined_ir_percent": 123
+  },
+  "combined_samples_including_postseason": {
+    "era": 224,
+    "whip": 225,
+    "k9": 224,
+    "bb9": 224,
+    "hr9": 224,
+    "k_percent": 224,
+    "bb_percent": 224,
+    "k_bb_percent": 224,
+    "samples": 225,
+    "two_competitions": 223
+  },
+  "api_examples": [
+    {
+      "player": 676263,
+      "filters": {
+        "season": 2025,
+        "competition": "postseason",
+        "scope": "all"
+      },
+      "apps": 4,
+      "rates": {
+        "bb9": {
+          "covered": 4,
+          "denominator": 12,
+          "numerator": 3,
+          "value": "6.75"
+        },
+        "bb_percent": {
+          "covered": 4,
+          "denominator": 20,
+          "numerator": 3,
+          "value": "15.00"
+        },
+        "era": {
+          "covered": 4,
+          "denominator": 12,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "hr9": {
+          "covered": 4,
+          "denominator": 12,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k9": {
+          "covered": 4,
+          "denominator": 12,
+          "numerator": 4,
+          "value": "9.00"
+        },
+        "k_bb_percent": {
+          "covered": 4,
+          "denominator": 20,
+          "numerator": 1,
+          "value": "5.00"
+        },
+        "k_percent": {
+          "covered": 4,
+          "denominator": 20,
+          "numerator": 4,
+          "value": "20.00"
+        },
+        "whip": {
+          "covered": 4,
+          "denominator": 12,
+          "numerator": 6,
+          "value": "1.50"
+        }
+      },
+      "inherited": {
+        "covered": 4,
+        "runners": 3,
+        "sample": 4,
+        "scored": 1,
+        "scored_percent": "33.33",
+        "stranded": 2,
+        "stranded_percent": "66.67"
+      },
+      "rounds": [
+        "D",
+        "F",
+        "W"
+      ],
+      "context": "recorded_game_facts"
+    },
+    {
+      "player": 518489,
+      "filters": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all"
+      },
+      "apps": 8,
+      "rates": {
+        "bb9": {
+          "covered": 8,
+          "denominator": 27,
+          "numerator": 3,
+          "value": "3.00"
+        },
+        "bb_percent": {
+          "covered": 8,
+          "denominator": 36,
+          "numerator": 3,
+          "value": "8.33"
+        },
+        "era": {
+          "covered": 8,
+          "denominator": 27,
+          "numerator": 5,
+          "value": "5.00"
+        },
+        "hr9": {
+          "covered": 8,
+          "denominator": 27,
+          "numerator": 4,
+          "value": "4.00"
+        },
+        "k9": {
+          "covered": 8,
+          "denominator": 27,
+          "numerator": 7,
+          "value": "7.00"
+        },
+        "k_bb_percent": {
+          "covered": 8,
+          "denominator": 36,
+          "numerator": 4,
+          "value": "11.11"
+        },
+        "k_percent": {
+          "covered": 8,
+          "denominator": 36,
+          "numerator": 7,
+          "value": "19.44"
+        },
+        "whip": {
+          "covered": 8,
+          "denominator": 27,
+          "numerator": 11,
+          "value": "1.22"
+        }
+      },
+      "inherited": {
+        "covered": 6,
+        "runners": 1,
+        "sample": 6,
+        "scored": 1,
+        "scored_percent": "100.00",
+        "stranded": 0,
+        "stranded_percent": "0.00"
+      },
+      "rounds": [
+        "D",
+        "L",
+        "W"
+      ],
+      "context": "recorded_game_facts"
+    },
+    {
+      "player": 595014,
+      "filters": {
+        "season": 2025,
+        "competition": "postseason",
+        "scope": "all"
+      },
+      "apps": 10,
+      "rates": {
+        "bb9": {
+          "covered": 10,
+          "denominator": 16,
+          "numerator": 2,
+          "value": "3.38"
+        },
+        "bb_percent": {
+          "covered": 10,
+          "denominator": 28,
+          "numerator": 2,
+          "value": "7.14"
+        },
+        "era": {
+          "covered": 10,
+          "denominator": 16,
+          "numerator": 4,
+          "value": "6.75"
+        },
+        "hr9": {
+          "covered": 10,
+          "denominator": 16,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k9": {
+          "covered": 10,
+          "denominator": 16,
+          "numerator": 5,
+          "value": "8.44"
+        },
+        "k_bb_percent": {
+          "covered": 10,
+          "denominator": 28,
+          "numerator": 3,
+          "value": "10.71"
+        },
+        "k_percent": {
+          "covered": 10,
+          "denominator": 28,
+          "numerator": 5,
+          "value": "17.86"
+        },
+        "whip": {
+          "covered": 10,
+          "denominator": 16,
+          "numerator": 12,
+          "value": "2.25"
+        }
+      },
+      "inherited": {
+        "covered": 10,
+        "runners": 7,
+        "sample": 10,
+        "scored": 2,
+        "scored_percent": "28.57",
+        "stranded": 5,
+        "stranded_percent": "71.43"
+      },
+      "rounds": [
+        "D",
+        "F",
+        "L",
+        "W"
+      ],
+      "context": "recorded_game_facts"
+    },
+    {
+      "player": 621112,
+      "filters": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all"
+      },
+      "apps": 4,
+      "rates": {
+        "bb9": {
+          "covered": 4,
+          "denominator": 18,
+          "numerator": 1,
+          "value": "1.50"
+        },
+        "bb_percent": {
+          "covered": 4,
+          "denominator": 19,
+          "numerator": 1,
+          "value": "5.26"
+        },
+        "era": {
+          "covered": 4,
+          "denominator": 18,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "hr9": {
+          "covered": 4,
+          "denominator": 18,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k9": {
+          "covered": 4,
+          "denominator": 18,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k_bb_percent": {
+          "covered": 4,
+          "denominator": 19,
+          "numerator": -1,
+          "value": "-5.26"
+        },
+        "k_percent": {
+          "covered": 4,
+          "denominator": 19,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "whip": {
+          "covered": 4,
+          "denominator": 18,
+          "numerator": 2,
+          "value": "0.33"
+        }
+      },
+      "inherited": {
+        "covered": 4,
+        "runners": 2,
+        "sample": 4,
+        "scored": 0,
+        "scored_percent": "0.00",
+        "stranded": 2,
+        "stranded_percent": "100.00"
+      },
+      "rounds": [
+        "D",
+        "F"
+      ],
+      "context": "recorded_game_facts"
+    },
+    {
+      "player": 621112,
+      "filters": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all"
+      },
+      "apps": 66,
+      "rates": {
+        "bb9": {
+          "covered": 66,
+          "denominator": 273,
+          "numerator": 34,
+          "value": "3.36"
+        },
+        "bb_percent": {
+          "covered": 66,
+          "denominator": 355,
+          "numerator": 34,
+          "value": "9.58"
+        },
+        "era": {
+          "covered": 66,
+          "denominator": 273,
+          "numerator": 15,
+          "value": "1.48"
+        },
+        "hr9": {
+          "covered": 66,
+          "denominator": 273,
+          "numerator": 7,
+          "value": "0.69"
+        },
+        "k9": {
+          "covered": 66,
+          "denominator": 273,
+          "numerator": 69,
+          "value": "6.82"
+        },
+        "k_bb_percent": {
+          "covered": 66,
+          "denominator": 355,
+          "numerator": 35,
+          "value": "9.86"
+        },
+        "k_percent": {
+          "covered": 66,
+          "denominator": 355,
+          "numerator": 69,
+          "value": "19.44"
+        },
+        "whip": {
+          "covered": 66,
+          "denominator": 273,
+          "numerator": 94,
+          "value": "1.03"
+        }
+      },
+      "inherited": {
+        "covered": 64,
+        "runners": 29,
+        "sample": 64,
+        "scored": 11,
+        "scored_percent": "37.93",
+        "stranded": 18,
+        "stranded_percent": "62.07"
+      },
+      "rounds": [
+        "D",
+        "F",
+        "R"
+      ],
+      "context": "recorded_game_facts"
+    }
+  ],
+  "regular_preservation": [
+    [
+      670990,
+      746731
+    ],
+    [
+      592094,
+      823044
+    ]
+  ]
+}
