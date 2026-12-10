@@ -1,0 +1,42 @@
+{
+  "game": 775326,
+  "paired": 313,
+  "hands": {
+    "L": 177,
+    "R": 136
+  },
+  "official_only": 0,
+  "savant_only": 0,
+  "comparisons": {
+    "arm_native_vs_signed_12_pfx_x": {
+      "pairs": 313,
+      "median_absolute": 7.81,
+      "max_absolute": 19.25
+    },
+    "arm_native_vs_signed_1_pfx_x": {
+      "pairs": 313,
+      "median_absolute": 0.0,
+      "max_absolute": 0.0
+    },
+    "induced_native_vs_12_pfx_z": {
+      "pairs": 313,
+      "median_absolute": 0.02000000000000135,
+      "max_absolute": 0.0400000000000027
+    },
+    "plate_x_ft": {
+      "pairs": 313,
+      "median_absolute": 8.05983968729107e-05,
+      "max_absolute": 0.00040618455671204146
+    },
+    "plate_z_ft": {
+      "pairs": 313,
+      "median_absolute": 0.00014084540535108658,
+      "max_absolute": 0.000801017390959391
+    },
+    "velocity_mph": {
+      "pairs": 313,
+      "median_absolute": 0.0,
+      "max_absolute": 0.0
+    }
+  }
+}
