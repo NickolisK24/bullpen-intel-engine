@@ -1,3 +1,5 @@
+import { PitchMix, BatterSequence, PitchSequence } from './GameLogTables'
+import './gameLogDetail.css'
 import { Fragment, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { getPitcherAppearanceFilters, getPitcherAppearances, getPitcherAppearance } from '../../utils/api'
@@ -41,11 +43,17 @@ const officialDate = (s) =>
   Number.isFinite(Date.parse(s)) &&
   new Date(s).toISOString().slice(0, 10) === s
 const display = (v) => v ?? '—'
-function Select({ label, value, options, onChange, disabled }) {
+function Select({ label, value, options, onChange, disabled, describedBy }) {
   return (
     <label>
       {label}
-      <select className={field} value={value} disabled={disabled} onChange={(e) => onChange(e.target.value)}>
+      <select
+        aria-describedby={describedBy}
+        className={field}
+        value={value}
+        disabled={disabled}
+        onChange={(e) => onChange(e.target.value)}
+      >
         {options.map(([id, text]) => (
           <option key={id} value={id}>
             {text}
@@ -57,7 +65,7 @@ function Select({ label, value, options, onChange, disabled }) {
 }
 function Facts({ items }) {
   return (
-    <dl className="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-4">
+    <dl className="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
       {items.map(([k, v]) => (
         <div key={k}>
           <dt className={hint}>{k}</dt>
@@ -156,13 +164,21 @@ export default function PitcherGameLog({ pitcherId }) {
       <section className={panel}>
         <h2 className={heading}>Game Log</h2>
         <div className="mt-2 grid grid-cols-2 gap-2 text-xs text-chalk300 md:grid-cols-3 xl:grid-cols-6">
-          <Select
-            label="Season"
-            value={season}
-            disabled={!years.length}
-            options={[['dates', 'By date'], ...years.map((s) => [s.year, s.year + ' · ' + s.coverage])]}
-            onChange={(v) => change('Season', v, ['From', 'Through', 'Opponent', 'Venue'])}
-          />
+          <div>
+            <Select
+              describedBy={!byDate && season ? 'gl-season-coverage' : undefined}
+              label="Season"
+              value={season}
+              disabled={!years.length}
+              options={[['dates', 'By date'], ...years.map((s) => [s.year, s.year])]}
+              onChange={(v) => change('Season', v, ['From', 'Through', 'Opponent', 'Venue'])}
+            />
+            {!byDate && season && (
+              <p id="gl-season-coverage" className={'mt-1 ' + hint}>
+                {years.find((s) => String(s.year) === season)?.coverage}
+              </p>
+            )}
+          </div>
           <Select
             label="Competition"
             value={competition}
@@ -215,11 +231,6 @@ export default function PitcherGameLog({ pitcherId }) {
             </label>
           ))}
         </div>
-        {!byDate && season && (
-          <p className={'mt-2 ' + hint}>
-            Season appearance coverage · {years.find((s) => String(s.year) === season)?.coverage}
-          </p>
-        )}
       </section>
       {bounds.first ? (
         <Ledger
@@ -376,7 +387,12 @@ function Rows({ pitcherId, query, clubs, fields, result, change, restart }) {
   const team = (id) => clubs[id] || result.options.opponents[id] || (id ? 'Club ' + id : '—')
   return (
     <>
-      <div className="mt-3 overflow-x-auto" role="region" aria-label="Appearance ledger" tabIndex={0}>
+      <div
+        className="gl-ledger mt-3 overflow-x-auto"
+        role="region"
+        aria-label="Appearance ledger"
+        tabIndex={0}
+      >
         <table className="w-full whitespace-nowrap text-left text-sm">
           <thead className="bg-field text-xs text-chalk300">
             <tr>
@@ -398,10 +414,15 @@ function Rows({ pitcherId, query, clubs, fields, result, change, restart }) {
           <tbody>
             {result.appearances.map((row) => (
               <Fragment key={row.game_pk}>
-                <tr className={'border-b border-dirt ' + (open === row.game_pk ? 'bg-surface-raised' : '')}>
+                <tr
+                  className={
+                    'border-b border-dirt ' + (open === row.game_pk ? 'bg-surface-raised text-amber' : '')
+                  }
+                >
                   <td>
                     <button
                       aria-expanded={open === row.game_pk}
+                      aria-controls={open === row.game_pk ? 'gl-detail-' + row.game_pk : undefined}
                       className={button + ' font-mono whitespace-nowrap'}
                       onClick={() => setOpen(open === row.game_pk ? null : row.game_pk)}
                     >
@@ -428,6 +449,7 @@ function Rows({ pitcherId, query, clubs, fields, result, change, restart }) {
                 {open === row.game_pk && (
                   <tr>
                     <td
+                      id={'gl-detail-' + row.game_pk}
                       colSpan={fields.length + 4}
                       className="border-l-2 border-amber bg-field p-3 align-top whitespace-normal"
                     >
@@ -471,7 +493,7 @@ function Details({ pitcherId, query, row, selection, restart }) {
     ['evidence', 'Evidence'],
   ]
   return (
-    <div className="max-w-[min(100%,calc(100vw-6rem))] space-y-3">
+    <div className="gl-detail space-y-2">
       <h4 className="font-semibold text-chalk100">
         {row.game_date} · {labels[row.game_type]} · {row.role ?? 'Role unknown'}
       </h4>
@@ -480,7 +502,10 @@ function Details({ pitcherId, query, row, selection, restart }) {
           <button
             key={k}
             type="button"
-            className={button + ' rounded aria-pressed:bg-surface-raised'}
+            className={
+              button +
+              ' border-b-2 border-transparent aria-pressed:border-amber aria-pressed:bg-surface-raised'
+            }
             aria-pressed={section === k}
             onClick={() => setSection(k)}
           >
@@ -490,37 +515,32 @@ function Details({ pitcherId, query, row, selection, restart }) {
       </div>
       {section === 'appearance' ? (
         <>
-          <Facts
-            items={[
-              ['Final score · club–opponent', d.final_score?.join('–')],
-              ['Full days since prior selected outing', d.full_days_since_previous_selected],
-              ...(d.entry_inning != null ? [['Inning at entry', d.entry_inning]] : []),
-              ...(d.entry_margin != null ? [['Score margin at entry', d.entry_margin]] : []),
-              ...(d.leverage != null ? [['Entry leverage', d.leverage]] : []),
-              ...(d.inherited
-                ? [
-                    [
-                      'Inherited / scored',
-                      d.inherited.inherited_runners + ' / ' + d.inherited.inherited_runners_scored,
-                    ],
-                  ]
-                : []),
-              ['Outs', row.stats.outs],
-              ['Pitches', row.stats.pitches],
-            ]}
-          />
-          {d.entry_inning == null && <p className={hint}>No qualified entry inning for this outing.</p>}
-          {!!d.composition.length && (
-            <div>
-              <h4 className="font-semibold">Pitch mix</h4>
-              {d.composition.map((g) => (
-                <p className={hint} key={g.type ?? 'unknown'}>
-                  {g.type ?? 'Unclassified'} · {g.pitches} ({g.usage}%) · {g.mph?.toFixed(1) ?? '—'} mph (
-                  {g.measured} measured)
-                </p>
-              ))}
-            </div>
-          )}
+          <div className="gl-detail-grid">
+            <section className="gl-module">
+              <h5>Game context</h5>
+              <Facts
+                items={[
+                  ['Final score · club–opponent', d.final_score?.join('–')],
+                  ['Full days since prior selected outing', d.full_days_since_previous_selected],
+                  ...(d.entry_inning != null ? [['Inning at entry', d.entry_inning]] : []),
+                  ...(d.entry_margin != null ? [['Score margin at entry', d.entry_margin]] : []),
+                  ...(d.leverage != null ? [['Entry leverage', d.leverage]] : []),
+                  ...(d.inherited
+                    ? [
+                        [
+                          'Inherited / scored',
+                          d.inherited.inherited_runners + ' / ' + d.inherited.inherited_runners_scored,
+                        ],
+                      ]
+                    : []),
+                  ['Outs', row.stats.outs],
+                  ['Pitches', row.stats.pitches],
+                ]}
+              />
+              {d.entry_inning == null && <p className={hint}>No qualified entry inning for this outing.</p>}
+            </section>
+            {!!d.composition.length && <PitchMix groups={d.composition} />}
+          </div>
           {(!c.batter_sequence || !c.reconciled_pitches) && (
             <p className={hint}>
               {!c.batter_sequence && 'Batter sequence unavailable. '}
@@ -574,65 +594,5 @@ function Sequence({ detailId, pitcherId, query, selection, section, row, restart
   if (r.error) return <ErrorState message={r.error} onRetry={r.error.includes('409') ? restart : r.refetch} />
   if (r.loading) return <LoadingPane message="Loading official sequence…" />
   const items = r.data[section] || []
-  return (
-    <>
-      {section === 'pitches' && <PitchLocations pitches={items} />}
-      <ol className="max-h-80 overflow-auto divide-y divide-dirt text-xs">
-        {(r.data[section] || []).map((x) =>
-          section === 'pitches' ? (
-            <li className="py-2" key={x.at_bat_index + '-' + x.play_event_index}>
-              PA {x.at_bat_index + 1} · Pitch {display(x.pitch_number)} ·{' '}
-              {x.pitch_type_code ?? 'Unclassified'} · {x.call_description ?? 'Unknown call'} ·{' '}
-              {display(x.mph)} mph · Count after {display(x.balls_after_pitch)}–
-              {display(x.strikes_after_pitch)} · Plate x/z (ft) {display(x.plate_x?.toFixed(2))} /{' '}
-              {display(x.plate_z?.toFixed(2))}
-            </li>
-          ) : (
-            <li className="py-2" key={x.event_index}>
-              {x.begins_stint ? 'Start of stint · ' : ''}PA {x.at_bat_index + 1} · Batter {x.batter_mlb_id} ·{' '}
-              {x.event_type_code?.replaceAll('_', ' ') ?? 'Unknown outcome'} · {x.half_inning} {x.inning} ·{' '}
-              {display(x.outs_at_event)} outs at event · {display(x.observed_pitches)} observed pitches
-            </li>
-          ),
-        )}
-      </ol>
-    </>
-  )
-}
-
-function PitchLocations({ pitches }) {
-  const located = pitches.filter((p) => Number.isFinite(p.plate_x) && Number.isFinite(p.plate_z))
-  if (!located.length) return <p className={hint}>No paired plate-location measurements.</p>
-  const width = 2 * Math.max(2, ...located.map((p) => Math.abs(p.plate_x)))
-  const low = Math.min(0, ...located.map((p) => p.plate_z)),
-    high = Math.max(5, ...located.map((p) => p.plate_z))
-  return (
-    <figure>
-      <figcaption className={hint}>
-        Plate location · {located.length}/{pitches.length} paired observations (ft)
-      </figcaption>
-      <div
-        aria-hidden="true"
-        className="relative my-2 max-h-64 w-40 border border-line-default bg-surface-raised"
-        style={{ aspectRatio: width / (high - low) }}
-      >
-        <span className="absolute inset-y-0 left-1/2 border-l border-dirt" />
-        {located.map((p) => (
-          <span
-            key={p.at_bat_index + '-' + p.play_event_index}
-            title={p.pitch_type_code ?? 'Unclassified'}
-            className="absolute h-2 w-2 -translate-x-1/2 translate-y-1/2 rounded-full bg-amber opacity-80"
-            style={{
-              left: 50 + (100 * p.plate_x) / width + '%',
-              bottom: (100 * (p.plate_z - low)) / (high - low) + '%',
-            }}
-          />
-        ))}
-      </div>
-      <p className={hint}>
-        Horizontal ±{(width / 2).toFixed(1)} ft · Height {low.toFixed(1)}–{high.toFixed(1)} ft. Coordinates
-        per pitch below.
-      </p>
-    </figure>
-  )
+  return section === 'pitches' ? <PitchSequence items={items} /> : <BatterSequence items={items} />
 }

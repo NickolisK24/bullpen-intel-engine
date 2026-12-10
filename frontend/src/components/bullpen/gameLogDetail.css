@@ -1,0 +1,91 @@
+.gl-ledger {
+  container-type: inline-size;
+}
+.gl-detail {
+  inline-size: min(100%, calc(100cqw - 1.75rem));
+}
+.gl-detail-grid,
+.gl-pitch-grid {
+  display: grid;
+  gap: 0.65rem;
+  align-items: start;
+}
+@container (min-width: 40rem) {
+  .gl-detail-grid:has(> :nth-child(2)) {
+    grid-template-columns: minmax(14rem, 0.8fr) minmax(20rem, 1.2fr);
+  }
+}
+@container (min-width: 49rem) {
+  .gl-pitch-grid {
+    grid-template-columns: minmax(15rem, 0.72fr) minmax(27rem, 1.28fr);
+  }
+}
+.gl-module {
+  @apply min-w-0 rounded border border-dirt bg-surface-raised p-3;
+}
+.gl-module h5 {
+  @apply mb-2 font-display text-lg leading-tight tracking-wide text-chalk100;
+}
+.gl-table-wrap {
+  @apply max-h-96 overflow-auto;
+}
+.gl-table {
+  @apply w-full text-left text-xs tabular-nums text-chalk200;
+}
+.gl-table th,
+.gl-table td {
+  @apply border-b border-dirt px-1.5 py-2;
+}
+.gl-table thead th {
+  @apply sticky top-0 bg-field font-medium text-chalk300;
+}
+.gl-table tbody th,
+.gl-table td {
+  @apply font-mono font-normal;
+}
+.gl-table .gl-text {
+  @apply font-body;
+}
+.gl-chart {
+  max-width: 21rem;
+  margin: 0.6rem auto 0;
+  padding: 0 0.7rem 0 1.4rem;
+}
+.gl-plot {
+  @apply relative bg-field;
+  height: 14rem;
+}
+.gl-y-grid,
+.gl-x-grid {
+  @apply absolute text-xs font-mono text-chalk300;
+}
+.gl-y-grid {
+  @apply inset-x-0 border-t border-dirt;
+}
+.gl-x-grid {
+  @apply inset-y-0 border-l border-dirt;
+}
+.gl-y-grid span {
+  position: absolute;
+  right: calc(100% + 0.35rem);
+  transform: translateY(-50%);
+}
+.gl-x-grid span {
+  position: absolute;
+  top: calc(100% + 0.2rem);
+  transform: translateX(-50%);
+}
+.gl-marker {
+  position: absolute;
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 1px solid #111923;
+  border-radius: 50%;
+  transform: translate(-50%, 50%);
+}
+.gl-module dl {
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+}
+.gl-pitch-grid .gl-table {
+  min-width: 27rem;
+}

@@ -43,13 +43,13 @@ test('lazy game log and selected-game evidence, keyboard, and history', async ({
   await page
     .getByRole('heading', { name: 'Game Log', exact: true })
     .evaluate((el) => el.scrollIntoView({ block: 'start' }))
-  await capture(page, 'desktop-expanded')
+
   await page.getByRole('button', { name: 'Batter sequence' }).click()
   await expect.poll(() => calls.at(-1)).toBe('batters')
   await page.getByRole('button', { name: 'Pitch-by-pitch' }).click()
   await expect(page.getByText(/Count after/).first()).toBeVisible()
-  await page.getByText(/Plate location ·/).scrollIntoViewIfNeeded()
-  await capture(page, 'qualified-pitches')
+  await page.getByRole('heading', { name: 'Plate location', exact: true }).scrollIntoViewIfNeeded()
+
   await page.goBack()
   await expect(page.getByRole('tab', { name: 'Overview' })).toHaveAttribute('aria-selected', 'true')
   expect(await header.evaluate((node) => node.isConnected)).toBe(true)
@@ -70,7 +70,7 @@ test('recovered historical outing at mobile width and invalid direct link', asyn
   await expect(page.getByLabel('From', { exact: true })).toHaveCSS('text-align', 'left')
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
   await row.evaluate((el) => el.scrollIntoView({ block: 'start' }))
-  await capture(page, 'mobile-historical')
+
   await page.goto(url + '&logFrom=2024-02-30')
   await expect(page.getByText('Unsupported Game Log filters.', { exact: false })).toBeVisible()
 })
@@ -102,3 +102,53 @@ test('changed continuation restarts the selection and leaving cancels pending de
   await failed
   await expect(page.getByRole('tab', { name: 'Overview' })).toHaveAttribute('aria-selected', 'true')
 })
+
+for (const [device, width, height] of [
+  ['desktop', 1440, 1000],
+  ['mobile', 390, 844],
+]) {
+  test(`expanded Game Log presentation and demand-loaded sections on ${device}`, async ({ page }) => {
+    await page.setViewportSize({ width, height })
+    const { f, calls } = await replay(page, 722)
+    await page.goto('/pitcher/722?tab=game-log&logCompetition=postseason')
+    const season = page.getByRole('combobox', { name: 'Season', exact: true })
+    await expect(season.locator('option:checked')).toHaveText('2026')
+    await expect(season).toHaveAccessibleDescription('Completeness unverified')
+    const row = page.getByRole('button', { name: /2026-10-07/ })
+    await row.click()
+    const mix = page.getByRole('table', { name: 'Pitch composition' })
+    await expect(mix.getByRole('row')).toHaveCount(f.detail.composition.length + 1)
+    await expect(mix.getByRole('row').nth(1)).toContainText('4/4')
+    const rowAtTop = () => {
+      const anchor = device === 'desktop' ? page.getByRole('heading', {name:'Game Log', exact:true}) : row
+      return anchor.evaluate(el => el.scrollIntoView({block:'start'}))
+    }
+    await rowAtTop()
+    await capture(page, device + '-expanded')
+    expect(calls).toEqual(['shell', 'filters', 'ledger', 'detail'])
+    await page.getByRole('button', { name: 'Pitch-by-pitch' }).click()
+    const pitches = page.getByRole('table', { name: 'Pitch sequence' })
+    await expect(pitches.getByRole('row')).toHaveCount(f.pitches.pitches.length + 1)
+    await expect(pitches.getByRole('columnheader', { name: 'Count after' })).toBeVisible()
+    await expect(pitches.getByRole('row').nth(1)).toContainText('1–0')
+    await rowAtTop()
+    await capture(page, device + '-pitches')
+    await page.getByRole('button', { name: 'Batter sequence' }).click()
+    const batters = page.getByRole('table', { name: 'Batter sequence' })
+    await expect(batters.getByRole('row')).toHaveCount(f.batters.batters.length + 1)
+    await expect(batters.getByRole('row').nth(1)).toContainText('656775')
+    await rowAtTop()
+    await capture(page, device + '-batters')
+    expect(calls).toEqual(['shell', 'filters', 'ledger', 'detail', 'pitches', 'batters'])
+    await page.unrouteAll({ behavior: 'wait' })
+    await replay(page, 1434)
+    await page.goto('/pitcher/1434?tab=game-log&logSeason=2024&logCompetition=regular')
+    const old = page.getByRole('button', { name: /2024-09-10/ })
+    await old.click()
+    await expect(page.getByText(/Batter sequence unavailable/)).toBeVisible()
+    await expect(page.getByRole('button', { name: 'Pitch-by-pitch' })).toHaveCount(0)
+    await old.evaluate((el) => el.scrollIntoView({ block: 'start' }))
+    await capture(page, device + '-historical')
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  })
+}
