@@ -1,0 +1,546 @@
+{
+  "ci": [
+    {
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/48585067730",
+      "branch": "release/pp05-performance",
+      "event": "push",
+      "rev": "010e5ce52df1b98f1ef40d55b4f77e3b2d639fe2",
+      "attempt": 1,
+      "jobs": [
+        "frontend-tests",
+        "postgres-migrations",
+        "backend-collection-accounting",
+        "dependency-audit",
+        "browser-quality",
+        "backend-postgres-tests (shard 3/4)",
+        "backend-postgres-tests (shard 2/4)",
+        "backend-postgres-tests (shard 1/4)",
+        "backend-postgres-tests (shard 4/4)"
+      ]
+    },
+    {
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/48585199270",
+      "branch": "release/pp05-performance",
+      "event": "pull_request",
+      "rev": "010e5ce52df1b98f1ef40d55b4f77e3b2d639fe2",
+      "attempt": 1,
+      "jobs": [
+        "frontend-tests",
+        "browser-quality",
+        "backend-collection-accounting",
+        "backend-postgres-tests (shard 2/4)",
+        "dependency-audit",
+        "backend-postgres-tests (shard 1/4)",
+        "backend-postgres-tests (shard 3/4)",
+        "postgres-migrations",
+        "backend-postgres-tests (shard 4/4)"
+      ]
+    },
+    {
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/48590495078",
+      "branch": "release/dec6-offseason",
+      "event": "push",
+      "rev": "010e5ce52df1b98f1ef40d55b4f77e3b2d639fe2",
+      "attempt": 1,
+      "jobs": [
+        "postgres-migrations",
+        "dependency-audit",
+        "backend-postgres-tests (shard 4/4)",
+        "backend-collection-accounting",
+        "backend-postgres-tests (shard 1/4)",
+        "browser-quality",
+        "backend-postgres-tests (shard 2/4)",
+        "frontend-tests",
+        "backend-postgres-tests (shard 3/4)"
+      ]
+    },
+    {
+      "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/48585243456",
+      "branch": "codex/pp05-performance",
+      "event": "push",
+      "rev": "5d5a6ce465790ea82588c229f6632cd07bcf9b89",
+      "attempt": 1,
+      "jobs": [
+        "frontend-tests",
+        "dependency-audit",
+        "postgres-migrations",
+        "browser-quality",
+        "backend-postgres-tests (shard 4/4)",
+        "backend-collection-accounting",
+        "backend-postgres-tests (shard 2/4)",
+        "backend-postgres-tests (shard 3/4)",
+        "backend-postgres-tests (shard 1/4)"
+      ]
+    },
+    {
+      "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/48585269368",
+      "branch": "codex/pp05-performance",
+      "event": "pull_request",
+      "rev": "5d5a6ce465790ea82588c229f6632cd07bcf9b89",
+      "attempt": 1,
+      "jobs": [
+        "dependency-audit",
+        "backend-collection-accounting",
+        "browser-quality",
+        "postgres-migrations",
+        "backend-postgres-tests (shard 4/4)",
+        "frontend-tests",
+        "backend-postgres-tests (shard 2/4)",
+        "backend-postgres-tests (shard 3/4)",
+        "backend-postgres-tests (shard 1/4)"
+      ]
+    },
+    {
+      "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/48595238396",
+      "branch": "main",
+      "event": "push",
+      "rev": "522a11d0b5e29a44d0ee71a678c71e226aacaf8e",
+      "attempt": 1,
+      "jobs": [
+        "browser-quality",
+        "backend-collection-accounting",
+        "postgres-migrations",
+        "dependency-audit",
+        "backend-postgres-tests (shard 2/4)",
+        "backend-postgres-tests (shard 4/4)",
+        "backend-postgres-tests (shard 3/4)",
+        "frontend-tests",
+        "backend-postgres-tests (shard 1/4)"
+      ]
+    }
+  ],
+  "performance_HTTP": [
+    {
+      "pid": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "through": "2024-09-17",
+        "from": "2024-03-30"
+      },
+      "status": 200,
+      "bytes": 10138,
+      "ms": 322
+    },
+    {
+      "pid": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "through": "2024-09-17",
+        "from": "2024-03-30",
+        "comparison": "days14",
+        "team_id": 144,
+        "split": "opponent"
+      },
+      "status": 200,
+      "bytes": 33533,
+      "ms": 223
+    },
+    {
+      "pid": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "through": "2024-09-17",
+        "from": "2024-03-30",
+        "selection_id": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "status": 409,
+      "bytes": 30,
+      "ms": 156
+    },
+    {
+      "pid": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "through": "2024-09-17",
+        "from": "2024-03-30",
+        "metric": "fip"
+      },
+      "status": 400,
+      "bytes": 37,
+      "ms": 89
+    },
+    {
+      "pid": 722,
+      "params": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all",
+        "through": "2026-10-07",
+        "from": "2026-09-29"
+      },
+      "status": 200,
+      "bytes": 5232,
+      "ms": 136
+    },
+    {
+      "pid": 722,
+      "params": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all",
+        "through": "2026-10-07",
+        "from": "2026-09-29",
+        "comparison": "days14",
+        "team_id": 147,
+        "split": "opponent"
+      },
+      "status": 200,
+      "bytes": 5252,
+      "ms": 133
+    },
+    {
+      "pid": 722,
+      "params": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all",
+        "through": "2026-10-07",
+        "from": "2026-09-29",
+        "selection_id": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "status": 409,
+      "bytes": 30,
+      "ms": 129
+    },
+    {
+      "pid": 722,
+      "params": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all",
+        "through": "2026-10-07",
+        "from": "2026-09-29",
+        "metric": "fip"
+      },
+      "status": 400,
+      "bytes": 37,
+      "ms": 103
+    },
+    {
+      "pid": 722,
+      "params": {
+        "season": 2025,
+        "team_id": "121",
+        "competition": "regular",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 5614,
+      "ms": 138
+    },
+    {
+      "pid": 722,
+      "params": {
+        "season": 2025,
+        "team_id": "147",
+        "competition": "regular",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 5728,
+      "ms": 113
+    }
+  ],
+  "ledger_HTTP": [
+    {
+      "pitcher": 722,
+      "path": "appearance-filters",
+      "section": null,
+      "status": 200,
+      "bytes": 400,
+      "ms": 262
+    },
+    {
+      "pitcher": 722,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 3850,
+      "ms": 105
+    },
+    {
+      "pitcher": 722,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 3849,
+      "ms": 108
+    },
+    {
+      "pitcher": 722,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 1940,
+      "ms": 107
+    },
+    {
+      "pitcher": 722,
+      "path": "appearances/849838",
+      "section": null,
+      "status": 200,
+      "bytes": 1293,
+      "ms": 139
+    },
+    {
+      "pitcher": 722,
+      "path": "appearances/849838",
+      "section": "pitches",
+      "status": 200,
+      "bytes": 2551,
+      "ms": 123
+    },
+    {
+      "pitcher": 722,
+      "path": "appearances/849838",
+      "section": "batters",
+      "status": 200,
+      "bytes": 1883,
+      "ms": 121
+    },
+    {
+      "pitcher": 722,
+      "path": "appearances/849838",
+      "section": null,
+      "status": 409,
+      "bytes": 30,
+      "ms": 103
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearance-filters",
+      "section": null,
+      "status": 200,
+      "bytes": 434,
+      "ms": 100
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 17301,
+      "ms": 135
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 14759,
+      "ms": 138
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 30467,
+      "ms": 161
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 2837,
+      "ms": 132
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearances/744807",
+      "section": null,
+      "status": 200,
+      "bytes": 1083,
+      "ms": 146
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearances/744807",
+      "section": null,
+      "status": 409,
+      "bytes": 30,
+      "ms": 129
+    }
+  ],
+  "baseline_ledger_HTTP": [
+    {
+      "pitcher": 722,
+      "path": "appearance-filters",
+      "section": null,
+      "status": 200,
+      "bytes": 400,
+      "ms": 243
+    },
+    {
+      "pitcher": 722,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 3850,
+      "ms": 89
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearance-filters",
+      "section": null,
+      "status": 200,
+      "bytes": 434,
+      "ms": 88
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 17301,
+      "ms": 116
+    },
+    {
+      "pitcher": 1434,
+      "path": "appearances",
+      "section": null,
+      "status": 200,
+      "bytes": 14759,
+      "ms": 164
+    }
+  ],
+  "browser": {
+    "desktop": {
+      "reads": [
+        "/api/bullpen/fatigue/1434",
+        "/api/bullpen/pitchers/1434/appearance-filters",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/fatigue/722",
+        "/api/bullpen/pitchers/722/appearance-filters",
+        "/api/bullpen/pitchers/722/performance",
+        "/api/bullpen/pitchers/722/appearance-filters",
+        "/api/bullpen/pitchers/722/workload",
+        "/api/bullpen/pitchers/722/appearance-filters",
+        "/api/bullpen/pitchers/722/appearances",
+        "/api/bullpen/pitchers/722/appearances/849838"
+      ],
+      "offset": 0.5,
+      "errors": []
+    },
+    "mobile": {
+      "reads": [
+        "/api/bullpen/fatigue/1434",
+        "/api/bullpen/pitchers/1434/appearance-filters",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/pitchers/1434/performance",
+        "/api/bullpen/fatigue/722",
+        "/api/bullpen/pitchers/722/appearance-filters",
+        "/api/bullpen/pitchers/722/performance",
+        "/api/bullpen/pitchers/722/appearance-filters",
+        "/api/bullpen/pitchers/722/workload",
+        "/api/bullpen/pitchers/722/appearance-filters",
+        "/api/bullpen/pitchers/722/appearances",
+        "/api/bullpen/pitchers/722/appearances/849838"
+      ],
+      "offset": 0.5,
+      "errors": []
+    }
+  },
+  "calculations": {
+    "1434": {
+      "count": 46,
+      "innings": "63.1",
+      "pitches": 1044,
+      "whip": {
+        "covered": 46,
+        "denominator": 190,
+        "numerator": 79,
+        "value": "1.25"
+      },
+      "recent": {
+        "covered": 5,
+        "denominator": 23,
+        "numerator": 6,
+        "value": "0.78"
+      },
+      "days14": {
+        "covered": 4,
+        "denominator": 20,
+        "numerator": 6,
+        "value": "0.90"
+      },
+      "rolling": 42,
+      "era_covered": 0,
+      "known_ER": 14,
+      "club": 144
+    },
+    "722": {
+      "count": 4,
+      "innings": "6.0",
+      "pitches": 62,
+      "whip": {
+        "covered": 4,
+        "denominator": 18,
+        "numerator": 2,
+        "value": "0.33"
+      },
+      "recent": {
+        "covered": 4,
+        "denominator": 18,
+        "numerator": 2,
+        "value": "0.33"
+      },
+      "days14": {
+        "covered": 4,
+        "denominator": 18,
+        "numerator": 2,
+        "value": "0.33"
+      },
+      "rolling": 0,
+      "era_covered": 0,
+      "known_ER": 0,
+      "club": 147
+    }
+  },
+  "scheduled_runs": [
+    {
+      "timestamp": "2026-12-10T16:46:48.165759Z",
+      "id": "evt-dcddeu7b9u1s73e32h9g",
+      "status": "successful"
+    },
+    {
+      "timestamp": "2026-12-10T16:34:08.727733Z",
+      "id": "evt-dcdd907b9u1s73e2sblg",
+      "status": "successful"
+    },
+    {
+      "timestamp": "2026-12-10T16:18:52.265774Z",
+      "id": "evt-dcdd1r7b9u1s73e2ja10",
+      "status": "successful"
+    }
+  ],
+  "recovery": {
+    "authority": "v3",
+    "writer_revision": "300e846642b5644a133bfd904ce3caf7d74247fc",
+    "root": 5849,
+    "signed_receipt": "35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191",
+    "verified_links": 23,
+    "published_tip": 5876,
+    "run_status": "success",
+    "stage": "published",
+    "data_through": "2026-10-28"
+  },
+  "role_fence_matched": true,
+  "cancellation": "Live Performance GET 200, delivery deliberately held; navigation aborted the request signal; no stale detail rendered."
+}
