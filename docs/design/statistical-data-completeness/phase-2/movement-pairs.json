@@ -1,0 +1,75 @@
+{
+  "game": 849799,
+  "matched": 255,
+  "raw_records": 255,
+  "arms": {
+    "R": 211,
+    "L": 44
+  },
+  "savant_hash": "c10d37639d4d036744d5d6291a341f87d4f9e4b7e572a36420b0009eeaaebfee",
+  "pbp_hash": "6813298eed3b0b1613730b2580ea17e2f8ca7c454c337126acfa55482dfce846",
+  "comparisons": {
+    "velocity": {
+      "n": 255,
+      "median_abs_difference": 0.0,
+      "max_abs_difference": 0.0
+    },
+    "plate_x": {
+      "n": 255,
+      "median_abs_difference": 0.015369637800695779,
+      "max_abs_difference": 0.06823941267274591
+    },
+    "plate_z": {
+      "n": 255,
+      "median_abs_difference": 0.06841065982590733,
+      "max_abs_difference": 0.13958735628942653
+    },
+    "Savant arm native vs signed pfx_x": {
+      "n": 255,
+      "median_abs_difference": 0.0,
+      "max_abs_difference": 0.0
+    },
+    "Savant arm native vs signed 12*pfx_x": {
+      "n": 255,
+      "median_abs_difference": 10.01,
+      "max_abs_difference": 22.44
+    },
+    "Savant pfx_z ft vs MLB induced native": {
+      "n": 255,
+      "median_abs_difference": 0.019999999999999796,
+      "max_abs_difference": 0.0400000000000027
+    },
+    "MLB pfxX vs Savant pfx_x": {
+      "n": 255,
+      "median_abs_difference": 4.002975988152606,
+      "max_abs_difference": 10.986081135675793
+    }
+  },
+  "capture_discipline": {
+    "chase": [
+      37,
+      113,
+      0
+    ],
+    "zone": [
+      142,
+      255,
+      0
+    ],
+    "whiff": [
+      29,
+      128,
+      0
+    ],
+    "strike": [
+      180,
+      255,
+      0
+    ],
+    "put_away": [
+      16,
+      86,
+      0
+    ]
+  }
+}

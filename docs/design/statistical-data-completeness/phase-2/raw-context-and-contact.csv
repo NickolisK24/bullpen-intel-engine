@@ -1,0 +1,106 @@
+season,competition,unit,field,denom,known,zero
+2026,D,PA,away_score_after,1165,1165,400
+2026,D,PA,batter,1165,1165,0
+2026,D,PA,batter_side,1165,1165,0
+2026,D,PA,finishing_pitcher,1165,1165,0
+2026,D,PA,half,1165,1165,0
+2026,D,PA,home_score_after,1165,1165,383
+2026,D,PA,inning,1165,1165,0
+2026,D,PA,outs_after,1165,1165,109
+2026,D,PA,pa_identity,1165,1165,16
+2026,D,PA,pitch_hand,1165,1165,0
+2026,D,PA,result,1165,1165,0
+2026,D,PA,runner_movements,1165,1165,0
+2026,D,fair in-play pitch,launchAngle,736,736,5
+2026,D,fair in-play pitch,launchSpeed,736,735,0
+2026,D,fair in-play pitch,totalDistance,736,735,1
+2026,D,fair in-play pitch,trajectory,736,736,0
+2026,D,official pitch with hitData,hardness,736,736,0
+2026,D,official pitch with hitData,launchAngle,736,736,5
+2026,D,official pitch with hitData,launchSpeed,736,735,0
+2026,D,official pitch with hitData,totalDistance,736,735,1
+2026,D,official pitch with hitData,trajectory,736,736,0
+2026,F,PA,away_score_after,660,660,260
+2026,F,PA,batter,660,660,0
+2026,F,PA,batter_side,660,660,0
+2026,F,PA,finishing_pitcher,660,660,0
+2026,F,PA,half,660,660,0
+2026,F,PA,home_score_after,660,660,140
+2026,F,PA,inning,660,660,0
+2026,F,PA,outs_after,660,660,71
+2026,F,PA,pa_identity,660,660,9
+2026,F,PA,pitch_hand,660,660,0
+2026,F,PA,result,660,660,0
+2026,F,PA,runner_movements,660,660,0
+2026,F,fair in-play pitch,launchAngle,442,441,4
+2026,F,fair in-play pitch,launchSpeed,442,441,0
+2026,F,fair in-play pitch,totalDistance,442,441,1
+2026,F,fair in-play pitch,trajectory,442,442,0
+2026,F,official pitch with hitData,hardness,442,442,0
+2026,F,official pitch with hitData,launchAngle,442,441,4
+2026,F,official pitch with hitData,launchSpeed,442,441,0
+2026,F,official pitch with hitData,totalDistance,442,441,1
+2026,F,official pitch with hitData,trajectory,442,442,0
+2026,L,PA,away_score_after,726,726,228
+2026,L,PA,batter,726,726,0
+2026,L,PA,batter_side,726,726,0
+2026,L,PA,finishing_pitcher,726,726,0
+2026,L,PA,half,726,726,0
+2026,L,PA,home_score_after,726,726,207
+2026,L,PA,inning,726,726,0
+2026,L,PA,outs_after,726,726,84
+2026,L,PA,pa_identity,726,726,10
+2026,L,PA,pitch_hand,726,726,0
+2026,L,PA,result,726,726,0
+2026,L,PA,runner_movements,726,726,0
+2026,L,fair in-play pitch,launchAngle,483,483,7
+2026,L,fair in-play pitch,launchSpeed,483,483,0
+2026,L,fair in-play pitch,totalDistance,483,483,0
+2026,L,fair in-play pitch,trajectory,483,483,0
+2026,L,official pitch with hitData,hardness,483,483,0
+2026,L,official pitch with hitData,launchAngle,483,483,7
+2026,L,official pitch with hitData,launchSpeed,483,483,0
+2026,L,official pitch with hitData,totalDistance,483,483,0
+2026,L,official pitch with hitData,trajectory,483,483,0
+2026,R,PA,away_score_after,28060,28060,8095
+2026,R,PA,batter,28060,28060,0
+2026,R,PA,batter_side,28060,28060,0
+2026,R,PA,finishing_pitcher,28060,28060,0
+2026,R,PA,half,28060,28060,0
+2026,R,PA,home_score_after,28060,28060,9207
+2026,R,PA,inning,28060,28060,0
+2026,R,PA,outs_after,28060,28060,3054
+2026,R,PA,pa_identity,28060,28060,369
+2026,R,PA,pitch_hand,28060,28060,0
+2026,R,PA,result,28060,28060,0
+2026,R,PA,runner_movements,28060,28060,0
+2026,R,fair in-play pitch,launchAngle,18941,18896,271
+2026,R,fair in-play pitch,launchSpeed,18941,18882,0
+2026,R,fair in-play pitch,totalDistance,18941,18891,12
+2026,R,fair in-play pitch,trajectory,18941,18941,0
+2026,R,official pitch with hitData,hardness,18941,18941,0
+2026,R,official pitch with hitData,launchAngle,18941,18896,271
+2026,R,official pitch with hitData,launchSpeed,18941,18882,0
+2026,R,official pitch with hitData,totalDistance,18941,18891,12
+2026,R,official pitch with hitData,trajectory,18941,18941,0
+2026,W,PA,away_score_after,385,385,83
+2026,W,PA,batter,385,385,0
+2026,W,PA,batter_side,385,385,0
+2026,W,PA,finishing_pitcher,385,385,0
+2026,W,PA,half,385,385,0
+2026,W,PA,home_score_after,385,385,171
+2026,W,PA,inning,385,385,0
+2026,W,PA,outs_after,385,385,35
+2026,W,PA,pa_identity,385,385,5
+2026,W,PA,pitch_hand,385,385,0
+2026,W,PA,result,385,385,0
+2026,W,PA,runner_movements,385,385,0
+2026,W,fair in-play pitch,launchAngle,272,272,2
+2026,W,fair in-play pitch,launchSpeed,272,272,0
+2026,W,fair in-play pitch,totalDistance,272,272,0
+2026,W,fair in-play pitch,trajectory,272,272,0
+2026,W,official pitch with hitData,hardness,272,272,0
+2026,W,official pitch with hitData,launchAngle,272,272,2
+2026,W,official pitch with hitData,launchSpeed,272,272,0
+2026,W,official pitch with hitData,totalDistance,272,272,0
+2026,W,official pitch with hitData,trajectory,272,272,0
