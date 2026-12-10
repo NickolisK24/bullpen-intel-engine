@@ -1,0 +1,90 @@
+season,competition,field,count
+2026,D,"('*B', 'Ball In Dirt')",108
+2026,D,"('B', 'Ball')",1546
+2026,D,"('C', 'Called Strike')",734
+2026,D,"('D', 'In play, no out')",141
+2026,D,"('E', 'In play, run(s)')",72
+2026,D,"('F', 'Foul')",834
+2026,D,"('H', 'Hit By Pitch')",13
+2026,D,"('L', 'Foul Bunt')",7
+2026,D,"('M', 'Missed Bunt')",1
+2026,D,"('S', 'Swinging Strike')",504
+2026,D,"('T', 'Foul Tip')",42
+2026,D,"('W', 'Swinging Strike (Blocked)')",35
+2026,D,"('X', 'In play, out(s)')",510
+2026,D,corrected_pitch_rows,0
+2026,F,"('*B', 'Ball In Dirt')",55
+2026,F,"('B', 'Ball')",854
+2026,F,"('C', 'Called Strike')",406
+2026,F,"('D', 'In play, no out')",96
+2026,F,"('E', 'In play, run(s)')",54
+2026,F,"('F', 'Foul')",467
+2026,F,"('H', 'Hit By Pitch')",12
+2026,F,"('L', 'Foul Bunt')",5
+2026,F,"('M', 'Missed Bunt')",3
+2026,F,"('S', 'Swinging Strike')",308
+2026,F,"('T', 'Foul Tip')",21
+2026,F,"('W', 'Swinging Strike (Blocked)')",19
+2026,F,"('X', 'In play, out(s)')",292
+2026,F,corrected_pitch_rows,0
+2026,L,"('*B', 'Ball In Dirt')",54
+2026,L,"('B', 'Ball')",898
+2026,L,"('C', 'Called Strike')",457
+2026,L,"('D', 'In play, no out')",102
+2026,L,"('E', 'In play, run(s)')",53
+2026,L,"('F', 'Foul')",496
+2026,L,"('H', 'Hit By Pitch')",8
+2026,L,"('L', 'Foul Bunt')",6
+2026,L,"('M', 'Missed Bunt')",1
+2026,L,"('O', 'Foul Tip')",1
+2026,L,"('S', 'Swinging Strike')",316
+2026,L,"('T', 'Foul Tip')",36
+2026,L,"('W', 'Swinging Strike (Blocked)')",16
+2026,L,"('X', 'In play, out(s)')",328
+2026,L,corrected_pitch_rows,0
+2026,R,"('*B', 'Ball In Dirt')",2548
+2026,R,"('B', 'Ball')",41826
+2026,R,"('C', 'Called Strike')",20154
+2026,R,"('D', 'In play, no out')",4757
+2026,R,"('E', 'In play, run(s)')",2838
+2026,R,"('F', 'Foul')",22867
+2026,R,"('H', 'Hit By Pitch')",389
+2026,R,"('L', 'Foul Bunt')",295
+2026,R,"('M', 'Missed Bunt')",38
+2026,R,"('O', 'Foul Tip')",4
+2026,R,"('P', 'Pitchout')",9
+2026,R,"('S', 'Swinging Strike')",12996
+2026,R,"('T', 'Foul Tip')",1281
+2026,R,"('W', 'Swinging Strike (Blocked)')",688
+2026,R,"('X', 'In play, out(s)')",14160
+2026,R,corrected_pitch_rows,358
+2026,W,"('*B', 'Ball In Dirt')",29
+2026,W,"('B', 'Ball')",450
+2026,W,"('C', 'Called Strike')",243
+2026,W,"('D', 'In play, no out')",50
+2026,W,"('E', 'In play, run(s)')",34
+2026,W,"('F', 'Foul')",287
+2026,W,"('H', 'Hit By Pitch')",4
+2026,W,"('L', 'Foul Bunt')",3
+2026,W,"('M', 'Missed Bunt')",2
+2026,W,"('S', 'Swinging Strike')",129
+2026,W,"('T', 'Foul Tip')",14
+2026,W,"('W', 'Swinging Strike (Blocked)')",10
+2026,W,"('X', 'In play, out(s)')",169
+2026,W,corrected_pitch_rows,0
+all,all,"('*B', 'Ball In Dirt')",2794
+all,all,"('B', 'Ball')",45574
+all,all,"('C', 'Called Strike')",21994
+all,all,"('D', 'In play, no out')",5146
+all,all,"('E', 'In play, run(s)')",3051
+all,all,"('F', 'Foul')",24951
+all,all,"('H', 'Hit By Pitch')",426
+all,all,"('L', 'Foul Bunt')",316
+all,all,"('M', 'Missed Bunt')",45
+all,all,"('O', 'Foul Tip')",5
+all,all,"('P', 'Pitchout')",9
+all,all,"('S', 'Swinging Strike')",14253
+all,all,"('T', 'Foul Tip')",1394
+all,all,"('W', 'Swinging Strike (Blocked)')",768
+all,all,"('X', 'In play, out(s)')",15459
+all,all,corrected_pitch_rows,358

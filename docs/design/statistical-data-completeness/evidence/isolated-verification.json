@@ -1,0 +1,353 @@
+{
+  "added": 1583,
+  "existing": 212,
+  "additional_lines": 13713,
+  "coverage": {
+    "era": 15603,
+    "k_percent": 15603,
+    "bb_percent": 15603,
+    "k_bb_percent": 15603,
+    "k9": 15603,
+    "bb9": 15603,
+    "hr9": 15603,
+    "inherited": 12013
+  },
+  "season": {
+    "2026/R": {
+      "era": 11817,
+      "k_percent": 11817,
+      "bb_percent": 11817,
+      "k_bb_percent": 11817,
+      "k9": 11817,
+      "bb9": 11817,
+      "hr9": 11817
+    },
+    "2024/R": {
+      "era": 1044,
+      "k_percent": 1044,
+      "bb_percent": 1044,
+      "k_bb_percent": 1044,
+      "k9": 1044,
+      "bb9": 1044,
+      "hr9": 1044
+    },
+    "2025/R": {
+      "era": 2640,
+      "k_percent": 2640,
+      "bb_percent": 2640,
+      "k_bb_percent": 2640,
+      "k9": 2640,
+      "bb9": 2640,
+      "hr9": 2640
+    },
+    "2023/R": {
+      "era": 102,
+      "k_percent": 102,
+      "bb_percent": 102,
+      "k_bb_percent": 102,
+      "k9": 102,
+      "bb9": 102,
+      "hr9": 102
+    }
+  },
+  "chavez": {
+    "appearances": 46,
+    "first": "2024-03-30",
+    "innings": "63.1",
+    "known": {
+      "batters_faced": 46,
+      "blown_save": 1,
+      "earned_runs": 14,
+      "hit_batters": 46,
+      "hits": 46,
+      "hold": 1,
+      "home_runs": 11,
+      "outs": 46,
+      "pitches": 46,
+      "runs": 15,
+      "save": 0,
+      "strikeouts": 35,
+      "walks": 46,
+      "wild_pitches": 46
+    },
+    "known_roles": 46,
+    "last": "2024-09-17",
+    "pitching_days": 46,
+    "rates": {
+      "bb9": {
+        "covered": 2,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "bb_percent": {
+        "covered": 2,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "era": {
+        "covered": 2,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "hr9": {
+        "covered": 2,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "k9": {
+        "covered": 2,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "k_bb_percent": {
+        "covered": 2,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "k_percent": {
+        "covered": 2,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "whip": {
+        "covered": 46,
+        "denominator": 190,
+        "numerator": 79,
+        "value": "1.25"
+      }
+    },
+    "starts": 0,
+    "totals": {
+      "batters_faced": 264,
+      "blown_save": null,
+      "earned_runs": null,
+      "hit_batters": 1,
+      "hits": 60,
+      "hold": null,
+      "home_runs": null,
+      "outs": 190,
+      "pitches": 1044,
+      "runs": null,
+      "save": null,
+      "strikeouts": null,
+      "walks": 19,
+      "wild_pitches": 0
+    }
+  },
+  "example": {
+    "mlb": 683769,
+    "filters": {
+      "season": "2026",
+      "scope": "relief",
+      "team_id": 114,
+      "competition": "regular",
+      "from": "2026-08-01",
+      "through": "2026-09-25"
+    },
+    "baseline": {
+      "appearances": 26,
+      "first": "2026-08-01",
+      "innings": "24.2",
+      "known": {
+        "batters_faced": 26,
+        "blown_save": 4,
+        "earned_runs": 26,
+        "hit_batters": 26,
+        "hits": 26,
+        "hold": 11,
+        "home_runs": 26,
+        "outs": 26,
+        "pitches": 26,
+        "runs": 5,
+        "save": 0,
+        "strikeouts": 26,
+        "walks": 26,
+        "wild_pitches": 26
+      },
+      "known_roles": 26,
+      "last": "2026-09-25",
+      "pitching_days": 26,
+      "rates": {
+        "bb9": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 9,
+          "value": "3.28"
+        },
+        "bb_percent": {
+          "covered": 26,
+          "denominator": 101,
+          "numerator": 9,
+          "value": "8.91"
+        },
+        "era": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 9,
+          "value": "3.28"
+        },
+        "hr9": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 3,
+          "value": "1.09"
+        },
+        "k9": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 23,
+          "value": "8.39"
+        },
+        "k_bb_percent": {
+          "covered": 26,
+          "denominator": 101,
+          "numerator": 14,
+          "value": "13.86"
+        },
+        "k_percent": {
+          "covered": 26,
+          "denominator": 101,
+          "numerator": 23,
+          "value": "22.77"
+        },
+        "whip": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 29,
+          "value": "1.18"
+        }
+      },
+      "starts": 0,
+      "totals": {
+        "batters_faced": 101,
+        "blown_save": null,
+        "earned_runs": 9,
+        "hit_batters": 2,
+        "hits": 20,
+        "hold": null,
+        "home_runs": 3,
+        "outs": 74,
+        "pitches": 377,
+        "runs": null,
+        "save": null,
+        "strikeouts": 23,
+        "walks": 9,
+        "wild_pitches": 1
+      }
+    },
+    "recent": {
+      "appearances": 5,
+      "first": "2026-09-18",
+      "innings": "4.2",
+      "known": {
+        "batters_faced": 5,
+        "blown_save": 2,
+        "earned_runs": 5,
+        "hit_batters": 5,
+        "hits": 5,
+        "hold": 3,
+        "home_runs": 5,
+        "outs": 5,
+        "pitches": 5,
+        "runs": 2,
+        "save": 0,
+        "strikeouts": 5,
+        "walks": 5,
+        "wild_pitches": 5
+      },
+      "known_roles": 5,
+      "last": "2026-09-25",
+      "pitching_days": 5,
+      "rates": {
+        "bb9": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 1,
+          "value": "1.93"
+        },
+        "bb_percent": {
+          "covered": 5,
+          "denominator": 21,
+          "numerator": 1,
+          "value": "4.76"
+        },
+        "era": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 3,
+          "value": "5.79"
+        },
+        "hr9": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 2,
+          "value": "3.86"
+        },
+        "k9": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 4,
+          "value": "7.71"
+        },
+        "k_bb_percent": {
+          "covered": 5,
+          "denominator": 21,
+          "numerator": 3,
+          "value": "14.29"
+        },
+        "k_percent": {
+          "covered": 5,
+          "denominator": 21,
+          "numerator": 4,
+          "value": "19.05"
+        },
+        "whip": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 9,
+          "value": "1.93"
+        }
+      },
+      "starts": 0,
+      "totals": {
+        "batters_faced": 21,
+        "blown_save": null,
+        "earned_runs": 3,
+        "hit_batters": 1,
+        "hits": 8,
+        "hold": null,
+        "home_runs": 2,
+        "outs": 14,
+        "pitches": 78,
+        "runs": null,
+        "save": null,
+        "strikeouts": 4,
+        "walks": 1,
+        "wild_pitches": 0
+      }
+    }
+  },
+  "verification": {
+    "qualified": 63511,
+    "unchanged_keys": true,
+    "regular_scopes_complete": 236,
+    "regular_scopes": 2348,
+    "inherited_example": [
+      26,
+      13,
+      4
+    ]
+  },
+  "environment": "Isolated PostgreSQL, retained scalar inputs and digest-matched official evidence; local surrogate primary keys, official MLB identities preserved.",
+  "manifest_sha256": {
+    "checkpoint-targets.csv.gz": "24ee245ac29eecf4d006a299b9784ed5743c851b2bba4130c2ff7fff615fa203",
+    "split-targets.csv.gz": "bfc748acea0531c288b439fe76abb4f5aae91bc83d378f73bb2579fcef1787e4"
+  }
+}
