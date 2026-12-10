@@ -1,6 +1,7 @@
 import { useSearchParams } from 'react-router-dom'
 import { useFetch } from '../../hooks/useFetch'
-import { getPitcherWorkload } from '../../utils/api'
+import { appearanceFilterOptions } from '../../utils/pitcherAppearanceFilters'
+import { getPitcherAppearanceFilters, getPitcherWorkload } from '../../utils/api'
 import { ErrorState, LoadingPane } from '../UI'
 import { WorkloadChart } from './PitcherTrends'
 
@@ -29,7 +30,7 @@ function Distribution({ title, domain, items }) {
   </section>
 }
 
-function WorkloadResults({ result, profile, inspectLast }) {
+function WorkloadResults({ result, profile, inspectLast, last }) {
   const { summary: s, patterns: p, timeline, deployment: dep, coverage, filters, movement } = result
   const covered = k => `${s.known[k]}/${s.appearances} with counts`
   const observed = v => v ? 'Observed' : 'Unconfirmed'
@@ -52,7 +53,7 @@ function WorkloadResults({ result, profile, inspectLast }) {
       <h3 className={heading}>{result.status === 'unavailable' ? 'Appearance evidence incomplete' : 'No qualifying appearances recorded in this window.'}</h3>
       <p className={note}>{filters.start} – {filters.through} · {coverage.candidates} recorded candidates. Daily rest, deployment and change evidence is unavailable for this selection.</p>
       {inspectLast && <button type="button" className="mt-1 min-h-10 text-sm text-amber hover:underline" onClick={inspectLast}>
-        View window through last recorded appearance · {profile.last_workload_appearance.game_date}</button>}
+        View window through last recorded appearance · {last}</button>}
     </section> : <div className="grid items-start gap-3 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)]">
       <div className="grid min-w-0 gap-3">
         <section className={panel}>
@@ -118,37 +119,74 @@ function WorkloadResults({ result, profile, inspectLast }) {
   </div>
 }
 
-export default function PitcherWorkload({ data, pitcherId, current }) {
+export default function PitcherWorkload(props) {
   const [search, setSearch] = useSearchParams()
-  const anchor = data.freshness?.data_through
-  const season = search.get('workSeason') || ''
-  const seasonEnd = season && `${season}-12-31`
-  const through = search.get('workThrough') || (seasonEnd && (!anchor || seasonEnd < anchor) ? seasonEnd : anchor)
-  const latestSeason = Number(anchor?.slice(0, 4)) || new Date().getUTCFullYear()
-  const years = Array.from({ length: Math.max(0, latestSeason - 1875) }, (_, i) => latestSeason - i)
-  const window = search.get('workWindow') || '14'
   const competition = search.get('workCompetition') || 'competitive'
   const scope = search.get('workScope') || 'all'
+  const catalog = useFetch(options => getPitcherAppearanceFilters(props.pitcherId, { competition, scope }, options),
+    [props.pitcherId, competition, scope])
+  function reset() {
+    setSearch(prev => {
+      const next = new URLSearchParams(prev)
+      for (const key of ['workSeason','workThrough','workClub','workWindow','workCompetition','workScope']) next.delete(key)
+      return next
+    })
+  }
+  if (catalog.error) return <><ErrorState message={catalog.error} onRetry={catalog.refetch} />
+    <button type="button" className="text-amber" onClick={reset}>Reset workload filters</button></>
+  if (catalog.loading || catalog.data?.pitcher?.id !== Number(props.pitcherId) ||
+      catalog.data.competition !== competition || catalog.data.scope !== scope) return <LoadingPane message="Loading appearance filters…" />
+  const season = search.get('workSeason') || ''
   const club = search.get('workClub') || ''
+  const date = search.get('workThrough') || ''
+  const bounds = appearanceFilterOptions(catalog.data, season, club)
+  const anchor = props.data.freshness?.data_through
+  const profileContext = !club && !season && competition === 'competitive' && scope === 'all'
+  const through = date || (profileContext ? anchor || bounds.last : bounds.last)
+  const validWindow = !search.has('workWindow') || windows.map(String).includes(search.get('workWindow'))
+  const validDate = !date || (/^\d{4}-\d{2}-\d{2}$/.test(date) && Number.isFinite(Date.parse(date))
+    && new Date(date).toISOString().slice(0, 10) === date)
+  if (!validWindow || !validDate || (club && !bounds.clubs[club]) || (season && !bounds.seasons.some(s => String(s.year) === season)) ||
+      (date && !(profileContext && date === anchor) && (!bounds.first || date < bounds.first || date > bounds.last))) {
+    return <section className={panel}><p>No recorded appearance evidence supports these filters.</p>
+      <button type="button" className="mt-2 text-amber" onClick={reset}>Reset workload filters</button></section>
+  }
+  return <WorkloadSelection {...props} {...{bounds, through, season, club, scope, competition, anchor}}
+    catalog={catalog.data} />
+}
+
+function WorkloadSelection({ data, pitcherId, current, bounds, through, season, club, scope, competition, anchor, catalog }) {
+  const [search, setSearch] = useSearchParams()
+  const window = search.get('workWindow') || '14'
   const query = { window, competition, scope, ...(season && { season }), ...(through && { through }), ...(club && { team_id: club }) }
-  const { data: result, loading, error, refetch } = useFetch(options => getPitcherWorkload(pitcherId, query, options),
+  const { data: result, loading, error, refetch } = useFetch(options => through ? getPitcherWorkload(pitcherId, query, options) : Promise.resolve(null),
     [pitcherId, window, through, competition, scope, club, season])
   const matches = result?.pitcher?.id === Number(pitcherId) && result.filters?.window === Number(window)
     && (!through || result.filters.through === through) && result.filters.competition === competition
     && result.filters.scope === scope && result.filters.team_id === (club ? Number(club) : null)
     && result.filters.season === (season ? Number(season) : null)
-  const last = data.last_workload_appearance?.game_date
+  const last = bounds.last
   const inspectLast = !season && !club && scope === 'all' && competition === 'competitive' && last && last < through
     ? () => set('workThrough', last) : null
   function set(key,value) {
     setSearch(prev => {
       const next = new URLSearchParams(prev)
-      if (key === 'workSeason') next.delete('workThrough')
+      if (key === 'workSeason') {
+        if (!value && through) next.set('workThrough',through)
+        else next.delete('workThrough')
+      }
+      if (key === 'workClub') {
+        const range = appearanceFilterOptions(catalog, season, value)
+        if (through < range.first || through > range.last) next.delete('workThrough')
+      }
       if (value) next.set(key,value)
       else next.delete(key)
       return next
     }, { preventScrollReset: true })
   }
+  const explicitDate = search.has('workThrough')
+  const clubs = explicitDate ? (matches ? result.club_options : {}) : bounds.clubs
+  const inputDate = through >= bounds.first && through <= bounds.last ? through : ''
   return <div className="space-y-3"><section className={panel}>
     <div className="flex flex-wrap items-end justify-between gap-2">
       <div><h2 className="font-display text-2xl text-chalk100">Workload &amp; Deployment</h2>
@@ -160,18 +198,19 @@ export default function PitcherWorkload({ data, pitcherId, current }) {
     <div className="mt-3 grid grid-cols-2 gap-2 border-t border-dirt pt-3 text-xs text-chalk300 sm:grid-cols-5">
       <label>Season<select className={field} value={season} onChange={e => set('workSeason',e.target.value)}>
         <option value="">By date</option>
-        {years
-          .map(y => <option key={y} value={y}>{y}</option>)}</select></label>
-      <label>Through date<input type="date" style={{colorScheme: 'dark'}} value={through || ''} min={season ? `${season}-01-01` : undefined} max={seasonEnd && (!anchor || seasonEnd < anchor) ? seasonEnd : anchor} className={field} onChange={e => set('workThrough',e.target.value)} /></label>
+        {bounds.seasons.map(s => <option key={s.year} value={s.year}>{s.year} · {s.coverage}</option>)}</select></label>
+      <label>Through date<input type="date" style={{colorScheme: 'dark'}} value={inputDate} min={bounds.first} max={bounds.last} disabled={!bounds.first} className={field}
+        onChange={e => { if (e.target.validity.valid) set('workThrough',e.target.value) }} /></label>
       <label>Competition<select value={competition} onChange={e => set('workCompetition',e.target.value)} className={field}>
         <option value="competitive">All competitive</option><option value="regular">Regular season</option><option value="postseason">Postseason</option></select></label>
       <label>Club at appearance<select value={club} onChange={e => set('workClub',e.target.value)} className={field}><option value="">All clubs</option>
-        {club && !result?.club_options?.[club] && <option value={club}>Club {club}</option>}
-        {Object.entries(result?.club_options || {}).sort((a,b) => a[1].localeCompare(b[1])).map(([id,label]) => <option value={id} key={id}>{label}</option>)}</select></label>
+        {club && !clubs?.[club] && <option disabled value={club}>{bounds.clubs[club]} · no outings in window</option>}
+        {Object.entries(clubs || {}).sort((a,b) => a[1].localeCompare(b[1])).map(([id,label]) => <option value={id} key={id}>{label}</option>)}</select></label>
       <label>Appearances<select value={scope} onChange={e => set('workScope',e.target.value)} className={field}>
         <option value="all">All outings</option><option value="relief">Relief only</option></select></label>
     </div>
+    {!bounds.first && <p className={note}>No qualified appearance history for this selection.</p>}
   </section>
-  {loading || (result?.summary && !error && !matches) ? <LoadingPane message="Loading recorded workload…" /> : error || !result?.summary ? <ErrorState message={error || 'Workload unavailable.'} onRetry={refetch} />
-    : <WorkloadResults result={result} profile={data} inspectLast={inspectLast} />}</div>
+  {!through ? null : loading || (result?.summary && !error && !matches) ? <LoadingPane message="Loading recorded workload…" /> : error || !result?.summary ? <ErrorState message={error || 'Workload unavailable.'} onRetry={refetch} />
+    : <WorkloadResults result={result} profile={data} inspectLast={inspectLast} last={last} />}</div>
 }
