@@ -10,7 +10,7 @@ import PitcherOverview from './PitcherOverview'
 const modules = [
   { id: 'overview', label: 'Overview', Component: PitcherOverview },
   { id: 'workload', label: 'Workload & Deployment', Component: lazy(() => import('./PitcherWorkload')) },
-  { id: 'performance', label: 'Performance' },
+  { id: 'performance', label: 'Performance', Component: lazy(() => import('./PitcherPerformanceTab')) },
   { id: 'arsenal', label: 'Arsenal' },
   { id: 'game-log', label: 'Game Log', Component: lazy(() => import('./PitcherGameLog')) },
   { id: 'history', label: 'History & Evidence' },
@@ -51,7 +51,7 @@ export function PitcherDetailContent({ data, pitcherId, tab, onSelect }) {
   const current = data.arm_context?.mode === 'current' && data.freshness?.is_current !== false
     && !data.freshness?.fail_closed && !data.freshness?.is_stale
   return <PitcherProfileShell data={data} current={current}>
-    <div role="tablist" aria-label="Pitcher profile" className="flex border-b border-dirt">
+    <div role="tablist" aria-label="Pitcher profile" className="flex flex-wrap border-b border-dirt">
       {published.map((module, index) => <button type="button" role="tab" key={module.id}
         id={`pitcher-tab-${module.id}`} aria-controls={`pitcher-panel-${module.id}`} aria-selected={module === active}
         tabIndex={module === active ? 0 : -1} onKeyDown={event => navigate(event, index)}

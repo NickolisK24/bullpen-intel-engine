@@ -47,7 +47,7 @@ export default function PitcherOverview({ data, pitcherId, current, onSelect }) 
     <div className="grid min-w-0 gap-3">
       <div className={panel}><WorkloadChart work={recentWork} />
         {onSelect && <button type="button" className="mt-2 min-h-10 text-sm text-amber hover:underline" onClick={() => onSelect('workload')}>Explore workload and deployment →</button>}</div>
-      <div className="card min-w-0"><PitcherPerformance performance={data.performance} /></div>
+      <div className="card min-w-0"><PitcherPerformance performance={data.performance} />{onSelect && <button type="button" className="min-h-10 text-sm text-amber hover:underline" onClick={() => onSelect('performance')}>Explore pitching performance →</button>}</div>
     </div>
     <div className="card divide-y divide-dirt px-3 sm:px-4 lg:col-span-2">
       <div className="grid items-start gap-x-5 py-1 sm:grid-cols-2">
