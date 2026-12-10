@@ -1,0 +1,27 @@
+mlb,game,day,club,box_retained,in_inventory,reason
+681810,823613,2026-06-24,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,823449,2026-06-21,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,824503,2026-06-17,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,824504,2026-06-16,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,823618,2026-06-10,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,823292,2026-06-06,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,823131,2026-06-01,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,823622,2026-05-30,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,822735,2026-05-20,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,822734,2026-05-18,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,823632,2026-05-12,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,825089,2026-05-09,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,824363,2026-05-04,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,824042,2026-05-02,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,823640,2026-04-21,121,False,True,digest verified archive without current accepted matching candidate scope
+681810,823963,2026-04-15,121,False,True,digest verified archive without current accepted matching candidate scope
+670990,746731,2024-04-06,121,False,True,ambiguous scope or base-line conflict
+592094,823044,2026-06-17,135,False,True,ambiguous scope or base-line conflict
+663362,823841,2026-07-25,135,True,False,digest verified archive without current accepted matching candidate scope
+663362,824893,2026-07-23,135,True,False,digest verified archive without current accepted matching candidate scope
+663362,823789,2026-05-14,135,False,True,digest verified archive without current accepted matching candidate scope
+663362,823790,2026-05-12,135,False,True,digest verified archive without current accepted matching candidate scope
+663362,823226,2026-05-06,135,False,True,digest verified archive without current accepted matching candidate scope
+663362,823312,2026-04-29,135,False,True,digest verified archive without current accepted matching candidate scope
+663362,824368,2026-04-23,135,False,True,digest verified archive without current accepted matching candidate scope
+663362,824048,2026-04-17,135,False,True,digest verified archive without current accepted matching candidate scope
