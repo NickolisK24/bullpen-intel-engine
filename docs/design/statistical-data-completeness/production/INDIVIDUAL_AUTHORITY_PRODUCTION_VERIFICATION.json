@@ -1,0 +1,1118 @@
+{
+  "writer": {
+    "revision": "300e846642b5644a133bfd904ce3caf7d74247fc",
+    "deployment": "dep-dcbkdiuk1f9s738nib5g",
+    "recent_events": [
+      {
+        "id": "evt-dcdfsq6q1p3s738k86h0",
+        "time": "2026-12-10T19:32:56.766252Z",
+        "status": "successful"
+      },
+      {
+        "id": "evt-dcdfmdeq1p3s738k0amg",
+        "time": "2026-12-10T19:19:17.941683Z",
+        "status": "successful"
+      },
+      {
+        "id": "evt-dcdfftuq1p3s738jplmg",
+        "time": "2026-12-10T19:05:27.201298Z",
+        "status": "successful"
+      }
+    ]
+  },
+  "resources": {
+    "artifacts": 4286,
+    "uncompressed_projected_json_bytes": 30126040,
+    "stored_json_column_bytes": 3866167,
+    "observations": 4286,
+    "withheld_observations": 0,
+    "first_utc": "2026-12-10 19:08:07.239596",
+    "last_utc": "2026-12-10 19:08:35.978974",
+    "projection_timestamp_span_seconds": 28.739378
+  },
+  "verification": "Live SQL fingerprints of the complete selection and projected evidence matched the full-population replay. Bounded live API reads independently checked both positive and withheld cases.",
+  "coverage": {
+    "additional_empty_scopes_outside_qualified_population": 16,
+    "verification": "Live SQL fingerprints of the complete selection and projected evidence matched the full-population replay. Bounded live API reads independently checked both positive and withheld cases.",
+    "competition": {
+      "regular": {
+        "appearances": 62691,
+        "known_start_role": 62691,
+        "outs": 62691,
+        "pitches": 62691,
+        "batters_faced": 62689,
+        "hits": 62691,
+        "walks": 62691,
+        "hit_batters": 62689,
+        "wild_pitches": 62689,
+        "runs": 26857,
+        "earned_runs": 62690,
+        "home_runs": 62690,
+        "strikeouts": 62690,
+        "save": 3886,
+        "hold": 8143,
+        "blown_save": 2179,
+        "era": 62689,
+        "whip": 62691,
+        "k_percent": 62689,
+        "bb_percent": 62689,
+        "k_bb_percent": 62689,
+        "k9": 62689,
+        "bb9": 62689,
+        "hr9": 62689,
+        "inherited_pairs": 48126,
+        "relief": 48128
+      },
+      "postseason": {
+        "appearances": 820,
+        "known_start_role": 820,
+        "outs": 820,
+        "pitches": 820,
+        "batters_faced": 820,
+        "hits": 820,
+        "walks": 820,
+        "hit_batters": 820,
+        "wild_pitches": 820,
+        "runs": 297,
+        "earned_runs": 281,
+        "home_runs": 121,
+        "strikeouts": 560,
+        "save": 52,
+        "hold": 101,
+        "blown_save": 27,
+        "era": 0,
+        "whip": 820,
+        "k_percent": 0,
+        "bb_percent": 0,
+        "k_bb_percent": 0,
+        "k9": 0,
+        "bb9": 0,
+        "hr9": 0,
+        "inherited_pairs": 0,
+        "relief": 0
+      }
+    },
+    "recorded_seasons": {
+      "regular": {
+        "recorded_scopes": 2348,
+        "era": 2345,
+        "whip": 2347,
+        "k_percent": 2346,
+        "bb_percent": 2346,
+        "k_bb_percent": 2346,
+        "k9": 2345,
+        "bb9": 2345,
+        "hr9": 2345,
+        "inherited_pct_defined": 1480
+      },
+      "postseason": {
+        "recorded_scopes": 225,
+        "era": 0,
+        "whip": 224,
+        "k_percent": 0,
+        "bb_percent": 0,
+        "k_bb_percent": 0,
+        "k9": 0,
+        "bb9": 0,
+        "hr9": 0,
+        "inherited_pct_defined": 0
+      }
+    },
+    "regular_appearance_coverage": {
+      "complete": {
+        "recorded_scopes": 2263,
+        "era": 2260,
+        "whip": 2262,
+        "k_percent": 2261,
+        "bb_percent": 2261,
+        "k_bb_percent": 2261,
+        "k9": 2260,
+        "bb9": 2260,
+        "hr9": 2260
+      },
+      "partial": {
+        "recorded_scopes": 56,
+        "era": 56,
+        "whip": 56,
+        "k_percent": 56,
+        "bb_percent": 56,
+        "k_bb_percent": 56,
+        "k9": 56,
+        "bb9": 56,
+        "hr9": 56
+      },
+      "unverified": {
+        "recorded_scopes": 29,
+        "era": 29,
+        "whip": 29,
+        "k_percent": 29,
+        "bb_percent": 29,
+        "k_bb_percent": 29,
+        "k9": 29,
+        "bb9": 29,
+        "hr9": 29
+      }
+    }
+  },
+  "checks": [
+    {
+      "run": 48615402956,
+      "attempt": 2,
+      "ref": "codex/individual-statistical-authority",
+      "sha": "a608840a7ea9d9e3f307602bc1394ad7bd3b46d4",
+      "jobs": [
+        [
+          "backend-collection-accounting",
+          "success"
+        ],
+        [
+          "postgres-migrations",
+          "success"
+        ],
+        [
+          "dependency-audit",
+          "success"
+        ],
+        [
+          "backend-postgres-tests (shard 2/4)",
+          "success"
+        ],
+        [
+          "frontend-tests",
+          "success"
+        ],
+        [
+          "backend-postgres-tests (shard 1/4)",
+          "success"
+        ],
+        [
+          "browser-quality",
+          "success"
+        ],
+        [
+          "backend-postgres-tests (shard 3/4)",
+          "success"
+        ],
+        [
+          "backend-postgres-tests (shard 4/4)",
+          "success"
+        ]
+      ]
+    },
+    {
+      "run": 48624605198,
+      "attempt": 1,
+      "ref": "release/dec6-offseason",
+      "sha": "a608840a7ea9d9e3f307602bc1394ad7bd3b46d4",
+      "jobs": [
+        [
+          "backend-collection-accounting",
+          "success"
+        ],
+        [
+          "postgres-migrations",
+          "success"
+        ],
+        [
+          "backend-postgres-tests (shard 3/4)",
+          "success"
+        ],
+        [
+          "dependency-audit",
+          "success"
+        ],
+        [
+          "backend-postgres-tests (shard 2/4)",
+          "success"
+        ],
+        [
+          "backend-postgres-tests (shard 4/4)",
+          "success"
+        ],
+        [
+          "browser-quality",
+          "success"
+        ],
+        [
+          "backend-postgres-tests (shard 1/4)",
+          "success"
+        ],
+        [
+          "frontend-tests",
+          "success"
+        ]
+      ]
+    }
+  ],
+  "deployment": "dep-dcdfsurncjis73805vjg",
+  "revision": "a608840a7ea9d9e3f307602bc1394ad7bd3b46d4",
+  "live_reads": [
+    {
+      "pitcher": 166,
+      "query": {
+        "season": "2026",
+        "scope": "relief",
+        "team_id": 114,
+        "competition": "regular",
+        "from": "2026-08-01",
+        "through": "2026-09-25"
+      },
+      "selection": "8137a2b30a483bc1127e30b95cf45d88daa0cea8087719319d0ef747917fe7c9",
+      "appearances": 26,
+      "rates": {
+        "bb9": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 9,
+          "value": "3.28"
+        },
+        "bb_percent": {
+          "covered": 26,
+          "denominator": 101,
+          "numerator": 9,
+          "value": "8.91"
+        },
+        "era": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 9,
+          "value": "3.28"
+        },
+        "hr9": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 3,
+          "value": "1.09"
+        },
+        "k9": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 23,
+          "value": "8.39"
+        },
+        "k_bb_percent": {
+          "covered": 26,
+          "denominator": 101,
+          "numerator": 14,
+          "value": "13.86"
+        },
+        "k_percent": {
+          "covered": 26,
+          "denominator": 101,
+          "numerator": 23,
+          "value": "22.77"
+        },
+        "whip": {
+          "covered": 26,
+          "denominator": 74,
+          "numerator": 29,
+          "value": "1.18"
+        }
+      },
+      "recent": {
+        "bb9": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 1,
+          "value": "1.93"
+        },
+        "bb_percent": {
+          "covered": 5,
+          "denominator": 21,
+          "numerator": 1,
+          "value": "4.76"
+        },
+        "era": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 3,
+          "value": "5.79"
+        },
+        "hr9": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 2,
+          "value": "3.86"
+        },
+        "k9": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 4,
+          "value": "7.71"
+        },
+        "k_bb_percent": {
+          "covered": 5,
+          "denominator": 21,
+          "numerator": 3,
+          "value": "14.29"
+        },
+        "k_percent": {
+          "covered": 5,
+          "denominator": 21,
+          "numerator": 4,
+          "value": "19.05"
+        },
+        "whip": {
+          "covered": 5,
+          "denominator": 14,
+          "numerator": 9,
+          "value": "1.93"
+        }
+      },
+      "inherited": {
+        "covered": 26,
+        "runners": 13,
+        "sample": 26,
+        "scored": 4,
+        "scored_percent": "30.77",
+        "stranded": 9,
+        "stranded_percent": "69.23"
+      },
+      "ms": 997,
+      "bytes": 7812
+    },
+    {
+      "pitcher": 1434,
+      "query": {
+        "season": 2024,
+        "scope": "relief",
+        "competition": "regular",
+        "team_id": 144,
+        "from": "2024-01-01",
+        "through": "2024-12-31"
+      },
+      "selection": "23744397957bbb47d3675dfcbf99c0f597059ea90ff5cd628e30d6100c1de921",
+      "appearances": 46,
+      "rates": {
+        "bb9": {
+          "covered": 46,
+          "denominator": 190,
+          "numerator": 19,
+          "value": "2.70"
+        },
+        "bb_percent": {
+          "covered": 46,
+          "denominator": 264,
+          "numerator": 19,
+          "value": "7.20"
+        },
+        "era": {
+          "covered": 46,
+          "denominator": 190,
+          "numerator": 22,
+          "value": "3.13"
+        },
+        "hr9": {
+          "covered": 46,
+          "denominator": 190,
+          "numerator": 10,
+          "value": "1.42"
+        },
+        "k9": {
+          "covered": 46,
+          "denominator": 190,
+          "numerator": 55,
+          "value": "7.82"
+        },
+        "k_bb_percent": {
+          "covered": 46,
+          "denominator": 264,
+          "numerator": 36,
+          "value": "13.64"
+        },
+        "k_percent": {
+          "covered": 46,
+          "denominator": 264,
+          "numerator": 55,
+          "value": "20.83"
+        },
+        "whip": {
+          "covered": 46,
+          "denominator": 190,
+          "numerator": 79,
+          "value": "1.25"
+        }
+      },
+      "recent": {
+        "bb9": {
+          "covered": 5,
+          "denominator": 23,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "bb_percent": {
+          "covered": 5,
+          "denominator": 28,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "era": {
+          "covered": 5,
+          "denominator": 23,
+          "numerator": 1,
+          "value": "1.17"
+        },
+        "hr9": {
+          "covered": 5,
+          "denominator": 23,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k9": {
+          "covered": 5,
+          "denominator": 23,
+          "numerator": 6,
+          "value": "7.04"
+        },
+        "k_bb_percent": {
+          "covered": 5,
+          "denominator": 28,
+          "numerator": 6,
+          "value": "21.43"
+        },
+        "k_percent": {
+          "covered": 5,
+          "denominator": 28,
+          "numerator": 6,
+          "value": "21.43"
+        },
+        "whip": {
+          "covered": 5,
+          "denominator": 23,
+          "numerator": 6,
+          "value": "0.78"
+        }
+      },
+      "inherited": {
+        "covered": 46,
+        "runners": 20,
+        "sample": 46,
+        "scored": 4,
+        "scored_percent": "20.00",
+        "stranded": 16,
+        "stranded_percent": "80.00"
+      },
+      "ms": 998,
+      "bytes": 10165
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2026,
+        "scope": "all",
+        "competition": "postseason",
+        "from": "2026-09-29",
+        "through": "2026-10-07"
+      },
+      "selection": "aa551be8dc2c71c187e9710dc9756b5b4e27bddcc60384a8ae8b213a7ccfcf62",
+      "appearances": 4,
+      "rates": {
+        "bb9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "era": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "hr9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "whip": {
+          "covered": 4,
+          "denominator": 18,
+          "numerator": 2,
+          "value": "0.33"
+        }
+      },
+      "recent": {
+        "bb9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "era": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "hr9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "whip": {
+          "covered": 4,
+          "denominator": 18,
+          "numerator": 2,
+          "value": "0.33"
+        }
+      },
+      "inherited": {
+        "covered": 0,
+        "runners": null,
+        "sample": 0,
+        "scored": null,
+        "scored_percent": null,
+        "stranded": null,
+        "stranded_percent": null
+      },
+      "ms": 565,
+      "bytes": 5285
+    },
+    {
+      "pitcher": 407,
+      "query": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "from": "2024-04-06",
+        "through": "2024-04-06"
+      },
+      "selection": "d1991f238c4838b336c1096077ed982922a5a2f636ee737571fa6b2ced97d4ab",
+      "appearances": 1,
+      "rates": {
+        "bb9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "era": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "hr9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "whip": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 6,
+          "value": "3.00"
+        }
+      },
+      "recent": {
+        "bb9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "era": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "hr9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "whip": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 6,
+          "value": "3.00"
+        }
+      },
+      "inherited": {
+        "covered": 0,
+        "runners": null,
+        "sample": 1,
+        "scored": null,
+        "scored_percent": null,
+        "stranded": null,
+        "stranded_percent": null
+      },
+      "ms": 229,
+      "bytes": 4149
+    },
+    {
+      "pitcher": 417,
+      "query": {
+        "season": 2026,
+        "competition": "regular",
+        "scope": "all",
+        "from": "2026-06-17",
+        "through": "2026-06-17"
+      },
+      "selection": "5325741a5751dd38bda054b83dabeb49ec704b54cf85b5a6792da4cab55a9cb7",
+      "appearances": 1,
+      "rates": {
+        "bb9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "era": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "hr9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "whip": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        }
+      },
+      "recent": {
+        "bb9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "era": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "hr9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k9": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_bb_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "k_percent": {
+          "covered": 0,
+          "denominator": null,
+          "numerator": null,
+          "value": null
+        },
+        "whip": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        }
+      },
+      "inherited": {
+        "covered": 0,
+        "runners": null,
+        "sample": 1,
+        "scored": null,
+        "scored_percent": null,
+        "stranded": null,
+        "stranded_percent": null
+      },
+      "ms": 209,
+      "bytes": 4185
+    },
+    {
+      "pitcher": 424,
+      "query": {
+        "season": 2026,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 135,
+        "from": "2026-07-25",
+        "through": "2026-07-25"
+      },
+      "selection": "28e574d4671e9ffbc229efc3c3fe57b23d10e62614fff10df3e8b7352016bd6f",
+      "appearances": 1,
+      "rates": {
+        "bb9": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "bb_percent": {
+          "covered": 1,
+          "denominator": 8,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "era": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 1,
+          "value": "4.50"
+        },
+        "hr9": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k9": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 1,
+          "value": "4.50"
+        },
+        "k_bb_percent": {
+          "covered": 1,
+          "denominator": 8,
+          "numerator": 1,
+          "value": "12.50"
+        },
+        "k_percent": {
+          "covered": 1,
+          "denominator": 8,
+          "numerator": 1,
+          "value": "12.50"
+        },
+        "whip": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 3,
+          "value": "1.50"
+        }
+      },
+      "recent": {
+        "bb9": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "bb_percent": {
+          "covered": 1,
+          "denominator": 8,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "era": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 1,
+          "value": "4.50"
+        },
+        "hr9": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k9": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 1,
+          "value": "4.50"
+        },
+        "k_bb_percent": {
+          "covered": 1,
+          "denominator": 8,
+          "numerator": 1,
+          "value": "12.50"
+        },
+        "k_percent": {
+          "covered": 1,
+          "denominator": 8,
+          "numerator": 1,
+          "value": "12.50"
+        },
+        "whip": {
+          "covered": 1,
+          "denominator": 6,
+          "numerator": 3,
+          "value": "1.50"
+        }
+      },
+      "inherited": {
+        "covered": 1,
+        "runners": 0,
+        "sample": 1,
+        "scored": 0,
+        "scored_percent": null,
+        "stranded": 0,
+        "stranded_percent": null
+      },
+      "ms": 306,
+      "bytes": 4057
+    },
+    {
+      "pitcher": 339,
+      "query": {
+        "season": 2026,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 121,
+        "from": "2026-06-24",
+        "through": "2026-06-24"
+      },
+      "selection": "272f32cd317e136958e87c1d31dbbb7b2f0338983afca7b72286901fd7662ece",
+      "appearances": 1,
+      "rates": {
+        "bb9": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "bb_percent": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "era": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "hr9": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k9": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 2,
+          "value": "18.00"
+        },
+        "k_bb_percent": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 2,
+          "value": "66.67"
+        },
+        "k_percent": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 2,
+          "value": "66.67"
+        },
+        "whip": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        }
+      },
+      "recent": {
+        "bb9": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "bb_percent": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "era": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "hr9": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        },
+        "k9": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 2,
+          "value": "18.00"
+        },
+        "k_bb_percent": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 2,
+          "value": "66.67"
+        },
+        "k_percent": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 2,
+          "value": "66.67"
+        },
+        "whip": {
+          "covered": 1,
+          "denominator": 3,
+          "numerator": 0,
+          "value": "0.00"
+        }
+      },
+      "inherited": {
+        "covered": 1,
+        "runners": 0,
+        "sample": 1,
+        "scored": 0,
+        "scored_percent": null,
+        "stranded": 0,
+        "stranded_percent": null
+      },
+      "ms": 240,
+      "bytes": 4069
+    }
+  ],
+  "continuity": "Verified original receipt 35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191 chain length 25 tip 5877 root 5849 edition ('success', 'published', 5877, datetime.date(2026, 10, 28)) account and immutable-publication checksums all match",
+  "recovery": "5877 proof_valid {'through': '2026-10-28', 'schedule_source': 180, 'source_ids': [206, 207], 'games': [849799], 'appearances': 11, 'digest': '701918bdc5b38af0fc6bc99b482990a10102e7821bbca126ebf57cd5e3e9b073'}"
+}
