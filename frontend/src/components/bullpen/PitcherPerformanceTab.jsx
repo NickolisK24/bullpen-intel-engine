@@ -420,7 +420,9 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
       <details className={card}>
         <summary className="cursor-pointer text-sm">Sources, denominators and limitations</summary>
         <p className={'my-2 ' + note}>
-          Recorded MLB game lines and qualified final-game receipts, calculated with {d.method}. Season
+          {d.component_authority === 'individual_regular_source_v1'
+            ? 'Recorded MLB lines with qualified final-game or individual regular-season evidence'
+            : 'Recorded MLB game lines and qualified final-game receipts'}, calculated with {d.method}. Season
           coverage describes appearances. Each rate requires its own inputs across every selected outing and a
           positive denominator. A dash indicates insufficient evidence. Differences describe the two
           overlapping samples.

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 166,
+    "appearance_count": 26,
+    "era": {
+      "covered": 26,
+      "denominator": 74,
+      "numerator": 9,
+      "value": "3.28"
+    },
+    "whip": {
+      "covered": 26,
+      "denominator": 74,
+      "numerator": 29,
+      "value": "1.18"
+    },
+    "ms": 416,
+    "bytes": 7759
+  },
+  {
+    "id": 1434,
+    "appearance_count": 46,
+    "era": {
+      "covered": 2,
+      "denominator": null,
+      "numerator": null,
+      "value": null
+    },
+    "whip": {
+      "covered": 46,
+      "denominator": 190,
+      "numerator": 79,
+      "value": "1.25"
+    },
+    "ms": 339,
+    "bytes": 10141
+  },
+  {
+    "id": 722,
+    "appearance_count": 4,
+    "era": {
+      "covered": 0,
+      "denominator": null,
+      "numerator": null,
+      "value": null
+    },
+    "whip": {
+      "covered": 4,
+      "denominator": 18,
+      "numerator": 2,
+      "value": "0.33"
+    },
+    "ms": 262,
+    "bytes": 5232
+  }
+]

@@ -49,3 +49,11 @@ Period differences use the displayed two-decimal rates. Percentage differences a
 | Intentional walks | The shared qualified line has no separate verified IBB field; official BB remains the total walk count. |
 
 The prior capability assessment and inventory document provider observations and internal calculations for some of these domains. None of the advanced metrics above has verified historical scope, a complete approved pitcher-profile calculation and verified public delivery together. No constants or source data were acquired for this package.
+
+## Individual regular-season source authority
+
+The approved extension is identified by `component_authority=individual_regular_source_v1` in a Performance response. A response without this identifier uses the earlier evidence contract. Both paths use the existing PP-02 population and pooled formulas above.
+
+A latest accepted MLB regular-season pitching game log can qualify a component for one pitcher in one game. The read requires a unique official split, MLB sport, pitcher, game, official date, recorded historical club, starter/relief flag, and a match on recorded outs, pitch count, hits and walks. Every newly qualified component requires an explicit nonnegative source integer and an equal canonical value. ER also requires matching runs and ER ≤ runs. HR must be ≤ hits. The season path checks K + BB ≤ BF across the complete K/BB/BF group. Both inherited values must be present for a relief appearance, with scored ≤ inherited. Explicit zero is evidence. Missing and contradictory values withhold dependent rates.
+
+The source revision and refusal are read in the same database snapshot as the game lines. A change to the contributing source identity invalidates a prior Performance selection. A later refusal cannot revive an older season observation. A current independent box can veto a contradictory player, side, role or component. Existing valid final-game evidence remains independently applicable. This extension does not certify complete pitching sides, update a game checkpoint, change team calculations or revise a published historical edition. WHIP retains its recorded H, BB and outs contract. Postseason continues to use its existing rules.
