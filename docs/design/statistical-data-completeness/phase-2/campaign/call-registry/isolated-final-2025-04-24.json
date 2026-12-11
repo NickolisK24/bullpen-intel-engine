@@ -1,0 +1,113 @@
+{
+  "day": "2025-04-24",
+  "receipt": 82,
+  "review": {
+    "status": "pitch_counts_match",
+    "official_lines": 73,
+    "provider_lines": 73,
+    "thrown_pitch_rows": 2617,
+    "automatic_calls": 3,
+    "differences": [],
+    "source": {
+      "id": 50321,
+      "sha256": "2145cf774cfe250ea0753700aaea9daec549e1f732b804f094f6abc87cb3933e",
+      "acquired": "2026-12-11T11:33:48.478304+00:00"
+    },
+    "method": "historical-pitch-agreement-v2",
+    "field_denominator": 2617,
+    "known": {
+      "release_speed": 2617,
+      "effective_speed": 2616,
+      "release_spin_rate": 2615,
+      "spin_axis": 2615,
+      "pfx_x": 2617,
+      "pfx_z": 2617,
+      "release_pos_x": 2617,
+      "release_pos_y": 2617,
+      "release_pos_z": 2617,
+      "release_extension": 2617,
+      "plate_x": 2617,
+      "plate_z": 2617,
+      "sz_top": 2617,
+      "sz_bot": 2617,
+      "arm_angle": 2617,
+      "api_break_z_with_gravity": 2617,
+      "api_break_x_arm": 2617
+    },
+    "agreed": {
+      "pitch_type": 2616,
+      "release_speed": 2617
+    },
+    "field_exceptions": [
+      {
+        "game_pk": 778193,
+        "pa": 67,
+        "savant_ordinal": 1,
+        "official_ordinal": 1,
+        "official_source": 50314,
+        "fields": {
+          "pitch_type": {
+            "status": "disagreement",
+            "official": "SI",
+            "savant": "PO"
+          }
+        }
+      }
+    ],
+    "automatic_call_ordinal_adjustments": [
+      [
+        778191,
+        24,
+        2,
+        1
+      ],
+      [
+        778191,
+        24,
+        3,
+        2
+      ],
+      [
+        778191,
+        24,
+        4,
+        3
+      ],
+      [
+        778191,
+        24,
+        5,
+        4
+      ],
+      [
+        778191,
+        24,
+        6,
+        5
+      ],
+      [
+        778193,
+        57,
+        2,
+        1
+      ],
+      [
+        778193,
+        57,
+        3,
+        2
+      ]
+    ],
+    "final_sources": [
+      8796,
+      9761,
+      50306,
+      50308,
+      50310,
+      50313,
+      50315,
+      50317,
+      50319
+    ]
+  }
+}

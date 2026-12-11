@@ -1,0 +1,106 @@
+{
+  "day": "2024-09-16",
+  "receipt": 79,
+  "review": {
+    "status": "pitch_counts_match",
+    "official_lines": 83,
+    "provider_lines": 83,
+    "thrown_pitch_rows": 2872,
+    "automatic_calls": 8,
+    "differences": [],
+    "source": {
+      "id": 50275,
+      "sha256": "3daa072e8d188e86b65eb44afe772544f5e60e53b86a9c024945789777185fd2",
+      "acquired": "2026-12-11T11:22:47.785544+00:00"
+    },
+    "method": "historical-pitch-agreement-v2",
+    "field_denominator": 2872,
+    "known": {
+      "release_speed": 2871,
+      "effective_speed": 2871,
+      "release_spin_rate": 2872,
+      "spin_axis": 2872,
+      "pfx_x": 2872,
+      "pfx_z": 2872,
+      "release_pos_x": 2872,
+      "release_pos_y": 2872,
+      "release_pos_z": 2872,
+      "release_extension": 2872,
+      "plate_x": 2872,
+      "plate_z": 2872,
+      "sz_top": 2872,
+      "sz_bot": 2872,
+      "arm_angle": 2872,
+      "api_break_z_with_gravity": 2872,
+      "api_break_x_arm": 2872
+    },
+    "agreed": {
+      "pitch_type": 2870,
+      "release_speed": 2871
+    },
+    "field_exceptions": [
+      {
+        "game_pk": 745130,
+        "pa": 3,
+        "savant_ordinal": 3,
+        "official_ordinal": 3,
+        "official_source": 50257,
+        "fields": {
+          "pitch_type": {
+            "status": "disagreement",
+            "official": "FF",
+            "savant": "PO"
+          }
+        }
+      },
+      {
+        "game_pk": 745130,
+        "pa": 47,
+        "savant_ordinal": 2,
+        "official_ordinal": 2,
+        "official_source": 50257,
+        "fields": {
+          "release_speed": {
+            "status": "disagreement",
+            "official": 86.2,
+            "savant": "86.3"
+          }
+        }
+      },
+      {
+        "game_pk": 746260,
+        "pa": 47,
+        "savant_ordinal": 3,
+        "official_ordinal": 3,
+        "official_source": 50266,
+        "fields": {
+          "pitch_type": {
+            "status": "disagreement",
+            "official": "CH",
+            "savant": "PO"
+          }
+        }
+      }
+    ],
+    "automatic_call_ordinal_adjustments": [
+      [
+        746502,
+        56,
+        4,
+        3
+      ]
+    ],
+    "final_sources": [
+      9398,
+      50256,
+      50258,
+      50260,
+      50262,
+      50264,
+      50267,
+      50269,
+      50271,
+      50273
+    ]
+  }
+}

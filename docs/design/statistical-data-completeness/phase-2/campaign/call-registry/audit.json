@@ -1,0 +1,404 @@
+{
+  "retained_dates": [
+    {
+      "date": "2024-04-04",
+      "source": 47108,
+      "thrown": 1872
+    },
+    {
+      "date": "2024-06-17",
+      "source": 47125,
+      "thrown": 2719
+    },
+    {
+      "date": "2024-08-05",
+      "source": 50202,
+      "thrown": 2575,
+      "classification_different": 3
+    },
+    {
+      "date": "2024-08-19",
+      "source": 50222,
+      "thrown": 2685
+    },
+    {
+      "date": "2024-09-09",
+      "source": 50239,
+      "thrown": 2685,
+      "speed_different": 1
+    },
+    {
+      "date": "2024-09-12",
+      "source": 50255,
+      "thrown": 2203
+    },
+    {
+      "date": "2024-09-16",
+      "source": 50275,
+      "thrown": 2872,
+      "classification_different": 2,
+      "speed_different": 1
+    },
+    {
+      "date": "2024-09-23",
+      "source": 47065,
+      "thrown": 1143
+    },
+    {
+      "date": "2024-10-12",
+      "source": 45568,
+      "thrown": 313
+    },
+    {
+      "date": "2025-03-28",
+      "source": 47159,
+      "thrown": 2510
+    },
+    {
+      "date": "2025-04-03",
+      "source": 50284,
+      "thrown": 1446
+    },
+    {
+      "date": "2025-04-14",
+      "source": 50304,
+      "thrown": 2986
+    },
+    {
+      "date": "2025-04-24",
+      "source": 50321,
+      "thrown": 2617,
+      "classification_different": 1
+    },
+    {
+      "date": "2025-07-31",
+      "source": 47071,
+      "thrown": 902,
+      "classification_different": 31
+    },
+    {
+      "date": "2025-09-22",
+      "source": 45573,
+      "thrown": 994
+    },
+    {
+      "date": "2026-03-27",
+      "source": 47141,
+      "thrown": 2246,
+      "speed_different": 1
+    },
+    {
+      "date": "2026-03-29",
+      "source": 47094,
+      "thrown": 3647
+    }
+  ],
+  "pairs": [
+    {
+      "kind": "_CALLS",
+      "official": [
+        "*B",
+        "Ball In Dirt"
+      ],
+      "savant": [
+        "blocked_ball",
+        "B"
+      ],
+      "observed": 766
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "B",
+        "Ball"
+      ],
+      "savant": [
+        "ball",
+        "B"
+      ],
+      "observed": 12332
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "C",
+        "Called Strike"
+      ],
+      "savant": [
+        "called_strike",
+        "S"
+      ],
+      "observed": 5975
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "D",
+        "In play, no out"
+      ],
+      "savant": [
+        "hit_into_play",
+        "X"
+      ],
+      "observed": 1350
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "E",
+        "In play, run(s)"
+      ],
+      "savant": [
+        "hit_into_play",
+        "X"
+      ],
+      "observed": 801
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "F",
+        "Foul"
+      ],
+      "savant": [
+        "foul",
+        "S"
+      ],
+      "observed": 6392
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "H",
+        "Hit By Pitch"
+      ],
+      "savant": [
+        "hit_by_pitch",
+        "B"
+      ],
+      "observed": 95
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "L",
+        "Foul Bunt"
+      ],
+      "savant": [
+        "foul_bunt",
+        "S"
+      ],
+      "observed": 55
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "M",
+        "Missed Bunt"
+      ],
+      "savant": [
+        "missed_bunt",
+        "S"
+      ],
+      "observed": 9
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "O",
+        "Foul Tip"
+      ],
+      "savant": [
+        "bunt_foul_tip",
+        "S"
+      ],
+      "observed": 2
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "P",
+        "Pitchout"
+      ],
+      "savant": [
+        "pitchout",
+        "B"
+      ],
+      "observed": 3
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "S",
+        "Swinging Strike"
+      ],
+      "savant": [
+        "swinging_strike",
+        "S"
+      ],
+      "observed": 3982
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "T",
+        "Foul Tip"
+      ],
+      "savant": [
+        "foul_tip",
+        "S"
+      ],
+      "observed": 365
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "W",
+        "Swinging Strike (Blocked)"
+      ],
+      "savant": [
+        "swinging_strike_blocked",
+        "S"
+      ],
+      "observed": 220
+    },
+    {
+      "kind": "_CALLS",
+      "official": [
+        "X",
+        "In play, out(s)"
+      ],
+      "savant": [
+        "hit_into_play",
+        "X"
+      ],
+      "observed": 4068
+    },
+    {
+      "kind": "_AUTOMATIC",
+      "official": [
+        "AB",
+        "Automatic Strike - Batter Timeout Violation"
+      ],
+      "savant": [
+        "automatic_strike",
+        "S"
+      ],
+      "observed": 2
+    },
+    {
+      "kind": "_AUTOMATIC",
+      "official": [
+        "AC",
+        "Automatic Strike - Batter Pitch Timer Violation"
+      ],
+      "savant": [
+        "automatic_strike",
+        "S"
+      ],
+      "observed": 7
+    },
+    {
+      "kind": "_AUTOMATIC",
+      "official": [
+        "V",
+        "Automatic Ball"
+      ],
+      "savant": [
+        "automatic_ball",
+        "B"
+      ],
+      "observed": 1
+    },
+    {
+      "kind": "_AUTOMATIC",
+      "official": [
+        "VB",
+        "Automatic Ball - Intentional"
+      ],
+      "savant": [
+        "automatic_ball",
+        "B"
+      ],
+      "observed": 88
+    },
+    {
+      "kind": "_AUTOMATIC",
+      "official": [
+        "VP",
+        "Automatic Ball - Pitcher Pitch Timer Violation"
+      ],
+      "savant": [
+        "automatic_ball",
+        "B"
+      ],
+      "observed": 17
+    }
+  ],
+  "previously_unmapped": [
+    {
+      "day": "2024-09-09",
+      "game": 745860,
+      "pa": 64,
+      "official_ordinal": 0,
+      "savant_ordinal": "1",
+      "official_source": 50231,
+      "savant_source": 50239,
+      "official_call": {
+        "code": "V",
+        "description": "Automatic Ball"
+      },
+      "official_description": "Automatic Ball",
+      "savant_description": "automatic_ball",
+      "savant_outcome": "B"
+    },
+    {
+      "day": "2024-09-16",
+      "game": 745130,
+      "pa": 3,
+      "official_ordinal": 3,
+      "savant_ordinal": "3",
+      "official_source": 50257,
+      "savant_source": 50275,
+      "official_call": {
+        "code": "P",
+        "description": "Pitchout"
+      },
+      "official_description": "Pitchout",
+      "savant_description": "pitchout",
+      "savant_outcome": "B"
+    },
+    {
+      "day": "2024-09-16",
+      "game": 746260,
+      "pa": 47,
+      "official_ordinal": 3,
+      "savant_ordinal": "3",
+      "official_source": 50266,
+      "savant_source": 50275,
+      "official_call": {
+        "code": "P",
+        "description": "Pitchout"
+      },
+      "official_description": "Pitchout",
+      "savant_description": "pitchout",
+      "savant_outcome": "B"
+    },
+    {
+      "day": "2025-04-24",
+      "game": 778193,
+      "pa": 67,
+      "official_ordinal": 1,
+      "savant_ordinal": "1",
+      "official_source": 50314,
+      "savant_source": 50321,
+      "official_call": {
+        "code": "P",
+        "description": "Pitchout"
+      },
+      "official_description": "Pitchout",
+      "savant_description": "pitchout",
+      "savant_outcome": "B"
+    }
+  ]
+}
