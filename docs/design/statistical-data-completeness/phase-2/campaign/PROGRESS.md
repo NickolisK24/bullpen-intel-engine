@@ -93,3 +93,15 @@ Production verified 289,168 selected pitches in 8,548 appearances across 1,013 g
 ### Checkpoints through 2024-07-31
 
 Production verified 316,700 selected pitches in 9,331 appearances across 1,116 games. 15,393 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2024-07-31/population.json) · [Signed recovery](continued-execution/registered-through-2024-07-31/recovery.txt) · [Database security](continued-execution/registered-through-2024-07-31/security.txt)
+
+### Daily Savant scopes with previously processed games
+
+The frozen inventory includes 55 dates with a daily Savant scope and no new play-by-play scope. Seven dates had a processing marker with a source sequence for every game. Checking the retained evidence for all 56 games on those seven dates established one complete set of official source bindings, for game 823440 on July 16, 2026. The other 55 games had retained boxscores and lacked a qualified play-by-play response at the endpoint required by the historical reader. Their existing marker sequence alone cannot establish that relationship. This check made zero provider requests. [Date screening](call-registry/daily-only-preflight.json) · [Game-level source results](call-registry/daily-only-source-check.json)
+
+Game 823440 subsequently qualified on receipt 102858. One frozen daily Savant request reconciled all 258 thrown pitches, including exact classification and release-speed agreement on all 258. Four automatic calls were excluded. Replay returned receipt 102858 again. All eight existing pitching lines retained their preimages, and the public ledger, detail, pitch sequence and batter sequence responded successfully. The official boxscore and play-by-play were reused. [Daily review](continued-execution/2026-07-16-existing-game-daily.json) · [Public checks](continued-execution/2026-07-16-savant-only/public.json) · [Restored security state](continued-execution/2026-07-16-savant-only/security-after.txt)
+
+The full check covered all 467 scheduled games on the 55 daily-only dates, including games without a qualified processing marker. July 16 was the only complete slate with both official source families available. Across the other 54 dates, the historical reader lacked a qualified play-by-play response for 466 games and a boxscore for one game. Those daily requests remain unexecuted. The pending inventory identifies them separately until their source dependencies change. [Official scope inventory](call-registry/daily-only-official-inventory.json)
+
+### Checkpoints through 2024-08-31
+
+Production verified 362,795 selected pitches in 10,675 appearances across 1,288 games. 16,737 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2024-08-31/population.json) · [Signed recovery](continued-execution/registered-through-2024-08-31/recovery.txt) · [Database security](continued-execution/registered-through-2024-08-31/security.txt)

@@ -1,0 +1,37 @@
+{
+  "game": 745212,
+  "date": "2024-08-25",
+  "source_pins": {
+    "box": "2c12b11c6fa99c577b6eee68647fa996b6a197f7213ff26fca19ab4e698e833e",
+    "pbp": "ede41d7c714959adef9e20ceb78c353afbc346231b9af98c6508c1adc2178b66",
+    "schedule": "23e5461b5ace685bb2c10557e5cba4bf44e6aa6d2a2901ec7e5fb412d294acca"
+  },
+  "official_line_count": 7,
+  "box_lines": 7,
+  "box_only": [],
+  "official_only": [],
+  "normalization": {
+    "status": "ambiguous",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  "count_differences": null,
+  "unresolved_ownership": [
+    {
+      "at_bat_index": 27,
+      "inning": 4,
+      "half": "bottom",
+      "first_change_index": 3,
+      "prior_thrown": 2,
+      "finishing_pitcher": 663546,
+      "replacement": 663546,
+      "official_description": "Pitching Change: Sean Hjelle replaces Robbie Ray.",
+      "outgoing": null,
+      "previous_finished_half": [
+        4,
+        "top",
+        693433
+      ]
+    }
+  ],
+  "count_comparison": "Unavailable because pitch ownership failed before normalization completed."
+}

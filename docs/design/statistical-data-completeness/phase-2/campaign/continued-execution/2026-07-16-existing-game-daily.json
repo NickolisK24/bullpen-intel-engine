@@ -1,0 +1,58 @@
+{
+  "date": "2026-07-16",
+  "games": [
+    823440
+  ],
+  "receipt": 102858,
+  "replay_receipt": 102858,
+  "source": 53020,
+  "review": {
+    "status": "pitch_counts_match",
+    "official_lines": 8,
+    "provider_lines": 8,
+    "thrown_pitch_rows": 258,
+    "automatic_calls": 4,
+    "differences": [],
+    "source": {
+      "id": 53020,
+      "sha256": "37d8cacc80b7853b586aebd3a1d3f15e7626dbc0c717ee78acc226bca6a0f754",
+      "acquired": "2026-12-11T15:19:37.702339+00:00"
+    },
+    "method": "historical-pitch-agreement-v2",
+    "field_denominator": 258,
+    "known": {
+      "release_speed": 258,
+      "effective_speed": 258,
+      "release_spin_rate": 258,
+      "spin_axis": 258,
+      "pfx_x": 258,
+      "pfx_z": 258,
+      "release_pos_x": 258,
+      "release_pos_y": 258,
+      "release_pos_z": 258,
+      "release_extension": 258,
+      "plate_x": 258,
+      "plate_z": 258,
+      "sz_top": 258,
+      "sz_bot": 258,
+      "arm_angle": 258,
+      "api_break_z_with_gravity": 258,
+      "api_break_x_arm": 258
+    },
+    "agreed": {
+      "pitch_type": 258,
+      "release_speed": 258
+    },
+    "field_exceptions": [],
+    "automatic_call_ordinal_adjustments": [],
+    "final_sources": [
+      9639
+    ]
+  },
+  "existing_appearance_signature": [
+    8,
+    "0b838dd11c696c0dda1b8d47b7672b28"
+  ],
+  "projection_cpu_seconds": 0.7229810000000001,
+  "operator_wall_seconds": 9.608830046025105
+}

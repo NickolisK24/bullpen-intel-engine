@@ -1,0 +1,111 @@
+[
+  {
+    "receipt": 102924,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 124,
+      "provider_lines": 124,
+      "thrown_pitch_rows": 4255,
+      "automatic_calls": 14,
+      "differences": [],
+      "source": {
+        "id": 53162,
+        "sha256": "fa735d950ae16394bf9e6165f16ee6ba72fe7c42bef9938d5c83e8061c4cb58d",
+        "acquired": "2026-12-11T15:34:37.830012+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4255,
+      "known": {
+        "release_speed": 4255,
+        "effective_speed": 4255,
+        "release_spin_rate": 4255,
+        "spin_axis": 4255,
+        "pfx_x": 4255,
+        "pfx_z": 4255,
+        "release_pos_x": 4255,
+        "release_pos_y": 4255,
+        "release_pos_z": 4255,
+        "release_extension": 4255,
+        "plate_x": 4255,
+        "plate_z": 4255,
+        "sz_top": 4255,
+        "sz_bot": 4255,
+        "arm_angle": 4255,
+        "api_break_z_with_gravity": 4255,
+        "api_break_x_arm": 4255
+      },
+      "agreed": {
+        "pitch_type": 4255,
+        "release_speed": 4255
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745050,
+          5,
+          2,
+          1
+        ],
+        [
+          745050,
+          5,
+          3,
+          2
+        ],
+        [
+          745050,
+          5,
+          4,
+          3
+        ],
+        [
+          745532,
+          9,
+          2,
+          1
+        ],
+        [
+          745532,
+          9,
+          3,
+          2
+        ],
+        [
+          747158,
+          9,
+          2,
+          1
+        ],
+        [
+          747158,
+          9,
+          3,
+          2
+        ],
+        [
+          747158,
+          9,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        9591,
+        53134,
+        53136,
+        53138,
+        53140,
+        53142,
+        53144,
+        53146,
+        53148,
+        53150,
+        53152,
+        53154,
+        53156,
+        53158,
+        53160
+      ]
+    }
+  }
+]

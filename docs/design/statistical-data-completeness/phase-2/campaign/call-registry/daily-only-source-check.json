@@ -1,0 +1,380 @@
+{
+  "2026-07-16": {
+    "schedule": 8480,
+    "games": {
+      "823440": {
+        "status": "game_binding_verified",
+        "box": 9639,
+        "pbp": 46854,
+        "final_revision": 6959
+      }
+    },
+    "ready_for_full_date_comparison": true
+  },
+  "2026-08-27": {
+    "schedule": 8299,
+    "games": {
+      "822694": {
+        "box": 9232,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823014": {
+        "box": 8901,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823503": {
+        "box": 9325,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "822771": {
+        "box": 9480,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823581": {
+        "box": 9633,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824879": {
+        "box": 9555,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823179": {
+        "box": 8827,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      }
+    },
+    "ready_for_full_date_comparison": false
+  },
+  "2026-09-10": {
+    "schedule": 8404,
+    "games": {
+      "824872": {
+        "box": 10037,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823413": {
+        "box": 9376,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823088": {
+        "box": 9917,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823499": {
+        "box": 9218,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824550": {
+        "box": 9812,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      }
+    },
+    "ready_for_full_date_comparison": false
+  },
+  "2026-09-17": {
+    "schedule": 8148,
+    "games": {
+      "823334": {
+        "box": 9794,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824464": {
+        "box": 9045,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "822924": {
+        "box": 9727,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824305": {
+        "box": 9174,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "824141": {
+        "box": 9333,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823573": {
+        "box": 9691,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "824548": {
+        "box": 9274,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "822845": {
+        "box": 8562,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823978": {
+        "box": 8659,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      }
+    },
+    "ready_for_full_date_comparison": false
+  },
+  "2026-09-19": {
+    "schedule": 8198,
+    "games": {
+      "824545": {
+        "box": 9250,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824788": {
+        "box": 8879,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "822921": {
+        "box": 8616,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823571": {
+        "box": 9643,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824380": {
+        "box": 9143,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824461": {
+        "box": 8931,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823330": {
+        "box": 9425,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "822843": {
+        "box": 9972,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824137": {
+        "box": 9380,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823003": {
+        "box": 9573,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "824304": {
+        "box": 9188,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "825029": {
+        "box": 8783,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823249": {
+        "box": 9822,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823899": {
+        "box": 9482,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823976": {
+        "box": 8661,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      }
+    },
+    "ready_for_full_date_comparison": false
+  },
+  "2026-09-21": {
+    "schedule": 8330,
+    "games": {
+      "824787": {
+        "box": 8886,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "824221": {
+        "box": 9316,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823169": {
+        "box": 9957,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      }
+    },
+    "ready_for_full_date_comparison": false
+  },
+  "2026-09-23": {
+    "schedule": 8147,
+    "games": {
+      "824223": {
+        "box": 9264,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824785": {
+        "box": 8843,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "824784": {
+        "box": 8869,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823168": {
+        "box": 9665,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823327": {
+        "box": 9801,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823410": {
+        "box": 10182,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823492": {
+        "box": 9960,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824710": {
+        "box": 8561,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824868": {
+        "box": 9055,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824060": {
+        "box": 9411,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "824625": {
+        "box": 8967,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "822841": {
+        "box": 9680,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "824301": {
+        "box": 8739,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "824951": {
+        "box": 8660,
+        "pbp": null,
+        "accepted": 1,
+        "status": "missing_or_different_source"
+      },
+      "823894": {
+        "box": 9494,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      },
+      "823086": {
+        "box": 9351,
+        "pbp": null,
+        "accepted": 2,
+        "status": "missing_or_different_source"
+      }
+    },
+    "ready_for_full_date_comparison": false
+  }
+}

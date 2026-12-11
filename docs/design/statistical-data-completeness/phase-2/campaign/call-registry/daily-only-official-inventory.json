@@ -1,0 +1,5166 @@
+{
+ "2026-07-16": {
+  "schedule": 8480,
+  "games": {
+   "823440": {
+    "boxscore": {
+     "source": 9639,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": 46854,
+     "status": "qualified_source"
+    }
+   }
+  },
+  "missing": {},
+  "all_official_sources": true
+ },
+ "2026-08-27": {
+  "schedule": 8299,
+  "games": {
+   "822694": {
+    "boxscore": {
+     "source": 9232,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822771": {
+    "boxscore": {
+     "source": 9480,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823014": {
+    "boxscore": {
+     "source": 8901,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823179": {
+    "boxscore": {
+     "source": 8827,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823503": {
+    "boxscore": {
+     "source": 9325,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823581": {
+    "boxscore": {
+     "source": 9633,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824879": {
+    "boxscore": {
+     "source": 9555,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 7
+  },
+  "all_official_sources": false
+ },
+ "2026-08-28": {
+  "schedule": 8166,
+  "games": {
+   "822691": {
+    "boxscore": {
+     "source": 9615,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822769": {
+    "boxscore": {
+     "source": 9850,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822935": {
+    "boxscore": {
+     "source": 9802,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823013": {
+    "boxscore": {
+     "source": 9823,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823178": {
+    "boxscore": {
+     "source": 8769,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823504": {
+    "boxscore": {
+     "source": 8578,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823583": {
+    "boxscore": {
+     "source": 9393,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823666": {
+    "boxscore": {
+     "source": 10132,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823744": {
+    "boxscore": {
+     "source": 10069,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823985": {
+    "boxscore": {
+     "source": 8669,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824231": {
+    "boxscore": {
+     "source": 9294,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824396": {
+    "boxscore": {
+     "source": 9165,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824638": {
+    "boxscore": {
+     "source": 8968,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824877": {
+    "boxscore": {
+     "source": 9224,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824960": {
+    "boxscore": {
+     "source": 8851,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-08-29": {
+  "schedule": 8165,
+  "games": {
+   "822690": {
+    "boxscore": {
+     "source": 9592,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822770": {
+    "boxscore": {
+     "source": 9915,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822936": {
+    "boxscore": {
+     "source": 9864,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823011": {
+    "boxscore": {
+     "source": 9824,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823176": {
+    "boxscore": {
+     "source": 8763,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823177": {
+    "boxscore": {
+     "source": 8742,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823501": {
+    "boxscore": {
+     "source": 8613,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823539": {
+    "boxscore": {
+     "source": 8580,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823582": {
+    "boxscore": {
+     "source": 9368,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823665": {
+    "boxscore": {
+     "source": 10058,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823741": {
+    "boxscore": {
+     "source": 10059,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823986": {
+    "boxscore": {
+     "source": 8700,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824230": {
+    "boxscore": {
+     "source": 9304,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824392": {
+    "boxscore": {
+     "source": 9146,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824637": {
+    "boxscore": {
+     "source": 8957,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824874": {
+    "boxscore": {
+     "source": 9221,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824961": {
+    "boxscore": {
+     "source": 8862,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 17
+  },
+  "all_official_sources": false
+ },
+ "2026-08-30": {
+  "schedule": 8173,
+  "games": {
+   "822688": {
+    "boxscore": {
+     "source": 9588,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822766": {
+    "boxscore": {
+     "source": 9853,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822933": {
+    "boxscore": {
+     "source": 9799,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823010": {
+    "boxscore": {
+     "source": 9745,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823502": {
+    "boxscore": {
+     "source": 8588,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823580": {
+    "boxscore": {
+     "source": 9342,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823662": {
+    "boxscore": {
+     "source": 10176,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823740": {
+    "boxscore": {
+     "source": 9982,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823987": {
+    "boxscore": {
+     "source": 8651,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824232": {
+    "boxscore": {
+     "source": 9261,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824393": {
+    "boxscore": {
+     "source": 9186,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824636": {
+    "boxscore": {
+     "source": 8953,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824876": {
+    "boxscore": {
+     "source": 9202,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824959": {
+    "boxscore": {
+     "source": 8866,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 14
+  },
+  "all_official_sources": false
+ },
+ "2026-08-31": {
+  "schedule": 8161,
+  "games": {
+   "822689": {
+    "boxscore": {
+     "source": 9641,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822855": {
+    "boxscore": {
+     "source": 9777,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822932": {
+    "boxscore": {
+     "source": 9677,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823663": {
+    "boxscore": {
+     "source": 9354,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823982": {
+    "boxscore": {
+     "source": 8676,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824149": {
+    "boxscore": {
+     "source": 9362,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824314": {
+    "boxscore": {
+     "source": 8868,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824473": {
+    "boxscore": {
+     "source": 9046,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824635": {
+    "boxscore": {
+     "source": 8952,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824719": {
+    "boxscore": {
+     "source": 8576,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824911": {
+    "boxscore": {
+     "source": 9976,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825040": {
+    "boxscore": {
+     "source": 8850,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 12
+  },
+  "all_official_sources": false
+ },
+ "2026-09-01": {
+  "schedule": 8194,
+  "games": {
+   "822687": {
+    "boxscore": {
+     "source": 9567,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822854": {
+    "boxscore": {
+     "source": 9738,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822929": {
+    "boxscore": {
+     "source": 9676,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823340": {
+    "boxscore": {
+     "source": 9655,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823661": {
+    "boxscore": {
+     "source": 9273,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823908": {
+    "boxscore": {
+     "source": 9542,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823984": {
+    "boxscore": {
+     "source": 8665,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824070": {
+    "boxscore": {
+     "source": 9447,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824148": {
+    "boxscore": {
+     "source": 9355,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824313": {
+    "boxscore": {
+     "source": 8910,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824391": {
+    "boxscore": {
+     "source": 9125,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824472": {
+    "boxscore": {
+     "source": 9070,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824633": {
+    "boxscore": {
+     "source": 8944,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824716": {
+    "boxscore": {
+     "source": 8612,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825038": {
+    "boxscore": {
+     "source": 8749,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-02": {
+  "schedule": 8189,
+  "games": {
+   "822686": {
+    "boxscore": {
+     "source": 9606,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822851": {
+    "boxscore": {
+     "source": 9766,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822931": {
+    "boxscore": {
+     "source": 9692,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823339": {
+    "boxscore": {
+     "source": 9765,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823660": {
+    "boxscore": {
+     "source": 9269,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823906": {
+    "boxscore": {
+     "source": 9525,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823983": {
+    "boxscore": {
+     "source": 8668,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824068": {
+    "boxscore": {
+     "source": 9386,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824147": {
+    "boxscore": {
+     "source": 9337,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824312": {
+    "boxscore": {
+     "source": 8856,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824390": {
+    "boxscore": {
+     "source": 9144,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824470": {
+    "boxscore": {
+     "source": 9051,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824634": {
+    "boxscore": {
+     "source": 8942,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824717": {
+    "boxscore": {
+     "source": 8602,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825037": {
+    "boxscore": {
+     "source": 8761,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-03": {
+  "schedule": 8160,
+  "games": {
+   "822853": {
+    "boxscore": {
+     "source": 10056,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823095": {
+    "boxscore": {
+     "source": 9704,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823337": {
+    "boxscore": {
+     "source": 9753,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823907": {
+    "boxscore": {
+     "source": 9524,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824069": {
+    "boxscore": {
+     "source": 9406,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824144": {
+    "boxscore": {
+     "source": 9367,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824388": {
+    "boxscore": {
+     "source": 9128,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824632": {
+    "boxscore": {
+     "source": 8946,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824796": {
+    "boxscore": {
+     "source": 8575,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 9
+  },
+  "all_official_sources": false
+ },
+ "2026-09-04": {
+  "schedule": 8159,
+  "games": {
+   "822852": {
+    "boxscore": {
+     "source": 9964,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823093": {
+    "boxscore": {
+     "source": 9700,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823256": {
+    "boxscore": {
+     "source": 9880,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823338": {
+    "boxscore": {
+     "source": 8718,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823418": {
+    "boxscore": {
+     "source": 10204,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823579": {
+    "boxscore": {
+     "source": 9657,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823824": {
+    "boxscore": {
+     "source": 8982,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823905": {
+    "boxscore": {
+     "source": 9518,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824067": {
+    "boxscore": {
+     "source": 9431,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824146": {
+    "boxscore": {
+     "source": 8740,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824311": {
+    "boxscore": {
+     "source": 9178,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824387": {
+    "boxscore": {
+     "source": 9135,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824424": {
+    "boxscore": {
+     "source": 9157,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824471": {
+    "boxscore": {
+     "source": 9033,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824554": {
+    "boxscore": {
+     "source": 10127,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824797": {
+    "boxscore": {
+     "source": 8573,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 16
+  },
+  "all_official_sources": false
+ },
+ "2026-09-05": {
+  "schedule": 8150,
+  "games": {
+   "822850": {
+    "boxscore": {
+     "source": 10041,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823094": {
+    "boxscore": {
+     "source": 9744,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823257": {
+    "boxscore": {
+     "source": 9858,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823335": {
+    "boxscore": {
+     "source": 8652,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823419": {
+    "boxscore": {
+     "source": 10184,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823577": {
+    "boxscore": {
+     "source": 9679,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823823": {
+    "boxscore": {
+     "source": 8955,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823904": {
+    "boxscore": {
+     "source": 9502,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824066": {
+    "boxscore": {
+     "source": 9429,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824145": {
+    "boxscore": {
+     "source": 8764,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824310": {
+    "boxscore": {
+     "source": 9200,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824389": {
+    "boxscore": {
+     "source": 9149,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824468": {
+    "boxscore": {
+     "source": 9041,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824553": {
+    "boxscore": {
+     "source": 10138,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824795": {
+    "boxscore": {
+     "source": 8564,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-06": {
+  "schedule": 8158,
+  "games": {
+   "822848": {
+    "boxscore": {
+     "source": 10049,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823091": {
+    "boxscore": {
+     "source": 9735,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823253": {
+    "boxscore": {
+     "source": 9883,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823336": {
+    "boxscore": {
+     "source": 8715,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823417": {
+    "boxscore": {
+     "source": 10180,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823578": {
+    "boxscore": {
+     "source": 9705,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823822": {
+    "boxscore": {
+     "source": 8966,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823903": {
+    "boxscore": {
+     "source": 9514,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824065": {
+    "boxscore": {
+     "source": 9437,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824142": {
+    "boxscore": {
+     "source": 8752,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824309": {
+    "boxscore": {
+     "source": 9198,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824385": {
+    "boxscore": {
+     "source": 9145,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824469": {
+    "boxscore": {
+     "source": 9049,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824552": {
+    "boxscore": {
+     "source": 10126,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824794": {
+    "boxscore": {
+     "source": 8570,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-07": {
+  "schedule": 8199,
+  "games": {
+   "823175": {
+    "boxscore": {
+     "source": 9943,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823254": {
+    "boxscore": {
+     "source": 9537,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823415": {
+    "boxscore": {
+     "source": 10210,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823742": {
+    "boxscore": {
+     "source": 8954,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823820": {
+    "boxscore": {
+     "source": 9702,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823902": {
+    "boxscore": {
+     "source": 9057,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824062": {
+    "boxscore": {
+     "source": 8754,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824229": {
+    "boxscore": {
+     "source": 9284,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824715": {
+    "boxscore": {
+     "source": 8614,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824793": {
+    "boxscore": {
+     "source": 8847,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824958": {
+    "boxscore": {
+     "source": 9752,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 11
+  },
+  "all_official_sources": false
+ },
+ "2026-09-08": {
+  "schedule": 8188,
+  "games": {
+   "823092": {
+    "boxscore": {
+     "source": 9913,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823174": {
+    "boxscore": {
+     "source": 9973,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823250": {
+    "boxscore": {
+     "source": 9549,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823414": {
+    "boxscore": {
+     "source": 9356,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823500": {
+    "boxscore": {
+     "source": 9222,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823738": {
+    "boxscore": {
+     "source": 8962,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823821": {
+    "boxscore": {
+     "source": 9686,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823901": {
+    "boxscore": {
+     "source": 9074,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824063": {
+    "boxscore": {
+     "source": 8759,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824228": {
+    "boxscore": {
+     "source": 9278,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824551": {
+    "boxscore": {
+     "source": 9810,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824714": {
+    "boxscore": {
+     "source": 8604,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824792": {
+    "boxscore": {
+     "source": 8894,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824875": {
+    "boxscore": {
+     "source": 10036,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824957": {
+    "boxscore": {
+     "source": 9756,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-09": {
+  "schedule": 8187,
+  "games": {
+   "823090": {
+    "boxscore": {
+     "source": 9900,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823172": {
+    "boxscore": {
+     "source": 9726,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823251": {
+    "boxscore": {
+     "source": 9609,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823416": {
+    "boxscore": {
+     "source": 9388,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823497": {
+    "boxscore": {
+     "source": 9213,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823739": {
+    "boxscore": {
+     "source": 8948,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823818": {
+    "boxscore": {
+     "source": 9622,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823900": {
+    "boxscore": {
+     "source": 9059,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824064": {
+    "boxscore": {
+     "source": 8768,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824226": {
+    "boxscore": {
+     "source": 9281,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824549": {
+    "boxscore": {
+     "source": 9809,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824713": {
+    "boxscore": {
+     "source": 8603,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824791": {
+    "boxscore": {
+     "source": 8875,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824871": {
+    "boxscore": {
+     "source": 10040,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824956": {
+    "boxscore": {
+     "source": 9696,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-10": {
+  "schedule": 8404,
+  "games": {
+   "823088": {
+    "boxscore": {
+     "source": 9917,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823413": {
+    "boxscore": {
+     "source": 9376,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823499": {
+    "boxscore": {
+     "source": 9218,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824550": {
+    "boxscore": {
+     "source": 9812,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824872": {
+    "boxscore": {
+     "source": 10037,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 5
+  },
+  "all_official_sources": false
+ },
+ "2026-09-11": {
+  "schedule": 8149,
+  "games": {
+   "822684": {
+    "boxscore": {
+     "source": 8653,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822767": {
+    "boxscore": {
+     "source": 8858,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822930": {
+    "boxscore": {
+     "source": 9360,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823012": {
+    "boxscore": {
+     "source": 9918,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823173": {
+    "boxscore": {
+     "source": 9733,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823498": {
+    "boxscore": {
+     "source": 9703,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823659": {
+    "boxscore": {
+     "source": 9162,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823736": {
+    "boxscore": {
+     "source": 9066,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823817": {
+    "boxscore": {
+     "source": 9492,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824227": {
+    "boxscore": {
+     "source": 9243,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824631": {
+    "boxscore": {
+     "source": 8985,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824711": {
+    "boxscore": {
+     "source": 8563,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824873": {
+    "boxscore": {
+     "source": 10179,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824954": {
+    "boxscore": {
+     "source": 9751,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825036": {
+    "boxscore": {
+     "source": 8731,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-12": {
+  "schedule": 8157,
+  "games": {
+   "822685": {
+    "boxscore": {
+     "source": 8670,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822768": {
+    "boxscore": {
+     "source": 8881,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822927": {
+    "boxscore": {
+     "source": 9364,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823009": {
+    "boxscore": {
+     "source": 9988,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823170": {
+    "boxscore": {
+     "source": 9868,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823496": {
+    "boxscore": {
+     "source": 9714,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823657": {
+    "boxscore": {
+     "source": 9164,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823737": {
+    "boxscore": {
+     "source": 9047,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823819": {
+    "boxscore": {
+     "source": 9523,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824224": {
+    "boxscore": {
+     "source": 9207,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824630": {
+    "boxscore": {
+     "source": 8975,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824712": {
+    "boxscore": {
+     "source": 8572,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824870": {
+    "boxscore": {
+     "source": 10162,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824955": {
+    "boxscore": {
+     "source": 9716,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825035": {
+    "boxscore": {
+     "source": 8750,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-13": {
+  "schedule": 8156,
+  "games": {
+   "822682": {
+    "boxscore": {
+     "source": 8664,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822764": {
+    "boxscore": {
+     "source": 8888,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822928": {
+    "boxscore": {
+     "source": 9369,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823008": {
+    "boxscore": {
+     "source": 9971,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823171": {
+    "boxscore": {
+     "source": 9862,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823495": {
+    "boxscore": {
+     "source": 9670,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823658": {
+    "boxscore": {
+     "source": 9154,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823734": {
+    "boxscore": {
+     "source": 9060,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823815": {
+    "boxscore": {
+     "source": 9466,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824225": {
+    "boxscore": {
+     "source": 9228,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824628": {
+    "boxscore": {
+     "source": 8941,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824708": {
+    "boxscore": {
+     "source": 8571,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824869": {
+    "boxscore": {
+     "source": 10187,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824952": {
+    "boxscore": {
+     "source": 9748,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825033": {
+    "boxscore": {
+     "source": 8748,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-14": {
+  "schedule": 8231,
+  "games": {
+   "822765": {
+    "boxscore": {
+     "source": 9270,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823006": {
+    "boxscore": {
+     "source": 9955,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823575": {
+    "boxscore": {
+     "source": 8871,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823656": {
+    "boxscore": {
+     "source": 10135,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823981": {
+    "boxscore": {
+     "source": 8662,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824308": {
+    "boxscore": {
+     "source": 9197,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824386": {
+    "boxscore": {
+     "source": 9150,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824465": {
+    "boxscore": {
+     "source": 9061,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824629": {
+    "boxscore": {
+     "source": 8981,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825034": {
+    "boxscore": {
+     "source": 8757,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 10
+  },
+  "all_official_sources": false
+ },
+ "2026-09-15": {
+  "schedule": 8186,
+  "games": {
+   "822683": {
+    "boxscore": {
+     "source": 9571,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822762": {
+    "boxscore": {
+     "source": 9289,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822849": {
+    "boxscore": {
+     "source": 8601,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822925": {
+    "boxscore": {
+     "source": 9759,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823007": {
+    "boxscore": {
+     "source": 9977,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823333": {
+    "boxscore": {
+     "source": 9798,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823574": {
+    "boxscore": {
+     "source": 8864,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823654": {
+    "boxscore": {
+     "source": 10112,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823980": {
+    "boxscore": {
+     "source": 8658,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824143": {
+    "boxscore": {
+     "source": 9357,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824307": {
+    "boxscore": {
+     "source": 9204,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824384": {
+    "boxscore": {
+     "source": 9117,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824466": {
+    "boxscore": {
+     "source": 9029,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824627": {
+    "boxscore": {
+     "source": 8959,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825030": {
+    "boxscore": {
+     "source": 8773,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-16": {
+  "schedule": 8193,
+  "games": {
+   "822680": {
+    "boxscore": {
+     "source": 9541,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822763": {
+    "boxscore": {
+     "source": 9285,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822846": {
+    "boxscore": {
+     "source": 8606,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822926": {
+    "boxscore": {
+     "source": 9755,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823004": {
+    "boxscore": {
+     "source": 9711,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823332": {
+    "boxscore": {
+     "source": 9821,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823576": {
+    "boxscore": {
+     "source": 8872,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823655": {
+    "boxscore": {
+     "source": 10134,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823979": {
+    "boxscore": {
+     "source": 8647,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824140": {
+    "boxscore": {
+     "source": 9344,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824306": {
+    "boxscore": {
+     "source": 9217,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824382": {
+    "boxscore": {
+     "source": 9184,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824467": {
+    "boxscore": {
+     "source": 9056,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824626": {
+    "boxscore": {
+     "source": 8992,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825031": {
+    "boxscore": {
+     "source": 8737,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-17": {
+  "schedule": 8148,
+  "games": {
+   "822845": {
+    "boxscore": {
+     "source": 8562,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822924": {
+    "boxscore": {
+     "source": 9727,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823334": {
+    "boxscore": {
+     "source": 9794,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823573": {
+    "boxscore": {
+     "source": 9691,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823978": {
+    "boxscore": {
+     "source": 8659,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824141": {
+    "boxscore": {
+     "source": 9333,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824305": {
+    "boxscore": {
+     "source": 9174,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824464": {
+    "boxscore": {
+     "source": 9045,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824548": {
+    "boxscore": {
+     "source": 9274,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 9
+  },
+  "all_official_sources": false
+ },
+ "2026-09-18": {
+  "schedule": 8172,
+  "games": {
+   "822847": {
+    "boxscore": {
+     "source": 10034,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822923": {
+    "boxscore": {
+     "source": 8587,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823005": {
+    "boxscore": {
+     "source": 9605,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823252": {
+    "boxscore": {
+     "source": 9863,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823331": {
+    "boxscore": {
+     "source": 9414,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823572": {
+    "boxscore": {
+     "source": 9666,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823898": {
+    "boxscore": {
+     "source": 9500,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823977": {
+    "boxscore": {
+     "source": 8677,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824138": {
+    "boxscore": {
+     "source": 9384,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824303": {
+    "boxscore": {
+     "source": 9196,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824383": {
+    "boxscore": {
+     "source": 9171,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824463": {
+    "boxscore": {
+     "source": 8961,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824547": {
+    "boxscore": {
+     "source": 9244,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824790": {
+    "boxscore": {
+     "source": 8853,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825032": {
+    "boxscore": {
+     "source": 8738,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-19": {
+  "schedule": 8198,
+  "games": {
+   "822843": {
+    "boxscore": {
+     "source": 9972,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822921": {
+    "boxscore": {
+     "source": 8616,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823003": {
+    "boxscore": {
+     "source": 9573,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823249": {
+    "boxscore": {
+     "source": 9822,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823330": {
+    "boxscore": {
+     "source": 9425,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823571": {
+    "boxscore": {
+     "source": 9643,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823899": {
+    "boxscore": {
+     "source": 9482,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823976": {
+    "boxscore": {
+     "source": 8661,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824137": {
+    "boxscore": {
+     "source": 9380,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824304": {
+    "boxscore": {
+     "source": 9188,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824380": {
+    "boxscore": {
+     "source": 9143,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824461": {
+    "boxscore": {
+     "source": 8931,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824545": {
+    "boxscore": {
+     "source": 9250,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824788": {
+    "boxscore": {
+     "source": 8879,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825029": {
+    "boxscore": {
+     "source": 8783,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-20": {
+  "schedule": 8164,
+  "games": {
+   "822844": {
+    "boxscore": {
+     "source": 10052,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822922": {
+    "boxscore": {
+     "source": 8579,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823001": {
+    "boxscore": {
+     "source": 9569,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823247": {
+    "boxscore": {
+     "source": 9815,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823329": {
+    "boxscore": {
+     "source": 9392,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823570": {
+    "boxscore": {
+     "source": 9688,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823896": {
+    "boxscore": {
+     "source": 9489,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823975": {
+    "boxscore": {
+     "source": 8716,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824139": {
+    "boxscore": {
+     "source": 9387,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824300": {
+    "boxscore": {
+     "source": 9190,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824381": {
+    "boxscore": {
+     "source": 9139,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824462": {
+    "boxscore": {
+     "source": 8938,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824546": {
+    "boxscore": {
+     "source": 9279,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824789": {
+    "boxscore": {
+     "source": 8880,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "825028": {
+    "boxscore": {
+     "source": 8760,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15
+  },
+  "all_official_sources": false
+ },
+ "2026-09-21": {
+  "schedule": 8330,
+  "games": {
+   "823169": {
+    "boxscore": {
+     "source": 9957,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824221": {
+    "boxscore": {
+     "source": 9316,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824787": {
+    "boxscore": {
+     "source": 8886,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 3
+  },
+  "all_official_sources": false
+ },
+ "2026-09-22": {
+  "schedule": 8185,
+  "games": {
+   "822840": {
+    "boxscore": {
+     "source": 9664,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823089": {
+    "boxscore": {
+     "source": 9365,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823166": {
+    "boxscore": {
+     "source": 9911,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823328": {
+    "boxscore": {
+     "source": 9749,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823412": {
+    "boxscore": {
+     "source": 10166,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823494": {
+    "boxscore": {
+     "source": 10026,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823543": {
+    "boxscore": {
+     "source": 10033,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823897": {
+    "boxscore": {
+     "source": 9510,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824061": {
+    "boxscore": {
+     "source": 9453,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824222": {
+    "boxscore": {
+     "source": 9253,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824302": {
+    "boxscore": {
+     "source": 8767,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824624": {
+    "boxscore": {
+     "source": 8950,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824709": {
+    "boxscore": {
+     "source": 8599,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824785": {
+    "boxscore": {
+     "source": 8843,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824867": {
+    "boxscore": {
+     "source": 9037,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824953": {
+    "boxscore": {
+     "source": 8646,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 16
+  },
+  "all_official_sources": false
+ },
+ "2026-09-23": {
+  "schedule": 8147,
+  "games": {
+   "822841": {
+    "boxscore": {
+     "source": 9680,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823086": {
+    "boxscore": {
+     "source": 9351,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823168": {
+    "boxscore": {
+     "source": 9665,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823327": {
+    "boxscore": {
+     "source": 9801,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823410": {
+    "boxscore": {
+     "source": 10182,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823492": {
+    "boxscore": {
+     "source": 9960,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823894": {
+    "boxscore": {
+     "source": 9494,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824060": {
+    "boxscore": {
+     "source": 9411,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824223": {
+    "boxscore": {
+     "source": 9264,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824301": {
+    "boxscore": {
+     "source": 8739,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824625": {
+    "boxscore": {
+     "source": 8967,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824710": {
+    "boxscore": {
+     "source": 8561,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824784": {
+    "boxscore": {
+     "source": 8869,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824785": {
+    "boxscore": {
+     "source": 8843,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824868": {
+    "boxscore": {
+     "source": 9055,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824951": {
+    "boxscore": {
+     "source": 8660,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 16
+  },
+  "all_official_sources": false
+ },
+ "2026-09-24": {
+  "schedule": 8171,
+  "games": {
+   "822842": {
+    "boxscore": {
+     "source": 9698,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823087": {
+    "boxscore": {
+     "source": 8663,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823326": {
+    "boxscore": {
+     "source": 9805,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823411": {
+    "boxscore": {
+     "source": 10170,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823493": {
+    "boxscore": {
+     "source": 10032,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823895": {
+    "boxscore": {
+     "source": 9474,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824059": {
+    "boxscore": {
+     "source": 9433,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824298": {
+    "boxscore": {
+     "source": 8745,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824623": {
+    "boxscore": {
+     "source": 8940,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824707": {
+    "boxscore": {
+     "source": 8585,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824866": {
+    "boxscore": {
+     "source": 9053,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824950": {
+    "boxscore": {
+     "source": 9361,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 12
+  },
+  "all_official_sources": false
+ },
+ "2026-09-25": {
+  "schedule": 598,
+  "games": {
+   "822681": {
+    "boxscore": {
+     "source": 9584,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822760": {
+    "boxscore": {
+     "source": 9042,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823085": {
+    "boxscore": {
+     "source": 8654,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823167": {
+    "boxscore": {
+     "source": 9508,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823248": {
+    "boxscore": {
+     "source": 8776,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823409": {
+    "boxscore": {
+     "source": 10022,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823489": {
+    "boxscore": {
+     "source": 8882,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823491": {
+    "boxscore": {
+     "source": 8845,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823652": {
+    "boxscore": {
+     "source": 9975,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823735": {
+    "boxscore": {
+     "source": 9991,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823816": {
+    "boxscore": {
+     "source": 10241,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824058": {
+    "boxscore": {
+     "source": 9137,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824220": {
+    "boxscore": {
+     "source": 9280,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824544": {
+    "boxscore": {
+     "source": 9210,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824703": {
+    "boxscore": {
+     "source": 8609,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824706": {
+    "boxscore": {
+     "source": 8629,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824947": {
+    "boxscore": {
+     "source": 9341,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 17
+  },
+  "all_official_sources": false
+ },
+ "2026-09-26": {
+  "schedule": 8232,
+  "games": {
+   "822678": {
+    "boxscore": {
+     "source": 9585,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822759": {
+    "boxscore": {
+     "source": 9063,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823083": {
+    "boxscore": {
+     "source": 8671,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823165": {
+    "boxscore": {
+     "source": 9488,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823245": {
+    "boxscore": {
+     "source": 8755,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823407": {
+    "boxscore": {
+     "source": 10028,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823653": {
+    "boxscore": {
+     "source": 10044,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823733": {
+    "boxscore": {
+     "source": 10006,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823813": {
+    "boxscore": {
+     "source": 10159,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824057": {
+    "boxscore": {
+     "source": 9142,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824219": {
+    "boxscore": {
+     "source": 9258,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824543": {
+    "boxscore": {
+     "source": 9195,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824949": {
+    "boxscore": {
+     "source": 9352,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 13
+  },
+  "all_official_sources": false
+ },
+ "2026-09-27": {
+  "schedule": 599,
+  "games": {
+   "822679": {
+    "boxscore": {
+     "source": 9608,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "822761": {
+    "boxscore": {
+     "source": 9084,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823084": {
+    "boxscore": {
+     "source": 8648,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823164": {
+    "boxscore": {
+     "source": 9505,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823246": {
+    "boxscore": {
+     "source": 8758,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823408": {
+    "boxscore": {
+     "source": 10018,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823490": {
+    "boxscore": {
+     "source": null,
+     "status": "unavailable"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823650": {
+    "boxscore": {
+     "source": 10053,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823731": {
+    "boxscore": {
+     "source": 9993,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "823814": {
+    "boxscore": {
+     "source": 10211,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824055": {
+    "boxscore": {
+     "source": 9191,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824217": {
+    "boxscore": {
+     "source": 9292,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824542": {
+    "boxscore": {
+     "source": 9212,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824705": {
+    "boxscore": {
+     "source": 8590,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "824948": {
+    "boxscore": {
+     "source": 9373,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 15,
+   "boxscore": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-09-29": {
+  "schedule": 127,
+  "games": {
+   "849843": {
+    "boxscore": {
+     "source": 128,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849845": {
+    "boxscore": {
+     "source": 129,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849849": {
+    "boxscore": {
+     "source": 130,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849851": {
+    "boxscore": {
+     "source": 131,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 4
+  },
+  "all_official_sources": false
+ },
+ "2026-09-30": {
+  "schedule": 132,
+  "games": {
+   "849841": {
+    "boxscore": {
+     "source": 133,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849842": {
+    "boxscore": {
+     "source": 134,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849846": {
+    "boxscore": {
+     "source": 135,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849848": {
+    "boxscore": {
+     "source": 136,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 4
+  },
+  "all_official_sources": false
+ },
+ "2026-10-01": {
+  "schedule": 137,
+  "games": {
+   "849844": {
+    "boxscore": {
+     "source": 138,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-03": {
+  "schedule": 139,
+  "games": {
+   "849828": {
+    "boxscore": {
+     "source": 140,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849829": {
+    "boxscore": {
+     "source": 141,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849830": {
+    "boxscore": {
+     "source": 142,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849835": {
+    "boxscore": {
+     "source": 143,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 4
+  },
+  "all_official_sources": false
+ },
+ "2026-10-04": {
+  "schedule": 144,
+  "games": {
+   "849823": {
+    "boxscore": {
+     "source": 145,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849825": {
+    "boxscore": {
+     "source": 146,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 2
+  },
+  "all_official_sources": false
+ },
+ "2026-10-05": {
+  "schedule": 147,
+  "games": {
+   "849834": {
+    "boxscore": {
+     "source": 148,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849839": {
+    "boxscore": {
+     "source": 149,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 2
+  },
+  "all_official_sources": false
+ },
+ "2026-10-06": {
+  "schedule": 150,
+  "games": {
+   "849819": {
+    "boxscore": {
+     "source": 151,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849826": {
+    "boxscore": {
+     "source": 152,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 2
+  },
+  "all_official_sources": false
+ },
+ "2026-10-07": {
+  "schedule": 153,
+  "games": {
+   "849822": {
+    "boxscore": {
+     "source": 154,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849827": {
+    "boxscore": {
+     "source": 155,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849833": {
+    "boxscore": {
+     "source": 156,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849838": {
+    "boxscore": {
+     "source": 157,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 4
+  },
+  "all_official_sources": false
+ },
+ "2026-10-08": {
+  "schedule": 158,
+  "games": {
+   "849832": {
+    "boxscore": {
+     "source": 159,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-10": {
+  "schedule": 160,
+  "games": {
+   "849831": {
+    "boxscore": {
+     "source": 161,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-11": {
+  "schedule": 162,
+  "games": {
+   "849809": {
+    "boxscore": {
+     "source": 163,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-12": {
+  "schedule": 164,
+  "games": {
+   "849812": {
+    "boxscore": {
+     "source": 165,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849820": {
+    "boxscore": {
+     "source": 166,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 2
+  },
+  "all_official_sources": false
+ },
+ "2026-10-13": {
+  "schedule": 167,
+  "games": {
+   "849813": {
+    "boxscore": {
+     "source": 168,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-14": {
+  "schedule": 169,
+  "games": {
+   "849811": {
+    "boxscore": {
+     "source": 170,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-15": {
+  "schedule": 171,
+  "games": {
+   "849810": {
+    "boxscore": {
+     "source": 172,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   },
+   "849818": {
+    "boxscore": {
+     "source": 173,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 2
+  },
+  "all_official_sources": false
+ },
+ "2026-10-17": {
+  "schedule": 174,
+  "games": {
+   "849816": {
+    "boxscore": {
+     "source": 175,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-18": {
+  "schedule": 176,
+  "games": {
+   "849817": {
+    "boxscore": {
+     "source": 177,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-19": {
+  "schedule": 178,
+  "games": {
+   "849815": {
+    "boxscore": {
+     "source": 179,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-23": {
+  "schedule": 198,
+  "games": {
+   "849805": {
+    "boxscore": {
+     "source": 199,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-24": {
+  "schedule": 200,
+  "games": {
+   "849802": {
+    "boxscore": {
+     "source": 201,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-26": {
+  "schedule": 202,
+  "games": {
+   "849804": {
+    "boxscore": {
+     "source": 203,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ },
+ "2026-10-27": {
+  "schedule": 204,
+  "games": {
+   "849803": {
+    "boxscore": {
+     "source": 205,
+     "status": "qualified_source"
+    },
+    "playByPlay": {
+     "source": null,
+     "status": "unavailable"
+    }
+   }
+  },
+  "missing": {
+   "playByPlay": 1
+  },
+  "all_official_sources": false
+ }
+}

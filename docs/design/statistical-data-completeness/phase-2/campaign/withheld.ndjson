@@ -24,3 +24,7 @@
 {"day": "2024-06-23", "game": 746862, "reason": "Unqualified game participant or inconsistent official line: 746862"}
 {"day": "2024-07-28", "games": [744902, 745063, 745145, 745305, 745550, 745795, 745961, 746195, 746274, 746364, 746445, 746770, 746929, 747008, 747173], "reason": "Unqualified game participant or inconsistent official line: 744902", "scope": "combined"}
 {"day": "2024-07-28", "game": 744902, "reason": "Unqualified game participant or inconsistent official line: 744902"}
+{"day": "2024-08-24", "games": [744890, 745218, 745377, 745457, 745617, 745703, 745868, 746022, 746108, 746271, 746599, 746756, 746917, 746996, 747077], "reason": "Final 745457 refused its selected pitch projection", "scope": "combined"}
+{"day": "2024-08-24", "game": 745457, "reason": "Final 745457 refused its selected pitch projection"}
+{"day": "2024-08-25", "games": [744892, 745212, 745376, 745459, 745618, 745706, 745863, 746023, 746106, 746263, 746595, 746754, 746918, 746994, 747078], "reason": "Unqualified game participant or inconsistent official line: 745212", "scope": "combined"}
+{"day": "2024-08-25", "game": 745212, "reason": "Unqualified game participant or inconsistent official line: 745212"}
