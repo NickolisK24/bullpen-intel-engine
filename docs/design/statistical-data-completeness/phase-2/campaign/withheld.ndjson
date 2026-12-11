@@ -52,3 +52,6 @@
 {"day": "2025-08-20", "games": [776652, 776656, 776658, 776659, 776660, 776661, 776662, 776663, 776664, 776665, 776666, 776669, 776670, 776673], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
 {"day": "2025-08-25", "games": [776589, 776590, 776592, 776593, 776594, 776595, 776596, 776597, 776598, 776599, 776600, 776601, 776604], "reason": "Unqualified game participant or inconsistent official line: 776604", "scope": "combined"}
 {"day": "2025-08-25", "game": 776604, "reason": "Unqualified game participant or inconsistent official line: 776604"}
+{"day": "2025-09-10", "games": [776373, 776374, 776375, 776376, 776377, 776378, 776379, 776380, 776381, 776382, 776383, 776384, 776385, 776386, 776387], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2025-09-12", "games": [776345, 776350, 776351, 776352, 776353, 776354, 776355, 776356, 776357, 776358, 776359, 776360, 776361, 776363, 776366], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2025-09-23", "games": [776207, 776208, 776209, 776210, 776211, 776212, 776213, 776214, 776215, 776216, 776217, 776218, 776219, 776223, 776224], "reason": "Pitch order or ownership disagrees", "scope": "combined"}

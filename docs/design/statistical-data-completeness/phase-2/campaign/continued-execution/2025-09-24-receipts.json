@@ -1,0 +1,111 @@
+[
+  {
+    "receipt": 103756,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 129,
+      "provider_lines": 129,
+      "thrown_pitch_rows": 4294,
+      "automatic_calls": 22,
+      "differences": [],
+      "source": {
+        "id": 57856,
+        "sha256": "a9122947fa12e0599a1f00974666dc7bbaff2cced0e7fff3b6b4557521e7be78",
+        "acquired": "2026-12-11T21:57:37.725258+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4294,
+      "known": {
+        "release_speed": 4294,
+        "effective_speed": 4294,
+        "release_spin_rate": 4294,
+        "spin_axis": 4294,
+        "pfx_x": 4294,
+        "pfx_z": 4294,
+        "release_pos_x": 4294,
+        "release_pos_y": 4294,
+        "release_pos_z": 4294,
+        "release_extension": 4294,
+        "plate_x": 4294,
+        "plate_z": 4294,
+        "sz_top": 4294,
+        "sz_bot": 4294,
+        "arm_angle": 4290,
+        "api_break_z_with_gravity": 4294,
+        "api_break_x_arm": 4294
+      },
+      "agreed": {
+        "pitch_type": 4294,
+        "release_speed": 4294
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          776193,
+          47,
+          5,
+          4
+        ],
+        [
+          776199,
+          44,
+          3,
+          2
+        ],
+        [
+          776199,
+          44,
+          4,
+          3
+        ],
+        [
+          776199,
+          44,
+          5,
+          4
+        ],
+        [
+          776199,
+          44,
+          6,
+          5
+        ],
+        [
+          776205,
+          20,
+          4,
+          3
+        ],
+        [
+          776205,
+          20,
+          5,
+          4
+        ],
+        [
+          776205,
+          20,
+          6,
+          5
+        ]
+      ],
+      "final_sources": [
+        8622,
+        9058,
+        9747,
+        10214,
+        10332,
+        57831,
+        57833,
+        57835,
+        57837,
+        57839,
+        57841,
+        57843,
+        57846,
+        57850,
+        57852
+      ]
+    }
+  }
+]

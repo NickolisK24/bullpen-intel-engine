@@ -1,0 +1,105 @@
+[
+  {
+    "receipt": 103717,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 140,
+      "provider_lines": 140,
+      "thrown_pitch_rows": 4487,
+      "automatic_calls": 21,
+      "differences": [],
+      "source": {
+        "id": 57752,
+        "sha256": "4f734e1b05c40a6a6200ab152d40251a7720415775ccc44463ca86b66d670e0b",
+        "acquired": "2026-12-11T21:48:38.068389+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4487,
+      "known": {
+        "release_speed": 4487,
+        "effective_speed": 4487,
+        "release_spin_rate": 4487,
+        "spin_axis": 4487,
+        "pfx_x": 4487,
+        "pfx_z": 4487,
+        "release_pos_x": 4487,
+        "release_pos_y": 4487,
+        "release_pos_z": 4487,
+        "release_extension": 4487,
+        "plate_x": 4487,
+        "plate_z": 4487,
+        "sz_top": 4487,
+        "sz_bot": 4487,
+        "arm_angle": 4487,
+        "api_break_z_with_gravity": 4487,
+        "api_break_x_arm": 4487
+      },
+      "agreed": {
+        "pitch_type": 4487,
+        "release_speed": 4487
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          776259,
+          35,
+          2,
+          1
+        ],
+        [
+          776259,
+          35,
+          3,
+          2
+        ],
+        [
+          776259,
+          35,
+          4,
+          3
+        ],
+        [
+          776259,
+          71,
+          2,
+          1
+        ],
+        [
+          776259,
+          71,
+          3,
+          2
+        ],
+        [
+          776259,
+          71,
+          4,
+          3
+        ],
+        [
+          776262,
+          57,
+          7,
+          6
+        ]
+      ],
+      "final_sources": [
+        8623,
+        9644,
+        9893,
+        10307,
+        57726,
+        57729,
+        57731,
+        57733,
+        57735,
+        57738,
+        57740,
+        57742,
+        57744,
+        57747,
+        57750
+      ]
+    }
+  }
+]

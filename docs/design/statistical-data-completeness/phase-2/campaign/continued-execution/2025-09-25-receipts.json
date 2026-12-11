@@ -1,0 +1,99 @@
+[
+  {
+    "receipt": 103758,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 104,
+      "provider_lines": 104,
+      "thrown_pitch_rows": 3401,
+      "automatic_calls": 12,
+      "differences": [],
+      "source": {
+        "id": 57876,
+        "sha256": "39fed147dbc7b65b39c02d37f29d9e7bd072e88b31bb3f691957632fcc8b876c",
+        "acquired": "2026-12-11T22:03:34.327063+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 3401,
+      "known": {
+        "release_speed": 3401,
+        "effective_speed": 3400,
+        "release_spin_rate": 3401,
+        "spin_axis": 3401,
+        "pfx_x": 3401,
+        "pfx_z": 3401,
+        "release_pos_x": 3401,
+        "release_pos_y": 3401,
+        "release_pos_z": 3401,
+        "release_extension": 3401,
+        "plate_x": 3401,
+        "plate_z": 3401,
+        "sz_top": 3401,
+        "sz_bot": 3401,
+        "arm_angle": 3401,
+        "api_break_z_with_gravity": 3401,
+        "api_break_x_arm": 3401
+      },
+      "agreed": {
+        "pitch_type": 3400,
+        "release_speed": 3401
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 776178,
+          "pa": 68,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 57858,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "CH",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          776183,
+          65,
+          4,
+          3
+        ],
+        [
+          776183,
+          65,
+          5,
+          4
+        ],
+        [
+          776186,
+          15,
+          2,
+          1
+        ],
+        [
+          776186,
+          15,
+          3,
+          2
+        ]
+      ],
+      "final_sources": [
+        8807,
+        9611,
+        9927,
+        9985,
+        10325,
+        57857,
+        57860,
+        57862,
+        57865,
+        57867,
+        57869,
+        57872
+      ]
+    }
+  }
+]
