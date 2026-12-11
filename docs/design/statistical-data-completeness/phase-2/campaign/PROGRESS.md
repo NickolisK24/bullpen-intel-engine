@@ -35,3 +35,7 @@ The retained-evidence replay recovered all eight withheld games. All 32 games no
 ## Savant measurement agreement and two resumed checkpoints
 
 Released independent pitch-identity and measurement checks at `2935212e76d38bbf4291cbf22a2ee1da80d9872d` including explicit batter-timeout handling. All four held or review-targeted Savant dates passed, and six prior receipts were superseded. Two resumed checkpoints added 4,867 qualified pitches. The frozen campaign now covers 51 games with 13,551 added qualified pitches. All six acquired daily scopes reconcile. Bulk dispatch paused at the shared organization egress forecast, with 15,900 scopes pending. [Production and financial report](matcher-integrity/REPORT.md)
+
+### September 2024 milestone under the $20 total authorization
+
+The September 9, 12 and 16 slates added 27 officially reconciled games, 219 selected pitcher appearances, 7,369 thrown pitches and 1,883 public batter rows. The independent production census found 164,740 qualified pitches, 4,998 pitch sequences and 11,060 batter sequences across the existing 63,511 appearances. All 53 new requests were retained. September 12 qualified as a complete Savant date. September 9 and 16 retained their daily sources for the unmapped automatic-ball and pitchout descriptions. Official Game Log verification passed for all 27 games. The closing checks verified Phase 1 signatures, the signed publication chain, account continuity and restored database permissions. [Milestone evidence](continued-execution/september-milestone/population.json)

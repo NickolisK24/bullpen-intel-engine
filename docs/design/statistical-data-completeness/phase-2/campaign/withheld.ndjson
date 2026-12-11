@@ -11,3 +11,5 @@
 {"day": "2025-03-28", "games": [778518, 778541, 778542, 778543, 778544, 778548, 778549, 778550, 778560], "reason": "Final 778518 refused its selected pitch projection", "scope": "combined"}
 {"day": "2025-03-28", "game": 778518, "reason": "Final 778518 refused its selected pitch projection"}
 {"day": "2024-08-19", "games": [744898, 744976, 745294, 745380, 745620, 745780, 746027, 746109, 746270, 746351], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2024-09-09", "games": [744888, 745454, 745534, 745698, 745860, 746101, 746746, 746909, 747090], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2024-09-16", "games": [745130, 745367, 745773, 745939, 746179, 746260, 746502, 746588, 746828, 747067], "reason": "Pitch call or outcome disagrees", "scope": "combined"}

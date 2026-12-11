@@ -1,34 +1,37 @@
 {
   "manifest_sha256": "41f9c3cf71e909f0f2f67c27e23e167fc611f17d4db78f4ffd5101509c401f28",
   "manifest": "../scale-validation/remaining-requests.csv.gz",
-  "status": "paused_at_shared_organization_egress_forecast",
+  "status": "running",
   "approved": {
     "pbp": 8334,
     "box": 6869,
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "pbp": 51,
-    "box": 44,
-    "savant": 6
+    "box": 79,
+    "pbp": 93,
+    "savant": 11
   },
   "pending": {
-    "pbp": 8283,
-    "box": 6825,
-    "savant": 792
+    "pbp": 8241,
+    "box": 6790,
+    "savant": 787
   },
-  "pending_total": 15900,
+  "pending_total": 15818,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 7,
-  "completed_bulk_checkpoints": 6,
-  "games_presented": 51,
-  "qualified_games": 51,
-  "qualified_appearances_added": 392,
-  "qualified_pitches_added": 13551,
-  "qualified_pa_added": 3521,
+  "existing_boxes_reused": 14,
+  "completed_bulk_checkpoints": 11,
+  "games_presented": 93,
+  "qualified_games": 93,
+  "qualified_appearances_added": 718,
+  "qualified_pitches_added": 25045,
+  "qualified_pa_added": 5404,
   "withheld_official_games": [],
-  "withheld_daily_scopes": [],
+  "withheld_daily_scopes": [
+    "2024-09-09",
+    "2024-09-16"
+  ],
   "approved_checkpoint_targets": 709,
   "temporary_permissions_used": 0,
   "qualified_daily_scopes": [
@@ -36,9 +39,16 @@
     "2024-06-17",
     "2024-08-05",
     "2024-08-19",
+    "2024-09-12",
     "2025-03-28",
+    "2025-04-03",
+    "2025-04-14",
     "2026-03-27"
   ],
   "retained_reconciliation_report": "reconciliation/REPORT.md",
-  "matcher_report": "matcher-integrity/REPORT.md"
+  "matcher_report": "matcher-integrity/REPORT.md",
+  "financial_authorization_usd": 20,
+  "retained_source_scopes": 183,
+  "withheld_or_refused_requests": 0,
+  "qualified_pa_census": "continued-execution/september-milestone/population.json"
 }
