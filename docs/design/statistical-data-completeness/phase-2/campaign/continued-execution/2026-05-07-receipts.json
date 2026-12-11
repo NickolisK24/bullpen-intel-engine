@@ -1,0 +1,112 @@
+[
+  {
+    "receipt": 102701,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 91,
+      "provider_lines": 91,
+      "thrown_pitch_rows": 2970,
+      "automatic_calls": 7,
+      "differences": [],
+      "source": {
+        "id": 52150,
+        "sha256": "675b3e8748afb725727915008a2c8a59e315896ec36afef31d2d0a2b853d8763",
+        "acquired": "2026-12-11T13:38:43.110666+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 2970,
+      "known": {
+        "release_speed": 2970,
+        "effective_speed": 2968,
+        "release_spin_rate": 2965,
+        "spin_axis": 2965,
+        "pfx_x": 2970,
+        "pfx_z": 2970,
+        "release_pos_x": 2970,
+        "release_pos_y": 2970,
+        "release_pos_z": 2970,
+        "release_extension": 2969,
+        "plate_x": 2970,
+        "plate_z": 2970,
+        "sz_top": 2970,
+        "sz_bot": 2970,
+        "arm_angle": 2969,
+        "api_break_z_with_gravity": 2970,
+        "api_break_x_arm": 2970
+      },
+      "agreed": {
+        "pitch_type": 2970,
+        "release_speed": 2970
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          822741,
+          4,
+          3,
+          2
+        ],
+        [
+          822741,
+          4,
+          4,
+          3
+        ],
+        [
+          824681,
+          43,
+          2,
+          1
+        ],
+        [
+          824681,
+          43,
+          3,
+          2
+        ],
+        [
+          824681,
+          43,
+          4,
+          3
+        ],
+        [
+          824681,
+          43,
+          5,
+          4
+        ],
+        [
+          825090,
+          9,
+          2,
+          1
+        ],
+        [
+          825090,
+          9,
+          3,
+          2
+        ],
+        [
+          825090,
+          9,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        8642,
+        8936,
+        9102,
+        9199,
+        10124,
+        10334,
+        52137,
+        52139,
+        52143,
+        52148
+      ]
+    }
+  }
+]

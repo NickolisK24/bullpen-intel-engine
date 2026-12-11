@@ -1,0 +1,126 @@
+[
+  {
+    "receipt": 102690,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 45,
+      "provider_lines": 45,
+      "thrown_pitch_rows": 1756,
+      "automatic_calls": 10,
+      "differences": [],
+      "source": {
+        "id": 52067,
+        "sha256": "fbff9ab504245db22ac19038a090c98ce0cf75b748308e20553d602b987e813e",
+        "acquired": "2026-12-11T13:25:40.091559+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 1756,
+      "known": {
+        "release_speed": 1753,
+        "effective_speed": 1755,
+        "release_spin_rate": 1754,
+        "spin_axis": 1754,
+        "pfx_x": 1755,
+        "pfx_z": 1755,
+        "release_pos_x": 1755,
+        "release_pos_y": 1755,
+        "release_pos_z": 1755,
+        "release_extension": 1755,
+        "plate_x": 1755,
+        "plate_z": 1755,
+        "sz_top": 1755,
+        "sz_bot": 1755,
+        "arm_angle": 1755,
+        "api_break_z_with_gravity": 1755,
+        "api_break_x_arm": 1755
+      },
+      "agreed": {
+        "pitch_type": 1755,
+        "release_speed": 1753
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 823319,
+          "pa": 83,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 52058,
+          "fields": {
+            "release_speed": {
+              "status": "disagreement",
+              "official": 96.9,
+              "savant": "97"
+            }
+          }
+        },
+        {
+          "game_pk": 823565,
+          "pa": 46,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 52060,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 823565,
+          "pa": 59,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 52060,
+          "fields": {
+            "release_speed": {
+              "status": "disagreement",
+              "official": 89.9,
+              "savant": "89.8"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823319,
+          81,
+          2,
+          1
+        ],
+        [
+          823319,
+          81,
+          3,
+          2
+        ],
+        [
+          823319,
+          81,
+          4,
+          3
+        ],
+        [
+          823319,
+          81,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        9099,
+        10146,
+        52057,
+        52059,
+        52061,
+        52065
+      ]
+    }
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "receipt": 102692,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 75,
+      "provider_lines": 75,
+      "thrown_pitch_rows": 3038,
+      "automatic_calls": 1,
+      "differences": [],
+      "source": {
+        "id": 52085,
+        "sha256": "c187c0d54457958735be000e820a961be6307a2d6e433ab3bbd7e01a8732ee53",
+        "acquired": "2026-12-11T13:26:52.924581+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 3038,
+      "known": {
+        "release_speed": 3036,
+        "effective_speed": 3035,
+        "release_spin_rate": 3036,
+        "spin_axis": 3036,
+        "pfx_x": 3036,
+        "pfx_z": 3036,
+        "release_pos_x": 3036,
+        "release_pos_y": 3036,
+        "release_pos_z": 3036,
+        "release_extension": 3036,
+        "plate_x": 3036,
+        "plate_z": 3036,
+        "sz_top": 3036,
+        "sz_bot": 3036,
+        "arm_angle": 3036,
+        "api_break_z_with_gravity": 3036,
+        "api_break_x_arm": 3036
+      },
+      "agreed": {
+        "pitch_type": 3036,
+        "release_speed": 3036
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 823400,
+          "pa": 84,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 52073,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 823400,
+          "pa": 84,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 52073,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823964,
+          11,
+          2,
+          1
+        ],
+        [
+          823964,
+          11,
+          3,
+          2
+        ],
+        [
+          823964,
+          11,
+          4,
+          3
+        ],
+        [
+          823964,
+          11,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        8620,
+        10230,
+        10283,
+        52068,
+        52070,
+        52072,
+        52074,
+        52076,
+        52079,
+        52083
+      ]
+    }
+  }
+]
