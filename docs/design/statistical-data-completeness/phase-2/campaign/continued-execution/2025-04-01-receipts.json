@@ -1,0 +1,94 @@
+[
+  {
+    "receipt": 103002,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 113,
+      "provider_lines": 113,
+      "thrown_pitch_rows": 3690,
+      "automatic_calls": 14,
+      "differences": [],
+      "source": {
+        "id": 53724,
+        "sha256": "e48a7ef9c37545f77be8c10eefd87a246834c3cc4e5c047e2f863603cf7ec6ca",
+        "acquired": "2026-12-11T16:42:16.690220+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 3690,
+      "known": {
+        "release_speed": 3690,
+        "effective_speed": 3690,
+        "release_spin_rate": 3690,
+        "spin_axis": 3690,
+        "pfx_x": 3690,
+        "pfx_z": 3690,
+        "release_pos_x": 3690,
+        "release_pos_y": 3690,
+        "release_pos_z": 3690,
+        "release_extension": 3690,
+        "plate_x": 3690,
+        "plate_z": 3690,
+        "sz_top": 3690,
+        "sz_bot": 3690,
+        "arm_angle": 3689,
+        "api_break_z_with_gravity": 3690,
+        "api_break_x_arm": 3690
+      },
+      "agreed": {
+        "pitch_type": 3689,
+        "release_speed": 3690
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 778498,
+          "pa": 61,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 53723,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          778497,
+          33,
+          3,
+          2
+        ],
+        [
+          778497,
+          33,
+          4,
+          3
+        ],
+        [
+          778497,
+          33,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        9118,
+        9854,
+        53700,
+        53702,
+        53704,
+        53706,
+        53708,
+        53710,
+        53712,
+        53714,
+        53717,
+        53719,
+        53721
+      ]
+    }
+  }
+]

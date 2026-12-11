@@ -109,3 +109,11 @@ Production verified 362,795 selected pitches in 10,675 appearances across 1,288 
 ### Checkpoints through 2024-09-28
 
 Production verified 436,112 selected pitches in 12,889 appearances across 1,550 games. 18,951 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2024-09-28/population.json) · [Signed recovery](continued-execution/registered-through-2024-09-28/recovery.txt) · [Database security](continued-execution/registered-through-2024-09-28/security.txt)
+
+### Checkpoints through 2024-10-28
+
+Production verified 437,517 selected pitches in 12,945 appearances across 1,556 games. 19,007 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2024-10-28/population.json) · [Signed recovery](continued-execution/registered-through-2024-10-28/recovery.txt) · [Database security](continued-execution/registered-through-2024-10-28/security.txt)
+
+### Checkpoints through 2025-03-29
+
+Production verified 441,736 selected pitches in 13,078 appearances across 1,571 games. 19,140 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2025-03-29/population.json) · [Signed recovery](continued-execution/registered-through-2025-03-29/recovery.txt) · [Database security](continued-execution/registered-through-2025-03-29/security.txt)
