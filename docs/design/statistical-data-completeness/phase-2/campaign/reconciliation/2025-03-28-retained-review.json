@@ -1,0 +1,138 @@
+{
+  "day": "2025-03-28",
+  "source": 47159,
+  "deployed": {
+    "field_denominator": 2510,
+    "automatic_calls": 4,
+    "automatic_call_ordinal_adjustments": [
+      [
+        778541,
+        66,
+        2,
+        1
+      ],
+      [
+        778541,
+        66,
+        3,
+        2
+      ],
+      [
+        778541,
+        66,
+        4,
+        3
+      ],
+      [
+        778541,
+        66,
+        5,
+        4
+      ],
+      [
+        778548,
+        23,
+        2,
+        1
+      ],
+      [
+        778548,
+        23,
+        3,
+        2
+      ],
+      [
+        778548,
+        23,
+        4,
+        3
+      ]
+    ],
+    "known": {
+      "release_speed": 2510,
+      "effective_speed": 2509,
+      "release_spin_rate": 2510,
+      "spin_axis": 2510,
+      "pfx_x": 2510,
+      "pfx_z": 2510,
+      "release_pos_x": 2510,
+      "release_pos_y": 2510,
+      "release_pos_z": 2510,
+      "release_extension": 2510,
+      "plate_x": 2510,
+      "plate_z": 2510,
+      "sz_top": 2510,
+      "sz_bot": 2510,
+      "arm_angle": 2510,
+      "api_break_z_with_gravity": 2510,
+      "api_break_x_arm": 2510
+    }
+  },
+  "proposed": {
+    "field_denominator": 2510,
+    "automatic_calls": 4,
+    "automatic_call_ordinal_adjustments": [
+      [
+        778541,
+        66,
+        2,
+        1
+      ],
+      [
+        778541,
+        66,
+        3,
+        2
+      ],
+      [
+        778541,
+        66,
+        4,
+        3
+      ],
+      [
+        778541,
+        66,
+        5,
+        4
+      ],
+      [
+        778548,
+        23,
+        2,
+        1
+      ],
+      [
+        778548,
+        23,
+        3,
+        2
+      ],
+      [
+        778548,
+        23,
+        4,
+        3
+      ]
+    ],
+    "known": {
+      "release_speed": 2510,
+      "effective_speed": 2509,
+      "release_spin_rate": 2510,
+      "spin_axis": 2510,
+      "pfx_x": 2510,
+      "pfx_z": 2510,
+      "release_pos_x": 2510,
+      "release_pos_y": 2510,
+      "release_pos_z": 2510,
+      "release_extension": 2510,
+      "plate_x": 2510,
+      "plate_z": 2510,
+      "sz_top": 2510,
+      "sz_bot": 2510,
+      "arm_angle": 2510,
+      "api_break_z_with_gravity": 2510,
+      "api_break_x_arm": 2510
+    }
+  }
+}

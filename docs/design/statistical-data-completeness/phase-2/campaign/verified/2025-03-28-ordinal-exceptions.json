@@ -1,0 +1,112 @@
+[
+  {
+    "game": 778548,
+    "pa": 23,
+    "official_source": 47153,
+    "savant_source": 47159,
+    "events": [
+      [
+        0,
+        "Automatic Ball - Pitcher Pitch Timer Violation",
+        null
+      ],
+      [
+        1,
+        "Ball",
+        79.9
+      ],
+      [
+        2,
+        "Ball",
+        87.0
+      ],
+      [
+        3,
+        "Ball",
+        91.5
+      ]
+    ],
+    "savant": [
+      [
+        1,
+        "automatic_ball",
+        ""
+      ],
+      [
+        2,
+        "ball",
+        "79.9"
+      ],
+      [
+        3,
+        "ball",
+        "87"
+      ],
+      [
+        4,
+        "ball",
+        "91.5"
+      ]
+    ]
+  },
+  {
+    "game": 778541,
+    "pa": 66,
+    "official_source": 47145,
+    "savant_source": 47159,
+    "events": [
+      [
+        0,
+        "Automatic Ball - Pitcher Pitch Timer Violation",
+        null
+      ],
+      [
+        1,
+        "Ball",
+        92.7
+      ],
+      [
+        2,
+        "Ball",
+        96.3
+      ],
+      [
+        3,
+        "Called Strike",
+        91.9
+      ],
+      [
+        4,
+        "In play, out(s)",
+        91.9
+      ]
+    ],
+    "savant": [
+      [
+        1,
+        "automatic_ball",
+        "93.9"
+      ],
+      [
+        2,
+        "ball",
+        "92.7"
+      ],
+      [
+        3,
+        "ball",
+        "96.3"
+      ],
+      [
+        4,
+        "called_strike",
+        "91.9"
+      ],
+      [
+        5,
+        "hit_into_play",
+        "91.9"
+      ]
+    ]
+  }
+]

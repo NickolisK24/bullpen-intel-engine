@@ -1,2 +1,7 @@
 {"target": "batch.py", "scope": "2026-03-27", "rx": 15968982, "tx": 20269905, "sockets": 103, "unmeasured": 0}
 {"target": "batch.py", "scope": "2025-03-28", "rx": 14865216, "tx": 21641952, "sockets": 115, "unmeasured": 0}
+{"target": "benchmark-readback.py", "scope": "2026-03-27", "rx": 5811121, "tx": 10946, "sockets": 1, "unmeasured": 0}
+{"target": "official.py", "scope": "2024-04-04", "rx": 0, "tx": 0, "sockets": 0, "unmeasured": 0}
+{"target": "official.py", "scope": "2024-04-04", "rx": 5642456, "tx": 1768656, "sockets": 3, "unmeasured": 0}
+{"target": "official.py", "scope": "2024-06-17", "rx": 9089786, "tx": 1370121, "sockets": 3, "unmeasured": 0}
+{"target": "official.py", "scope": "2025-03-28", "rx": 9084272, "tx": 656242, "sockets": 3, "unmeasured": 0}

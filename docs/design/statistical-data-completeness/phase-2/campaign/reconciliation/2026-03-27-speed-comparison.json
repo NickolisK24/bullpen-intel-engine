@@ -1,0 +1,22 @@
+{
+  "day": "2026-03-27",
+  "source": 47141,
+  "compared": 2246,
+  "shifted": 4,
+  "unmeasured": 0,
+  "mismatching": 1,
+  "shifted_disagreements": 0,
+  "unpaired_pa": 0,
+  "examples": [
+    {
+      "game": 824946,
+      "pa": 53,
+      "official_pitch": 3,
+      "savant_pitch": 3,
+      "official": 83.6,
+      "savant": 83.5,
+      "official_receipt": 47140,
+      "savant_receipt": 47141
+    }
+  ]
+}

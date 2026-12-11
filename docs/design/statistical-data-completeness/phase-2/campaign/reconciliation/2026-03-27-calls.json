@@ -1,0 +1,20 @@
+{
+  "day": "2026-03-27",
+  "source": 47141,
+  "compared": 2246,
+  "unpaired_pa": 0,
+  "call_counts": {
+    "('F', 'foul')": 413,
+    "('B', 'ball')": 771,
+    "('T', 'foul_tip')": 12,
+    "('S', 'swinging_strike')": 274,
+    "('W', 'swinging_strike_blocked')": 14,
+    "('X', 'hit_into_play')": 253,
+    "('C', 'called_strike')": 355,
+    "('E', 'hit_into_play')": 33,
+    "('D', 'hit_into_play')": 71,
+    "('*B', 'blocked_ball')": 44,
+    "('H', 'hit_by_pitch')": 4,
+    "('L', 'foul_bunt')": 2
+  }
+}

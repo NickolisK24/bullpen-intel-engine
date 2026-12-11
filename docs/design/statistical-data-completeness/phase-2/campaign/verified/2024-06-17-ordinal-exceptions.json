@@ -1,0 +1,172 @@
+[
+  {
+    "game": 746868,
+    "pa": 81,
+    "official_source": 47122,
+    "savant_source": 47125,
+    "events": [
+      [
+        0,
+        "Automatic Strike - Batter Pitch Timer Violation",
+        null
+      ],
+      [
+        1,
+        "Ball",
+        93.9
+      ],
+      [
+        2,
+        "Ball",
+        82.0
+      ],
+      [
+        3,
+        "Foul Tip",
+        92.5
+      ],
+      [
+        4,
+        "Foul",
+        92.6
+      ],
+      [
+        5,
+        "Foul",
+        82.7
+      ],
+      [
+        6,
+        "In play, out(s)",
+        81.5
+      ]
+    ],
+    "savant": [
+      [
+        1,
+        "automatic_strike",
+        ""
+      ],
+      [
+        2,
+        "ball",
+        "93.9"
+      ],
+      [
+        3,
+        "ball",
+        "82"
+      ],
+      [
+        4,
+        "foul_tip",
+        "92.5"
+      ],
+      [
+        5,
+        "foul",
+        "92.6"
+      ],
+      [
+        6,
+        "foul",
+        "82.7"
+      ],
+      [
+        7,
+        "hit_into_play",
+        "81.5"
+      ]
+    ]
+  },
+  {
+    "game": 746868,
+    "pa": 48,
+    "official_source": 47122,
+    "savant_source": 47125,
+    "events": [
+      [
+        0,
+        "Automatic Strike - Batter Pitch Timer Violation",
+        null
+      ],
+      [
+        1,
+        "Swinging Strike (Blocked)",
+        85.4
+      ],
+      [
+        2,
+        "Swinging Strike (Blocked)",
+        85.5
+      ]
+    ],
+    "savant": [
+      [
+        1,
+        "automatic_strike",
+        ""
+      ],
+      [
+        2,
+        "swinging_strike_blocked",
+        "85.4"
+      ],
+      [
+        3,
+        "swinging_strike_blocked",
+        "85.5"
+      ]
+    ]
+  },
+  {
+    "game": 745005,
+    "pa": 1,
+    "official_source": 47112,
+    "savant_source": 47125,
+    "events": [
+      [
+        1,
+        "Ball",
+        95.5
+      ],
+      [
+        2,
+        "Called Strike",
+        95.4
+      ],
+      [
+        2,
+        "Automatic Ball - Pitcher Pitch Timer Violation",
+        null
+      ],
+      [
+        3,
+        "In play, no out",
+        88.5
+      ]
+    ],
+    "savant": [
+      [
+        1,
+        "ball",
+        "95.5"
+      ],
+      [
+        2,
+        "called_strike",
+        "95.4"
+      ],
+      [
+        3,
+        "automatic_ball",
+        "87.7"
+      ],
+      [
+        4,
+        "hit_into_play",
+        "88.5"
+      ]
+    ]
+  }
+]

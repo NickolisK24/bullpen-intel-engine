@@ -1,0 +1,50 @@
+{
+  "daily_qualified": false,
+  "day": "2025-03-28",
+  "receipt": 102236,
+  "source": 47159,
+  "identities": [
+    {
+      "game": 778518,
+      "pitcher": 605463,
+      "application_id": 1541,
+      "name": "Tayler Scott",
+      "historical_side": 117,
+      "official_throws": 12,
+      "box": 47142,
+      "pbp": 47143,
+      "box_sha256": "4e08ad8d7b6a1c5a62e619e1e501a3e65daa861514c30eceb239c512285bfe53",
+      "pbp_sha256": "60f9ab048c7f92c87a9f811fb8a086687688d91d7c5b5a8243a00a0a4d969e57",
+      "created": true
+    },
+    {
+      "game": 778518,
+      "pitcher": 664351,
+      "application_id": 1542,
+      "name": "Luis Contreras",
+      "historical_side": 117,
+      "official_throws": 16,
+      "box": 47142,
+      "pbp": 47143,
+      "box_sha256": "4e08ad8d7b6a1c5a62e619e1e501a3e65daa861514c30eceb239c512285bfe53",
+      "pbp_sha256": "60f9ab048c7f92c87a9f811fb8a086687688d91d7c5b5a8243a00a0a4d969e57",
+      "created": true
+    }
+  ],
+  "games": [
+    778560,
+    778549,
+    778548,
+    778550,
+    778518,
+    778543,
+    778541,
+    778542,
+    778544
+  ],
+  "plate_appearances": 659,
+  "official_pitches": 2510,
+  "fields": {},
+  "automatic": null,
+  "shifts": []
+}

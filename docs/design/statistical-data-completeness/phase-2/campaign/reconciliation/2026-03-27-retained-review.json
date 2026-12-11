@@ -1,0 +1,56 @@
+{
+  "day": "2026-03-27",
+  "source": 47141,
+  "deployed": {
+    "withheld": "Shifted pitch lacks matching call, ownership or velocity"
+  },
+  "proposed": {
+    "field_denominator": 2246,
+    "automatic_calls": 1,
+    "automatic_call_ordinal_adjustments": [
+      [
+        823243,
+        4,
+        2,
+        1
+      ],
+      [
+        823243,
+        4,
+        3,
+        2
+      ],
+      [
+        823243,
+        4,
+        4,
+        3
+      ],
+      [
+        823243,
+        4,
+        5,
+        4
+      ]
+    ],
+    "known": {
+      "release_speed": 2246,
+      "effective_speed": 2241,
+      "release_spin_rate": 2244,
+      "spin_axis": 2244,
+      "pfx_x": 2246,
+      "pfx_z": 2246,
+      "release_pos_x": 2246,
+      "release_pos_y": 2246,
+      "release_pos_z": 2246,
+      "release_extension": 2241,
+      "plate_x": 2246,
+      "plate_z": 2246,
+      "sz_top": 2246,
+      "sz_bot": 2246,
+      "arm_angle": 2227,
+      "api_break_z_with_gravity": 2246,
+      "api_break_x_arm": 2246
+    }
+  }
+}

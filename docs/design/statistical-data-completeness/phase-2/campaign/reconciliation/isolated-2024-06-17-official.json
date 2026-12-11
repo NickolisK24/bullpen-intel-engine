@@ -1,0 +1,89 @@
+{
+  "daily_qualified": false,
+  "day": "2024-06-17",
+  "receipt": 35,
+  "source": 47125,
+  "identities": [
+    {
+      "game": 745005,
+      "pitcher": 592351,
+      "application_id": 1847,
+      "name": "Jon Gray",
+      "historical_side": 140,
+      "official_throws": 55,
+      "box": 47111,
+      "pbp": 47112,
+      "box_sha256": "6b9b3a4b0967c11f7e6bada2c51d9713991816a51a40beb747a8fee15db3e121",
+      "pbp_sha256": "5351af96d827bbeea2e4aa31beb991527192e8d51b456f048f2487c521d3149b",
+      "created": true
+    },
+    {
+      "game": 745005,
+      "pitcher": 668800,
+      "application_id": 1848,
+      "name": "Andrew Knizner",
+      "historical_side": 140,
+      "official_throws": 17,
+      "box": 47111,
+      "pbp": 47112,
+      "box_sha256": "6b9b3a4b0967c11f7e6bada2c51d9713991816a51a40beb747a8fee15db3e121",
+      "pbp_sha256": "5351af96d827bbeea2e4aa31beb991527192e8d51b456f048f2487c521d3149b",
+      "created": true
+    },
+    {
+      "game": 745005,
+      "pitcher": 622098,
+      "application_id": 1545,
+      "name": "Drew Smith",
+      "historical_side": 121,
+      "official_throws": 13,
+      "box": 47111,
+      "pbp": 47112,
+      "box_sha256": "6b9b3a4b0967c11f7e6bada2c51d9713991816a51a40beb747a8fee15db3e121",
+      "pbp_sha256": "5351af96d827bbeea2e4aa31beb991527192e8d51b456f048f2487c521d3149b",
+      "created": false
+    },
+    {
+      "game": 746543,
+      "pitcher": 572020,
+      "application_id": 1849,
+      "name": "James Paxton",
+      "historical_side": 119,
+      "official_throws": 91,
+      "box": 47119,
+      "pbp": 47120,
+      "box_sha256": "7efd294efa26de8bef693b85c8df052358dbb68a876bb13fc7971f0629713ab9",
+      "pbp_sha256": "9a6516ba2da61b2059e14229a4c3db9eaccbd8b06a59f8652bdabcaedc54fb88",
+      "created": true
+    },
+    {
+      "game": 746215,
+      "pitcher": 668676,
+      "application_id": 1850,
+      "name": "Zach Plesac",
+      "historical_side": 108,
+      "official_throws": 86,
+      "box": 47117,
+      "pbp": 47118,
+      "box_sha256": "b15bab9ba693d041162d260312fbc0d492e76841917b7346ed1f5a332a8f35ce",
+      "pbp_sha256": "71f2b1cd6591099af36e6f9e788352cfb436c9cb3a5e83f57c854b1af874e0cc",
+      "created": true
+    }
+  ],
+  "games": [
+    745490,
+    745567,
+    746055,
+    744918,
+    747108,
+    746868,
+    745005,
+    746543,
+    746215
+  ],
+  "plate_appearances": 703,
+  "official_pitches": 2719,
+  "fields": {},
+  "automatic": null,
+  "shifts": []
+}

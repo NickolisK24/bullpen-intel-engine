@@ -1,0 +1,39 @@
+{
+  "source": 47159,
+  "unaltered": {
+    "accepted": 2510,
+    "shifted": 7
+  },
+  "controls": [
+    {
+      "game": 778549,
+      "pa": 47,
+      "savant_ordinal": 4,
+      "field": "pitch_type",
+      "original": "SL",
+      "changed_to": "FF",
+      "accepted": 2510,
+      "shifted": 7
+    },
+    {
+      "game": 778549,
+      "pa": 47,
+      "savant_ordinal": 4,
+      "field": "release_speed",
+      "original": "85.8",
+      "changed_to": "120.0",
+      "accepted": 2510,
+      "shifted": 7
+    },
+    {
+      "game": 778549,
+      "pa": 47,
+      "savant_ordinal": 4,
+      "field": "description",
+      "original": "foul",
+      "changed_to": "intent_ball",
+      "accepted": 2510,
+      "shifted": 7
+    }
+  ]
+}

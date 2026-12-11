@@ -1,0 +1,66 @@
+{
+  "source": 47141,
+  "unaltered": {
+    "accepted": 2246,
+    "shifted": 4
+  },
+  "controls": [
+    {
+      "game": 823243,
+      "pa": 4,
+      "savant_ordinal": 2,
+      "field": "release_speed",
+      "original": "97.2",
+      "changed_to": "97.3",
+      "refusal": "Shifted pitch lacks matching call, ownership or velocity"
+    },
+    {
+      "game": 823243,
+      "pa": 4,
+      "savant_ordinal": 2,
+      "field": "description",
+      "original": "foul",
+      "changed_to": "foul_tip",
+      "refusal": "Shifted pitch lacks matching call, ownership or velocity"
+    },
+    {
+      "game": 823243,
+      "pa": 4,
+      "savant_ordinal": 2,
+      "field": "pitcher",
+      "original": "693645",
+      "changed_to": "0",
+      "refusal": "Shifted pitch lacks matching call, ownership or velocity"
+    },
+    {
+      "game": 823243,
+      "pa": 4,
+      "savant_ordinal": 2,
+      "field": "pitch_type",
+      "original": "FF",
+      "changed_to": "SL",
+      "accepted": 2246,
+      "shifted": 4
+    },
+    {
+      "game": 824946,
+      "pa": 53,
+      "savant_ordinal": 3,
+      "field": "release_speed",
+      "original": "83.5",
+      "changed_to": "120.0",
+      "accepted": 2246,
+      "shifted": 4
+    },
+    {
+      "game": 824946,
+      "pa": 53,
+      "savant_ordinal": 3,
+      "field": "description",
+      "original": "foul",
+      "changed_to": "intent_ball",
+      "accepted": 2246,
+      "shifted": 4
+    }
+  ]
+}
