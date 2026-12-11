@@ -1,0 +1,90 @@
+[
+  {
+    "receipt": 103324,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 125,
+      "provider_lines": 125,
+      "thrown_pitch_rows": 4127,
+      "automatic_calls": 15,
+      "differences": [],
+      "source": {
+        "id": 55780,
+        "sha256": "ccfd7f63fb780b2a63aa3cb193b43f39f58c0d4c03b80a74d93106363fc5ab2e",
+        "acquired": "2026-12-11T18:50:49.403062+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4127,
+      "known": {
+        "release_speed": 4126,
+        "effective_speed": 4127,
+        "release_spin_rate": 4114,
+        "spin_axis": 4114,
+        "pfx_x": 4127,
+        "pfx_z": 4127,
+        "release_pos_x": 4127,
+        "release_pos_y": 4127,
+        "release_pos_z": 4127,
+        "release_extension": 4127,
+        "plate_x": 4127,
+        "plate_z": 4127,
+        "sz_top": 4127,
+        "sz_bot": 4127,
+        "arm_angle": 4126,
+        "api_break_z_with_gravity": 4127,
+        "api_break_x_arm": 4127
+      },
+      "agreed": {
+        "pitch_type": 4127,
+        "release_speed": 4126
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 777355,
+          "pa": 86,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 55496,
+          "fields": {
+            "release_speed": {
+              "status": "disagreement",
+              "official": 96.2,
+              "savant": "96.3"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          777358,
+          61,
+          5,
+          4
+        ],
+        [
+          777369,
+          9,
+          8,
+          7
+        ]
+      ],
+      "final_sources": [
+        10013,
+        55495,
+        55497,
+        55499,
+        55501,
+        55503,
+        55505,
+        55508,
+        55766,
+        55768,
+        55770,
+        55772,
+        55774,
+        55776,
+        55778
+      ]
+    }
+  }
+]

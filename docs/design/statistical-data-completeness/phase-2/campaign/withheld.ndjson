@@ -41,3 +41,5 @@
 {"day": "2025-05-18", "game": 777869, "reason": "Final 777869 refused its selected pitch projection"}
 {"day": "2025-05-30", "games": [777707, 777708, 777709, 777710, 777711, 777712, 777713, 777714, 777715, 777716, 777717, 777718, 777719, 777720, 777721], "reason": "Final 777721 refused its selected pitch projection", "scope": "combined"}
 {"day": "2025-05-30", "game": 777721, "reason": "Final 777721 refused its selected pitch projection"}
+{"day": "2025-06-27", "games": [777331, 777332, 777334, 777335, 777336, 777337, 777338, 777339, 777340, 777341, 777342, 777343, 777345, 777346, 777349], "reason": "Unqualified game participant or inconsistent official line: 777342", "scope": "combined"}
+{"day": "2025-06-27", "game": 777342, "reason": "Unqualified game participant or inconsistent official line: 777342"}

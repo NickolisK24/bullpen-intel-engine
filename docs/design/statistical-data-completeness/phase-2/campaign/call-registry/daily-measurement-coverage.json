@@ -305,9 +305,44 @@
           "source": 54692
         },
         {
+          "day": "2025-06-01",
+          "receipt": 103248,
+          "source": 54721
+        },
+        {
           "day": "2025-06-02",
           "receipt": 102560,
           "source": 51377
+        },
+        {
+          "day": "2025-06-03",
+          "receipt": 103250,
+          "source": 54751
+        },
+        {
+          "day": "2025-06-05",
+          "receipt": 103276,
+          "source": 55033
+        },
+        {
+          "day": "2025-06-08",
+          "receipt": 103278,
+          "source": 55062
+        },
+        {
+          "day": "2025-06-10",
+          "receipt": 103280,
+          "source": 55092
+        },
+        {
+          "day": "2025-06-11",
+          "receipt": 103282,
+          "source": 55120
+        },
+        {
+          "day": "2025-06-15",
+          "receipt": 103301,
+          "source": 55406
         },
         {
           "day": "2025-06-16",
@@ -315,9 +350,39 @@
           "source": 51409
         },
         {
+          "day": "2025-06-17",
+          "receipt": 103303,
+          "source": 55436
+        },
+        {
+          "day": "2025-06-21",
+          "receipt": 103305,
+          "source": 55464
+        },
+        {
+          "day": "2025-06-24",
+          "receipt": 103307,
+          "source": 55494
+        },
+        {
+          "day": "2025-06-25",
+          "receipt": 103324,
+          "source": 55780
+        },
+        {
           "day": "2025-06-26",
           "receipt": 102601,
           "source": 51445
+        },
+        {
+          "day": "2025-06-28",
+          "receipt": 103354,
+          "source": 55836
+        },
+        {
+          "day": "2025-06-29",
+          "receipt": 103356,
+          "source": 55866
         },
         {
           "day": "2025-06-30",
@@ -430,36 +495,36 @@
           "source": 53020
         }
       ],
-      "official_thrown": 289468,
-      "automatic_excluded": 1072,
+      "official_thrown": 345236,
+      "automatic_excluded": 1285,
       "known": {
-        "release_speed": 289402,
-        "effective_speed": 289312,
-        "release_spin_rate": 288663,
-        "spin_axis": 288663,
-        "pfx_x": 289423,
-        "pfx_z": 289423,
-        "release_pos_x": 289423,
-        "release_pos_y": 289423,
-        "release_pos_z": 289423,
-        "release_extension": 289379,
-        "plate_x": 289423,
-        "plate_z": 289423,
-        "sz_top": 289423,
-        "sz_bot": 289423,
-        "arm_angle": 289055,
-        "api_break_z_with_gravity": 289423,
-        "api_break_x_arm": 289423
+        "release_speed": 345048,
+        "effective_speed": 344959,
+        "release_spin_rate": 343950,
+        "spin_axis": 343948,
+        "pfx_x": 345074,
+        "pfx_z": 345074,
+        "release_pos_x": 345074,
+        "release_pos_y": 345074,
+        "release_pos_z": 345074,
+        "release_extension": 345032,
+        "plate_x": 345076,
+        "plate_z": 345076,
+        "sz_top": 345076,
+        "sz_bot": 345076,
+        "arm_angle": 344541,
+        "api_break_z_with_gravity": 345074,
+        "api_break_x_arm": 345074
       },
       "agreed": {
-        "pitch_type": 289370,
-        "release_speed": 289402
+        "pitch_type": 345017,
+        "release_speed": 345048
       },
       "measurement_exceptions": {
-        "pitch_type_disagreement": 53,
-        "pitch_type_missing": 45,
-        "release_speed_missing": 45,
-        "release_speed_disagreement": 21
+        "pitch_type_disagreement": 59,
+        "pitch_type_missing": 160,
+        "release_speed_missing": 162,
+        "release_speed_disagreement": 26
       }
     },
     "partitioned_read_only": {

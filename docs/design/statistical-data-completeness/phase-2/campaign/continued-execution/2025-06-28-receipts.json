@@ -1,0 +1,105 @@
+[
+  {
+    "receipt": 103354,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 122,
+      "provider_lines": 122,
+      "thrown_pitch_rows": 4423,
+      "automatic_calls": 4,
+      "differences": [],
+      "source": {
+        "id": 55836,
+        "sha256": "ceb5dc9051f31f6503f6f6bd73b59d12dc492b9980041e4dcd43a5a0949e8202",
+        "acquired": "2026-12-11T18:55:37.599463+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4423,
+      "known": {
+        "release_speed": 4423,
+        "effective_speed": 4423,
+        "release_spin_rate": 4343,
+        "spin_axis": 4343,
+        "pfx_x": 4423,
+        "pfx_z": 4423,
+        "release_pos_x": 4423,
+        "release_pos_y": 4423,
+        "release_pos_z": 4423,
+        "release_extension": 4423,
+        "plate_x": 4423,
+        "plate_z": 4423,
+        "sz_top": 4423,
+        "sz_bot": 4423,
+        "arm_angle": 4423,
+        "api_break_z_with_gravity": 4423,
+        "api_break_x_arm": 4423
+      },
+      "agreed": {
+        "pitch_type": 4423,
+        "release_speed": 4423
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          777321,
+          45,
+          2,
+          1
+        ],
+        [
+          777321,
+          45,
+          3,
+          2
+        ],
+        [
+          777321,
+          45,
+          4,
+          3
+        ],
+        [
+          777321,
+          45,
+          5,
+          4
+        ],
+        [
+          777323,
+          29,
+          2,
+          1
+        ],
+        [
+          777323,
+          29,
+          3,
+          2
+        ],
+        [
+          777323,
+          29,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        9775,
+        10191,
+        10403,
+        55809,
+        55811,
+        55813,
+        55815,
+        55817,
+        55819,
+        55821,
+        55823,
+        55825,
+        55828,
+        55830,
+        55832
+      ]
+    }
+  }
+]
