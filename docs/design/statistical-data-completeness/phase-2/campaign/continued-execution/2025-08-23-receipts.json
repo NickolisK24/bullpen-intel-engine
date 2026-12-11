@@ -1,0 +1,95 @@
+[
+  {
+    "receipt": 103591,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 109,
+      "provider_lines": 109,
+      "thrown_pitch_rows": 4079,
+      "automatic_calls": 20,
+      "differences": [],
+      "source": {
+        "id": 57152,
+        "sha256": "5b280af25ffe15d72d883169c869a7c4f47ca8ae15d1eb64fb5488bb0dccf567",
+        "acquired": "2026-12-11T20:39:11.701683+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4079,
+      "known": {
+        "release_speed": 4078,
+        "effective_speed": 4077,
+        "release_spin_rate": 4078,
+        "spin_axis": 4078,
+        "pfx_x": 4078,
+        "pfx_z": 4078,
+        "release_pos_x": 4078,
+        "release_pos_y": 4078,
+        "release_pos_z": 4078,
+        "release_extension": 4078,
+        "plate_x": 4078,
+        "plate_z": 4078,
+        "sz_top": 4078,
+        "sz_bot": 4078,
+        "arm_angle": 4078,
+        "api_break_z_with_gravity": 4078,
+        "api_break_x_arm": 4078
+      },
+      "agreed": {
+        "pitch_type": 4077,
+        "release_speed": 4078
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 776618,
+          "pa": 74,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 57127,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 776630,
+          "pa": 74,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 57149,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [],
+      "final_sources": [
+        10196,
+        57126,
+        57128,
+        57130,
+        57132,
+        57134,
+        57136,
+        57138,
+        57140,
+        57142,
+        57144,
+        57146,
+        57148,
+        57150
+      ]
+    }
+  }
+]

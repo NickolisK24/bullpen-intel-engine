@@ -1,0 +1,102 @@
+[
+  {
+    "receipt": 103546,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 120,
+      "provider_lines": 120,
+      "thrown_pitch_rows": 4425,
+      "automatic_calls": 7,
+      "differences": [],
+      "source": {
+        "id": 56919,
+        "sha256": "17f66d0325bdda9f1074466475235e4ae177e74645782d7bf5f8a30c9491fae2",
+        "acquired": "2026-12-11T20:12:17.666511+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4425,
+      "known": {
+        "release_speed": 4425,
+        "effective_speed": 4422,
+        "release_spin_rate": 4425,
+        "spin_axis": 4425,
+        "pfx_x": 4425,
+        "pfx_z": 4425,
+        "release_pos_x": 4425,
+        "release_pos_y": 4425,
+        "release_pos_z": 4425,
+        "release_extension": 4422,
+        "plate_x": 4425,
+        "plate_z": 4425,
+        "sz_top": 4425,
+        "sz_bot": 4425,
+        "arm_angle": 4419,
+        "api_break_z_with_gravity": 4425,
+        "api_break_x_arm": 4425
+      },
+      "agreed": {
+        "pitch_type": 4424,
+        "release_speed": 4425
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 776775,
+          "pa": 30,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 56912,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "CH",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          776776,
+          42,
+          4,
+          3
+        ],
+        [
+          776776,
+          42,
+          5,
+          4
+        ],
+        [
+          776776,
+          42,
+          6,
+          5
+        ],
+        [
+          776777,
+          18,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        8908,
+        9649,
+        10116,
+        56892,
+        56894,
+        56896,
+        56899,
+        56901,
+        56903,
+        56905,
+        56909,
+        56911,
+        56913,
+        56915,
+        56917
+      ]
+    }
+  }
+]

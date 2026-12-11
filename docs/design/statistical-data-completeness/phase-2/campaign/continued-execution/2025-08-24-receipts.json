@@ -1,0 +1,111 @@
+[
+  {
+    "receipt": 103593,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 123,
+      "provider_lines": 123,
+      "thrown_pitch_rows": 4274,
+      "automatic_calls": 8,
+      "differences": [],
+      "source": {
+        "id": 57182,
+        "sha256": "2bf4442ef9efbea049fbc66d1691107aa29aa5c347933f259a3b0a0832f27835",
+        "acquired": "2026-12-11T20:41:15.407959+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4274,
+      "known": {
+        "release_speed": 4274,
+        "effective_speed": 4273,
+        "release_spin_rate": 4274,
+        "spin_axis": 4274,
+        "pfx_x": 4274,
+        "pfx_z": 4274,
+        "release_pos_x": 4274,
+        "release_pos_y": 4274,
+        "release_pos_z": 4274,
+        "release_extension": 4274,
+        "plate_x": 4274,
+        "plate_z": 4274,
+        "sz_top": 4274,
+        "sz_bot": 4274,
+        "arm_angle": 4274,
+        "api_break_z_with_gravity": 4274,
+        "api_break_x_arm": 4274
+      },
+      "agreed": {
+        "pitch_type": 4274,
+        "release_speed": 4274
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          776605,
+          69,
+          4,
+          3
+        ],
+        [
+          776605,
+          69,
+          5,
+          4
+        ],
+        [
+          776607,
+          31,
+          6,
+          5
+        ],
+        [
+          776607,
+          37,
+          7,
+          6
+        ],
+        [
+          776607,
+          37,
+          8,
+          7
+        ],
+        [
+          776608,
+          63,
+          4,
+          3
+        ],
+        [
+          776608,
+          63,
+          5,
+          4
+        ],
+        [
+          776608,
+          63,
+          6,
+          5
+        ]
+      ],
+      "final_sources": [
+        8820,
+        57153,
+        57155,
+        57157,
+        57159,
+        57161,
+        57163,
+        57166,
+        57168,
+        57170,
+        57172,
+        57174,
+        57176,
+        57178,
+        57180
+      ]
+    }
+  }
+]

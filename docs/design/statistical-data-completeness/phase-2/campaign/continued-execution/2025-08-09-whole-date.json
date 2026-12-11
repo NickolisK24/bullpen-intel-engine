@@ -1,0 +1,105 @@
+{
+ "date": "2025-08-09",
+ "official_partitions": [
+  [
+   776802,
+   776805,
+   776807,
+   776808,
+   776809,
+   776810,
+   776811,
+   776812
+  ],
+  [
+   776813,
+   776814,
+   776815,
+   776816,
+   776817,
+   776818,
+   776819,
+   778431
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  103538,
+  103540
+ ],
+ "source": {
+  "id": 56840,
+  "sha256": "1fa3439bfec9304a6e800768f2bea5804e7c99bc4ab2c1523a9c78708175b84b",
+  "acquired": "2026-12-11T20:07:02.947835+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 141,
+  "provider_lines": 141,
+  "thrown_pitch_rows": 4810,
+  "automatic_calls": 20,
+  "differences": [],
+  "source": {
+   "id": 56840,
+   "sha256": "1fa3439bfec9304a6e800768f2bea5804e7c99bc4ab2c1523a9c78708175b84b",
+   "acquired": "2026-12-11T20:07:02.947835+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 4810,
+  "known": {
+   "release_speed": 4810,
+   "effective_speed": 4810,
+   "release_spin_rate": 4810,
+   "spin_axis": 4810,
+   "pfx_x": 4810,
+   "pfx_z": 4810,
+   "release_pos_x": 4810,
+   "release_pos_y": 4810,
+   "release_pos_z": 4810,
+   "release_extension": 4810,
+   "plate_x": 4810,
+   "plate_z": 4810,
+   "sz_top": 4810,
+   "sz_bot": 4810,
+   "arm_angle": 4810,
+   "api_break_z_with_gravity": 4810,
+   "api_break_x_arm": 4810
+  },
+  "agreed": {
+   "pitch_type": 4810,
+   "release_speed": 4810
+  },
+  "field_exceptions": [],
+  "automatic_call_ordinal_adjustments": [
+   [
+    776817,
+    61,
+    2,
+    1
+   ]
+  ],
+  "final_sources": [
+   8899,
+   9687,
+   10388,
+   56811,
+   56813,
+   56815,
+   56817,
+   56820,
+   56822,
+   56824,
+   56827,
+   56829,
+   56831,
+   56834,
+   56836,
+   56838
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2025-08-09",
+  "provider_source_id": 56840,
+  "provider_sha256": "459bb7f3786eea2542a15687af047ca7d76c98359f5d19885dcc84390b781ac3",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}

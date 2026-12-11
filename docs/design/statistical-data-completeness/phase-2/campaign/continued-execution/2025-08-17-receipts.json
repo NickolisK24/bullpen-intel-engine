@@ -1,0 +1,102 @@
+[
+  {
+    "receipt": 103554,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 141,
+      "provider_lines": 141,
+      "thrown_pitch_rows": 4576,
+      "automatic_calls": 25,
+      "differences": [],
+      "source": {
+        "id": 57038,
+        "sha256": "c40ff96e109df8acce794901b1aa8ba177113f1449ff84300adb8762a5f85d9f",
+        "acquired": "2026-12-11T20:25:29.266779+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4576,
+      "known": {
+        "release_speed": 4576,
+        "effective_speed": 4562,
+        "release_spin_rate": 4576,
+        "spin_axis": 4576,
+        "pfx_x": 4576,
+        "pfx_z": 4576,
+        "release_pos_x": 4576,
+        "release_pos_y": 4576,
+        "release_pos_z": 4576,
+        "release_extension": 4576,
+        "plate_x": 4576,
+        "plate_z": 4576,
+        "sz_top": 4576,
+        "sz_bot": 4576,
+        "arm_angle": 4261,
+        "api_break_z_with_gravity": 4576,
+        "api_break_x_arm": 4576
+      },
+      "agreed": {
+        "pitch_type": 4575,
+        "release_speed": 4576
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 776698,
+          "pa": 27,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 57012,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "CH",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          776698,
+          42,
+          2,
+          1
+        ],
+        [
+          776698,
+          42,
+          3,
+          2
+        ],
+        [
+          776698,
+          42,
+          4,
+          3
+        ],
+        [
+          776698,
+          42,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        9455,
+        10456,
+        57011,
+        57013,
+        57015,
+        57017,
+        57020,
+        57022,
+        57024,
+        57026,
+        57028,
+        57030,
+        57032,
+        57034,
+        57036
+      ]
+    }
+  }
+]

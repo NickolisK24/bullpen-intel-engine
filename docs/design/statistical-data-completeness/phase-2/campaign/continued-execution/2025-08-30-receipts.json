@@ -1,0 +1,105 @@
+[
+  {
+    "receipt": 103625,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 135,
+      "provider_lines": 135,
+      "thrown_pitch_rows": 4391,
+      "automatic_calls": 11,
+      "differences": [],
+      "source": {
+        "id": 57321,
+        "sha256": "b15aa1cae4ecf821d75b5703290103630461c74b54c52fe253d96f48ed0d6337",
+        "acquired": "2026-12-11T20:56:16.859991+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4391,
+      "known": {
+        "release_speed": 4391,
+        "effective_speed": 4391,
+        "release_spin_rate": 4390,
+        "spin_axis": 4390,
+        "pfx_x": 4391,
+        "pfx_z": 4391,
+        "release_pos_x": 4391,
+        "release_pos_y": 4391,
+        "release_pos_z": 4391,
+        "release_extension": 4391,
+        "plate_x": 4391,
+        "plate_z": 4391,
+        "sz_top": 4391,
+        "sz_bot": 4391,
+        "arm_angle": 4389,
+        "api_break_z_with_gravity": 4391,
+        "api_break_x_arm": 4391
+      },
+      "agreed": {
+        "pitch_type": 4391,
+        "release_speed": 4391
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          776539,
+          45,
+          3,
+          2
+        ],
+        [
+          776539,
+          45,
+          4,
+          3
+        ],
+        [
+          776539,
+          45,
+          5,
+          4
+        ],
+        [
+          776539,
+          53,
+          2,
+          1
+        ],
+        [
+          776539,
+          53,
+          3,
+          2
+        ],
+        [
+          776539,
+          53,
+          4,
+          3
+        ],
+        [
+          776539,
+          53,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        10342,
+        57292,
+        57294,
+        57296,
+        57298,
+        57300,
+        57302,
+        57304,
+        57307,
+        57309,
+        57311,
+        57313,
+        57315,
+        57317,
+        57319
+      ]
+    }
+  }
+]
