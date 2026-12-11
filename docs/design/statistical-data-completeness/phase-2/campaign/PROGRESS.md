@@ -39,3 +39,7 @@ Released independent pitch-identity and measurement checks at `2935212e76d38bbf4
 ### September 2024 milestone under the $20 total authorization
 
 The September 9, 12 and 16 slates added 27 officially reconciled games, 219 selected pitcher appearances, 7,369 thrown pitches and 1,883 public batter rows. The independent production census found 164,740 qualified pitches, 4,998 pitch sequences and 11,060 batter sequences across the existing 63,511 appearances. All 53 new requests were retained. September 12 qualified as a complete Savant date. September 9 and 16 retained their daily sources for the unmapped automatic-ball and pitchout descriptions. Official Game Log verification passed for all 27 games. The closing checks verified Phase 1 signatures, the signed publication chain, account continuity and restored database permissions. [Milestone evidence](continued-execution/september-milestone/population.json)
+
+### April 2025 milestone and bulk dispatch hold
+
+The April 3, 14 and 24 slates added 24 games, 180 selected pitcher appearances, 6,742 official pitches and 1,694 public batter rows. April 3 and 14 earned full daily receipts. The same unmapped pitchout that withheld September 16 also withheld April 24. All official games in both affected seasons passed independent readback. Bulk dispatch stopped after the recurring cross-season rejection. [Production report and scope counts](continued-execution/REPORT.md)
