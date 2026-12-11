@@ -1,0 +1,258 @@
+[
+  {
+    "receipt": 102168,
+    "daily": {
+      "id": 47065,
+      "sha256": "7eab8fa836d80e10143b4f3b5c6b9100f0b596783402368ee7ba773ca6d66822",
+      "acquired": "2026-12-11T01:20:14.413460+00:00"
+    },
+    "review": {
+      "status": "pitch_counts_match",
+      "official_lines": 35,
+      "provider_lines": 35,
+      "thrown_pitch_rows": 1143,
+      "automatic_calls": 1,
+      "differences": [],
+      "source": {
+        "id": 47065,
+        "sha256": "7eab8fa836d80e10143b4f3b5c6b9100f0b596783402368ee7ba773ca6d66822",
+        "acquired": "2026-12-11T01:20:14.413460+00:00"
+      },
+      "field_denominator": 1143,
+      "known": {
+        "release_speed": 1143,
+        "effective_speed": 1143,
+        "release_spin_rate": 1143,
+        "spin_axis": 1143,
+        "pfx_x": 1143,
+        "pfx_z": 1143,
+        "release_pos_x": 1143,
+        "release_pos_y": 1143,
+        "release_pos_z": 1143,
+        "release_extension": 1143,
+        "plate_x": 1143,
+        "plate_z": 1143,
+        "sz_top": 1143,
+        "sz_bot": 1143,
+        "arm_angle": 1142,
+        "api_break_z_with_gravity": 1143,
+        "api_break_x_arm": 1143
+      },
+      "automatic_call_ordinal_adjustments": [
+        [
+          747150,
+          17,
+          2,
+          1
+        ],
+        [
+          747150,
+          17,
+          3,
+          2
+        ],
+        [
+          747150,
+          17,
+          4,
+          3
+        ],
+        [
+          747150,
+          17,
+          5,
+          4
+        ],
+        [
+          747150,
+          17,
+          6,
+          5
+        ]
+      ],
+      "final_sources": [
+        8826,
+        47058,
+        47059,
+        47060
+      ]
+    },
+    "by_game": {
+      "744885": {
+        "arms": 11,
+        "pitches": 260,
+        "pa": 73
+      },
+      "745527": {
+        "arms": 7,
+        "pitches": 278,
+        "pa": 77
+      },
+      "746334": {
+        "arms": 8,
+        "pitches": 276,
+        "pa": 75
+      },
+      "747150": {
+        "arms": 9,
+        "pitches": 329,
+        "pa": 78
+      }
+    }
+  },
+  {
+    "receipt": 102170,
+    "daily": {
+      "id": 47094,
+      "sha256": "236083f7a98562fbabae3afd9215dc163e4be8761638e240d56f3096524ff11d",
+      "acquired": "2026-12-11T01:22:49.635216+00:00"
+    },
+    "review": {
+      "status": "pitch_counts_match",
+      "official_lines": 106,
+      "provider_lines": 106,
+      "thrown_pitch_rows": 3647,
+      "automatic_calls": 15,
+      "differences": [],
+      "source": {
+        "id": 47094,
+        "sha256": "236083f7a98562fbabae3afd9215dc163e4be8761638e240d56f3096524ff11d",
+        "acquired": "2026-12-11T01:22:49.635216+00:00"
+      },
+      "field_denominator": 3647,
+      "known": {
+        "release_speed": 3647,
+        "effective_speed": 3647,
+        "release_spin_rate": 3647,
+        "spin_axis": 3647,
+        "pfx_x": 3647,
+        "pfx_z": 3647,
+        "release_pos_x": 3647,
+        "release_pos_y": 3647,
+        "release_pos_z": 3647,
+        "release_extension": 3647,
+        "plate_x": 3647,
+        "plate_z": 3647,
+        "sz_top": 3647,
+        "sz_bot": 3647,
+        "arm_angle": 3647,
+        "api_break_z_with_gravity": 3647,
+        "api_break_x_arm": 3647
+      },
+      "automatic_call_ordinal_adjustments": [
+        [
+          822837,
+          41,
+          2,
+          1
+        ],
+        [
+          822837,
+          41,
+          3,
+          2
+        ],
+        [
+          822837,
+          41,
+          4,
+          3
+        ],
+        [
+          824215,
+          7,
+          3,
+          2
+        ],
+        [
+          824215,
+          7,
+          4,
+          3
+        ],
+        [
+          824215,
+          7,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        8912,
+        9737,
+        47072,
+        47073,
+        47074,
+        47075,
+        47076,
+        47077,
+        47078,
+        47079,
+        47080,
+        47081
+      ]
+    },
+    "by_game": {
+      "822837": {
+        "arms": 7,
+        "pitches": 249,
+        "pa": 65
+      },
+      "823079": {
+        "arms": 10,
+        "pitches": 310,
+        "pa": 89
+      },
+      "823160": {
+        "arms": 5,
+        "pitches": 307,
+        "pa": 71
+      },
+      "823487": {
+        "arms": 9,
+        "pitches": 322,
+        "pa": 76
+      },
+      "823647": {
+        "arms": 11,
+        "pitches": 339,
+        "pa": 85
+      },
+      "823810": {
+        "arms": 11,
+        "pitches": 348,
+        "pa": 81
+      },
+      "823891": {
+        "arms": 8,
+        "pitches": 268,
+        "pa": 75
+      },
+      "824215": {
+        "arms": 11,
+        "pitches": 353,
+        "pa": 83
+      },
+      "824538": {
+        "arms": 8,
+        "pitches": 301,
+        "pa": 71
+      },
+      "824700": {
+        "arms": 10,
+        "pitches": 281,
+        "pa": 74
+      },
+      "824864": {
+        "arms": 10,
+        "pitches": 321,
+        "pa": 82
+      },
+      "824944": {
+        "arms": 6,
+        "pitches": 248,
+        "pa": 70
+      }
+    }
+  }
+]

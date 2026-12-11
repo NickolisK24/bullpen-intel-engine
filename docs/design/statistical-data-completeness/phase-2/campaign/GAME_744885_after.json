@@ -1,0 +1,227 @@
+{
+  "58": {
+    "official": 88,
+    "public": 88,
+    "batters": 24,
+    "ledger_hash": "57422bb39fa0259dbbe23be69e47b6bac3a712a7fae6588a31de57348a4bf812",
+    "detail_id": "c6e2005ff2f4845c1cd05b00abeaff4b7bf5c61bd2d48d752612b276b38c558e",
+    "bytes_ms": [
+      [
+        1792,
+        913.5
+      ],
+      [
+        1566,
+        139.3
+      ],
+      [
+        20449,
+        116.5
+      ],
+      [
+        5227,
+        113.1
+      ]
+    ]
+  },
+  "85": {
+    "official": 11,
+    "public": 11,
+    "batters": 4,
+    "ledger_hash": "1fd3f4926c631fa3d4a4b402a82c2d0aa82bd089e51756dd06733926dc8eba6b",
+    "detail_id": "46abd86f7b0a02501e522ef698eb3dc368e4c051cab70918a8dc6b82c8643d93",
+    "bytes_ms": [
+      [
+        1798,
+        129.1
+      ],
+      [
+        1265,
+        127.3
+      ],
+      [
+        3366,
+        109.0
+      ],
+      [
+        1637,
+        102.4
+      ]
+    ]
+  },
+  "98": {
+    "official": 57,
+    "public": 57,
+    "batters": 17,
+    "ledger_hash": "a51d2b98d7e3dae1b29b45154456a6ac213d784e8c33cf4b75b9faea3c5ddd55",
+    "detail_id": "823ac6579362f5c113183a22b77ffe88de000fcc3d7fe71d339fc40a5afc6806",
+    "bytes_ms": [
+      [
+        1801,
+        106.2
+      ],
+      [
+        1241,
+        110.9
+      ],
+      [
+        13692,
+        113.7
+      ],
+      [
+        4045,
+        110.6
+      ]
+    ]
+  },
+  "530": {
+    "official": 10,
+    "public": 10,
+    "batters": 4,
+    "ledger_hash": "dfaa6b27c15ab413bf8b28531c0de8127c7611bc50f82b3660836ee127cbc8fe",
+    "detail_id": "3400dc9ff4b2631de5f2af38f2c31d1cb5a4bf2936ce150d74c6f3691831f0b7",
+    "bytes_ms": [
+      [
+        1794,
+        93.6
+      ],
+      [
+        1222,
+        116.3
+      ],
+      [
+        3135,
+        100.1
+      ],
+      [
+        1632,
+        107.4
+      ]
+    ]
+  },
+  "557": {
+    "official": 11,
+    "public": 11,
+    "batters": 3,
+    "ledger_hash": "82214dd78894394e423af06827c212b6d756838e1cc886a3865b7d0655bcb93e",
+    "detail_id": "bb3ada025cb5df7b7a74988237e05b46168fef4bfdb6b0c5049cbb43a09dd26f",
+    "bytes_ms": [
+      [
+        1800,
+        109.7
+      ],
+      [
+        1218,
+        113.8
+      ],
+      [
+        3350,
+        130.9
+      ],
+      [
+        1432,
+        104.0
+      ]
+    ]
+  },
+  "577": {
+    "official": 17,
+    "public": 17,
+    "batters": 4,
+    "ledger_hash": "da03185d1d317ca11db9742aae7cd2d364cd8947b90d847a1cc060c3e9be70f7",
+    "detail_id": "e3e43372d2b4be441296d2a7a3c169b63d97d58f7c387beb6dfdd2efb1cdc54c",
+    "bytes_ms": [
+      [
+        1797,
+        101.6
+      ],
+      [
+        1205,
+        113.4
+      ],
+      [
+        4711,
+        105.6
+      ],
+      [
+        1610,
+        122.8
+      ]
+    ]
+  },
+  "979": {
+    "official": 10,
+    "public": 10,
+    "batters": 2,
+    "ledger_hash": "785c35c911a2d73ed40db8dc240280c3fa63ca4cfc14123c32d42d3bf02f6c73",
+    "detail_id": "9c4b7b290290d6d005338c88ee7c26cc1c9ceb75abed1ec3ffcd5f2fb2a46e0b",
+    "bytes_ms": [
+      [
+        1800,
+        97.2
+      ],
+      [
+        1166,
+        113.4
+      ],
+      [
+        3126,
+        108.0
+      ],
+      [
+        1259,
+        103.1
+      ]
+    ]
+  },
+  "1409": {
+    "official": 11,
+    "public": 11,
+    "batters": 4,
+    "ledger_hash": "5e0d51214faaa6d0b95d284f29fdc8ee118e26596a4eea740e78acc4eee7fe73",
+    "detail_id": "9c5d3ddc4d38c7d5067ea90293d1d46ca4aea44db9d267c1dc66a06b976a4c7c",
+    "bytes_ms": [
+      [
+        1861,
+        89.1
+      ],
+      [
+        1202,
+        112.5
+      ],
+      [
+        3437,
+        105.3
+      ],
+      [
+        1688,
+        106.6
+      ]
+    ]
+  },
+  "1430": {
+    "official": 15,
+    "public": 15,
+    "batters": 3,
+    "ledger_hash": "afed33a2a831f15f4c767b18c0e2a6fdd42a4b5855991b0b744ba75ab348f36f",
+    "detail_id": "ac84e5d03685abc20daf8284fe46074488f45979391cb86a5a20aeda8f2e9ff9",
+    "bytes_ms": [
+      [
+        1861,
+        94.8
+      ],
+      [
+        1267,
+        121.1
+      ],
+      [
+        4298,
+        108.1
+      ],
+      [
+        1492,
+        99.3
+      ]
+    ]
+  }
+}

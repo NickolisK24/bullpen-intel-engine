@@ -1,0 +1,23 @@
+{
+  "digest": "41f9c3cf71e909f0f2f67c27e23e167fc611f17d4db78f4ffd5101509c401f28",
+  "counts": {
+    "pbp": 8334,
+    "box": 6869,
+    "savant": 798
+  },
+  "unique": 16001,
+  "matching_candidate_scopes": [],
+  "status": "paused_before_bulk_dispatch",
+  "reason": "forecast_shared_uncached_egress_exposure",
+  "pending": {
+    "pbp": 8334,
+    "box": 6869,
+    "savant": 798
+  },
+  "unique_requests_executed": 0,
+  "retries": 0,
+  "failed_scopes": 0,
+  "conditional_boxes_verified_avoided": 0,
+  "completed_bulk_checkpoints": 0,
+  "reviewed_existing_checkpoint_targets": 709
+}
