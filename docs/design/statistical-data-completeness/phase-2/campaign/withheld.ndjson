@@ -55,3 +55,11 @@
 {"day": "2025-09-10", "games": [776373, 776374, 776375, 776376, 776377, 776378, 776379, 776380, 776381, 776382, 776383, 776384, 776385, 776386, 776387], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
 {"day": "2025-09-12", "games": [776345, 776350, 776351, 776352, 776353, 776354, 776355, 776356, 776357, 776358, 776359, 776360, 776361, 776363, 776366], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
 {"day": "2025-09-23", "games": [776207, 776208, 776209, 776210, 776211, 776212, 776213, 776214, 776215, 776216, 776217, 776218, 776219, 776223, 776224], "reason": "Pitch order or ownership disagrees", "scope": "combined"}
+{"day": "2026-04-06", "games": [822755, 822832, 822918, 823002, 823237, 823401, 823728, 823886, 824052, 824376, 824456, 824619, 824783], "reason": "Ambiguous automatic-call participant", "scope": "combined"}
+{"day": "2026-04-11", "games": [822830, 822996, 823074, 823155, 823316, 823480, 823644, 823805, 823967, 824129, 824294, 824535, 824697, 824857, 824939], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2026-04-12", "games": [822828, 822998, 823075, 823154, 823317, 823479, 823642, 823804, 823966, 824126, 824293, 824533, 824696, 824859, 824938], "reason": "Unqualified game participant or inconsistent official line: 823317", "scope": "combined"}
+{"day": "2026-04-12", "game": 823317, "reason": "Unqualified game participant or inconsistent official line: 823317"}
+{"day": "2026-04-14", "games": [823072, 823315, 823398, 823478, 823562, 823723, 823802, 823965, 824210, 824292, 824531, 824616, 824853, 824935, 825022], "reason": "Final 825022 refused its selected pitch projection", "scope": "combined"}
+{"day": "2026-04-14", "game": 825022, "reason": "Final 825022 refused its selected pitch projection"}
+{"day": "2026-04-18", "games": [822751, 823151, 823394, 823474, 823558, 823721, 823882, 824049, 824206, 824372, 824451, 824694, 824775, 825020, 825098], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2026-04-19", "games": [822750, 823150, 823393, 823475, 823556, 823718, 823881, 824047, 824205, 824371, 824452, 824691, 824777, 825018, 825100], "reason": "Pitch call or outcome disagrees", "scope": "combined"}

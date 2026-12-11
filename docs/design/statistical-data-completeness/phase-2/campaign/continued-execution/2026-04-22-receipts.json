@@ -1,0 +1,111 @@
+[
+  {
+    "receipt": 103970,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 117,
+      "provider_lines": 117,
+      "thrown_pitch_rows": 4273,
+      "automatic_calls": 7,
+      "differences": [],
+      "source": {
+        "id": 58463,
+        "sha256": "ab1ca45afac6514e6b8e9396f507674e64a9c21a8bfe2a1d55172518ebfd3615",
+        "acquired": "2026-12-11T23:11:46.684525+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4273,
+      "known": {
+        "release_speed": 4273,
+        "effective_speed": 4272,
+        "release_spin_rate": 4273,
+        "spin_axis": 4273,
+        "pfx_x": 4273,
+        "pfx_z": 4273,
+        "release_pos_x": 4273,
+        "release_pos_y": 4273,
+        "release_pos_z": 4273,
+        "release_extension": 4273,
+        "plate_x": 4273,
+        "plate_z": 4273,
+        "sz_top": 4273,
+        "sz_bot": 4273,
+        "arm_angle": 4273,
+        "api_break_z_with_gravity": 4273,
+        "api_break_x_arm": 4273
+      },
+      "agreed": {
+        "pitch_type": 4273,
+        "release_speed": 4273
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823147,
+          45,
+          2,
+          1
+        ],
+        [
+          823147,
+          45,
+          3,
+          2
+        ],
+        [
+          823147,
+          45,
+          4,
+          3
+        ],
+        [
+          823641,
+          20,
+          8,
+          7
+        ],
+        [
+          823641,
+          20,
+          9,
+          8
+        ],
+        [
+          824449,
+          60,
+          6,
+          5
+        ],
+        [
+          824449,
+          60,
+          7,
+          6
+        ],
+        [
+          824449,
+          60,
+          8,
+          7
+        ]
+      ],
+      "final_sources": [
+        9087,
+        10208,
+        58435,
+        58437,
+        58440,
+        58442,
+        58444,
+        58446,
+        58448,
+        58450,
+        58452,
+        58454,
+        58456,
+        58459,
+        58461
+      ]
+    }
+  }
+]

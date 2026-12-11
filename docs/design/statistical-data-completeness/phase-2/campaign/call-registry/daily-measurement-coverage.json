@@ -655,9 +655,29 @@
           "source": 58048
         },
         {
+          "day": "2026-04-01",
+          "receipt": 103774,
+          "source": 58076
+        },
+        {
+          "day": "2026-04-07",
+          "receipt": 103807,
+          "source": 58159
+        },
+        {
+          "day": "2026-04-08",
+          "receipt": 103809,
+          "source": 58188
+        },
+        {
           "day": "2026-04-09",
           "receipt": 102690,
           "source": 52067
+        },
+        {
+          "day": "2026-04-10",
+          "receipt": 103811,
+          "source": 58216
         },
         {
           "day": "2026-04-13",
@@ -665,9 +685,19 @@
           "source": 52085
         },
         {
+          "day": "2026-04-15",
+          "receipt": 103902,
+          "source": 58327
+        },
+        {
           "day": "2026-04-16",
           "receipt": 102694,
           "source": 52102
+        },
+        {
+          "day": "2026-04-17",
+          "receipt": 103904,
+          "source": 58356
         },
         {
           "day": "2026-04-20",
@@ -675,9 +705,34 @@
           "source": 52119
         },
         {
+          "day": "2026-04-21",
+          "receipt": 103968,
+          "source": 58434
+        },
+        {
+          "day": "2026-04-22",
+          "receipt": 103970,
+          "source": 58463
+        },
+        {
+          "day": "2026-04-24",
+          "receipt": 103975,
+          "source": 58485
+        },
+        {
           "day": "2026-04-27",
           "receipt": 102699,
           "source": 52135
+        },
+        {
+          "day": "2026-04-28",
+          "receipt": 103981,
+          "source": 58544
+        },
+        {
+          "day": "2026-04-30",
+          "receipt": 103983,
+          "source": 58565
         },
         {
           "day": "2026-05-07",
@@ -730,35 +785,35 @@
           "source": 53020
         }
       ],
-      "official_thrown": 544075,
-      "automatic_excluded": 1946,
+      "official_thrown": 591242,
+      "automatic_excluded": 2091,
       "known": {
-        "release_speed": 543872,
-        "effective_speed": 543684,
-        "release_spin_rate": 542361,
-        "spin_axis": 542359,
-        "pfx_x": 543909,
-        "pfx_z": 543909,
-        "release_pos_x": 543910,
-        "release_pos_y": 543910,
-        "release_pos_z": 543910,
-        "release_extension": 543795,
-        "plate_x": 543912,
-        "plate_z": 543912,
-        "sz_top": 543912,
-        "sz_bot": 543912,
-        "arm_angle": 542836,
-        "api_break_z_with_gravity": 543909,
-        "api_break_x_arm": 543909
+        "release_speed": 591033,
+        "effective_speed": 590710,
+        "release_spin_rate": 589366,
+        "spin_axis": 589364,
+        "pfx_x": 591070,
+        "pfx_z": 591070,
+        "release_pos_x": 591071,
+        "release_pos_y": 591071,
+        "release_pos_z": 591071,
+        "release_extension": 590831,
+        "plate_x": 591073,
+        "plate_z": 591073,
+        "sz_top": 591073,
+        "sz_bot": 591073,
+        "arm_angle": 589847,
+        "api_break_z_with_gravity": 591070,
+        "api_break_x_arm": 591070
       },
       "agreed": {
-        "pitch_type": 543838,
-        "release_speed": 543872
+        "pitch_type": 590996,
+        "release_speed": 591033
       },
       "measurement_exceptions": {
-        "pitch_type_disagreement": 74,
-        "pitch_type_missing": 163,
-        "release_speed_missing": 165,
+        "pitch_type_disagreement": 77,
+        "pitch_type_missing": 169,
+        "release_speed_missing": 171,
         "release_speed_disagreement": 38
       }
     },
@@ -853,35 +908,45 @@
           "day": "2025-09-20",
           "receipt": null,
           "source": 57780
+        },
+        {
+          "day": "2026-04-05",
+          "receipt": null,
+          "source": 58106
+        },
+        {
+          "day": "2026-04-26",
+          "receipt": null,
+          "source": 58517
         }
       ],
-      "official_thrown": 84957,
-      "automatic_excluded": 232,
+      "official_thrown": 94577,
+      "automatic_excluded": 270,
       "known": {
-        "release_speed": 84954,
-        "effective_speed": 84937,
-        "release_spin_rate": 84900,
-        "spin_axis": 84900,
-        "pfx_x": 84957,
-        "pfx_z": 84957,
-        "release_pos_x": 84957,
-        "release_pos_y": 84957,
-        "release_pos_z": 84957,
-        "release_extension": 84951,
-        "plate_x": 84957,
-        "plate_z": 84957,
-        "sz_top": 84957,
-        "sz_bot": 84957,
-        "arm_angle": 84936,
-        "api_break_z_with_gravity": 84957,
-        "api_break_x_arm": 84957
+        "release_speed": 94574,
+        "effective_speed": 94522,
+        "release_spin_rate": 94520,
+        "spin_axis": 94520,
+        "pfx_x": 94577,
+        "pfx_z": 94577,
+        "release_pos_x": 94577,
+        "release_pos_y": 94577,
+        "release_pos_z": 94577,
+        "release_extension": 94570,
+        "plate_x": 94577,
+        "plate_z": 94577,
+        "sz_top": 94577,
+        "sz_bot": 94577,
+        "arm_angle": 94232,
+        "api_break_z_with_gravity": 94577,
+        "api_break_x_arm": 94577
       },
       "agreed": {
-        "pitch_type": 84903,
-        "release_speed": 84954
+        "pitch_type": 94520,
+        "release_speed": 94574
       },
       "measurement_exceptions": {
-        "pitch_type_disagreement": 54,
+        "pitch_type_disagreement": 57,
         "release_speed_disagreement": 3
       }
     }
