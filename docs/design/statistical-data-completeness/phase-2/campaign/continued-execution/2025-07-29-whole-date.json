@@ -1,0 +1,141 @@
+{
+ "date": "2025-07-29",
+ "official_partitions": [
+  [
+   776943,
+   776944,
+   776945,
+   776946,
+   776947,
+   776949,
+   776950,
+   776951
+  ],
+  [
+   776952,
+   776953,
+   776954,
+   776955,
+   776956,
+   776962,
+   776963,
+   778372
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  103495,
+  103497
+ ],
+ "source": {
+  "id": 56687,
+  "sha256": "43ef58d9552dcd45d6d626c7e554b7e3632ccb7de404461a0209ec312a091774",
+  "acquired": "2026-12-11T19:49:09.663754+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 138,
+  "provider_lines": 138,
+  "thrown_pitch_rows": 4780,
+  "automatic_calls": 3,
+  "differences": [],
+  "source": {
+   "id": 56687,
+   "sha256": "43ef58d9552dcd45d6d626c7e554b7e3632ccb7de404461a0209ec312a091774",
+   "acquired": "2026-12-11T19:49:09.663754+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 4780,
+  "known": {
+   "release_speed": 4780,
+   "effective_speed": 4779,
+   "release_spin_rate": 4780,
+   "spin_axis": 4780,
+   "pfx_x": 4780,
+   "pfx_z": 4780,
+   "release_pos_x": 4780,
+   "release_pos_y": 4780,
+   "release_pos_z": 4780,
+   "release_extension": 4780,
+   "plate_x": 4780,
+   "plate_z": 4780,
+   "sz_top": 4780,
+   "sz_bot": 4780,
+   "arm_angle": 4778,
+   "api_break_z_with_gravity": 4780,
+   "api_break_x_arm": 4780
+  },
+  "agreed": {
+   "pitch_type": 4780,
+   "release_speed": 4780
+  },
+  "field_exceptions": [],
+  "automatic_call_ordinal_adjustments": [
+   [
+    776946,
+    56,
+    2,
+    1
+   ],
+   [
+    776946,
+    56,
+    3,
+    2
+   ],
+   [
+    776946,
+    56,
+    4,
+    3
+   ],
+   [
+    776946,
+    56,
+    5,
+    4
+   ],
+   [
+    776946,
+    56,
+    6,
+    5
+   ],
+   [
+    776955,
+    72,
+    7,
+    6
+   ],
+   [
+    776962,
+    22,
+    6,
+    5
+   ]
+  ],
+  "final_sources": [
+   9436,
+   10039,
+   10264,
+   56658,
+   56660,
+   56662,
+   56664,
+   56667,
+   56669,
+   56671,
+   56675,
+   56677,
+   56679,
+   56681,
+   56683,
+   56685
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2025-07-29",
+  "provider_source_id": 56687,
+  "provider_sha256": "7c350b0222d30058807a646715c24faae2125eb00e57135e6717fa9c762507ac",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}

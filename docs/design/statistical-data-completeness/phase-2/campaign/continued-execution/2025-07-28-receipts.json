@@ -1,0 +1,96 @@
+[
+  {
+    "receipt": 103493,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 138,
+      "provider_lines": 138,
+      "thrown_pitch_rows": 4429,
+      "automatic_calls": 19,
+      "differences": [],
+      "source": {
+        "id": 56657,
+        "sha256": "7737b59092f85dabd3f573a3e8b4848af6d5a4aa076097bec9ac2588fb309cae",
+        "acquired": "2026-12-11T19:41:38.439770+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4429,
+      "known": {
+        "release_speed": 4428,
+        "effective_speed": 4428,
+        "release_spin_rate": 4429,
+        "spin_axis": 4429,
+        "pfx_x": 4429,
+        "pfx_z": 4429,
+        "release_pos_x": 4429,
+        "release_pos_y": 4429,
+        "release_pos_z": 4429,
+        "release_extension": 4429,
+        "plate_x": 4429,
+        "plate_z": 4429,
+        "sz_top": 4429,
+        "sz_bot": 4429,
+        "arm_angle": 4425,
+        "api_break_z_with_gravity": 4429,
+        "api_break_x_arm": 4429
+      },
+      "agreed": {
+        "pitch_type": 4429,
+        "release_speed": 4428
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 776960,
+          "pa": 53,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 56635,
+          "fields": {
+            "release_speed": {
+              "status": "disagreement",
+              "official": 86.6,
+              "savant": "86.5"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          776958,
+          23,
+          3,
+          2
+        ],
+        [
+          776958,
+          23,
+          4,
+          3
+        ],
+        [
+          776958,
+          23,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        10009,
+        56628,
+        56630,
+        56632,
+        56634,
+        56637,
+        56639,
+        56641,
+        56643,
+        56645,
+        56647,
+        56649,
+        56651,
+        56653,
+        56655
+      ]
+    }
+  }
+]

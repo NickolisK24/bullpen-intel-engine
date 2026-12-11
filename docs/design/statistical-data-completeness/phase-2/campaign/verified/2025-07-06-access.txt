@@ -1,0 +1,6 @@
+leases []
+policies []
+protected [('accepted_pitch_source_authority', False), ('current_pitch_count', False), ('pitches_seen', False), ('pitches_stored', False)]
+locks []
+checkpoint_orphans [(0,)]
+queue_counts [('historical', 'pending', 8), ('historical', 'done', 16133)]
