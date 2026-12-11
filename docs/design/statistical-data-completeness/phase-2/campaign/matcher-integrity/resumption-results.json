@@ -1,0 +1,74 @@
+{
+  "dates": {
+    "2024-08-05": {
+      "games": 9,
+      "sources": {
+        "box": 8,
+        "pbp": 9,
+        "savant": 1
+      },
+      "provider_wire": 2867732,
+      "provider_decoded": 8205649,
+      "duration_seconds": 101.16070431296248,
+      "db_bytes_delta": 5906432,
+      "temp_bytes_delta": 22643134,
+      "official_throws": 2575,
+      "official_pa": 681,
+      "profile_appearances": 70,
+      "profile_pitches": 2451,
+      "public_reads": 36,
+      "public_latency_range_ms": [
+        104.8,
+        243.9
+      ]
+    },
+    "2024-08-19": {
+      "games": 10,
+      "sources": {
+        "pbp": 10,
+        "box": 9,
+        "savant": 1
+      },
+      "provider_wire": 2990407,
+      "provider_decoded": 8616781,
+      "duration_seconds": 132.6492999639595,
+      "db_bytes_delta": 8404992,
+      "temp_bytes_delta": 26020209,
+      "official_throws": 2685,
+      "official_pa": 716,
+      "profile_appearances": 71,
+      "profile_pitches": 2416,
+      "public_reads": 40,
+      "public_latency_range_ms": [
+        96.7,
+        283.0
+      ]
+    }
+  },
+  "original_campaign_population": {
+    "pitch_games": 489,
+    "pitch_appearances": 4387,
+    "thrown": 143820,
+    "batter_sequences": 10449,
+    "batter_rows": 90626,
+    "appearances": 63511,
+    "official": 2156227,
+    "start_speed": 143791,
+    "spin_rate": 143737,
+    "plate_x": 143791,
+    "launch_speed": 24855
+  },
+  "current": {
+    "pitch_games": 540,
+    "pitch_appearances": 4779,
+    "thrown": 157371,
+    "batter_sequences": 10841,
+    "batter_rows": 94147,
+    "appearances": 63511,
+    "official": 2156227,
+    "start_speed": 157342,
+    "spin_rate": 157284,
+    "plate_x": 157342,
+    "launch_speed": 27200
+  }
+}

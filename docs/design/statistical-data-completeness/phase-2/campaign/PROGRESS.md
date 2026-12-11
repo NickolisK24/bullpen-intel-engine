@@ -31,3 +31,7 @@ The first six-game checkpoint retained 12 responses. Games 744870 and 745928 rec
 Four checkpoints are durably recorded. The closeout covers all 63 retained responses, 24 independently qualified games and the technical hold on complete-date qualification. [Campaign resumption report](RESUMPTION_REPORT.md)
 
 The retained-evidence replay recovered all eight withheld games. All 32 games now serve official detail. The March 28, 2025 daily Savant scope qualified. The matcher failed independent cross-source negative controls on two dates. Bulk dispatch is paused before the next checkpoint. [Reconciliation evidence and decision](reconciliation/REPORT.md)
+
+## Savant measurement agreement and two resumed checkpoints
+
+Released independent pitch-identity and measurement checks at `2935212e76d38bbf4291cbf22a2ee1da80d9872d` including explicit batter-timeout handling. All four held or review-targeted Savant dates passed, and six prior receipts were superseded. Two resumed checkpoints added 4,867 qualified pitches. The frozen campaign now covers 51 games with 13,551 added qualified pitches. All six acquired daily scopes reconcile. Bulk dispatch paused at the shared organization egress forecast, with 15,900 scopes pending. [Production and financial report](matcher-integrity/REPORT.md)

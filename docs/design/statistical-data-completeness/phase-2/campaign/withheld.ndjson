@@ -10,3 +10,4 @@
 {"day": "2026-03-27", "games": [822839, 823162, 823243, 823324, 823893, 823971, 824216, 824946], "reason": "Shifted pitch lacks matching call, ownership or velocity", "scope": "combined"}
 {"day": "2025-03-28", "games": [778518, 778541, 778542, 778543, 778544, 778548, 778549, 778550, 778560], "reason": "Final 778518 refused its selected pitch projection", "scope": "combined"}
 {"day": "2025-03-28", "game": 778518, "reason": "Final 778518 refused its selected pitch projection"}
+{"day": "2024-08-19", "games": [744898, 744976, 745294, 745380, 745620, 745780, 746027, 746109, 746270, 746351], "reason": "Pitch call or outcome disagrees", "scope": "combined"}

@@ -1,0 +1,6 @@
+leases [('historical', 'running', 1, datetime.datetime(2026, 12, 11, 10, 40, 18, 300595, tzinfo=datetime.timezone.utc), datetime.datetime(2026, 12, 11, 10, 40, 18, 300595, tzinfo=datetime.timezone.utc))]
+policies []
+protected [('accepted_pitch_source_authority', False), ('current_pitch_count', False), ('pitches_seen', False), ('pitches_stored', False)]
+locks [('ExclusiveLock', True, 1)]
+checkpoint_orphans [(0,)]
+queue_counts [('historical', 'pending', 8), ('historical', 'done', 12890), ('historical', 'running', 1)]

@@ -1,0 +1,15 @@
+{
+  "game": 824946,
+  "official_source": 47140,
+  "savant_source": 47141,
+  "numeric_fractional_digits": {
+    "official": {
+      "1": 244,
+      "0": 32
+    },
+    "savant": {
+      "1": 244,
+      "0": 32
+    }
+  }
+}

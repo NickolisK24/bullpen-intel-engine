@@ -1,0 +1,92 @@
+[
+  {
+    "day": "2024-04-04",
+    "source": 47108,
+    "pitches": 1872,
+    "speed_agrees": 1872,
+    "classification_agrees": 1872,
+    "automatic": 6,
+    "ordinal_shifts": 7,
+    "withheld": 0
+  },
+  {
+    "day": "2024-06-17",
+    "source": 47125,
+    "pitches": 2719,
+    "speed_agrees": 2719,
+    "classification_agrees": 2719,
+    "automatic": 17,
+    "ordinal_shifts": 9,
+    "withheld": 0
+  },
+  {
+    "day": "2024-09-23",
+    "source": 47065,
+    "pitches": 1143,
+    "speed_agrees": 1143,
+    "classification_agrees": 1143,
+    "automatic": 1,
+    "ordinal_shifts": 5,
+    "withheld": 0
+  },
+  {
+    "day": "2024-10-12",
+    "source": 45568,
+    "pitches": 313,
+    "speed_agrees": 313,
+    "classification_agrees": 313,
+    "automatic": 4,
+    "ordinal_shifts": 0,
+    "withheld": 0
+  },
+  {
+    "day": "2025-03-28",
+    "source": 47159,
+    "pitches": 2510,
+    "speed_agrees": 2510,
+    "classification_agrees": 2510,
+    "automatic": 4,
+    "ordinal_shifts": 7,
+    "withheld": 0
+  },
+  {
+    "day": "2025-07-31",
+    "source": 47071,
+    "pitches": 902,
+    "speed_agrees": 902,
+    "classification_agrees": 871,
+    "automatic": 0,
+    "ordinal_shifts": 0,
+    "withheld": 31
+  },
+  {
+    "day": "2025-09-22",
+    "source": 45573,
+    "pitches": 994,
+    "speed_agrees": 994,
+    "classification_agrees": 994,
+    "automatic": 9,
+    "ordinal_shifts": 0,
+    "withheld": 0
+  },
+  {
+    "day": "2026-03-27",
+    "source": 47141,
+    "pitches": 2246,
+    "speed_agrees": 2245,
+    "classification_agrees": 2246,
+    "automatic": 1,
+    "ordinal_shifts": 4,
+    "withheld": 1
+  },
+  {
+    "day": "2026-03-29",
+    "source": 47094,
+    "pitches": 3647,
+    "speed_agrees": 3647,
+    "classification_agrees": 3647,
+    "automatic": 15,
+    "ordinal_shifts": 6,
+    "withheld": 0
+  }
+]

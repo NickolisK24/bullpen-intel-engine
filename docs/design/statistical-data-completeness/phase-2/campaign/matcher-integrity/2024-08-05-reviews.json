@@ -1,0 +1,99 @@
+[
+  {
+    "receipt": 102429,
+    "review": {
+      "status": "pitch_counts_match",
+      "official_lines": 74,
+      "provider_lines": 74,
+      "thrown_pitch_rows": 2575,
+      "automatic_calls": 16,
+      "differences": [],
+      "source": {
+        "id": 50202,
+        "sha256": "57c80f6224e3a0db83b5825c85889a60a0b97ca9dfb2dc0eedd1e61515c8b594",
+        "acquired": "2026-12-11T10:24:14.506619+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 2575,
+      "known": {
+        "release_speed": 2575,
+        "effective_speed": 2575,
+        "release_spin_rate": 2575,
+        "spin_axis": 2575,
+        "pfx_x": 2575,
+        "pfx_z": 2575,
+        "release_pos_x": 2575,
+        "release_pos_y": 2575,
+        "release_pos_z": 2575,
+        "release_extension": 2575,
+        "plate_x": 2575,
+        "plate_z": 2575,
+        "sz_top": 2575,
+        "sz_bot": 2575,
+        "arm_angle": 2574,
+        "api_break_z_with_gravity": 2575,
+        "api_break_x_arm": 2575
+      },
+      "agreed": {
+        "pitch_type": 2572,
+        "release_speed": 2575
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 744982,
+          "pa": 25,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 50188,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "SL"
+            }
+          }
+        },
+        {
+          "game_pk": 744982,
+          "pa": 38,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 50188,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "SL"
+            }
+          }
+        },
+        {
+          "game_pk": 744982,
+          "pa": 55,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 50188,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "KC",
+              "savant": "SL"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [],
+      "final_sources": [
+        10327,
+        50185,
+        50187,
+        50189,
+        50192,
+        50194,
+        50196,
+        50198,
+        50200
+      ]
+    }
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "measured_scope": {
+    "games": 19,
+    "dates": 2,
+    "dates_needing_diagnosis": 1,
+    "routine_database_socket_rx_bytes": 44427621,
+    "including_diagnosis_and_read_only_revalidation_rx_bytes": 61321723
+  },
+  "dispatch_observation": {
+    "read_epoch": 1796984706.825551,
+    "free_gb": 15.69,
+    "uncached_quota_free_gb": 31.355,
+    "rate_usd_per_gb": 0.09,
+    "cycle_end": "2026-12-15",
+    "spend_cap_enabled": false,
+    "conservative_background_gb": 118.56,
+    "campaign_gb_upper_estimate": 22.03,
+    "additional_checkpoint_margin_gb": 1,
+    "conservative_shared_overage_usd": 9.92115,
+    "disk_used_gb": 16.31,
+    "cpu_percent": 3,
+    "ram_percent": 52,
+    "org_uncached_used_gb": 218.645
+  },
+  "remaining_games": 8283,
+  "estimated_remaining_campaign_gb": {
+    "routine": 19.368104,
+    "with_one_diagnosed_date_in_two": 26.733044
+  },
+  "shared_stress_usd": {
+    "routine": 9.681579,
+    "with_one_diagnosed_date_in_two": 10.344424
+  },
+  "sensitivity": "Five-day stress reserve used in the prior approved dispatch forecast. The higher case applies the observed two-date mix to remaining games. The observed sample is small. Actual future case mix and attributable billable egress are unknown.",
+  "closeout": {
+    "observed_utc": "2026-12-11T11:05:46.826077+00:00",
+    "organization_uncached_gb": 218.868,
+    "included_gb": 250,
+    "remaining_allowance_gb": 31.132,
+    "shared_stress_usd": {
+      "routine": 9.701649,
+      "with_one_diagnosed_date_in_two": 10.364494
+    },
+    "campaign_invoice_attribution": "unavailable"
+  }
+}

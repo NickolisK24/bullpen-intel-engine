@@ -1,0 +1,116 @@
+{
+  "source": 47141,
+  "unaltered": {
+    "accepted": 2246,
+    "shifted": 4,
+    "withheld": {
+      "(824946, 53, 3, 669276, 516782)": {
+        "release_speed": {
+          "status": "disagreement",
+          "official": 83.6,
+          "savant": "83.5"
+        }
+      }
+    }
+  },
+  "controls": [
+    {
+      "game": 823243,
+      "pa": 4,
+      "savant_ordinal": 2,
+      "field": "release_speed",
+      "original": "97.2",
+      "changed_to": "97.3",
+      "accepted": 2246,
+      "shifted": 4,
+      "withheld": {
+        "(823243, 4, 2, 693645, 650333)": {
+          "release_speed": {
+            "status": "disagreement",
+            "official": 97.2,
+            "savant": "97.3"
+          }
+        },
+        "(824946, 53, 3, 669276, 516782)": {
+          "release_speed": {
+            "status": "disagreement",
+            "official": 83.6,
+            "savant": "83.5"
+          }
+        }
+      }
+    },
+    {
+      "game": 823243,
+      "pa": 4,
+      "savant_ordinal": 2,
+      "field": "description",
+      "original": "foul",
+      "changed_to": "foul_tip",
+      "refusal": "Pitch call or outcome disagrees"
+    },
+    {
+      "game": 823243,
+      "pa": 4,
+      "savant_ordinal": 2,
+      "field": "pitcher",
+      "original": "693645",
+      "changed_to": "0",
+      "refusal": "Pitch order or ownership disagrees"
+    },
+    {
+      "game": 823243,
+      "pa": 4,
+      "savant_ordinal": 2,
+      "field": "pitch_type",
+      "original": "FF",
+      "changed_to": "SL",
+      "accepted": 2246,
+      "shifted": 4,
+      "withheld": {
+        "(823243, 4, 2, 693645, 650333)": {
+          "pitch_type": {
+            "status": "disagreement",
+            "official": "FF",
+            "savant": "SL"
+          }
+        },
+        "(824946, 53, 3, 669276, 516782)": {
+          "release_speed": {
+            "status": "disagreement",
+            "official": 83.6,
+            "savant": "83.5"
+          }
+        }
+      }
+    },
+    {
+      "game": 824946,
+      "pa": 53,
+      "savant_ordinal": 3,
+      "field": "release_speed",
+      "original": "83.5",
+      "changed_to": "120.0",
+      "accepted": 2246,
+      "shifted": 4,
+      "withheld": {
+        "(824946, 53, 3, 669276, 516782)": {
+          "release_speed": {
+            "status": "disagreement",
+            "official": 83.6,
+            "savant": "120.0"
+          }
+        }
+      }
+    },
+    {
+      "game": 824946,
+      "pa": 53,
+      "savant_ordinal": 3,
+      "field": "description",
+      "original": "foul",
+      "changed_to": "intent_ball",
+      "refusal": "Pitch call or outcome disagrees"
+    }
+  ]
+}

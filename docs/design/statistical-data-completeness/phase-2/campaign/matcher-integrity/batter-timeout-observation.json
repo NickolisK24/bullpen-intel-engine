@@ -1,0 +1,40 @@
+{
+  "source": 50222,
+  "counts": {
+    "thrown": 2685
+  },
+  "differences": [
+    {
+      "game": 746351,
+      "pa": 61,
+      "official_ordinal": 2,
+      "savant_ordinal": "3",
+      "official_source": 50221,
+      "savant_source": 50222,
+      "official_call": {
+        "code": "AB",
+        "description": "Automatic Strike - Batter Timeout Violation"
+      },
+      "official_description": "Automatic Strike - Batter Timeout Violation",
+      "savant_description": "automatic_strike",
+      "savant_outcome": "S"
+    }
+  ],
+  "calls": {
+    "('C', 'Called Strike', 'called_strike', 'S')": 464,
+    "('B', 'Ball', 'ball', 'B')": 902,
+    "('T', 'Foul Tip', 'foul_tip', 'S')": 32,
+    "('X', 'In play, out(s)', 'hit_into_play', 'X')": 315,
+    "('D', 'In play, no out', 'hit_into_play', 'X')": 103,
+    "('S', 'Swinging Strike', 'swinging_strike', 'S')": 288,
+    "('F', 'Foul', 'foul', 'S')": 455,
+    "('*B', 'Ball In Dirt', 'blocked_ball', 'B')": 47,
+    "('E', 'In play, run(s)', 'hit_into_play', 'X')": 56,
+    "('H', 'Hit By Pitch', 'hit_by_pitch', 'B')": 11,
+    "('VB', 'Automatic Ball - Intentional', 'automatic_ball', 'B')": 4,
+    "('L', 'Foul Bunt', 'foul_bunt', 'S')": 3,
+    "('W', 'Swinging Strike (Blocked)', 'swinging_strike_blocked', 'S')": 9,
+    "('VP', 'Automatic Ball - Pitcher Pitch Timer Violation', 'automatic_ball', 'B')": 2,
+    "('AB', 'Automatic Strike - Batter Timeout Violation', 'automatic_strike', 'S')": 1
+  }
+}
