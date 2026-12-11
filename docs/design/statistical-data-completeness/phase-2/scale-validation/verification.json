@@ -1,0 +1,2086 @@
+{
+  "dates": {
+    "2024-09-23": {
+      "families": {
+        "pbp": {
+          "requests": 4,
+          "wire": 420363,
+          "decoded": 2261667,
+          "stored": 869734,
+          "encoded": 2261669,
+          "seconds": 3.435457449173555,
+          "cpu": 0.357472
+        },
+        "box": {
+          "requests": 3,
+          "wire": 58283,
+          "decoded": 542011,
+          "stored": 96296,
+          "encoded": 542011,
+          "seconds": 3.734547953004949,
+          "cpu": 0.16225999999999996
+        },
+        "savant": {
+          "requests": 1,
+          "wire": 787245,
+          "decoded": 787245,
+          "stored": 473135,
+          "encoded": 861129,
+          "seconds": 5.58346365892794,
+          "cpu": 0.12742699999999996
+        }
+      },
+      "receipts": [
+        {
+          "id": 47063,
+          "sha256": "4b3e1b0ee6db25fce1fd9fff3afbcbf45d513190c13f1969dab45acc53ef07d0",
+          "received": "2026-12-11 01:20:06.917265+00:00"
+        },
+        {
+          "id": 47062,
+          "sha256": "70ce0302be0df858d15513292a71db5c4cd51e5e17f65a48525708db18474011",
+          "received": "2026-12-11 01:20:05.687068+00:00"
+        },
+        {
+          "id": 47058,
+          "sha256": "314b41b31323b9f51f5882f8b48407d79e3e08696c1a9ed90db7c6981fc97245",
+          "received": "2026-12-11 01:19:59.165212+00:00"
+        },
+        {
+          "id": 47065,
+          "sha256": "7eab8fa836d80e10143b4f3b5c6b9100f0b596783402368ee7ba773ca6d66822",
+          "received": "2026-12-11 01:20:14.413460+00:00"
+        },
+        {
+          "id": 47061,
+          "sha256": "965df85eecb3c753866ca264a0c24367c7acd24d242037c6f18e17f6f2379a47",
+          "received": "2026-12-11 01:20:04.306346+00:00"
+        },
+        {
+          "id": 47064,
+          "sha256": "6296f769381aecdec9958deac3e6700f6413a13f0aee1ac4c4a46b82ab0269ea",
+          "received": "2026-12-11 01:20:08.409826+00:00"
+        },
+        {
+          "id": 47059,
+          "sha256": "54ffb210efdbab1e251cba4d72859de22ae0efa522faa2e392bd619f70e99a1e",
+          "received": "2026-12-11 01:20:01.185666+00:00"
+        },
+        {
+          "id": 47060,
+          "sha256": "86f4ebd421d3c3c387633c7e877e9edc3f1c55526a6a336eb54aae517b164e26",
+          "received": "2026-12-11 01:20:02.743212+00:00"
+        }
+      ],
+      "strict_daily_receipt": false,
+      "project": {
+        "receipt": 102128,
+        "wall_seconds": 3.8307645049644634,
+        "cpu_seconds": 1.080528,
+        "peak_rss": 111525888
+      },
+      "repeat": {
+        "receipt": 102128,
+        "wall_seconds": 1.0503627359867096,
+        "cpu_seconds": 0.08940799999999971,
+        "peak_rss": 111525888
+      },
+      "acquisition_peak_rss": 98779136,
+      "relation_growth_heap_toast_and_indexes": {
+        "fetches": [
+          8192,
+          0
+        ],
+        "game_pitch_events": [
+          770048,
+          155648
+        ],
+        "game_play_by_play_events": [
+          0,
+          32768
+        ],
+        "payloads": [
+          1499136,
+          0
+        ],
+        "play_by_play_processed_games": [
+          0,
+          0
+        ],
+        "sync_runs": [
+          8192,
+          0
+        ]
+      },
+      "database_growth": 2506752,
+      "wal_bytes": 16777128,
+      "temp_bytes": 22271012,
+      "elapsed_seconds": 97.600549,
+      "guard_seconds": {
+        "wait": [
+          3.352,
+          0.331
+        ],
+        "held": [
+          23.892,
+          5.734
+        ]
+      },
+      "source_crosswalk": {
+        "games": {
+          "745527": {
+            "appearances": 7,
+            "pitches": 278,
+            "pa": 77,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "744885": {
+            "appearances": 11,
+            "pitches": 260,
+            "pa": 73,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "746334": {
+            "appearances": 8,
+            "pitches": 276,
+            "pa": 75,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "747150": {
+            "appearances": 9,
+            "pitches": 329,
+            "pa": 78,
+            "automatic": 1,
+            "number_differences": 5
+          }
+        },
+        "savant_known": {
+          "release_speed": 1143,
+          "release_spin_rate": 1143,
+          "spin_axis": 1143,
+          "release_extension": 1143,
+          "release_pos_x": 1143,
+          "release_pos_y": 1143,
+          "release_pos_z": 1143,
+          "plate_x": 1143,
+          "plate_z": 1143,
+          "sz_top": 1143,
+          "sz_bot": 1143,
+          "pfx_x": 1143,
+          "pfx_z": 1143,
+          "effective_speed": 1143,
+          "arm_angle": 1142,
+          "api_break_z_with_gravity": 1143,
+          "api_break_x_arm": 1143,
+          "launch_speed": 208,
+          "launch_angle": 208,
+          "hit_distance_sc": 208
+        },
+        "denominators": {
+          "release_speed": 1143,
+          "release_spin_rate": 1143,
+          "spin_axis": 1143,
+          "release_extension": 1143,
+          "release_pos_x": 1143,
+          "release_pos_y": 1143,
+          "release_pos_z": 1143,
+          "plate_x": 1143,
+          "plate_z": 1143,
+          "sz_top": 1143,
+          "sz_bot": 1143,
+          "pfx_x": 1143,
+          "pfx_z": 1143,
+          "effective_speed": 1143,
+          "arm_angle": 1143,
+          "api_break_z_with_gravity": 1143,
+          "api_break_x_arm": 1143,
+          "launch_speed": 208,
+          "launch_angle": 208,
+          "hit_distance_sc": 208
+        }
+      },
+      "official_games": [
+        [
+          745527,
+          "fully_processed",
+          278,
+          278,
+          77,
+          77,
+          47061,
+          "9ae733829abbc7b8d2ace0538e999393aae19e8c0ff1e19e3eec8825a509a263"
+        ],
+        [
+          746334,
+          "fully_processed",
+          276,
+          276,
+          75,
+          75,
+          47063,
+          "0c2f20d47ccb0372a11eeee20eb3b118195472f64fbf36c9020f2c7552823b05"
+        ],
+        [
+          747150,
+          "fully_processed",
+          329,
+          329,
+          78,
+          78,
+          47064,
+          "30b32fa93645bb6d09bf2bfc85ac20493fa7a57565ff6c9fbabaa79810acf65c"
+        ]
+      ],
+      "normalized_pitch_fields": [
+        {
+          "game": 745527,
+          "pitches": 278,
+          "pitchers": 7,
+          "fair_balls": 53,
+          "pitch_type_code": 278,
+          "start_speed": 278,
+          "spin_rate": 278,
+          "spin_direction": 278,
+          "extension": 278,
+          "plate_x": 278,
+          "plate_z": 278,
+          "strike_zone_top": 278,
+          "strike_zone_bottom": 278,
+          "release_position_x": 278,
+          "release_position_y": 278,
+          "release_position_z": 278,
+          "break_vertical_induced": 278,
+          "break_vertical": 278,
+          "break_horizontal": 278,
+          "acceleration_x": 278,
+          "acceleration_y": 278,
+          "acceleration_z": 278,
+          "pitch_number": 278,
+          "batter_mlb_id": 278,
+          "is_in_play": 278,
+          "launch_speed": 53,
+          "launch_angle": 53,
+          "total_distance": 53,
+          "fair_launch_speed": 53,
+          "fair_launch_angle": 53
+        },
+        {
+          "game": 746334,
+          "pitches": 276,
+          "pitchers": 8,
+          "fair_balls": 55,
+          "pitch_type_code": 276,
+          "start_speed": 276,
+          "spin_rate": 276,
+          "spin_direction": 276,
+          "extension": 276,
+          "plate_x": 276,
+          "plate_z": 276,
+          "strike_zone_top": 276,
+          "strike_zone_bottom": 276,
+          "release_position_x": 276,
+          "release_position_y": 276,
+          "release_position_z": 276,
+          "break_vertical_induced": 276,
+          "break_vertical": 276,
+          "break_horizontal": 276,
+          "acceleration_x": 276,
+          "acceleration_y": 276,
+          "acceleration_z": 276,
+          "pitch_number": 276,
+          "batter_mlb_id": 276,
+          "is_in_play": 276,
+          "launch_speed": 55,
+          "launch_angle": 55,
+          "total_distance": 55,
+          "fair_launch_speed": 55,
+          "fair_launch_angle": 55
+        },
+        {
+          "game": 747150,
+          "pitches": 329,
+          "pitchers": 9,
+          "fair_balls": 45,
+          "pitch_type_code": 329,
+          "start_speed": 329,
+          "spin_rate": 329,
+          "spin_direction": 329,
+          "extension": 329,
+          "plate_x": 329,
+          "plate_z": 329,
+          "strike_zone_top": 329,
+          "strike_zone_bottom": 329,
+          "release_position_x": 329,
+          "release_position_y": 329,
+          "release_position_z": 329,
+          "break_vertical_induced": 329,
+          "break_vertical": 329,
+          "break_horizontal": 329,
+          "acceleration_x": 329,
+          "acceleration_y": 329,
+          "acceleration_z": 329,
+          "pitch_number": 329,
+          "batter_mlb_id": 329,
+          "is_in_play": 329,
+          "launch_speed": 45,
+          "launch_angle": 45,
+          "total_distance": 45,
+          "fair_launch_speed": 45,
+          "fair_launch_angle": 45
+        }
+      ],
+      "verified_ledger_appearances": 24,
+      "verified_ledger_pitches": 883,
+      "public_samples": [
+        [
+          745527,
+          "appearances",
+          null,
+          1797,
+          332.6
+        ],
+        [
+          745527,
+          "745527",
+          null,
+          1389,
+          148.8
+        ],
+        [
+          745527,
+          "745527",
+          "pitches",
+          23785,
+          138.6
+        ],
+        [
+          745527,
+          "745527",
+          "batters",
+          5807,
+          160.3
+        ],
+        [
+          746334,
+          "appearances",
+          null,
+          1797,
+          230.3
+        ],
+        [
+          746334,
+          "746334",
+          null,
+          1438,
+          110.8
+        ],
+        [
+          746334,
+          "746334",
+          "pitches",
+          23917,
+          104.0
+        ],
+        [
+          746334,
+          "746334",
+          "batters",
+          5083,
+          109.5
+        ],
+        [
+          747150,
+          "appearances",
+          null,
+          1843,
+          386.7
+        ],
+        [
+          747150,
+          "747150",
+          null,
+          1452,
+          200.2
+        ],
+        [
+          747150,
+          "747150",
+          "pitches",
+          23945,
+          121.1
+        ],
+        [
+          747150,
+          "747150",
+          "batters",
+          5330,
+          123.6
+        ]
+      ]
+    },
+    "2025-07-31": {
+      "families": {
+        "box": {
+          "requests": 2,
+          "wire": 36936,
+          "decoded": 349855,
+          "stored": 61897,
+          "encoded": 349855,
+          "seconds": 2.19852953706868,
+          "cpu": 0.18599999999999994
+        },
+        "pbp": {
+          "requests": 3,
+          "wire": 336006,
+          "decoded": 1840384,
+          "stored": 705804,
+          "encoded": 1840385,
+          "seconds": 2.3615266530541703,
+          "cpu": 0.3220489999999999
+        },
+        "savant": {
+          "requests": 1,
+          "wire": 624250,
+          "decoded": 624250,
+          "stored": 365952,
+          "encoded": 682714,
+          "seconds": 4.404967733076774,
+          "cpu": 0.10214400000000001
+        }
+      },
+      "receipts": [
+        {
+          "id": 47067,
+          "sha256": "f954dd5705b24b66996ddcb48357a520e68514191476deeb4ba8a8e6ca616e40",
+          "received": "2026-12-11 01:21:41.267676+00:00"
+        },
+        {
+          "id": 47068,
+          "sha256": "7a4df332dbb9b70d6b4ffae003a60d885271c8d3a290be62968081a5095bfb67",
+          "received": "2026-12-11 01:21:42.829896+00:00"
+        },
+        {
+          "id": 47066,
+          "sha256": "f097c93d0d5b4a3c363cc2db4cea32c6ab2e64c382c817c43562a4c3e8a077a8",
+          "received": "2026-12-11 01:21:39.664557+00:00"
+        },
+        {
+          "id": 47069,
+          "sha256": "3f311e1d73af61745ca2101dd2853849d190459ff1ebb7cdc31284dce346a6b4",
+          "received": "2026-12-11 01:21:44.037312+00:00"
+        },
+        {
+          "id": 47070,
+          "sha256": "ab3c876dccb1782d46bf2adcce80833c65712c4ec376697e275ac5071d18fc0f",
+          "received": "2026-12-11 01:21:45.266221+00:00"
+        },
+        {
+          "id": 47071,
+          "sha256": "e56e410b9b67f6eba703c30d48ea0db0b671d7b9e0f5b6d1b5da5a7511a2e312",
+          "received": "2026-12-11 01:21:50.158070+00:00"
+        }
+      ],
+      "strict_daily_receipt": true,
+      "project": {
+        "receipt": 102130,
+        "wall_seconds": 4.323586617014371,
+        "cpu_seconds": 1.344427,
+        "peak_rss": 121307136
+      },
+      "repeat": {
+        "receipt": 102130,
+        "wall_seconds": 1.086934057995677,
+        "cpu_seconds": 0.08611600000000008,
+        "peak_rss": 121307136
+      },
+      "acquisition_peak_rss": 97533952,
+      "relation_growth_heap_toast_and_indexes": {
+        "fetches": [
+          0,
+          0
+        ],
+        "game_pitch_events": [
+          614400,
+          122880
+        ],
+        "game_play_by_play_events": [
+          0,
+          32768
+        ],
+        "payloads": [
+          1179648,
+          0
+        ],
+        "play_by_play_processed_games": [
+          0,
+          0
+        ],
+        "sync_runs": [
+          8192,
+          0
+        ]
+      },
+      "database_growth": 1974272,
+      "wal_bytes": 2671416,
+      "temp_bytes": 0,
+      "elapsed_seconds": 27.516625,
+      "guard_seconds": {
+        "wait": [
+          2.41,
+          0.336
+        ],
+        "held": [
+          16.97,
+          5.058
+        ]
+      },
+      "source_crosswalk": {
+        "games": {
+          "776927": {
+            "appearances": 7,
+            "pitches": 276,
+            "pa": 70,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "776928": {
+            "appearances": 12,
+            "pitches": 350,
+            "pa": 101,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "776923": {
+            "appearances": 7,
+            "pitches": 276,
+            "pa": 68,
+            "automatic": 0,
+            "number_differences": 0
+          }
+        },
+        "savant_known": {
+          "release_speed": 902,
+          "release_spin_rate": 902,
+          "spin_axis": 902,
+          "release_extension": 902,
+          "release_pos_x": 902,
+          "release_pos_y": 902,
+          "release_pos_z": 902,
+          "plate_x": 902,
+          "plate_z": 902,
+          "sz_top": 902,
+          "sz_bot": 902,
+          "pfx_x": 902,
+          "pfx_z": 902,
+          "effective_speed": 902,
+          "arm_angle": 902,
+          "api_break_z_with_gravity": 902,
+          "api_break_x_arm": 902,
+          "launch_speed": 171,
+          "launch_angle": 171,
+          "hit_distance_sc": 171
+        },
+        "denominators": {
+          "release_speed": 902,
+          "release_spin_rate": 902,
+          "spin_axis": 902,
+          "release_extension": 902,
+          "release_pos_x": 902,
+          "release_pos_y": 902,
+          "release_pos_z": 902,
+          "plate_x": 902,
+          "plate_z": 902,
+          "sz_top": 902,
+          "sz_bot": 902,
+          "pfx_x": 902,
+          "pfx_z": 902,
+          "effective_speed": 902,
+          "arm_angle": 902,
+          "api_break_z_with_gravity": 902,
+          "api_break_x_arm": 902,
+          "launch_speed": 172,
+          "launch_angle": 172,
+          "hit_distance_sc": 172
+        }
+      },
+      "official_games": [
+        [
+          776923,
+          "fully_processed",
+          276,
+          276,
+          68,
+          68,
+          47070,
+          "bce880fb9be5108535fefb6fa96b6c965f3b868898f33de42b2d1c161693968a"
+        ],
+        [
+          776927,
+          "fully_processed",
+          276,
+          276,
+          70,
+          70,
+          47068,
+          "df46f412ab443cce544bb299dd14b3c99a5f52b6db72530a100994db9331ce6e"
+        ],
+        [
+          776928,
+          "fully_processed",
+          350,
+          350,
+          101,
+          101,
+          47069,
+          "3b5ba545d5143fa30d6e77f0d56eaba8cdf403dcc02f0bf2d96dc22384b94e15"
+        ]
+      ],
+      "normalized_pitch_fields": [
+        {
+          "game": 776923,
+          "pitches": 276,
+          "pitchers": 7,
+          "fair_balls": 47,
+          "pitch_type_code": 276,
+          "start_speed": 276,
+          "spin_rate": 276,
+          "spin_direction": 276,
+          "extension": 276,
+          "plate_x": 276,
+          "plate_z": 276,
+          "strike_zone_top": 276,
+          "strike_zone_bottom": 276,
+          "release_position_x": 276,
+          "release_position_y": 276,
+          "release_position_z": 276,
+          "break_vertical_induced": 276,
+          "break_vertical": 276,
+          "break_horizontal": 276,
+          "acceleration_x": 276,
+          "acceleration_y": 276,
+          "acceleration_z": 276,
+          "pitch_number": 276,
+          "batter_mlb_id": 276,
+          "is_in_play": 276,
+          "launch_speed": 47,
+          "launch_angle": 47,
+          "total_distance": 47,
+          "fair_launch_speed": 47,
+          "fair_launch_angle": 47
+        },
+        {
+          "game": 776927,
+          "pitches": 276,
+          "pitchers": 7,
+          "fair_balls": 47,
+          "pitch_type_code": 276,
+          "start_speed": 276,
+          "spin_rate": 276,
+          "spin_direction": 276,
+          "extension": 276,
+          "plate_x": 276,
+          "plate_z": 276,
+          "strike_zone_top": 276,
+          "strike_zone_bottom": 276,
+          "release_position_x": 276,
+          "release_position_y": 276,
+          "release_position_z": 276,
+          "break_vertical_induced": 276,
+          "break_vertical": 276,
+          "break_horizontal": 276,
+          "acceleration_x": 276,
+          "acceleration_y": 276,
+          "acceleration_z": 276,
+          "pitch_number": 276,
+          "batter_mlb_id": 276,
+          "is_in_play": 276,
+          "launch_speed": 47,
+          "launch_angle": 47,
+          "total_distance": 47,
+          "fair_launch_speed": 47,
+          "fair_launch_angle": 47
+        },
+        {
+          "game": 776928,
+          "pitches": 350,
+          "pitchers": 12,
+          "fair_balls": 78,
+          "pitch_type_code": 350,
+          "start_speed": 350,
+          "spin_rate": 350,
+          "spin_direction": 350,
+          "extension": 350,
+          "plate_x": 350,
+          "plate_z": 350,
+          "strike_zone_top": 350,
+          "strike_zone_bottom": 350,
+          "release_position_x": 350,
+          "release_position_y": 350,
+          "release_position_z": 350,
+          "break_vertical_induced": 350,
+          "break_vertical": 350,
+          "break_horizontal": 350,
+          "acceleration_x": 350,
+          "acceleration_y": 350,
+          "acceleration_z": 350,
+          "pitch_number": 350,
+          "batter_mlb_id": 350,
+          "is_in_play": 350,
+          "launch_speed": 77,
+          "launch_angle": 77,
+          "total_distance": 77,
+          "fair_launch_speed": 77,
+          "fair_launch_angle": 77
+        }
+      ],
+      "verified_ledger_appearances": 26,
+      "verified_ledger_pitches": 902,
+      "public_samples": [
+        [
+          776927,
+          "appearances",
+          null,
+          1840,
+          277.0
+        ],
+        [
+          776927,
+          "776927",
+          null,
+          1519,
+          144.3
+        ],
+        [
+          776927,
+          "776927",
+          "pitches",
+          20628,
+          223.1
+        ],
+        [
+          776927,
+          "776927",
+          "batters",
+          4837,
+          141.2
+        ],
+        [
+          776928,
+          "appearances",
+          null,
+          1794,
+          234.5
+        ],
+        [
+          776928,
+          "776928",
+          null,
+          1363,
+          110.3
+        ],
+        [
+          776928,
+          "776928",
+          "pitches",
+          22350,
+          101.1
+        ],
+        [
+          776928,
+          "776928",
+          "batters",
+          5434,
+          104.3
+        ],
+        [
+          776923,
+          "appearances",
+          null,
+          1800,
+          232.9
+        ],
+        [
+          776923,
+          "776923",
+          null,
+          1367,
+          116.6
+        ],
+        [
+          776923,
+          "776923",
+          "pitches",
+          21860,
+          109.1
+        ],
+        [
+          776923,
+          "776923",
+          "batters",
+          4911,
+          102.9
+        ]
+      ]
+    },
+    "2026-03-29": {
+      "families": {
+        "savant": {
+          "requests": 1,
+          "wire": 2453774,
+          "decoded": 2453774,
+          "stored": 1537327,
+          "encoded": 2687884,
+          "seconds": 9.903455485007726,
+          "cpu": 0.2558819999999997
+        },
+        "pbp": {
+          "requests": 12,
+          "wire": 1307656,
+          "decoded": 7180106,
+          "stored": 2681551,
+          "encoded": 7180111,
+          "seconds": 9.20162001508288,
+          "cpu": 1.2241290000000005
+        },
+        "box": {
+          "requests": 10,
+          "wire": 133958,
+          "decoded": 1708320,
+          "stored": 228300,
+          "encoded": 1708320,
+          "seconds": 10.968298998195678,
+          "cpu": 0.8299739999999998
+        }
+      },
+      "receipts": [
+        {
+          "id": 47094,
+          "sha256": "236083f7a98562fbabae3afd9215dc163e4be8761638e240d56f3096524ff11d",
+          "received": "2026-12-11 01:22:49.635216+00:00"
+        },
+        {
+          "id": 47090,
+          "sha256": "386e6d0f231cb0e0fe08ac7b796459ac397a45ee10dd287c1b2333dc7c73047b",
+          "received": "2026-12-11 01:22:35.874825+00:00"
+        },
+        {
+          "id": 47073,
+          "sha256": "23284f0612ea7e0412fb98a974419b28385cace3526079ea892a38ddbd2ca6b0",
+          "received": "2026-12-11 01:22:12.102878+00:00"
+        },
+        {
+          "id": 47072,
+          "sha256": "fc40a79909b77c1245d31147f1b19b425a046cb2812b503ea73f3dc47735b576",
+          "received": "2026-12-11 01:22:10.559905+00:00"
+        },
+        {
+          "id": 47076,
+          "sha256": "3a69aa46223266001fdd050819ee4595e4492788780266dd086b9c5f84d89363",
+          "received": "2026-12-11 01:22:16.669480+00:00"
+        },
+        {
+          "id": 47079,
+          "sha256": "2739f3830e9d598bbd73dcb87ffad346e686fac7769441b68c9b0cd4a650b778",
+          "received": "2026-12-11 01:22:21.256798+00:00"
+        },
+        {
+          "id": 47087,
+          "sha256": "df414a7824c16bacc7cecd7c1899153bd42c54c29281b7b6cf6323c28821781e",
+          "received": "2026-12-11 01:22:32.318132+00:00"
+        },
+        {
+          "id": 47085,
+          "sha256": "ac1416f0cea29659b0230cbc7d63ae77320edcabe8bb2e83b75fd047f799ccd2",
+          "received": "2026-12-11 01:22:29.962419+00:00"
+        },
+        {
+          "id": 47082,
+          "sha256": "18b34367603cfa7a845b1d92b6071027aa78eaa562aa811c6c221fca771e9acc",
+          "received": "2026-12-11 01:22:26.327533+00:00"
+        },
+        {
+          "id": 47081,
+          "sha256": "10a8ba9952db1c23d946194deb05778e1138b3203e52a6693486bcf8c9a7e18f",
+          "received": "2026-12-11 01:22:24.837748+00:00"
+        },
+        {
+          "id": 47074,
+          "sha256": "921cb3bb42db66f5965f99ffa25e5c6275dd3afe4399b802c6a2fe0f91772339",
+          "received": "2026-12-11 01:22:13.641417+00:00"
+        },
+        {
+          "id": 47092,
+          "sha256": "929695bc3567cbd454a5f0267adf76fe3c1b798c394df236d4e9c368a5f7fd46",
+          "received": "2026-12-11 01:22:38.282152+00:00"
+        },
+        {
+          "id": 47089,
+          "sha256": "232484443d6c14fb4a71d419c937c011e6cae7a00d0423902e95e9f749a1c73a",
+          "received": "2026-12-11 01:22:34.652989+00:00"
+        },
+        {
+          "id": 47086,
+          "sha256": "870a1cec97a2008593c3904cd8fceffc29fbaf486ca7a95f651787d3867d77db",
+          "received": "2026-12-11 01:22:31.156215+00:00"
+        },
+        {
+          "id": 47077,
+          "sha256": "a580c23840fbbd44bac492c8668f6e8fc4414e1fd3331dbf968f62c6f4526d50",
+          "received": "2026-12-11 01:22:18.127164+00:00"
+        },
+        {
+          "id": 47080,
+          "sha256": "fed186b86d6534c091dbbb29a3446de49a77a00a807278fc07621c2311866104",
+          "received": "2026-12-11 01:22:23.302316+00:00"
+        },
+        {
+          "id": 47093,
+          "sha256": "15ab630aebe262c70dae7127f35701eafcf53e229db4f1fec5d58ffe732e2f5f",
+          "received": "2026-12-11 01:22:39.493135+00:00"
+        },
+        {
+          "id": 47075,
+          "sha256": "78f75fccbabc5c64199be1f53911aad1604d6681a57b19392a9a19ec019e04bd",
+          "received": "2026-12-11 01:22:15.138471+00:00"
+        },
+        {
+          "id": 47078,
+          "sha256": "2bc2312c7e52dcffe88d5aee3d6b4b80d53a0ec82a47e3275356a151cb8d72e1",
+          "received": "2026-12-11 01:22:19.670566+00:00"
+        },
+        {
+          "id": 47084,
+          "sha256": "ec1ab3518040b19f4691f35cd85fa76011906cce655508895f60b6ff93345d12",
+          "received": "2026-12-11 01:22:28.683330+00:00"
+        },
+        {
+          "id": 47088,
+          "sha256": "3445798ce303705608bc56d1759149b7345ae06fd41c65d894474aaacb0f9aeb",
+          "received": "2026-12-11 01:22:33.521508+00:00"
+        },
+        {
+          "id": 47083,
+          "sha256": "aaabf5ddc5a549f8abfd48f422c1b98ee4f95e8ec81b6e2fa17837abc1193e82",
+          "received": "2026-12-11 01:22:27.523147+00:00"
+        },
+        {
+          "id": 47091,
+          "sha256": "3cae807774aa96a24696310739aea7ce875cf22692a3898d27394aa6e2f36cf3",
+          "received": "2026-12-11 01:22:37.109172+00:00"
+        }
+      ],
+      "strict_daily_receipt": false,
+      "project": {
+        "receipt": 102133,
+        "wall_seconds": 14.01127302495297,
+        "cpu_seconds": 3.516773,
+        "peak_rss": 116584448
+      },
+      "repeat": {
+        "receipt": 102133,
+        "wall_seconds": 4.126698586973362,
+        "cpu_seconds": 0.2794270000000001,
+        "peak_rss": 116584448
+      },
+      "acquisition_peak_rss": 126541824,
+      "relation_growth_heap_toast_and_indexes": {
+        "fetches": [
+          0,
+          0
+        ],
+        "game_pitch_events": [
+          4956160,
+          901120
+        ],
+        "game_play_by_play_events": [
+          434176,
+          286720
+        ],
+        "payloads": [
+          4628480,
+          8192
+        ],
+        "play_by_play_processed_games": [
+          8192,
+          0
+        ],
+        "sync_runs": [
+          8192,
+          0
+        ]
+      },
+      "database_growth": 11280384,
+      "wal_bytes": 18518744,
+      "temp_bytes": 82349435,
+      "elapsed_seconds": 134.619533,
+      "guard_seconds": {
+        "wait": [
+          7.96,
+          0.427
+        ],
+        "held": [
+          68.561,
+          15.277
+        ]
+      },
+      "source_crosswalk": {
+        "games": {
+          "824864": {
+            "appearances": 10,
+            "pitches": 321,
+            "pa": 82,
+            "automatic": 4,
+            "number_differences": 0
+          },
+          "823487": {
+            "appearances": 9,
+            "pitches": 322,
+            "pa": 76,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "824944": {
+            "appearances": 6,
+            "pitches": 248,
+            "pa": 70,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "822837": {
+            "appearances": 7,
+            "pitches": 249,
+            "pa": 65,
+            "automatic": 1,
+            "number_differences": 3
+          },
+          "824538": {
+            "appearances": 8,
+            "pitches": 301,
+            "pa": 71,
+            "automatic": 1,
+            "number_differences": 0
+          },
+          "823647": {
+            "appearances": 11,
+            "pitches": 339,
+            "pa": 85,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "823891": {
+            "appearances": 8,
+            "pitches": 268,
+            "pa": 75,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "824215": {
+            "appearances": 11,
+            "pitches": 353,
+            "pa": 83,
+            "automatic": 9,
+            "number_differences": 3
+          },
+          "823810": {
+            "appearances": 11,
+            "pitches": 348,
+            "pa": 81,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "823079": {
+            "appearances": 10,
+            "pitches": 310,
+            "pa": 89,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "824700": {
+            "appearances": 10,
+            "pitches": 281,
+            "pa": 74,
+            "automatic": 0,
+            "number_differences": 0
+          },
+          "823160": {
+            "appearances": 5,
+            "pitches": 307,
+            "pa": 71,
+            "automatic": 0,
+            "number_differences": 0
+          }
+        },
+        "savant_known": {
+          "release_speed": 3647,
+          "release_spin_rate": 3647,
+          "spin_axis": 3647,
+          "release_extension": 3647,
+          "release_pos_x": 3647,
+          "release_pos_y": 3647,
+          "release_pos_z": 3647,
+          "plate_x": 3647,
+          "plate_z": 3647,
+          "sz_top": 3647,
+          "sz_bot": 3647,
+          "pfx_x": 3647,
+          "pfx_z": 3647,
+          "effective_speed": 3647,
+          "arm_angle": 3647,
+          "api_break_z_with_gravity": 3647,
+          "api_break_x_arm": 3647,
+          "launch_speed": 570,
+          "launch_angle": 570,
+          "hit_distance_sc": 570
+        },
+        "denominators": {
+          "release_speed": 3647,
+          "release_spin_rate": 3647,
+          "spin_axis": 3647,
+          "release_extension": 3647,
+          "release_pos_x": 3647,
+          "release_pos_y": 3647,
+          "release_pos_z": 3647,
+          "plate_x": 3647,
+          "plate_z": 3647,
+          "sz_top": 3647,
+          "sz_bot": 3647,
+          "pfx_x": 3647,
+          "pfx_z": 3647,
+          "effective_speed": 3647,
+          "arm_angle": 3647,
+          "api_break_z_with_gravity": 3647,
+          "api_break_x_arm": 3647,
+          "launch_speed": 575,
+          "launch_angle": 575,
+          "hit_distance_sc": 575
+        }
+      },
+      "official_games": [
+        [
+          822837,
+          "fully_processed",
+          249,
+          249,
+          65,
+          65,
+          47085,
+          "44a907cdc3fd063efaf2b6fe9e47c5bbf810484c22f3af74bc89100a5fefa6c6"
+        ],
+        [
+          823079,
+          "fully_processed",
+          310,
+          310,
+          89,
+          89,
+          47091,
+          "97b9b9efd2056e8a55a74519ecda309d93542050c16ade3c1ec63fbcf078b54e"
+        ],
+        [
+          823160,
+          "fully_processed",
+          307,
+          307,
+          71,
+          71,
+          47093,
+          "22adc4e5a079d9d593c77a90cd3db83f60668fd11bd18ef050770f9361c22ea6"
+        ],
+        [
+          823487,
+          "fully_processed",
+          322,
+          322,
+          76,
+          76,
+          47083,
+          "701d3d193c37cb4cc33e94f168c4d25859e393eda8d17347e99db7c20b9ecdbe"
+        ],
+        [
+          823647,
+          "fully_processed",
+          339,
+          339,
+          85,
+          85,
+          47087,
+          "948da9585c63b4fee6fe224fefbb56ab00514e37604a04ffbac349600128efb8"
+        ],
+        [
+          823810,
+          "fully_processed",
+          348,
+          348,
+          81,
+          81,
+          47090,
+          "53e80bf9ea3c3472407aa9b361be5b9a2aaee8ba195edb9a0482751535e188b7"
+        ],
+        [
+          823891,
+          "fully_processed",
+          268,
+          268,
+          75,
+          75,
+          47088,
+          "d044e9f700246871bc0b64da20f5e181b29291ba5b7d1e18c82d91a2a9c6ad05"
+        ],
+        [
+          824215,
+          "fully_processed",
+          353,
+          353,
+          83,
+          83,
+          47089,
+          "87b0b4b82ac8b2824b321ed1edd9b17b22ce755b1026db614d8f6a26bf83f7ed"
+        ],
+        [
+          824538,
+          "fully_processed",
+          301,
+          301,
+          71,
+          71,
+          47086,
+          "57b5f7a9445a0d79fed67d74423d29fd0f522d2b2b0608f15ba7fb667b7f3fbf"
+        ],
+        [
+          824700,
+          "fully_processed",
+          281,
+          281,
+          74,
+          74,
+          47092,
+          "e4a767a542ce62f7c10adc50d6c153a98ae4cd1937c0528edce4e48e20dca64f"
+        ],
+        [
+          824864,
+          "fully_processed",
+          321,
+          321,
+          82,
+          82,
+          47082,
+          "9d8b61e1ae4ed31cd5c908ad09b2ca53140994591ec005d4843f7578735e75cf"
+        ],
+        [
+          824944,
+          "fully_processed",
+          248,
+          248,
+          70,
+          70,
+          47084,
+          "f6ac2160026c81b5718619bc730cad5f09350c249d6d19cf1e77b1c9264eceb5"
+        ]
+      ],
+      "normalized_pitch_fields": [
+        {
+          "game": 822837,
+          "pitches": 249,
+          "pitchers": 7,
+          "fair_balls": 39,
+          "pitch_type_code": 249,
+          "start_speed": 249,
+          "spin_rate": 249,
+          "spin_direction": 249,
+          "extension": 249,
+          "plate_x": 249,
+          "plate_z": 249,
+          "strike_zone_top": 249,
+          "strike_zone_bottom": 249,
+          "release_position_x": 249,
+          "release_position_y": 249,
+          "release_position_z": 249,
+          "break_vertical_induced": 249,
+          "break_vertical": 249,
+          "break_horizontal": 249,
+          "acceleration_x": 249,
+          "acceleration_y": 249,
+          "acceleration_z": 249,
+          "pitch_number": 249,
+          "batter_mlb_id": 249,
+          "is_in_play": 249,
+          "launch_speed": 39,
+          "launch_angle": 39,
+          "total_distance": 39,
+          "fair_launch_speed": 39,
+          "fair_launch_angle": 39
+        },
+        {
+          "game": 823079,
+          "pitches": 310,
+          "pitchers": 10,
+          "fair_balls": 70,
+          "pitch_type_code": 310,
+          "start_speed": 310,
+          "spin_rate": 310,
+          "spin_direction": 310,
+          "extension": 310,
+          "plate_x": 310,
+          "plate_z": 310,
+          "strike_zone_top": 310,
+          "strike_zone_bottom": 310,
+          "release_position_x": 310,
+          "release_position_y": 310,
+          "release_position_z": 310,
+          "break_vertical_induced": 310,
+          "break_vertical": 310,
+          "break_horizontal": 310,
+          "acceleration_x": 310,
+          "acceleration_y": 310,
+          "acceleration_z": 310,
+          "pitch_number": 310,
+          "batter_mlb_id": 310,
+          "is_in_play": 310,
+          "launch_speed": 70,
+          "launch_angle": 70,
+          "total_distance": 70,
+          "fair_launch_speed": 70,
+          "fair_launch_angle": 70
+        },
+        {
+          "game": 823160,
+          "pitches": 307,
+          "pitchers": 5,
+          "fair_balls": 39,
+          "pitch_type_code": 307,
+          "start_speed": 307,
+          "spin_rate": 307,
+          "spin_direction": 307,
+          "extension": 307,
+          "plate_x": 307,
+          "plate_z": 307,
+          "strike_zone_top": 307,
+          "strike_zone_bottom": 307,
+          "release_position_x": 307,
+          "release_position_y": 307,
+          "release_position_z": 307,
+          "break_vertical_induced": 307,
+          "break_vertical": 307,
+          "break_horizontal": 307,
+          "acceleration_x": 307,
+          "acceleration_y": 307,
+          "acceleration_z": 307,
+          "pitch_number": 307,
+          "batter_mlb_id": 307,
+          "is_in_play": 307,
+          "launch_speed": 39,
+          "launch_angle": 39,
+          "total_distance": 39,
+          "fair_launch_speed": 39,
+          "fair_launch_angle": 39
+        },
+        {
+          "game": 823487,
+          "pitches": 322,
+          "pitchers": 9,
+          "fair_balls": 43,
+          "pitch_type_code": 322,
+          "start_speed": 322,
+          "spin_rate": 322,
+          "spin_direction": 322,
+          "extension": 322,
+          "plate_x": 322,
+          "plate_z": 322,
+          "strike_zone_top": 322,
+          "strike_zone_bottom": 322,
+          "release_position_x": 322,
+          "release_position_y": 322,
+          "release_position_z": 322,
+          "break_vertical_induced": 322,
+          "break_vertical": 322,
+          "break_horizontal": 322,
+          "acceleration_x": 322,
+          "acceleration_y": 322,
+          "acceleration_z": 322,
+          "pitch_number": 322,
+          "batter_mlb_id": 322,
+          "is_in_play": 322,
+          "launch_speed": 43,
+          "launch_angle": 43,
+          "total_distance": 43,
+          "fair_launch_speed": 43,
+          "fair_launch_angle": 43
+        },
+        {
+          "game": 823647,
+          "pitches": 339,
+          "pitchers": 11,
+          "fair_balls": 46,
+          "pitch_type_code": 339,
+          "start_speed": 339,
+          "spin_rate": 339,
+          "spin_direction": 339,
+          "extension": 339,
+          "plate_x": 339,
+          "plate_z": 339,
+          "strike_zone_top": 339,
+          "strike_zone_bottom": 339,
+          "release_position_x": 339,
+          "release_position_y": 339,
+          "release_position_z": 339,
+          "break_vertical_induced": 339,
+          "break_vertical": 339,
+          "break_horizontal": 339,
+          "acceleration_x": 339,
+          "acceleration_y": 339,
+          "acceleration_z": 339,
+          "pitch_number": 339,
+          "batter_mlb_id": 339,
+          "is_in_play": 339,
+          "launch_speed": 45,
+          "launch_angle": 45,
+          "total_distance": 45,
+          "fair_launch_speed": 45,
+          "fair_launch_angle": 45
+        },
+        {
+          "game": 823810,
+          "pitches": 348,
+          "pitchers": 11,
+          "fair_balls": 45,
+          "pitch_type_code": 348,
+          "start_speed": 348,
+          "spin_rate": 348,
+          "spin_direction": 348,
+          "extension": 348,
+          "plate_x": 348,
+          "plate_z": 348,
+          "strike_zone_top": 348,
+          "strike_zone_bottom": 348,
+          "release_position_x": 348,
+          "release_position_y": 348,
+          "release_position_z": 348,
+          "break_vertical_induced": 348,
+          "break_vertical": 348,
+          "break_horizontal": 348,
+          "acceleration_x": 348,
+          "acceleration_y": 348,
+          "acceleration_z": 348,
+          "pitch_number": 348,
+          "batter_mlb_id": 348,
+          "is_in_play": 348,
+          "launch_speed": 44,
+          "launch_angle": 44,
+          "total_distance": 44,
+          "fair_launch_speed": 44,
+          "fair_launch_angle": 44
+        },
+        {
+          "game": 823891,
+          "pitches": 268,
+          "pitchers": 8,
+          "fair_balls": 46,
+          "pitch_type_code": 268,
+          "start_speed": 268,
+          "spin_rate": 268,
+          "spin_direction": 268,
+          "extension": 268,
+          "plate_x": 268,
+          "plate_z": 268,
+          "strike_zone_top": 268,
+          "strike_zone_bottom": 268,
+          "release_position_x": 268,
+          "release_position_y": 268,
+          "release_position_z": 268,
+          "break_vertical_induced": 268,
+          "break_vertical": 268,
+          "break_horizontal": 268,
+          "acceleration_x": 268,
+          "acceleration_y": 268,
+          "acceleration_z": 268,
+          "pitch_number": 268,
+          "batter_mlb_id": 268,
+          "is_in_play": 268,
+          "launch_speed": 46,
+          "launch_angle": 46,
+          "total_distance": 46,
+          "fair_launch_speed": 46,
+          "fair_launch_angle": 46
+        },
+        {
+          "game": 824215,
+          "pitches": 353,
+          "pitchers": 11,
+          "fair_balls": 46,
+          "pitch_type_code": 353,
+          "start_speed": 353,
+          "spin_rate": 353,
+          "spin_direction": 353,
+          "extension": 353,
+          "plate_x": 353,
+          "plate_z": 353,
+          "strike_zone_top": 353,
+          "strike_zone_bottom": 353,
+          "release_position_x": 353,
+          "release_position_y": 353,
+          "release_position_z": 353,
+          "break_vertical_induced": 353,
+          "break_vertical": 353,
+          "break_horizontal": 353,
+          "acceleration_x": 353,
+          "acceleration_y": 353,
+          "acceleration_z": 353,
+          "pitch_number": 353,
+          "batter_mlb_id": 353,
+          "is_in_play": 353,
+          "launch_speed": 46,
+          "launch_angle": 46,
+          "total_distance": 46,
+          "fair_launch_speed": 46,
+          "fair_launch_angle": 46
+        },
+        {
+          "game": 824538,
+          "pitches": 301,
+          "pitchers": 8,
+          "fair_balls": 45,
+          "pitch_type_code": 301,
+          "start_speed": 301,
+          "spin_rate": 301,
+          "spin_direction": 301,
+          "extension": 301,
+          "plate_x": 301,
+          "plate_z": 301,
+          "strike_zone_top": 301,
+          "strike_zone_bottom": 301,
+          "release_position_x": 301,
+          "release_position_y": 301,
+          "release_position_z": 301,
+          "break_vertical_induced": 301,
+          "break_vertical": 301,
+          "break_horizontal": 301,
+          "acceleration_x": 301,
+          "acceleration_y": 301,
+          "acceleration_z": 301,
+          "pitch_number": 301,
+          "batter_mlb_id": 301,
+          "is_in_play": 301,
+          "launch_speed": 42,
+          "launch_angle": 42,
+          "total_distance": 42,
+          "fair_launch_speed": 42,
+          "fair_launch_angle": 42
+        },
+        {
+          "game": 824700,
+          "pitches": 281,
+          "pitchers": 10,
+          "fair_balls": 49,
+          "pitch_type_code": 281,
+          "start_speed": 281,
+          "spin_rate": 281,
+          "spin_direction": 281,
+          "extension": 281,
+          "plate_x": 281,
+          "plate_z": 281,
+          "strike_zone_top": 281,
+          "strike_zone_bottom": 281,
+          "release_position_x": 281,
+          "release_position_y": 281,
+          "release_position_z": 281,
+          "break_vertical_induced": 281,
+          "break_vertical": 281,
+          "break_horizontal": 281,
+          "acceleration_x": 281,
+          "acceleration_y": 281,
+          "acceleration_z": 281,
+          "pitch_number": 281,
+          "batter_mlb_id": 281,
+          "is_in_play": 281,
+          "launch_speed": 49,
+          "launch_angle": 49,
+          "total_distance": 49,
+          "fair_launch_speed": 49,
+          "fair_launch_angle": 49
+        },
+        {
+          "game": 824864,
+          "pitches": 321,
+          "pitchers": 10,
+          "fair_balls": 53,
+          "pitch_type_code": 321,
+          "start_speed": 321,
+          "spin_rate": 321,
+          "spin_direction": 321,
+          "extension": 321,
+          "plate_x": 321,
+          "plate_z": 321,
+          "strike_zone_top": 321,
+          "strike_zone_bottom": 321,
+          "release_position_x": 321,
+          "release_position_y": 321,
+          "release_position_z": 321,
+          "break_vertical_induced": 321,
+          "break_vertical": 321,
+          "break_horizontal": 321,
+          "acceleration_x": 321,
+          "acceleration_y": 321,
+          "acceleration_z": 321,
+          "pitch_number": 321,
+          "batter_mlb_id": 321,
+          "is_in_play": 321,
+          "launch_speed": 53,
+          "launch_angle": 53,
+          "total_distance": 53,
+          "fair_launch_speed": 53,
+          "fair_launch_angle": 53
+        },
+        {
+          "game": 824944,
+          "pitches": 248,
+          "pitchers": 6,
+          "fair_balls": 54,
+          "pitch_type_code": 248,
+          "start_speed": 248,
+          "spin_rate": 248,
+          "spin_direction": 248,
+          "extension": 248,
+          "plate_x": 248,
+          "plate_z": 248,
+          "strike_zone_top": 248,
+          "strike_zone_bottom": 248,
+          "release_position_x": 248,
+          "release_position_y": 248,
+          "release_position_z": 248,
+          "break_vertical_induced": 248,
+          "break_vertical": 248,
+          "break_horizontal": 248,
+          "acceleration_x": 248,
+          "acceleration_y": 248,
+          "acceleration_z": 248,
+          "pitch_number": 248,
+          "batter_mlb_id": 248,
+          "is_in_play": 248,
+          "launch_speed": 54,
+          "launch_angle": 54,
+          "total_distance": 54,
+          "fair_launch_speed": 54,
+          "fair_launch_angle": 54
+        }
+      ],
+      "verified_ledger_appearances": 106,
+      "verified_ledger_pitches": 3647,
+      "public_samples": [
+        [
+          824864,
+          "appearances",
+          null,
+          1844,
+          337.0
+        ],
+        [
+          824864,
+          "824864",
+          null,
+          1559,
+          143.1
+        ],
+        [
+          824864,
+          "824864",
+          "pitches",
+          19048,
+          196.2
+        ],
+        [
+          824864,
+          "824864",
+          "batters",
+          4677,
+          130.3
+        ],
+        [
+          823487,
+          "appearances",
+          null,
+          1791,
+          231.7
+        ],
+        [
+          823487,
+          "823487",
+          null,
+          1307,
+          102.9
+        ],
+        [
+          823487,
+          "823487",
+          "pitches",
+          23071,
+          104.5
+        ],
+        [
+          823487,
+          "823487",
+          "batters",
+          5438,
+          106.2
+        ],
+        [
+          824944,
+          "appearances",
+          null,
+          1800,
+          235.4
+        ],
+        [
+          824944,
+          "824944",
+          null,
+          1675,
+          110.8
+        ],
+        [
+          824944,
+          "824944",
+          "pitches",
+          18201,
+          104.6
+        ],
+        [
+          824944,
+          "824944",
+          "batters",
+          5343,
+          114.1
+        ],
+        [
+          822837,
+          "appearances",
+          null,
+          1843,
+          281.7
+        ],
+        [
+          822837,
+          "822837",
+          null,
+          1454,
+          140.7
+        ],
+        [
+          822837,
+          "822837",
+          "pitches",
+          20364,
+          135.6
+        ],
+        [
+          822837,
+          "822837",
+          "batters",
+          4611,
+          130.3
+        ],
+        [
+          824538,
+          "appearances",
+          null,
+          1792,
+          299.2
+        ],
+        [
+          824538,
+          "824538",
+          null,
+          1446,
+          148.6
+        ],
+        [
+          824538,
+          "824538",
+          "pitches",
+          22295,
+          160.2
+        ],
+        [
+          824538,
+          "824538",
+          "batters",
+          4795,
+          159.4
+        ],
+        [
+          823647,
+          "appearances",
+          null,
+          1794,
+          199.6
+        ],
+        [
+          823647,
+          "823647",
+          null,
+          1395,
+          116.6
+        ],
+        [
+          823647,
+          "823647",
+          "pitches",
+          19890,
+          122.9
+        ],
+        [
+          823647,
+          "823647",
+          "batters",
+          4588,
+          112.0
+        ],
+        [
+          823891,
+          "appearances",
+          null,
+          1794,
+          252.8
+        ],
+        [
+          823891,
+          "823891",
+          null,
+          1363,
+          135.3
+        ],
+        [
+          823891,
+          "823891",
+          "pitches",
+          19088,
+          123.2
+        ],
+        [
+          823891,
+          "823891",
+          "batters",
+          5067,
+          208.3
+        ],
+        [
+          824215,
+          "appearances",
+          null,
+          1790,
+          239.1
+        ],
+        [
+          824215,
+          "824215",
+          null,
+          1311,
+          107.6
+        ],
+        [
+          824215,
+          "824215",
+          "pitches",
+          21912,
+          116.0
+        ],
+        [
+          824215,
+          "824215",
+          "batters",
+          4941,
+          100.8
+        ],
+        [
+          823810,
+          "appearances",
+          null,
+          1791,
+          183.2
+        ],
+        [
+          823810,
+          "823810",
+          null,
+          1438,
+          104.4
+        ],
+        [
+          823810,
+          "823810",
+          "pitches",
+          21425,
+          103.1
+        ],
+        [
+          823810,
+          "823810",
+          "batters",
+          4765,
+          97.1
+        ],
+        [
+          823079,
+          "appearances",
+          null,
+          1791,
+          248.1
+        ],
+        [
+          823079,
+          "823079",
+          null,
+          1302,
+          202.2
+        ],
+        [
+          823079,
+          "823079",
+          "pitches",
+          19075,
+          133.0
+        ],
+        [
+          823079,
+          "823079",
+          "batters",
+          4785,
+          146.5
+        ],
+        [
+          824700,
+          "appearances",
+          null,
+          1791,
+          202.7
+        ],
+        [
+          824700,
+          "824700",
+          null,
+          1429,
+          127.1
+        ],
+        [
+          824700,
+          "824700",
+          "pitches",
+          21652,
+          118.4
+        ],
+        [
+          824700,
+          "824700",
+          "batters",
+          4593,
+          120.2
+        ],
+        [
+          823160,
+          "appearances",
+          null,
+          1800,
+          303.8
+        ],
+        [
+          823160,
+          "823160",
+          null,
+          1366,
+          114.8
+        ],
+        [
+          823160,
+          "823160",
+          "pitches",
+          22436,
+          121.0
+        ],
+        [
+          823160,
+          "823160",
+          "batters",
+          4378,
+          114.0
+        ]
+      ]
+    }
+  },
+  "forecast": {
+    "pbp": {
+      "stored": 1867293670,
+      "decoded": 4948710339,
+      "wire": 905346545,
+      "seconds": 6579,
+      "scopes": 8334
+    },
+    "box": {
+      "stored": 176988028,
+      "decoded": 1190711842,
+      "wire": 104947788,
+      "seconds": 7740,
+      "scopes": 6869
+    },
+    "savant": {
+      "stored": 1100529831,
+      "decoded": 1790026417,
+      "wire": 1790026417,
+      "seconds": 9212,
+      "scopes": 798
+    },
+    "normalized_bytes": 3821738885
+  },
+  "checkpoint_permissions_restored": true,
+  "gate_a_public": {
+    "340": {
+      "hash": "36c46f9736bdadd6e89e55a0598ee4135b25f827bd219e7a1d83daa05cfca635",
+      "pitches": 7,
+      "batters": 2,
+      "id": "4e5ce3507953a2ab9621a5f4eec2cd519f5f55eaed31fedb390c06cdf8704ecd"
+    },
+    "341": {
+      "hash": "0ab341136afb1f42086d21f0c8e2f2bd1c6f18388975618e8b3988e216a958cf",
+      "pitches": 79,
+      "batters": 20,
+      "id": "945b3cb6295d95c0f1ea81ca026ffd34aef73b9f780f82a5562a9f2033bef54b"
+    },
+    "347": {
+      "hash": "a24433343ed5e2c2340cdd2af2c4cbf851c24dc9b4ba52158fa78c3ab25c07e3",
+      "pitches": 13,
+      "batters": 3,
+      "id": "c9db3a9c0538d0d5cfd395c49f0f88042d47400faa42a056a815699478b1fc5e"
+    },
+    "350": {
+      "hash": "952b78b411778bc37e61d10e5d65652536adca5fba1c08b5a99a72398ce4a930",
+      "pitches": 12,
+      "batters": 3,
+      "id": "80c8527522761fb951ed31e5e0da07db955bcac5564fd74e983b699d1ea9bada"
+    },
+    "356": {
+      "hash": "2486a66de1e3fa5b6ac36973a53f338133b94b0d9bc1c833dbbce40b91f418c9",
+      "pitches": 9,
+      "batters": 4,
+      "id": "f9963cc996075c2e6b9f62356176ef2805eb06ce0277a8f90d09b317fff0dc8e"
+    },
+    "605": {
+      "hash": "2de85e95651a31ef46e0cb9eba7d1ab2f2fd5c4e597e862515fc2188a192f8f1",
+      "pitches": 97,
+      "batters": 27,
+      "id": "a334f55247054d5c7b835d684bb356a51bdb1b049368c3fd07d5c48a6cc27985"
+    },
+    "616": {
+      "hash": "6883a1cf9943735f9baa00a129636fa30128d61dd0d0a5139b6b43e1ab096e68",
+      "pitches": 14,
+      "batters": 3,
+      "id": "b16d0ca17ced41c30d4f1551523d9603482521b61e34629eb0a5e378bf241c8f"
+    },
+    "623": {
+      "hash": "2c981afd10086f82d65589151bdf57507b5ce10401ed86d5a520bbfe7a1fbc73",
+      "pitches": 27,
+      "batters": 8,
+      "id": "8af8ecd816d3c8c0ec8add95990d59226bef52812d90464ad209d50cf845a16a"
+    }
+  }
+}
