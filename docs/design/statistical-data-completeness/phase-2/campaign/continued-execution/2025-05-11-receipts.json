@@ -1,0 +1,89 @@
+[
+  {
+    "receipt": 103163,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 128,
+      "provider_lines": 128,
+      "thrown_pitch_rows": 4214,
+      "automatic_calls": 17,
+      "differences": [],
+      "source": {
+        "id": 54151,
+        "sha256": "9ccc5155dcdb4d65dcb2aa0e7a02730af07bbf6f8d463ccbf9911dfb4a309061",
+        "acquired": "2026-12-11T17:33:53.752425+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4214,
+      "known": {
+        "release_speed": 4213,
+        "effective_speed": 4211,
+        "release_spin_rate": 4213,
+        "spin_axis": 4213,
+        "pfx_x": 4213,
+        "pfx_z": 4213,
+        "release_pos_x": 4213,
+        "release_pos_y": 4213,
+        "release_pos_z": 4213,
+        "release_extension": 4213,
+        "plate_x": 4213,
+        "plate_z": 4213,
+        "sz_top": 4213,
+        "sz_bot": 4213,
+        "arm_angle": 4213,
+        "api_break_z_with_gravity": 4213,
+        "api_break_x_arm": 4213
+      },
+      "agreed": {
+        "pitch_type": 4213,
+        "release_speed": 4213
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 777961,
+          "pa": 69,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 54133,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          777956,
+          51,
+          2,
+          1
+        ]
+      ],
+      "final_sources": [
+        9404,
+        9461,
+        9884,
+        54125,
+        54127,
+        54129,
+        54132,
+        54134,
+        54137,
+        54139,
+        54141,
+        54143,
+        54145,
+        54147,
+        54149
+      ]
+    }
+  }
+]

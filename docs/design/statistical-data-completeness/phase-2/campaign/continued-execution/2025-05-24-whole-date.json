@@ -1,0 +1,98 @@
+{
+ "date": "2025-05-24",
+ "official_partitions": [
+  [
+   777781,
+   777782,
+   777784,
+   777786,
+   777787,
+   777788,
+   777789,
+   777790
+  ],
+  [
+   777791,
+   777792,
+   777793,
+   777794,
+   777795,
+   777796,
+   777803,
+   777809
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  103205,
+  103207
+ ],
+ "source": {
+  "id": 54322,
+  "sha256": "021f0c4ab3462186d94816968aae5a37f45ff697c11c3b05019a624e667f4318",
+  "acquired": "2026-12-11T17:52:29.757996+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 131,
+  "provider_lines": 131,
+  "thrown_pitch_rows": 4650,
+  "automatic_calls": 21,
+  "differences": [],
+  "source": {
+   "id": 54322,
+   "sha256": "021f0c4ab3462186d94816968aae5a37f45ff697c11c3b05019a624e667f4318",
+   "acquired": "2026-12-11T17:52:29.757996+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 4650,
+  "known": {
+   "release_speed": 4650,
+   "effective_speed": 4650,
+   "release_spin_rate": 4650,
+   "spin_axis": 4650,
+   "pfx_x": 4650,
+   "pfx_z": 4650,
+   "release_pos_x": 4650,
+   "release_pos_y": 4650,
+   "release_pos_z": 4650,
+   "release_extension": 4650,
+   "plate_x": 4650,
+   "plate_z": 4650,
+   "sz_top": 4650,
+   "sz_bot": 4650,
+   "arm_angle": 4650,
+   "api_break_z_with_gravity": 4650,
+   "api_break_x_arm": 4650
+  },
+  "agreed": {
+   "pitch_type": 4650,
+   "release_speed": 4650
+  },
+  "field_exceptions": [],
+  "automatic_call_ordinal_adjustments": [],
+  "final_sources": [
+   8723,
+   9417,
+   10047,
+   54294,
+   54297,
+   54299,
+   54301,
+   54304,
+   54306,
+   54308,
+   54310,
+   54312,
+   54314,
+   54316,
+   54318,
+   54320
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2025-05-24",
+  "provider_source_id": 54322,
+  "provider_sha256": "75fb5dd2f37a0910074b5a58f1aaf0fd100f7c8740085d9afc36bb758af5f3b0",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}

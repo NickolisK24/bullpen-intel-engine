@@ -34,3 +34,10 @@
 {"day": "2025-04-12", "game": 778349, "reason": "Unqualified game participant or inconsistent official line: 778349"}
 {"day": "2025-04-20", "games": [778232, 778234, 778235, 778236, 778237, 778239, 778240, 778241], "reason": "Unqualified game participant or inconsistent official line: 778234", "scope": "combined"}
 {"day": "2025-04-20", "game": 778234, "reason": "Unqualified game participant or inconsistent official line: 778234"}
+{"day": "2025-05-02", "games": [778079, 778080, 778081, 778082, 778083, 778084, 778085, 778086, 778087, 778088, 778089, 778090, 778091, 778092, 778093], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2025-05-09", "games": [777984, 777986, 777988, 777989, 777990, 777991, 777992, 777993, 777994, 777995, 777996, 777997, 777998, 778001, 778002], "reason": "Ambiguous automatic-call participant", "scope": "combined"}
+{"day": "2025-05-10", "games": [777970, 777972, 777973, 777974, 777975, 777976, 777977, 777978, 777979, 777980, 777981, 777982, 777983, 777985, 777987], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2025-05-18", "games": [777864, 777865, 777866, 777867, 777868, 777869, 777870, 777871, 777872, 777873, 777874, 777876, 777877, 777878, 777880], "reason": "Final 777869 refused its selected pitch projection", "scope": "combined"}
+{"day": "2025-05-18", "game": 777869, "reason": "Final 777869 refused its selected pitch projection"}
+{"day": "2025-05-30", "games": [777707, 777708, 777709, 777710, 777711, 777712, 777713, 777714, 777715, 777716, 777717, 777718, 777719, 777720, 777721], "reason": "Final 777721 refused its selected pitch projection", "scope": "combined"}
+{"day": "2025-05-30", "game": 777721, "reason": "Final 777721 refused its selected pitch projection"}

@@ -1,0 +1,176 @@
+[
+  {
+    "receipt": 103209,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 120,
+      "provider_lines": 120,
+      "thrown_pitch_rows": 4256,
+      "automatic_calls": 21,
+      "differences": [],
+      "source": {
+        "id": 54351,
+        "sha256": "631fae0ebe053b021029837a0ff8dea2d9a76915de094223538eeb3e57447728",
+        "acquired": "2026-12-11T17:54:25.070110+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4256,
+      "known": {
+        "release_speed": 4256,
+        "effective_speed": 4255,
+        "release_spin_rate": 4256,
+        "spin_axis": 4256,
+        "pfx_x": 4256,
+        "pfx_z": 4256,
+        "release_pos_x": 4256,
+        "release_pos_y": 4256,
+        "release_pos_z": 4256,
+        "release_extension": 4256,
+        "plate_x": 4256,
+        "plate_z": 4256,
+        "sz_top": 4256,
+        "sz_bot": 4256,
+        "arm_angle": 4255,
+        "api_break_z_with_gravity": 4256,
+        "api_break_x_arm": 4256
+      },
+      "agreed": {
+        "pitch_type": 4254,
+        "release_speed": 4256
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 777772,
+          "pa": 71,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 54332,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FC",
+              "savant": "FF"
+            }
+          }
+        },
+        {
+          "game_pk": 777772,
+          "pa": 71,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 54332,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FC",
+              "savant": "FF"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          777765,
+          68,
+          2,
+          1
+        ],
+        [
+          777765,
+          68,
+          3,
+          2
+        ],
+        [
+          777765,
+          68,
+          4,
+          3
+        ],
+        [
+          777766,
+          29,
+          2,
+          1
+        ],
+        [
+          777766,
+          29,
+          3,
+          2
+        ],
+        [
+          777766,
+          29,
+          4,
+          3
+        ],
+        [
+          777766,
+          29,
+          5,
+          4
+        ],
+        [
+          777775,
+          34,
+          5,
+          4
+        ],
+        [
+          777775,
+          34,
+          6,
+          5
+        ],
+        [
+          777775,
+          39,
+          5,
+          4
+        ],
+        [
+          777775,
+          39,
+          6,
+          5
+        ],
+        [
+          777779,
+          52,
+          2,
+          1
+        ],
+        [
+          777779,
+          52,
+          3,
+          2
+        ],
+        [
+          777779,
+          52,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        9515,
+        10279,
+        54323,
+        54325,
+        54327,
+        54329,
+        54331,
+        54334,
+        54336,
+        54338,
+        54340,
+        54342,
+        54344,
+        54346,
+        54349
+      ]
+    }
+  }
+]

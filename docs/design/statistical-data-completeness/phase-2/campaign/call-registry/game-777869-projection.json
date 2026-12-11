@@ -1,0 +1,26 @@
+{
+  "game": 777869,
+  "date": "2025-05-18",
+  "sources": {
+    "box": "753bc0d6810e98cc8a654ffa488e68ebc4c37b670af0782f26d5d8b07c9bba82",
+    "pbp": "2fc9697a7d1082342a1650a35a38e8d55816657835fafe5d40c3f8bd6fe81ee6",
+    "schedule": "6d1b73c8b181f4b4447a1a0f839b9a602b8fecf85c5481400739f52ad08733af"
+  },
+  "official": 249,
+  "normalized_throws": 249,
+  "pa_normalization": {
+    "status": "ok"
+  },
+  "pitch_normalization": {
+    "status": "ok",
+    "unresolved_pitcher_count": 0
+  },
+  "pitcher_reconciliation": {
+    "pitcher_events_seen": 6,
+    "unresolved_pitcher_count": 0,
+    "reconciliation_mismatch_count": 1,
+    "missing_boxscore_pitcher_ids": [
+      455119
+    ]
+  }
+}

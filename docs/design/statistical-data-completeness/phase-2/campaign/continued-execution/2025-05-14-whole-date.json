@@ -1,0 +1,125 @@
+{
+ "date": "2025-05-14",
+ "official_partitions": [
+  [
+   777914,
+   777915,
+   777916,
+   777917,
+   777918,
+   777919,
+   777920,
+   777921,
+   777922
+  ],
+  [
+   777923,
+   777924,
+   777925,
+   777927,
+   777928,
+   777929,
+   777933,
+   777938
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  103167,
+  103169
+ ],
+ "source": {
+  "id": 54205,
+  "sha256": "ad20d784387356c97b6c9a85f9e479e3f98d2940f933c6e1aa1065b41b7ef095",
+  "acquired": "2026-12-11T17:38:40.220053+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 147,
+  "provider_lines": 147,
+  "thrown_pitch_rows": 5055,
+  "automatic_calls": 11,
+  "differences": [],
+  "source": {
+   "id": 54205,
+   "sha256": "ad20d784387356c97b6c9a85f9e479e3f98d2940f933c6e1aa1065b41b7ef095",
+   "acquired": "2026-12-11T17:38:40.220053+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 5055,
+  "known": {
+   "release_speed": 5055,
+   "effective_speed": 5054,
+   "release_spin_rate": 5055,
+   "spin_axis": 5055,
+   "pfx_x": 5055,
+   "pfx_z": 5055,
+   "release_pos_x": 5055,
+   "release_pos_y": 5055,
+   "release_pos_z": 5055,
+   "release_extension": 5055,
+   "plate_x": 5055,
+   "plate_z": 5055,
+   "sz_top": 5055,
+   "sz_bot": 5055,
+   "arm_angle": 5055,
+   "api_break_z_with_gravity": 5055,
+   "api_break_x_arm": 5055
+  },
+  "agreed": {
+   "pitch_type": 5055,
+   "release_speed": 5055
+  },
+  "field_exceptions": [],
+  "automatic_call_ordinal_adjustments": [
+   [
+    777929,
+    68,
+    2,
+    1
+   ],
+   [
+    777929,
+    68,
+    3,
+    2
+   ],
+   [
+    777929,
+    68,
+    4,
+    3
+   ],
+   [
+    777929,
+    68,
+    5,
+    4
+   ]
+  ],
+  "final_sources": [
+   9730,
+   10051,
+   54173,
+   54175,
+   54177,
+   54180,
+   54182,
+   54184,
+   54186,
+   54188,
+   54190,
+   54192,
+   54194,
+   54196,
+   54198,
+   54200,
+   54202
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2025-05-14",
+  "provider_source_id": 54205,
+  "provider_sha256": "118fe0b7c7e8b17b8e172800b63df2169454ebfde178faba3952da19db437fee",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}
