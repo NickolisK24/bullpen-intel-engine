@@ -43,3 +43,15 @@ The September 9, 12 and 16 slates added 27 officially reconciled games, 219 sele
 ### April 2025 milestone and bulk dispatch hold
 
 The April 3, 14 and 24 slates added 24 games, 180 selected pitcher appearances, 6,742 official pitches and 1,694 public batter rows. April 3 and 14 earned full daily receipts. The same unmapped pitchout that withheld September 16 also withheld April 24. All official games in both affected seasons passed independent readback. Bulk dispatch stopped after the recurring cross-season rejection. [Production report and scope counts](continued-execution/REPORT.md)
+
+### Call registry release and May 2025
+
+All three retained dates passed the corrected matcher and idempotent production replay. Sixteen hundredths of a GB of additional shared usage since the prior reading left the conservative forecast at $10.40. The May 8 bulk checkpoint then added nine official games, 68 profile appearances and 2,636 profile pitches. Receipt 102558 reconciled the complete Savant date against 2,658 thrown pitches and excluded 11 automatic calls. At this boundary the campaign had served 111 games, qualified 13 Savant dates and retained 218 distinct provider scopes. [Release verification](call-registry/REPORT.md) · [May 8 receipt](continued-execution/2025-05-08-receipts.json)
+
+### Checkpoints through 2025-06-30
+
+Production reconciled 187,949 selected pitches across 5,640 appearances in 648 games. 11,702 appearances had qualified batter sequences. The matched Phase 1 population remained 63,511. [Population and measurements](continued-execution/registered-through-2025-06-30/population.json) · [Signed recovery](continued-execution/registered-through-2025-06-30/recovery.txt) · [Permission checks](continued-execution/registered-through-2025-06-30/security.txt)
+
+### Checkpoints through 2025-07-07
+
+Production reconciled 193,589 selected pitches across 5,795 appearances in 668 games. 11,857 appearances had qualified batter sequences. The matched Phase 1 population remained 63,511. [Population and measurements](continued-execution/registered-through-2025-07-07/population.json) · [Signed recovery](continued-execution/registered-through-2025-07-07/recovery.txt) · [Permission checks](continued-execution/registered-through-2025-07-07/security.txt)

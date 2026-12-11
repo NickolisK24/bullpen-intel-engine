@@ -18,3 +18,9 @@
 {"target": "revalidate.py", "scope": "2026-03-29", "operation": "production", "rx": 36375, "tx": 9466, "sockets": 2, "unmeasured": 0}
 {"target": "revalidate.py", "scope": "2024-08-19", "operation": "production", "rx": 3046046, "tx": 264704, "sockets": 2, "unmeasured": 0}
 {"target": "revalidate.py", "scope": "2024-08-19", "operation": "production", "rx": 32297, "tx": 8658, "sockets": 2, "unmeasured": 0}
+{"target": "replay.py", "scope": "2024-09-09", "operation": "production", "rx": 3029447, "tx": 241109, "sockets": 2, "unmeasured": 0}
+{"target": "replay.py", "scope": "2024-09-09", "operation": "production", "rx": 31261, "tx": 8254, "sockets": 2, "unmeasured": 0}
+{"target": "replay.py", "scope": "2024-09-16", "operation": "production", "rx": 3248785, "tx": 265311, "sockets": 2, "unmeasured": 0}
+{"target": "replay.py", "scope": "2024-09-16", "operation": "production", "rx": 33499, "tx": 8658, "sockets": 2, "unmeasured": 0}
+{"target": "replay.py", "scope": "2025-04-24", "operation": "production", "rx": 2957099, "tx": 239381, "sockets": 2, "unmeasured": 0}
+{"target": "replay.py", "scope": "2025-04-24", "operation": "production", "rx": 31054, "tx": 8254, "sockets": 2, "unmeasured": 0}

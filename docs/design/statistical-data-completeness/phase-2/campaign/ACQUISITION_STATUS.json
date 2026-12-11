@@ -1,37 +1,39 @@
 {
   "manifest_sha256": "41f9c3cf71e909f0f2f67c27e23e167fc611f17d4db78f4ffd5101509c401f28",
   "manifest": "../scale-validation/remaining-requests.csv.gz",
-  "status": "held_recurring_unmapped_calls",
+  "status": "running",
   "approved": {
     "pbp": 8334,
     "box": 6869,
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "savant": 12,
-    "pbp": 102,
-    "box": 86
+    "box": 153,
+    "pbp": 180,
+    "savant": 21
   },
   "pending": {
-    "pbp": 8232,
-    "box": 6783,
-    "savant": 786
+    "pbp": 8154,
+    "box": 6716,
+    "savant": 777
   },
-  "pending_total": 15801,
+  "pending_total": 15647,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 16,
-  "completed_bulk_checkpoints": 12,
-  "games_presented": 102,
-  "qualified_games": 102,
-  "qualified_appearances_added": 791,
-  "qualified_pitches_added": 27662,
-  "qualified_pa_added": 7098,
-  "withheld_official_games": [],
+  "existing_boxes_reused": 27,
+  "completed_bulk_checkpoints": 21,
+  "games_presented": 180,
+  "qualified_games": 179,
+  "qualified_appearances_added": 1408,
+  "qualified_pitches_added": 49769,
+  "qualified_pa_added": 12865,
+  "withheld_official_games": [
+    777381
+  ],
   "withheld_daily_scopes": [
-    "2024-09-09",
-    "2024-09-16",
-    "2025-04-24"
+    "2025-06-09",
+    "2025-06-23",
+    "2025-07-03"
   ],
   "approved_checkpoint_targets": 709,
   "temporary_permissions_used": 0,
@@ -40,16 +42,25 @@
     "2024-06-17",
     "2024-08-05",
     "2024-08-19",
+    "2024-09-09",
     "2024-09-12",
+    "2024-09-16",
     "2025-03-28",
     "2025-04-03",
     "2025-04-14",
+    "2025-04-24",
+    "2025-05-08",
+    "2025-06-02",
+    "2025-06-16",
+    "2025-06-26",
+    "2025-06-30",
+    "2025-07-07",
     "2026-03-27"
   ],
   "retained_reconciliation_report": "reconciliation/REPORT.md",
   "matcher_report": "matcher-integrity/REPORT.md",
   "financial_authorization_usd": 20,
-  "retained_source_scopes": 200,
+  "retained_source_scopes": 354,
   "withheld_or_refused_requests": 0,
-  "qualified_pa_census": "continued-execution/april-milestone/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2025-07-07/population.json"
 }

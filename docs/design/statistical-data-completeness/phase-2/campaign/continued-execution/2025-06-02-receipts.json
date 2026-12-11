@@ -1,0 +1,109 @@
+[
+  {
+    "receipt": 102560,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 62,
+      "provider_lines": 62,
+      "thrown_pitch_rows": 2148,
+      "automatic_calls": 10,
+      "differences": [],
+      "source": {
+        "id": 51377,
+        "sha256": "3bac2b6f6b03c39f5c726a3a35e9ccedae4326e393d1c50ef2a3926c483f1b6f",
+        "acquired": "2026-12-11T12:52:43.695757+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 2148,
+      "known": {
+        "release_speed": 2148,
+        "effective_speed": 2147,
+        "release_spin_rate": 2148,
+        "spin_axis": 2148,
+        "pfx_x": 2148,
+        "pfx_z": 2148,
+        "release_pos_x": 2148,
+        "release_pos_y": 2148,
+        "release_pos_z": 2148,
+        "release_extension": 2148,
+        "plate_x": 2148,
+        "plate_z": 2148,
+        "sz_top": 2148,
+        "sz_bot": 2148,
+        "arm_angle": 2145,
+        "api_break_z_with_gravity": 2148,
+        "api_break_x_arm": 2148
+      },
+      "agreed": {
+        "pitch_type": 2148,
+        "release_speed": 2148
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          777676,
+          64,
+          2,
+          1
+        ],
+        [
+          777676,
+          64,
+          3,
+          2
+        ],
+        [
+          777676,
+          64,
+          4,
+          3
+        ],
+        [
+          777676,
+          64,
+          5,
+          4
+        ],
+        [
+          777676,
+          64,
+          6,
+          5
+        ],
+        [
+          777676,
+          74,
+          2,
+          1
+        ],
+        [
+          777676,
+          74,
+          3,
+          2
+        ],
+        [
+          777676,
+          74,
+          4,
+          3
+        ],
+        [
+          777676,
+          74,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        9940,
+        51364,
+        51367,
+        51369,
+        51371,
+        51373,
+        51375
+      ]
+    }
+  }
+]
