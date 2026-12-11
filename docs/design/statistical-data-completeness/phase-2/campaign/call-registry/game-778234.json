@@ -1,0 +1,37 @@
+{
+  "game": 778234,
+  "date": "2025-04-20",
+  "source_pins": {
+    "box": "9a9288f68df14705e63186e3594278460b74ff127c6de99636ec91b322514554",
+    "pbp": "e15c7380ce1c8ef0bb4425af5ccb084b261da93c1e5ddc5f90aaf052dbcbc474",
+    "schedule": "a1e3eec586a33a06fa6aff47f3151dfcd3740959d7484a7328190f2402433ebf"
+  },
+  "official_line_count": 10,
+  "box_lines": 10,
+  "box_only": [],
+  "official_only": [],
+  "normalization": {
+    "status": "ambiguous",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  "count_differences": null,
+  "count_comparison": "Unavailable because normalization did not complete.",
+  "unresolved_ownership": [
+    {
+      "at_bat_index": 35,
+      "inning": 5,
+      "half": "bottom",
+      "first_change_index": 2,
+      "prior_thrown": 1,
+      "finishing_pitcher": 472610,
+      "replacement": 472610,
+      "official_description": "Pitching Change: Luis Garc\u00eda replaces Tyler Glasnow.",
+      "outgoing": null,
+      "previous_finished_half": [
+        5,
+        "top",
+        641816
+      ]
+    }
+  ]
+}

@@ -4268,3 +4268,508 @@
 {"at": "2026-12-11T16:43:42.088568+00:00", "day": "2025-04-04", "decoded": 166177, "elapsed": 1.3944237920222804, "encoding": "gzip", "event": "retention", "family": "box", "job": 122954, "outcome": "received", "pk": 778459, "retry_after": null, "source": 53740, "status": 200, "wire": 14652}
 {"day": "2025-04-04", "event": "request", "family": "pbp", "job": 122955, "pk": 778459}
 {"at": "2026-12-11T16:43:44.250932+00:00", "day": "2025-04-04", "decoded": 519647, "elapsed": 1.0655523700406775, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 122955, "outcome": "received", "pk": 778459, "retry_after": null, "source": 53741, "status": 200, "wire": 96279}
+{"day": "2025-04-04", "event": "request", "family": "box", "job": 123109, "pk": 778460}
+{"at": "2026-12-11T16:48:00.530713+00:00", "day": "2025-04-04", "decoded": 171036, "elapsed": 1.4166845179861411, "encoding": "gzip", "event": "retention", "family": "box", "job": 123109, "outcome": "received", "pk": 778460, "retry_after": null, "source": 53742, "status": 200, "wire": 14990}
+{"day": "2025-04-04", "event": "request", "family": "pbp", "job": 123110, "pk": 778460}
+{"at": "2026-12-11T16:48:02.739205+00:00", "day": "2025-04-04", "decoded": 554406, "elapsed": 1.0249703859444708, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123110, "outcome": "received", "pk": 778460, "retry_after": null, "source": 53743, "status": 200, "wire": 102710}
+{"day": "2025-04-04", "event": "request", "family": "box", "job": 123111, "pk": 778461}
+{"at": "2026-12-11T16:48:05.138635+00:00", "day": "2025-04-04", "decoded": 169746, "elapsed": 1.335676766000688, "encoding": "gzip", "event": "retention", "family": "box", "job": 123111, "outcome": "received", "pk": 778461, "retry_after": null, "source": 53744, "status": 200, "wire": 15594}
+{"day": "2025-04-04", "event": "request", "family": "pbp", "job": 123112, "pk": 778461}
+{"at": "2026-12-11T16:48:07.309948+00:00", "day": "2025-04-04", "decoded": 687094, "elapsed": 1.1263501890935004, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123112, "outcome": "received", "pk": 778461, "retry_after": null, "source": 53745, "status": 200, "wire": 128338}
+{"day": "2025-04-04", "event": "request", "family": "box", "job": 123113, "pk": 778463}
+{"at": "2026-12-11T16:48:09.683412+00:00", "day": "2025-04-04", "decoded": 172184, "elapsed": 2.7645560790551826, "encoding": "gzip", "event": "retention", "family": "box", "job": 123113, "outcome": "received", "pk": 778463, "retry_after": null, "source": 53746, "status": 200, "wire": 15195}
+{"day": "2025-04-04", "event": "request", "family": "pbp", "job": 123114, "pk": 778463}
+{"at": "2026-12-11T16:48:13.693851+00:00", "day": "2025-04-04", "decoded": 694338, "elapsed": 1.0311694759875536, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123114, "outcome": "received", "pk": 778463, "retry_after": null, "source": 53747, "status": 200, "wire": 126941}
+{"day": "2025-04-04", "event": "request", "family": "box", "job": 123115, "pk": 778464}
+{"at": "2026-12-11T16:48:16.063009+00:00", "day": "2025-04-04", "decoded": 165260, "elapsed": 1.2382015830371529, "encoding": "gzip", "event": "retention", "family": "box", "job": 123115, "outcome": "received", "pk": 778464, "retry_after": null, "source": 53748, "status": 200, "wire": 14079}
+{"day": "2025-04-04", "event": "request", "family": "pbp", "job": 123116, "pk": 778464}
+{"at": "2026-12-11T16:48:18.082217+00:00", "day": "2025-04-04", "decoded": 537707, "elapsed": 1.0311729250242934, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123116, "outcome": "received", "pk": 778464, "retry_after": null, "source": 53749, "status": 200, "wire": 97039}
+{"day": "2025-04-04", "event": "request", "family": "box", "job": 123117, "pk": 778465}
+{"at": "2026-12-11T16:48:20.449246+00:00", "day": "2025-04-04", "decoded": 168005, "elapsed": 1.3367314470233396, "encoding": "gzip", "event": "retention", "family": "box", "job": 123117, "outcome": "received", "pk": 778465, "retry_after": null, "source": 53750, "status": 200, "wire": 14211}
+{"day": "2025-04-04", "event": "request", "family": "pbp", "job": 123118, "pk": 778465}
+{"at": "2026-12-11T16:48:22.607552+00:00", "day": "2025-04-04", "decoded": 524240, "elapsed": 0.9911834239028394, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123118, "outcome": "received", "pk": 778465, "retry_after": null, "source": 53751, "status": 200, "wire": 97288}
+{"day": "2025-04-04", "event": "request", "family": "savant", "job": 123119, "pk": null}
+{"at": "2026-12-11T16:48:34.724643+00:00", "day": "2025-04-04", "decoded": 2997815, "elapsed": 11.623957295087166, "encoding": "identity", "event": "retention", "family": "savant", "job": 123119, "outcome": "received", "pk": null, "retry_after": null, "source": 53752, "status": 200, "wire": 2997815}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123120, "pk": 778405}
+{"at": "2026-12-11T16:49:21.273907+00:00", "day": "2025-04-07", "decoded": 162608, "elapsed": 1.338329041027464, "encoding": "gzip", "event": "retention", "family": "box", "job": 123120, "outcome": "received", "pk": 778405, "retry_after": null, "source": 53753, "status": 200, "wire": 14697}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123121, "pk": 778405}
+{"at": "2026-12-11T16:49:23.311435+00:00", "day": "2025-04-07", "decoded": 521004, "elapsed": 0.9804115579463542, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123121, "outcome": "received", "pk": 778405, "retry_after": null, "source": 53754, "status": 200, "wire": 96067}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123122, "pk": 778410}
+{"at": "2026-12-11T16:49:25.607116+00:00", "day": "2025-04-07", "decoded": 163150, "elapsed": 1.2777475740294904, "encoding": "gzip", "event": "retention", "family": "box", "job": 123122, "outcome": "received", "pk": 778410, "retry_after": null, "source": 53755, "status": 200, "wire": 14752}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123123, "pk": 778410}
+{"at": "2026-12-11T16:49:27.647108+00:00", "day": "2025-04-07", "decoded": 494031, "elapsed": 1.064224952016957, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123123, "outcome": "received", "pk": 778410, "retry_after": null, "source": 53756, "status": 200, "wire": 90749}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123124, "pk": 778411}
+{"at": "2026-12-11T16:49:29.976535+00:00", "day": "2025-04-07", "decoded": 165018, "elapsed": 1.1613493899349123, "encoding": "gzip", "event": "retention", "family": "box", "job": 123124, "outcome": "received", "pk": 778411, "retry_after": null, "source": 53757, "status": 200, "wire": 14720}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123125, "pk": 778411}
+{"at": "2026-12-11T16:49:31.929389+00:00", "day": "2025-04-07", "decoded": 512301, "elapsed": 0.9903908069245517, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123125, "outcome": "received", "pk": 778411, "retry_after": null, "source": 53758, "status": 200, "wire": 93772}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123126, "pk": 778412}
+{"at": "2026-12-11T16:49:34.239917+00:00", "day": "2025-04-07", "decoded": 166287, "elapsed": 1.2026990490267053, "encoding": "gzip", "event": "retention", "family": "box", "job": 123126, "outcome": "received", "pk": 778412, "retry_after": null, "source": 53759, "status": 200, "wire": 14797}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123127, "pk": 778412}
+{"at": "2026-12-11T16:49:36.241532+00:00", "day": "2025-04-07", "decoded": 570000, "elapsed": 1.0905376040609553, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123127, "outcome": "received", "pk": 778412, "retry_after": null, "source": 53760, "status": 200, "wire": 105837}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123128, "pk": 778413}
+{"at": "2026-12-11T16:49:38.571212+00:00", "day": "2025-04-07", "decoded": 168222, "elapsed": 1.220382533967495, "encoding": "gzip", "event": "retention", "family": "box", "job": 123128, "outcome": "received", "pk": 778413, "retry_after": null, "source": 53761, "status": 200, "wire": 15395}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123129, "pk": 778413}
+{"at": "2026-12-11T16:49:40.647254+00:00", "day": "2025-04-07", "decoded": 530723, "elapsed": 1.1033846080536023, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123129, "outcome": "received", "pk": 778413, "retry_after": null, "source": 53762, "status": 200, "wire": 97410}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123130, "pk": 778414}
+{"at": "2026-12-11T16:49:43.044453+00:00", "day": "2025-04-07", "decoded": 170899, "elapsed": 1.3450405759504065, "encoding": "gzip", "event": "retention", "family": "box", "job": 123130, "outcome": "received", "pk": 778414, "retry_after": null, "source": 53763, "status": 200, "wire": 15261}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123131, "pk": 778414}
+{"at": "2026-12-11T16:49:45.186782+00:00", "day": "2025-04-07", "decoded": 529913, "elapsed": 1.0543529860442504, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123131, "outcome": "received", "pk": 778414, "retry_after": null, "source": 53764, "status": 200, "wire": 95928}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123132, "pk": 778415}
+{"at": "2026-12-11T16:49:47.653325+00:00", "day": "2025-04-07", "decoded": 557686, "elapsed": 1.0978874689899385, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123132, "outcome": "received", "pk": 778415, "retry_after": null, "source": 53765, "status": 200, "wire": 103393}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123133, "pk": 778416}
+{"at": "2026-12-11T16:49:49.949570+00:00", "day": "2025-04-07", "decoded": 171942, "elapsed": 1.333878881065175, "encoding": "gzip", "event": "retention", "family": "box", "job": 123133, "outcome": "received", "pk": 778416, "retry_after": null, "source": 53766, "status": 200, "wire": 15483}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123134, "pk": 778416}
+{"at": "2026-12-11T16:49:52.213553+00:00", "day": "2025-04-07", "decoded": 547911, "elapsed": 1.2100164099829271, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123134, "outcome": "received", "pk": 778416, "retry_after": null, "source": 53767, "status": 200, "wire": 102809}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123135, "pk": 778418}
+{"at": "2026-12-11T16:49:54.551697+00:00", "day": "2025-04-07", "decoded": 170155, "elapsed": 1.2458391870604828, "encoding": "gzip", "event": "retention", "family": "box", "job": 123135, "outcome": "received", "pk": 778418, "retry_after": null, "source": 53768, "status": 200, "wire": 15573}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123136, "pk": 778418}
+{"at": "2026-12-11T16:49:56.678959+00:00", "day": "2025-04-07", "decoded": 577746, "elapsed": 1.1614475949900225, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123136, "outcome": "received", "pk": 778418, "retry_after": null, "source": 53769, "status": 200, "wire": 107528}
+{"day": "2025-04-07", "event": "request", "family": "box", "job": 123137, "pk": 778424}
+{"at": "2026-12-11T16:49:59.041089+00:00", "day": "2025-04-07", "decoded": 169127, "elapsed": 1.2790335300378501, "encoding": "gzip", "event": "retention", "family": "box", "job": 123137, "outcome": "received", "pk": 778424, "retry_after": null, "source": 53770, "status": 200, "wire": 15289}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123138, "pk": 778424}
+{"at": "2026-12-11T16:50:01.100524+00:00", "day": "2025-04-07", "decoded": 539571, "elapsed": 1.0050483680097386, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123138, "outcome": "received", "pk": 778424, "retry_after": null, "source": 53771, "status": 200, "wire": 99449}
+{"day": "2025-04-07", "event": "request", "family": "pbp", "job": 123139, "pk": 778426}
+{"at": "2026-12-11T16:50:03.499794+00:00", "day": "2025-04-07", "decoded": 594335, "elapsed": 1.0096842659404501, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123139, "outcome": "received", "pk": 778426, "retry_after": null, "source": 53772, "status": 200, "wire": 108437}
+{"day": "2025-04-07", "event": "request", "family": "savant", "job": 123140, "pk": null}
+{"at": "2026-12-11T16:50:10.387226+00:00", "day": "2025-04-07", "decoded": 2031056, "elapsed": 6.29282345098909, "encoding": "identity", "event": "retention", "family": "savant", "job": 123140, "outcome": "received", "pk": null, "retry_after": null, "source": 53773, "status": 200, "wire": 2031056}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123141, "pk": 778376}
+{"at": "2026-12-11T16:50:49.897305+00:00", "day": "2025-04-09", "decoded": 175483, "elapsed": 1.5925536080030724, "encoding": "gzip", "event": "retention", "family": "box", "job": 123141, "outcome": "received", "pk": 778376, "retry_after": null, "source": 53774, "status": 200, "wire": 15645}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123142, "pk": 778376}
+{"at": "2026-12-11T16:50:52.295245+00:00", "day": "2025-04-09", "decoded": 588224, "elapsed": 1.1096615600399673, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123142, "outcome": "received", "pk": 778376, "retry_after": null, "source": 53775, "status": 200, "wire": 106510}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123143, "pk": 778379}
+{"at": "2026-12-11T16:50:54.747802+00:00", "day": "2025-04-09", "decoded": 173430, "elapsed": 1.4271826210897416, "encoding": "gzip", "event": "retention", "family": "box", "job": 123143, "outcome": "received", "pk": 778379, "retry_after": null, "source": 53776, "status": 200, "wire": 15926}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123144, "pk": 778379}
+{"at": "2026-12-11T16:50:57.003801+00:00", "day": "2025-04-09", "decoded": 687389, "elapsed": 1.1315728620393202, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123144, "outcome": "received", "pk": 778379, "retry_after": null, "source": 53777, "status": 200, "wire": 125950}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123145, "pk": 778380}
+{"at": "2026-12-11T16:50:59.516831+00:00", "day": "2025-04-09", "decoded": 166273, "elapsed": 1.4010549649829045, "encoding": "gzip", "event": "retention", "family": "box", "job": 123145, "outcome": "received", "pk": 778380, "retry_after": null, "source": 53778, "status": 200, "wire": 15144}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123146, "pk": 778380}
+{"at": "2026-12-11T16:51:01.822086+00:00", "day": "2025-04-09", "decoded": 556208, "elapsed": 1.0708018320146948, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123146, "outcome": "received", "pk": 778380, "retry_after": null, "source": 53779, "status": 200, "wire": 103365}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123147, "pk": 778381}
+{"at": "2026-12-11T16:51:04.231417+00:00", "day": "2025-04-09", "decoded": 172390, "elapsed": 1.3426729909842834, "encoding": "gzip", "event": "retention", "family": "box", "job": 123147, "outcome": "received", "pk": 778381, "retry_after": null, "source": 53780, "status": 200, "wire": 15514}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123148, "pk": 778381}
+{"at": "2026-12-11T16:51:06.453745+00:00", "day": "2025-04-09", "decoded": 534007, "elapsed": 1.0876251300796866, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123148, "outcome": "received", "pk": 778381, "retry_after": null, "source": 53781, "status": 200, "wire": 97727}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123149, "pk": 778383}
+{"at": "2026-12-11T16:51:08.929060+00:00", "day": "2025-04-09", "decoded": 174159, "elapsed": 1.4082782090408728, "encoding": "gzip", "event": "retention", "family": "box", "job": 123149, "outcome": "received", "pk": 778383, "retry_after": null, "source": 53782, "status": 200, "wire": 15853}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123150, "pk": 778383}
+{"at": "2026-12-11T16:51:11.247569+00:00", "day": "2025-04-09", "decoded": 721288, "elapsed": 1.0848177149891853, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123150, "outcome": "received", "pk": 778383, "retry_after": null, "source": 53783, "status": 200, "wire": 132335}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123151, "pk": 778385}
+{"at": "2026-12-11T16:51:13.681244+00:00", "day": "2025-04-09", "decoded": 165675, "elapsed": 1.2664504239801317, "encoding": "gzip", "event": "retention", "family": "box", "job": 123151, "outcome": "received", "pk": 778385, "retry_after": null, "source": 53784, "status": 200, "wire": 15218}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123152, "pk": 778385}
+{"at": "2026-12-11T16:51:15.781007+00:00", "day": "2025-04-09", "decoded": 497699, "elapsed": 1.0506542570656165, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123152, "outcome": "received", "pk": 778385, "retry_after": null, "source": 53785, "status": 200, "wire": 90215}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123153, "pk": 778386}
+{"at": "2026-12-11T16:51:18.430452+00:00", "day": "2025-04-09", "decoded": 538309, "elapsed": 1.0560910429339856, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123153, "outcome": "received", "pk": 778386, "retry_after": null, "source": 53786, "status": 200, "wire": 96157}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123154, "pk": 778387}
+{"at": "2026-12-11T16:51:20.864596+00:00", "day": "2025-04-09", "decoded": 171970, "elapsed": 1.3997228050138801, "encoding": "gzip", "event": "retention", "family": "box", "job": 123154, "outcome": "received", "pk": 778387, "retry_after": null, "source": 53787, "status": 200, "wire": 15561}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123155, "pk": 778387}
+{"at": "2026-12-11T16:51:23.123388+00:00", "day": "2025-04-09", "decoded": 609406, "elapsed": 1.0611671389779076, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123155, "outcome": "received", "pk": 778387, "retry_after": null, "source": 53788, "status": 200, "wire": 113881}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123156, "pk": 778388}
+{"at": "2026-12-11T16:51:25.573865+00:00", "day": "2025-04-09", "decoded": 161487, "elapsed": 1.3066624409984797, "encoding": "gzip", "event": "retention", "family": "box", "job": 123156, "outcome": "received", "pk": 778388, "retry_after": null, "source": 53789, "status": 200, "wire": 14607}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123157, "pk": 778388}
+{"at": "2026-12-11T16:51:27.747875+00:00", "day": "2025-04-09", "decoded": 520895, "elapsed": 1.005337356007658, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123157, "outcome": "received", "pk": 778388, "retry_after": null, "source": 53790, "status": 200, "wire": 98141}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123158, "pk": 778389}
+{"at": "2026-12-11T16:51:30.087390+00:00", "day": "2025-04-09", "decoded": 179862, "elapsed": 1.5014128750190139, "encoding": "gzip", "event": "retention", "family": "box", "job": 123158, "outcome": "received", "pk": 778389, "retry_after": null, "source": 53791, "status": 200, "wire": 16552}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123159, "pk": 778389}
+{"at": "2026-12-11T16:51:32.468177+00:00", "day": "2025-04-09", "decoded": 743401, "elapsed": 1.105606670025736, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123159, "outcome": "received", "pk": 778389, "retry_after": null, "source": 53792, "status": 200, "wire": 134198}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123160, "pk": 778390}
+{"at": "2026-12-11T16:51:34.994620+00:00", "day": "2025-04-09", "decoded": 168266, "elapsed": 1.4196627989877015, "encoding": "gzip", "event": "retention", "family": "box", "job": 123160, "outcome": "received", "pk": 778390, "retry_after": null, "source": 53793, "status": 200, "wire": 15282}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123161, "pk": 778390}
+{"at": "2026-12-11T16:51:37.297603+00:00", "day": "2025-04-09", "decoded": 555609, "elapsed": 1.052723173983395, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123161, "outcome": "received", "pk": 778390, "retry_after": null, "source": 53794, "status": 200, "wire": 102518}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123162, "pk": 778391}
+{"at": "2026-12-11T16:51:39.808675+00:00", "day": "2025-04-09", "decoded": 173628, "elapsed": 1.4082468220731243, "encoding": "gzip", "event": "retention", "family": "box", "job": 123162, "outcome": "received", "pk": 778391, "retry_after": null, "source": 53795, "status": 200, "wire": 15576}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123163, "pk": 778391}
+{"at": "2026-12-11T16:51:42.139387+00:00", "day": "2025-04-09", "decoded": 613724, "elapsed": 1.1031893420731649, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123163, "outcome": "received", "pk": 778391, "retry_after": null, "source": 53796, "status": 200, "wire": 115921}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123164, "pk": 778392}
+{"at": "2026-12-11T16:51:44.601294+00:00", "day": "2025-04-09", "decoded": 172630, "elapsed": 1.514718396938406, "encoding": "gzip", "event": "retention", "family": "box", "job": 123164, "outcome": "received", "pk": 778392, "retry_after": null, "source": 53797, "status": 200, "wire": 15952}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123165, "pk": 778392}
+{"at": "2026-12-11T16:51:46.939264+00:00", "day": "2025-04-09", "decoded": 624852, "elapsed": 1.0116032529622316, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123165, "outcome": "received", "pk": 778392, "retry_after": null, "source": 53798, "status": 200, "wire": 116914}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123166, "pk": 778393}
+{"at": "2026-12-11T16:51:49.357223+00:00", "day": "2025-04-09", "decoded": 172635, "elapsed": 1.4428398458985612, "encoding": "gzip", "event": "retention", "family": "box", "job": 123166, "outcome": "received", "pk": 778393, "retry_after": null, "source": 53799, "status": 200, "wire": 15598}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123167, "pk": 778393}
+{"at": "2026-12-11T16:51:51.820608+00:00", "day": "2025-04-09", "decoded": 686427, "elapsed": 1.1741592739708722, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123167, "outcome": "received", "pk": 778393, "retry_after": null, "source": 53800, "status": 200, "wire": 129381}
+{"day": "2025-04-09", "event": "request", "family": "box", "job": 123168, "pk": 778399}
+{"at": "2026-12-11T16:51:54.243701+00:00", "day": "2025-04-09", "decoded": 167115, "elapsed": 1.321739146951586, "encoding": "gzip", "event": "retention", "family": "box", "job": 123168, "outcome": "received", "pk": 778399, "retry_after": null, "source": 53801, "status": 200, "wire": 15047}
+{"day": "2025-04-09", "event": "request", "family": "pbp", "job": 123169, "pk": 778399}
+{"at": "2026-12-11T16:51:56.628859+00:00", "day": "2025-04-09", "decoded": 542105, "elapsed": 1.2419083539862186, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123169, "outcome": "received", "pk": 778399, "retry_after": null, "source": 53802, "status": 200, "wire": 100156}
+{"day": "2025-04-09", "event": "request", "family": "savant", "job": 123170, "pk": null}
+{"at": "2026-12-11T16:52:09.781162+00:00", "day": "2025-04-09", "decoded": 3114425, "elapsed": 12.680137615068816, "encoding": "identity", "event": "retention", "family": "savant", "job": 123170, "outcome": "received", "pk": null, "retry_after": null, "source": 53803, "status": 200, "wire": 3114425}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123171, "pk": 778341}
+{"at": "2026-12-11T16:52:59.818373+00:00", "day": "2025-04-12", "decoded": 167679, "elapsed": 1.346601961995475, "encoding": "gzip", "event": "retention", "family": "box", "job": 123171, "outcome": "received", "pk": 778341, "retry_after": null, "source": 53804, "status": 200, "wire": 15276}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123172, "pk": 778341}
+{"at": "2026-12-11T16:53:01.930122+00:00", "day": "2025-04-12", "decoded": 541787, "elapsed": 1.0260533218970522, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123172, "outcome": "received", "pk": 778341, "retry_after": null, "source": 53805, "status": 200, "wire": 97728}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123173, "pk": 778345}
+{"at": "2026-12-11T16:53:04.345492+00:00", "day": "2025-04-12", "decoded": 173562, "elapsed": 1.4025005479343235, "encoding": "gzip", "event": "retention", "family": "box", "job": 123173, "outcome": "received", "pk": 778345, "retry_after": null, "source": 53806, "status": 200, "wire": 16342}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123174, "pk": 778345}
+{"at": "2026-12-11T16:53:06.559121+00:00", "day": "2025-04-12", "decoded": 636265, "elapsed": 1.0670567800989375, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123174, "outcome": "received", "pk": 778345, "retry_after": null, "source": 53807, "status": 200, "wire": 114760}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123175, "pk": 778346}
+{"at": "2026-12-11T16:53:08.952972+00:00", "day": "2025-04-12", "decoded": 169021, "elapsed": 1.2389594790292904, "encoding": "gzip", "event": "retention", "family": "box", "job": 123175, "outcome": "received", "pk": 778346, "retry_after": null, "source": 53808, "status": 200, "wire": 15545}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123176, "pk": 778346}
+{"at": "2026-12-11T16:53:11.028492+00:00", "day": "2025-04-12", "decoded": 528146, "elapsed": 1.040296935942024, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123176, "outcome": "received", "pk": 778346, "retry_after": null, "source": 53809, "status": 200, "wire": 97515}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123177, "pk": 778347}
+{"at": "2026-12-11T16:53:13.483521+00:00", "day": "2025-04-12", "decoded": 169595, "elapsed": 1.381822578026913, "encoding": "gzip", "event": "retention", "family": "box", "job": 123177, "outcome": "received", "pk": 778347, "retry_after": null, "source": 53810, "status": 200, "wire": 15687}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123178, "pk": 778347}
+{"at": "2026-12-11T16:53:15.627415+00:00", "day": "2025-04-12", "decoded": 555624, "elapsed": 1.0281687369570136, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123178, "outcome": "received", "pk": 778347, "retry_after": null, "source": 53811, "status": 200, "wire": 102224}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123179, "pk": 778348}
+{"at": "2026-12-11T16:53:18.011131+00:00", "day": "2025-04-12", "decoded": 168271, "elapsed": 1.314665831043385, "encoding": "gzip", "event": "retention", "family": "box", "job": 123179, "outcome": "received", "pk": 778348, "retry_after": null, "source": 53812, "status": 200, "wire": 15005}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123180, "pk": 778348}
+{"at": "2026-12-11T16:53:20.174189+00:00", "day": "2025-04-12", "decoded": 565952, "elapsed": 1.0954024279490113, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123180, "outcome": "received", "pk": 778348, "retry_after": null, "source": 53813, "status": 200, "wire": 105850}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123181, "pk": 778349}
+{"at": "2026-12-11T16:53:22.707208+00:00", "day": "2025-04-12", "decoded": 563070, "elapsed": 1.0381561849499121, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123181, "outcome": "received", "pk": 778349, "retry_after": null, "source": 53814, "status": 200, "wire": 105495}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123182, "pk": 778350}
+{"at": "2026-12-11T16:53:25.068223+00:00", "day": "2025-04-12", "decoded": 170815, "elapsed": 1.3700650579994544, "encoding": "gzip", "event": "retention", "family": "box", "job": 123182, "outcome": "received", "pk": 778350, "retry_after": null, "source": 53815, "status": 200, "wire": 16098}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123183, "pk": 778350}
+{"at": "2026-12-11T16:53:27.247116+00:00", "day": "2025-04-12", "decoded": 572883, "elapsed": 1.1558923210250214, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123183, "outcome": "received", "pk": 778350, "retry_after": null, "source": 53816, "status": 200, "wire": 105999}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123184, "pk": 778351}
+{"at": "2026-12-11T16:53:29.616937+00:00", "day": "2025-04-12", "decoded": 169469, "elapsed": 1.3686227590078488, "encoding": "gzip", "event": "retention", "family": "box", "job": 123184, "outcome": "received", "pk": 778351, "retry_after": null, "source": 53817, "status": 200, "wire": 15507}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123185, "pk": 778351}
+{"at": "2026-12-11T16:53:31.847709+00:00", "day": "2025-04-12", "decoded": 547446, "elapsed": 1.0765069359913468, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123185, "outcome": "received", "pk": 778351, "retry_after": null, "source": 53818, "status": 200, "wire": 101765}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123186, "pk": 778352}
+{"at": "2026-12-11T16:53:34.083207+00:00", "day": "2025-04-12", "decoded": 166812, "elapsed": 1.21417902095709, "encoding": "gzip", "event": "retention", "family": "box", "job": 123186, "outcome": "received", "pk": 778352, "retry_after": null, "source": 53819, "status": 200, "wire": 15001}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123187, "pk": 778352}
+{"at": "2026-12-11T16:53:36.215840+00:00", "day": "2025-04-12", "decoded": 459928, "elapsed": 1.0828037250321358, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123187, "outcome": "received", "pk": 778352, "retry_after": null, "source": 53820, "status": 200, "wire": 86844}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123188, "pk": 778353}
+{"at": "2026-12-11T16:53:38.617934+00:00", "day": "2025-04-12", "decoded": 175423, "elapsed": 1.5655666650272906, "encoding": "gzip", "event": "retention", "family": "box", "job": 123188, "outcome": "received", "pk": 778353, "retry_after": null, "source": 53821, "status": 200, "wire": 16027}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123189, "pk": 778353}
+{"at": "2026-12-11T16:53:41.118181+00:00", "day": "2025-04-12", "decoded": 686223, "elapsed": 1.124247069004923, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123189, "outcome": "received", "pk": 778353, "retry_after": null, "source": 53822, "status": 200, "wire": 128122}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123190, "pk": 778354}
+{"at": "2026-12-11T16:53:43.558117+00:00", "day": "2025-04-12", "decoded": 167127, "elapsed": 1.3978146680165082, "encoding": "gzip", "event": "retention", "family": "box", "job": 123190, "outcome": "received", "pk": 778354, "retry_after": null, "source": 53823, "status": 200, "wire": 15253}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123191, "pk": 778354}
+{"at": "2026-12-11T16:53:45.839987+00:00", "day": "2025-04-12", "decoded": 587458, "elapsed": 1.0429486030479893, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123191, "outcome": "received", "pk": 778354, "retry_after": null, "source": 53824, "status": 200, "wire": 106770}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123192, "pk": 778355}
+{"at": "2026-12-11T16:53:48.290150+00:00", "day": "2025-04-12", "decoded": 169358, "elapsed": 1.3278510520467535, "encoding": "gzip", "event": "retention", "family": "box", "job": 123192, "outcome": "received", "pk": 778355, "retry_after": null, "source": 53825, "status": 200, "wire": 15581}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123193, "pk": 778355}
+{"at": "2026-12-11T16:53:50.493235+00:00", "day": "2025-04-12", "decoded": 661075, "elapsed": 1.090303431963548, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123193, "outcome": "received", "pk": 778355, "retry_after": null, "source": 53826, "status": 200, "wire": 124653}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123194, "pk": 778357}
+{"at": "2026-12-11T16:53:52.902630+00:00", "day": "2025-04-12", "decoded": 165936, "elapsed": 1.435132858925499, "encoding": "gzip", "event": "retention", "family": "box", "job": 123194, "outcome": "received", "pk": 778357, "retry_after": null, "source": 53827, "status": 200, "wire": 15129}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123195, "pk": 778357}
+{"at": "2026-12-11T16:53:55.196436+00:00", "day": "2025-04-12", "decoded": 528062, "elapsed": 0.9773894830141217, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123195, "outcome": "received", "pk": 778357, "retry_after": null, "source": 53828, "status": 200, "wire": 97369}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123196, "pk": 778359}
+{"at": "2026-12-11T16:53:57.601123+00:00", "day": "2025-04-12", "decoded": 170134, "elapsed": 1.3617687820224091, "encoding": "gzip", "event": "retention", "family": "box", "job": 123196, "outcome": "received", "pk": 778359, "retry_after": null, "source": 53829, "status": 200, "wire": 15594}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123197, "pk": 778359}
+{"at": "2026-12-11T16:53:59.919943+00:00", "day": "2025-04-12", "decoded": 579320, "elapsed": 1.1576422349317, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123197, "outcome": "received", "pk": 778359, "retry_after": null, "source": 53830, "status": 200, "wire": 107956}
+{"day": "2025-04-12", "event": "request", "family": "box", "job": 123198, "pk": 778362}
+{"at": "2026-12-11T16:54:02.325081+00:00", "day": "2025-04-12", "decoded": 173529, "elapsed": 1.3888736240332946, "encoding": "gzip", "event": "retention", "family": "box", "job": 123198, "outcome": "received", "pk": 778362, "retry_after": null, "source": 53831, "status": 200, "wire": 16074}
+{"day": "2025-04-12", "event": "request", "family": "pbp", "job": 123199, "pk": 778362}
+{"at": "2026-12-11T16:54:04.587260+00:00", "day": "2025-04-12", "decoded": 522510, "elapsed": 1.04007312504109, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123199, "outcome": "received", "pk": 778362, "retry_after": null, "source": 53832, "status": 200, "wire": 96049}
+{"day": "2025-04-12", "event": "request", "family": "savant", "job": 123200, "pk": null}
+{"at": "2026-12-11T16:54:17.445897+00:00", "day": "2025-04-12", "decoded": 2951783, "elapsed": 12.278498284053057, "encoding": "identity", "event": "retention", "family": "savant", "job": 123200, "outcome": "received", "pk": null, "retry_after": null, "source": 53833, "status": 200, "wire": 2951783}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123201, "pk": 778287}
+{"at": "2026-12-11T16:55:26.599946+00:00", "day": "2025-04-16", "decoded": 640215, "elapsed": 1.0622354689985514, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123201, "outcome": "received", "pk": 778287, "retry_after": null, "source": 53834, "status": 200, "wire": 120372}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123202, "pk": 778288}
+{"at": "2026-12-11T16:55:28.883359+00:00", "day": "2025-04-16", "decoded": 172762, "elapsed": 1.2457051220117137, "encoding": "gzip", "event": "retention", "family": "box", "job": 123202, "outcome": "received", "pk": 778288, "retry_after": null, "source": 53835, "status": 200, "wire": 15669}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123203, "pk": 778288}
+{"at": "2026-12-11T16:55:30.948739+00:00", "day": "2025-04-16", "decoded": 564403, "elapsed": 1.0436477758921683, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123203, "outcome": "received", "pk": 778288, "retry_after": null, "source": 53836, "status": 200, "wire": 105340}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123204, "pk": 778289}
+{"at": "2026-12-11T16:55:33.294564+00:00", "day": "2025-04-16", "decoded": 171260, "elapsed": 1.3145290750544518, "encoding": "gzip", "event": "retention", "family": "box", "job": 123204, "outcome": "received", "pk": 778289, "retry_after": null, "source": 53837, "status": 200, "wire": 15856}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123205, "pk": 778289}
+{"at": "2026-12-11T16:55:35.406695+00:00", "day": "2025-04-16", "decoded": 511529, "elapsed": 1.0224108949769288, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123205, "outcome": "received", "pk": 778289, "retry_after": null, "source": 53838, "status": 200, "wire": 93348}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123206, "pk": 778290}
+{"at": "2026-12-11T16:55:37.669074+00:00", "day": "2025-04-16", "decoded": 170399, "elapsed": 1.3091611471027136, "encoding": "gzip", "event": "retention", "family": "box", "job": 123206, "outcome": "received", "pk": 778290, "retry_after": null, "source": 53839, "status": 200, "wire": 15775}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123207, "pk": 778290}
+{"at": "2026-12-11T16:55:39.866958+00:00", "day": "2025-04-16", "decoded": 534665, "elapsed": 1.09322545689065, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123207, "outcome": "received", "pk": 778290, "retry_after": null, "source": 53840, "status": 200, "wire": 98253}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123208, "pk": 778293}
+{"at": "2026-12-11T16:55:42.182402+00:00", "day": "2025-04-16", "decoded": 170661, "elapsed": 1.2713764630025253, "encoding": "gzip", "event": "retention", "family": "box", "job": 123208, "outcome": "received", "pk": 778293, "retry_after": null, "source": 53841, "status": 200, "wire": 15724}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123209, "pk": 778293}
+{"at": "2026-12-11T16:55:44.244566+00:00", "day": "2025-04-16", "decoded": 480535, "elapsed": 0.9845387269742787, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123209, "outcome": "received", "pk": 778293, "retry_after": null, "source": 53842, "status": 200, "wire": 86844}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123210, "pk": 778294}
+{"at": "2026-12-11T16:55:46.564850+00:00", "day": "2025-04-16", "decoded": 171630, "elapsed": 1.3940440400037915, "encoding": "gzip", "event": "retention", "family": "box", "job": 123210, "outcome": "received", "pk": 778294, "retry_after": null, "source": 53843, "status": 200, "wire": 15921}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123211, "pk": 778294}
+{"at": "2026-12-11T16:55:48.733183+00:00", "day": "2025-04-16", "decoded": 607392, "elapsed": 0.9872067540418357, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123211, "outcome": "received", "pk": 778294, "retry_after": null, "source": 53844, "status": 200, "wire": 112110}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123212, "pk": 778295}
+{"at": "2026-12-11T16:55:51.036988+00:00", "day": "2025-04-16", "decoded": 175268, "elapsed": 1.2428618419216946, "encoding": "gzip", "event": "retention", "family": "box", "job": 123212, "outcome": "received", "pk": 778295, "retry_after": null, "source": 53845, "status": 200, "wire": 16180}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123213, "pk": 778295}
+{"at": "2026-12-11T16:55:53.129468+00:00", "day": "2025-04-16", "decoded": 530104, "elapsed": 1.062233368982561, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123213, "outcome": "received", "pk": 778295, "retry_after": null, "source": 53846, "status": 200, "wire": 98310}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123214, "pk": 778296}
+{"at": "2026-12-11T16:55:55.517532+00:00", "day": "2025-04-16", "decoded": 170019, "elapsed": 1.3041968189645559, "encoding": "gzip", "event": "retention", "family": "box", "job": 123214, "outcome": "received", "pk": 778296, "retry_after": null, "source": 53847, "status": 200, "wire": 16161}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123215, "pk": 778296}
+{"at": "2026-12-11T16:55:57.789076+00:00", "day": "2025-04-16", "decoded": 678555, "elapsed": 1.1683896839385852, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123215, "outcome": "received", "pk": 778296, "retry_after": null, "source": 53848, "status": 200, "wire": 124034}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123216, "pk": 778297}
+{"at": "2026-12-11T16:56:00.145070+00:00", "day": "2025-04-16", "decoded": 168429, "elapsed": 1.420696016983129, "encoding": "gzip", "event": "retention", "family": "box", "job": 123216, "outcome": "received", "pk": 778297, "retry_after": null, "source": 53849, "status": 200, "wire": 15844}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123217, "pk": 778297}
+{"at": "2026-12-11T16:56:02.342103+00:00", "day": "2025-04-16", "decoded": 587451, "elapsed": 1.0042752079898492, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123217, "outcome": "received", "pk": 778297, "retry_after": null, "source": 53850, "status": 200, "wire": 113819}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123218, "pk": 778298}
+{"at": "2026-12-11T16:56:04.763544+00:00", "day": "2025-04-16", "decoded": 169809, "elapsed": 1.3006580939982086, "encoding": "gzip", "event": "retention", "family": "box", "job": 123218, "outcome": "received", "pk": 778298, "retry_after": null, "source": 53851, "status": 200, "wire": 15581}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123219, "pk": 778298}
+{"at": "2026-12-11T16:56:06.857062+00:00", "day": "2025-04-16", "decoded": 506635, "elapsed": 1.003475575009361, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123219, "outcome": "received", "pk": 778298, "retry_after": null, "source": 53852, "status": 200, "wire": 93933}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123220, "pk": 778299}
+{"at": "2026-12-11T16:56:09.138880+00:00", "day": "2025-04-16", "decoded": 176218, "elapsed": 1.3744231769815087, "encoding": "gzip", "event": "retention", "family": "box", "job": 123220, "outcome": "received", "pk": 778299, "retry_after": null, "source": 53853, "status": 200, "wire": 16398}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123221, "pk": 778299}
+{"at": "2026-12-11T16:56:11.305146+00:00", "day": "2025-04-16", "decoded": 632142, "elapsed": 1.0613986289827153, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123221, "outcome": "received", "pk": 778299, "retry_after": null, "source": 53854, "status": 200, "wire": 117525}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123222, "pk": 778300}
+{"at": "2026-12-11T16:56:13.693907+00:00", "day": "2025-04-16", "decoded": 168214, "elapsed": 1.3322597269434482, "encoding": "gzip", "event": "retention", "family": "box", "job": 123222, "outcome": "received", "pk": 778300, "retry_after": null, "source": 53855, "status": 200, "wire": 15588}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123223, "pk": 778300}
+{"at": "2026-12-11T16:56:15.820822+00:00", "day": "2025-04-16", "decoded": 498975, "elapsed": 1.0168299929937348, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123223, "outcome": "received", "pk": 778300, "retry_after": null, "source": 53856, "status": 200, "wire": 90934}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123224, "pk": 778301}
+{"at": "2026-12-11T16:56:18.145714+00:00", "day": "2025-04-16", "decoded": 170128, "elapsed": 1.3692154759773985, "encoding": "gzip", "event": "retention", "family": "box", "job": 123224, "outcome": "received", "pk": 778301, "retry_after": null, "source": 53857, "status": 200, "wire": 15608}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123225, "pk": 778301}
+{"at": "2026-12-11T16:56:20.517826+00:00", "day": "2025-04-16", "decoded": 572636, "elapsed": 1.1777887769276276, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123225, "outcome": "received", "pk": 778301, "retry_after": null, "source": 53858, "status": 200, "wire": 106017}
+{"day": "2025-04-16", "event": "request", "family": "box", "job": 123226, "pk": 778303}
+{"at": "2026-12-11T16:56:22.831605+00:00", "day": "2025-04-16", "decoded": 171410, "elapsed": 1.3082875439431518, "encoding": "gzip", "event": "retention", "family": "box", "job": 123226, "outcome": "received", "pk": 778303, "retry_after": null, "source": 53859, "status": 200, "wire": 16410}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123227, "pk": 778303}
+{"at": "2026-12-11T16:56:24.922377+00:00", "day": "2025-04-16", "decoded": 573253, "elapsed": 0.9884048108942807, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123227, "outcome": "received", "pk": 778303, "retry_after": null, "source": 53860, "status": 200, "wire": 106127}
+{"day": "2025-04-16", "event": "request", "family": "pbp", "job": 123228, "pk": 778304}
+{"at": "2026-12-11T16:56:27.295774+00:00", "day": "2025-04-16", "decoded": 581174, "elapsed": 1.0209450679831207, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123228, "outcome": "received", "pk": 778304, "retry_after": null, "source": 53861, "status": 200, "wire": 107400}
+{"day": "2025-04-16", "event": "request", "family": "savant", "job": 123229, "pk": null}
+{"at": "2026-12-11T16:56:40.570749+00:00", "day": "2025-04-16", "decoded": 2931737, "elapsed": 13.039851163048297, "encoding": "identity", "event": "retention", "family": "savant", "job": 123229, "outcome": "received", "pk": null, "retry_after": null, "source": 53862, "status": 200, "wire": 2931737}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123230, "pk": 778243}
+{"at": "2026-12-11T16:57:28.004530+00:00", "day": "2025-04-19", "decoded": 165993, "elapsed": 1.3033217609627172, "encoding": "gzip", "event": "retention", "family": "box", "job": 123230, "outcome": "received", "pk": 778243, "retry_after": null, "source": 53863, "status": 200, "wire": 15797}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123231, "pk": 778243}
+{"at": "2026-12-11T16:57:30.038654+00:00", "day": "2025-04-19", "decoded": 484871, "elapsed": 0.9582050760509446, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123231, "outcome": "received", "pk": 778243, "retry_after": null, "source": 53864, "status": 200, "wire": 88736}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123232, "pk": 778247}
+{"at": "2026-12-11T16:57:32.339895+00:00", "day": "2025-04-19", "decoded": 167823, "elapsed": 1.3164517249679193, "encoding": "gzip", "event": "retention", "family": "box", "job": 123232, "outcome": "received", "pk": 778247, "retry_after": null, "source": 53865, "status": 200, "wire": 16125}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123233, "pk": 778247}
+{"at": "2026-12-11T16:57:34.400768+00:00", "day": "2025-04-19", "decoded": 672361, "elapsed": 0.9806517220567912, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123233, "outcome": "received", "pk": 778247, "retry_after": null, "source": 53866, "status": 200, "wire": 123569}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123234, "pk": 778251}
+{"at": "2026-12-11T16:57:36.700877+00:00", "day": "2025-04-19", "decoded": 173033, "elapsed": 1.2818679379997775, "encoding": "gzip", "event": "retention", "family": "box", "job": 123234, "outcome": "received", "pk": 778251, "retry_after": null, "source": 53867, "status": 200, "wire": 16199}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123235, "pk": 778251}
+{"at": "2026-12-11T16:57:38.770704+00:00", "day": "2025-04-19", "decoded": 484406, "elapsed": 0.9675837809918448, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123235, "outcome": "received", "pk": 778251, "retry_after": null, "source": 53868, "status": 200, "wire": 90036}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123236, "pk": 778252}
+{"at": "2026-12-11T16:57:41.138027+00:00", "day": "2025-04-19", "decoded": 725203, "elapsed": 1.0810731230303645, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123236, "outcome": "received", "pk": 778252, "retry_after": null, "source": 53869, "status": 200, "wire": 130437}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123237, "pk": 778253}
+{"at": "2026-12-11T16:57:43.478997+00:00", "day": "2025-04-19", "decoded": 165229, "elapsed": 1.2775145400082693, "encoding": "gzip", "event": "retention", "family": "box", "job": 123237, "outcome": "received", "pk": 778253, "retry_after": null, "source": 53870, "status": 200, "wire": 15792}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123238, "pk": 778253}
+{"at": "2026-12-11T16:57:45.580361+00:00", "day": "2025-04-19", "decoded": 479600, "elapsed": 1.01911648910027, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123238, "outcome": "received", "pk": 778253, "retry_after": null, "source": 53871, "status": 200, "wire": 88283}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123239, "pk": 778254}
+{"at": "2026-12-11T16:57:47.843712+00:00", "day": "2025-04-19", "decoded": 173313, "elapsed": 1.2655719639733434, "encoding": "gzip", "event": "retention", "family": "box", "job": 123239, "outcome": "received", "pk": 778254, "retry_after": null, "source": 53872, "status": 200, "wire": 16659}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123240, "pk": 778254}
+{"at": "2026-12-11T16:57:49.874734+00:00", "day": "2025-04-19", "decoded": 556530, "elapsed": 0.9501883370103315, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123240, "outcome": "received", "pk": 778254, "retry_after": null, "source": 53873, "status": 200, "wire": 104533}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123241, "pk": 778255}
+{"at": "2026-12-11T16:57:52.171756+00:00", "day": "2025-04-19", "decoded": 178582, "elapsed": 1.4950466000009328, "encoding": "gzip", "event": "retention", "family": "box", "job": 123241, "outcome": "received", "pk": 778255, "retry_after": null, "source": 53874, "status": 200, "wire": 16915}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123242, "pk": 778255}
+{"at": "2026-12-11T16:57:54.624985+00:00", "day": "2025-04-19", "decoded": 702167, "elapsed": 1.1963411510223523, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123242, "outcome": "received", "pk": 778255, "retry_after": null, "source": 53875, "status": 200, "wire": 128599}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123243, "pk": 778256}
+{"at": "2026-12-11T16:57:56.964751+00:00", "day": "2025-04-19", "decoded": 167838, "elapsed": 1.3189343740232289, "encoding": "gzip", "event": "retention", "family": "box", "job": 123243, "outcome": "received", "pk": 778256, "retry_after": null, "source": 53876, "status": 200, "wire": 15885}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123244, "pk": 778256}
+{"at": "2026-12-11T16:57:59.014366+00:00", "day": "2025-04-19", "decoded": 513979, "elapsed": 0.9721524160122499, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123244, "outcome": "received", "pk": 778256, "retry_after": null, "source": 53877, "status": 200, "wire": 95171}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123245, "pk": 778257}
+{"at": "2026-12-11T16:58:01.296290+00:00", "day": "2025-04-19", "decoded": 166146, "elapsed": 1.261173014063388, "encoding": "gzip", "event": "retention", "family": "box", "job": 123245, "outcome": "received", "pk": 778257, "retry_after": null, "source": 53878, "status": 200, "wire": 15628}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123246, "pk": 778257}
+{"at": "2026-12-11T16:58:03.339276+00:00", "day": "2025-04-19", "decoded": 578985, "elapsed": 1.0345300099579617, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123246, "outcome": "received", "pk": 778257, "retry_after": null, "source": 53879, "status": 200, "wire": 107606}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123247, "pk": 778258}
+{"at": "2026-12-11T16:58:05.710346+00:00", "day": "2025-04-19", "decoded": 178788, "elapsed": 1.4162912039319053, "encoding": "gzip", "event": "retention", "family": "box", "job": 123247, "outcome": "received", "pk": 778258, "retry_after": null, "source": 53880, "status": 200, "wire": 17152}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123248, "pk": 778258}
+{"at": "2026-12-11T16:58:07.956352+00:00", "day": "2025-04-19", "decoded": 802544, "elapsed": 1.095496580004692, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123248, "outcome": "received", "pk": 778258, "retry_after": null, "source": 53881, "status": 200, "wire": 147691}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123249, "pk": 778259}
+{"at": "2026-12-11T16:58:10.284318+00:00", "day": "2025-04-19", "decoded": 168698, "elapsed": 1.2660057839239016, "encoding": "gzip", "event": "retention", "family": "box", "job": 123249, "outcome": "received", "pk": 778259, "retry_after": null, "source": 53882, "status": 200, "wire": 15622}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123250, "pk": 778259}
+{"at": "2026-12-11T16:58:12.541661+00:00", "day": "2025-04-19", "decoded": 533507, "elapsed": 1.7416298140306026, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123250, "outcome": "received", "pk": 778259, "retry_after": null, "source": 53883, "status": 200, "wire": 98771}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123251, "pk": 778262}
+{"at": "2026-12-11T16:58:15.734377+00:00", "day": "2025-04-19", "decoded": 711108, "elapsed": 1.248411852051504, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123251, "outcome": "received", "pk": 778262, "retry_after": null, "source": 53884, "status": 200, "wire": 133643}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123252, "pk": 778264}
+{"at": "2026-12-11T16:58:18.047488+00:00", "day": "2025-04-19", "decoded": 175985, "elapsed": 1.3392399060539901, "encoding": "gzip", "event": "retention", "family": "box", "job": 123252, "outcome": "received", "pk": 778264, "retry_after": null, "source": 53885, "status": 200, "wire": 16463}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123253, "pk": 778264}
+{"at": "2026-12-11T16:58:20.145385+00:00", "day": "2025-04-19", "decoded": 652812, "elapsed": 1.0677389909978956, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123253, "outcome": "received", "pk": 778264, "retry_after": null, "source": 53886, "status": 200, "wire": 120477}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123254, "pk": 778265}
+{"at": "2026-12-11T16:58:22.485714+00:00", "day": "2025-04-19", "decoded": 166798, "elapsed": 1.204704946023412, "encoding": "gzip", "event": "retention", "family": "box", "job": 123254, "outcome": "received", "pk": 778265, "retry_after": null, "source": 53887, "status": 200, "wire": 15755}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123255, "pk": 778265}
+{"at": "2026-12-11T16:58:24.494388+00:00", "day": "2025-04-19", "decoded": 487743, "elapsed": 1.006244009011425, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123255, "outcome": "received", "pk": 778265, "retry_after": null, "source": 53888, "status": 200, "wire": 88803}
+{"day": "2025-04-19", "event": "request", "family": "box", "job": 123256, "pk": 778267}
+{"at": "2026-12-11T16:58:26.721187+00:00", "day": "2025-04-19", "decoded": 169126, "elapsed": 1.2902635129867122, "encoding": "gzip", "event": "retention", "family": "box", "job": 123256, "outcome": "received", "pk": 778267, "retry_after": null, "source": 53889, "status": 200, "wire": 16042}
+{"day": "2025-04-19", "event": "request", "family": "pbp", "job": 123257, "pk": 778267}
+{"at": "2026-12-11T16:58:28.789659+00:00", "day": "2025-04-19", "decoded": 636712, "elapsed": 0.9792464539641514, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123257, "outcome": "received", "pk": 778267, "retry_after": null, "source": 53890, "status": 200, "wire": 120029}
+{"day": "2025-04-19", "event": "request", "family": "savant", "job": 123258, "pk": null}
+{"at": "2026-12-11T16:58:40.855479+00:00", "day": "2025-04-19", "decoded": 3112568, "elapsed": 11.992741502006538, "encoding": "identity", "event": "retention", "family": "savant", "job": 123258, "outcome": "received", "pk": null, "retry_after": null, "source": 53891, "status": 200, "wire": 3112568}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123412, "pk": 778232}
+{"at": "2026-12-11T17:03:25.924916+00:00", "day": "2025-04-20", "decoded": 168625, "elapsed": 1.429777265060693, "encoding": "gzip", "event": "retention", "family": "box", "job": 123412, "outcome": "received", "pk": 778232, "retry_after": null, "source": 53892, "status": 200, "wire": 16373}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123413, "pk": 778232}
+{"at": "2026-12-11T17:03:28.135808+00:00", "day": "2025-04-20", "decoded": 640177, "elapsed": 1.0709285530028865, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123413, "outcome": "received", "pk": 778232, "retry_after": null, "source": 53893, "status": 200, "wire": 119563}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123414, "pk": 778234}
+{"at": "2026-12-11T17:03:30.517582+00:00", "day": "2025-04-20", "decoded": 174589, "elapsed": 1.371480682049878, "encoding": "gzip", "event": "retention", "family": "box", "job": 123414, "outcome": "received", "pk": 778234, "retry_after": null, "source": 53894, "status": 200, "wire": 16059}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123415, "pk": 778234}
+{"at": "2026-12-11T17:03:32.595787+00:00", "day": "2025-04-20", "decoded": 489759, "elapsed": 0.9820389969972894, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123415, "outcome": "received", "pk": 778234, "retry_after": null, "source": 53895, "status": 200, "wire": 90573}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123416, "pk": 778235}
+{"at": "2026-12-11T17:03:34.813069+00:00", "day": "2025-04-20", "decoded": 171897, "elapsed": 1.9326778009999543, "encoding": "gzip", "event": "retention", "family": "box", "job": 123416, "outcome": "received", "pk": 778235, "retry_after": null, "source": 53896, "status": 200, "wire": 16121}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123417, "pk": 778235}
+{"at": "2026-12-11T17:03:38.650495+00:00", "day": "2025-04-20", "decoded": 513123, "elapsed": 0.9533337480388582, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123417, "outcome": "received", "pk": 778235, "retry_after": null, "source": 53897, "status": 200, "wire": 94272}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123418, "pk": 778236}
+{"at": "2026-12-11T17:03:40.750046+00:00", "day": "2025-04-20", "decoded": 175251, "elapsed": 1.3044667360372841, "encoding": "gzip", "event": "retention", "family": "box", "job": 123418, "outcome": "received", "pk": 778236, "retry_after": null, "source": 53898, "status": 200, "wire": 16735}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123419, "pk": 778236}
+{"at": "2026-12-11T17:03:42.879051+00:00", "day": "2025-04-20", "decoded": 670059, "elapsed": 0.9740966260433197, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123419, "outcome": "received", "pk": 778236, "retry_after": null, "source": 53899, "status": 200, "wire": 125289}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123420, "pk": 778237}
+{"at": "2026-12-11T17:03:45.167706+00:00", "day": "2025-04-20", "decoded": 172547, "elapsed": 1.2925248029641807, "encoding": "gzip", "event": "retention", "family": "box", "job": 123420, "outcome": "received", "pk": 778237, "retry_after": null, "source": 53900, "status": 200, "wire": 16329}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123421, "pk": 778237}
+{"at": "2026-12-11T17:03:47.282007+00:00", "day": "2025-04-20", "decoded": 562659, "elapsed": 0.9877969969529659, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123421, "outcome": "received", "pk": 778237, "retry_after": null, "source": 53901, "status": 200, "wire": 102820}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123422, "pk": 778239}
+{"at": "2026-12-11T17:03:49.615125+00:00", "day": "2025-04-20", "decoded": 621156, "elapsed": 1.0533571540145203, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123422, "outcome": "received", "pk": 778239, "retry_after": null, "source": 53902, "status": 200, "wire": 114534}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123423, "pk": 778240}
+{"at": "2026-12-11T17:03:51.903562+00:00", "day": "2025-04-20", "decoded": 164556, "elapsed": 1.2033767190296203, "encoding": "gzip", "event": "retention", "family": "box", "job": 123423, "outcome": "received", "pk": 778240, "retry_after": null, "source": 53903, "status": 200, "wire": 16009}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123424, "pk": 778240}
+{"at": "2026-12-11T17:03:53.907384+00:00", "day": "2025-04-20", "decoded": 533139, "elapsed": 1.111344962962903, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123424, "outcome": "received", "pk": 778240, "retry_after": null, "source": 53904, "status": 200, "wire": 100734}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123425, "pk": 778241}
+{"at": "2026-12-11T17:03:57.689897+00:00", "day": "2025-04-20", "decoded": 171961, "elapsed": 2.659973810077645, "encoding": "gzip", "event": "retention", "family": "box", "job": 123425, "outcome": "received", "pk": 778241, "retry_after": null, "source": 53905, "status": 200, "wire": 16078}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123426, "pk": 778241}
+{"at": "2026-12-11T17:03:59.933571+00:00", "day": "2025-04-20", "decoded": 639484, "elapsed": 1.0587677670409903, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123426, "outcome": "received", "pk": 778241, "retry_after": null, "source": 53906, "status": 200, "wire": 116937}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123427, "pk": 778242}
+{"at": "2026-12-11T17:04:40.490054+00:00", "day": "2025-04-20", "decoded": 175900, "elapsed": 1.4914673380553722, "encoding": "gzip", "event": "retention", "family": "box", "job": 123427, "outcome": "received", "pk": 778242, "retry_after": null, "source": 53907, "status": 200, "wire": 16905}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123428, "pk": 778242}
+{"at": "2026-12-11T17:04:43.623999+00:00", "day": "2025-04-20", "decoded": 673706, "elapsed": 2.2972627729177475, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123428, "outcome": "received", "pk": 778242, "retry_after": null, "source": 53908, "status": 200, "wire": 124527}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123429, "pk": 778244}
+{"at": "2026-12-11T17:04:46.796111+00:00", "day": "2025-04-20", "decoded": 170220, "elapsed": 1.3317101720022038, "encoding": "gzip", "event": "retention", "family": "box", "job": 123429, "outcome": "received", "pk": 778244, "retry_after": null, "source": 53909, "status": 200, "wire": 15764}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123430, "pk": 778244}
+{"at": "2026-12-11T17:04:48.997567+00:00", "day": "2025-04-20", "decoded": 600007, "elapsed": 1.0918725519441068, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123430, "outcome": "received", "pk": 778244, "retry_after": null, "source": 53910, "status": 200, "wire": 110551}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123431, "pk": 778245}
+{"at": "2026-12-11T17:04:51.616787+00:00", "day": "2025-04-20", "decoded": 616441, "elapsed": 1.1352238920517266, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123431, "outcome": "received", "pk": 778245, "retry_after": null, "source": 53911, "status": 200, "wire": 113706}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123432, "pk": 778246}
+{"at": "2026-12-11T17:04:54.046213+00:00", "day": "2025-04-20", "decoded": 170257, "elapsed": 1.3441670900210738, "encoding": "gzip", "event": "retention", "family": "box", "job": 123432, "outcome": "received", "pk": 778246, "retry_after": null, "source": 53912, "status": 200, "wire": 16127}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123433, "pk": 778246}
+{"at": "2026-12-11T17:04:56.250283+00:00", "day": "2025-04-20", "decoded": 653052, "elapsed": 1.152348798001185, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123433, "outcome": "received", "pk": 778246, "retry_after": null, "source": 53913, "status": 200, "wire": 119579}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123434, "pk": 778248}
+{"at": "2026-12-11T17:04:58.657980+00:00", "day": "2025-04-20", "decoded": 170835, "elapsed": 1.2604188709519804, "encoding": "gzip", "event": "retention", "family": "box", "job": 123434, "outcome": "received", "pk": 778248, "retry_after": null, "source": 53914, "status": 200, "wire": 16423}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123435, "pk": 778248}
+{"at": "2026-12-11T17:05:00.712707+00:00", "day": "2025-04-20", "decoded": 659419, "elapsed": 1.0023912109900266, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123435, "outcome": "received", "pk": 778248, "retry_after": null, "source": 53915, "status": 200, "wire": 119177}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123436, "pk": 778249}
+{"at": "2026-12-11T17:05:03.070035+00:00", "day": "2025-04-20", "decoded": 164036, "elapsed": 1.3276198989478871, "encoding": "gzip", "event": "retention", "family": "box", "job": 123436, "outcome": "received", "pk": 778249, "retry_after": null, "source": 53916, "status": 200, "wire": 15153}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123437, "pk": 778249}
+{"at": "2026-12-11T17:05:05.186047+00:00", "day": "2025-04-20", "decoded": 537201, "elapsed": 1.0227510960539803, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123437, "outcome": "received", "pk": 778249, "retry_after": null, "source": 53917, "status": 200, "wire": 97552}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123438, "pk": 778250}
+{"at": "2026-12-11T17:05:07.483453+00:00", "day": "2025-04-20", "decoded": 171663, "elapsed": 1.3108295740094036, "encoding": "gzip", "event": "retention", "family": "box", "job": 123438, "outcome": "received", "pk": 778250, "retry_after": null, "source": 53918, "status": 200, "wire": 16692}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123439, "pk": 778250}
+{"at": "2026-12-11T17:05:09.568469+00:00", "day": "2025-04-20", "decoded": 779910, "elapsed": 1.0360184439923614, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123439, "outcome": "received", "pk": 778250, "retry_after": null, "source": 53919, "status": 200, "wire": 142833}
+{"day": "2025-04-20", "event": "request", "family": "box", "job": 123440, "pk": 778266}
+{"at": "2026-12-11T17:05:11.968996+00:00", "day": "2025-04-20", "decoded": 175929, "elapsed": 1.3641787560191005, "encoding": "gzip", "event": "retention", "family": "box", "job": 123440, "outcome": "received", "pk": 778266, "retry_after": null, "source": 53920, "status": 200, "wire": 16315}
+{"day": "2025-04-20", "event": "request", "family": "pbp", "job": 123441, "pk": 778266}
+{"at": "2026-12-11T17:05:14.122982+00:00", "day": "2025-04-20", "decoded": 545059, "elapsed": 1.0096422750502825, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123441, "outcome": "received", "pk": 778266, "retry_after": null, "source": 53921, "status": 200, "wire": 99004}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123442, "pk": 778102}
+{"at": "2026-12-11T17:05:45.733726+00:00", "day": "2025-04-30", "decoded": 163738, "elapsed": 1.3450370350619778, "encoding": "gzip", "event": "retention", "family": "box", "job": 123442, "outcome": "received", "pk": 778102, "retry_after": null, "source": 53922, "status": 200, "wire": 15709}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123443, "pk": 778102}
+{"at": "2026-12-11T17:05:47.964516+00:00", "day": "2025-04-30", "decoded": 471957, "elapsed": 1.0911527919815853, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123443, "outcome": "received", "pk": 778102, "retry_after": null, "source": 53923, "status": 200, "wire": 87615}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123444, "pk": 778104}
+{"at": "2026-12-11T17:05:50.364049+00:00", "day": "2025-04-30", "decoded": 599740, "elapsed": 1.0500886279623955, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123444, "outcome": "received", "pk": 778104, "retry_after": null, "source": 53924, "status": 200, "wire": 108206}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123445, "pk": 778105}
+{"at": "2026-12-11T17:05:52.700312+00:00", "day": "2025-04-30", "decoded": 166839, "elapsed": 1.2695762080838904, "encoding": "gzip", "event": "retention", "family": "box", "job": 123445, "outcome": "received", "pk": 778105, "retry_after": null, "source": 53925, "status": 200, "wire": 16324}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123446, "pk": 778105}
+{"at": "2026-12-11T17:05:54.898302+00:00", "day": "2025-04-30", "decoded": 566567, "elapsed": 1.135041999979876, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123446, "outcome": "received", "pk": 778105, "retry_after": null, "source": 53926, "status": 200, "wire": 106708}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123447, "pk": 778106}
+{"at": "2026-12-11T17:05:57.197350+00:00", "day": "2025-04-30", "decoded": 169572, "elapsed": 1.3661900979932398, "encoding": "gzip", "event": "retention", "family": "box", "job": 123447, "outcome": "received", "pk": 778106, "retry_after": null, "source": 53927, "status": 200, "wire": 16047}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123448, "pk": 778106}
+{"at": "2026-12-11T17:05:59.287399+00:00", "day": "2025-04-30", "decoded": 604886, "elapsed": 0.9323298369999975, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123448, "outcome": "received", "pk": 778106, "retry_after": null, "source": 53928, "status": 200, "wire": 112022}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123449, "pk": 778109}
+{"at": "2026-12-11T17:06:01.874518+00:00", "day": "2025-04-30", "decoded": 632692, "elapsed": 1.151737024076283, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123449, "outcome": "received", "pk": 778109, "retry_after": null, "source": 53929, "status": 200, "wire": 116610}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123450, "pk": 778110}
+{"at": "2026-12-11T17:06:04.267907+00:00", "day": "2025-04-30", "decoded": 172027, "elapsed": 1.2923122540814802, "encoding": "gzip", "event": "retention", "family": "box", "job": 123450, "outcome": "received", "pk": 778110, "retry_after": null, "source": 53930, "status": 200, "wire": 16371}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123451, "pk": 778110}
+{"at": "2026-12-11T17:06:06.442683+00:00", "day": "2025-04-30", "decoded": 640333, "elapsed": 1.0369811760028824, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123451, "outcome": "received", "pk": 778110, "retry_after": null, "source": 53931, "status": 200, "wire": 118221}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123452, "pk": 778111}
+{"at": "2026-12-11T17:06:08.848622+00:00", "day": "2025-04-30", "decoded": 177553, "elapsed": 1.564234627992846, "encoding": "gzip", "event": "retention", "family": "box", "job": 123452, "outcome": "received", "pk": 778111, "retry_after": null, "source": 53932, "status": 200, "wire": 17277}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123453, "pk": 778111}
+{"at": "2026-12-11T17:06:11.281961+00:00", "day": "2025-04-30", "decoded": 593564, "elapsed": 0.9992412499850616, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123453, "outcome": "received", "pk": 778111, "retry_after": null, "source": 53933, "status": 200, "wire": 108470}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123454, "pk": 778112}
+{"at": "2026-12-11T17:06:13.711646+00:00", "day": "2025-04-30", "decoded": 175229, "elapsed": 1.4185345250880346, "encoding": "gzip", "event": "retention", "family": "box", "job": 123454, "outcome": "received", "pk": 778112, "retry_after": null, "source": 53934, "status": 200, "wire": 16949}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123455, "pk": 778112}
+{"at": "2026-12-11T17:06:15.909551+00:00", "day": "2025-04-30", "decoded": 545620, "elapsed": 1.0210818180348724, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123455, "outcome": "received", "pk": 778112, "retry_after": null, "source": 53935, "status": 200, "wire": 100842}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123456, "pk": 778113}
+{"at": "2026-12-11T17:06:49.104368+00:00", "day": "2025-04-30", "decoded": 170172, "elapsed": 1.270935527049005, "encoding": "gzip", "event": "retention", "family": "box", "job": 123456, "outcome": "received", "pk": 778113, "retry_after": null, "source": 53936, "status": 200, "wire": 16387}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123457, "pk": 778113}
+{"at": "2026-12-11T17:06:51.257251+00:00", "day": "2025-04-30", "decoded": 546690, "elapsed": 1.0733168739825487, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123457, "outcome": "received", "pk": 778113, "retry_after": null, "source": 53937, "status": 200, "wire": 99518}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123458, "pk": 778114}
+{"at": "2026-12-11T17:06:53.749119+00:00", "day": "2025-04-30", "decoded": 170082, "elapsed": 1.3712431159801781, "encoding": "gzip", "event": "retention", "family": "box", "job": 123458, "outcome": "received", "pk": 778114, "retry_after": null, "source": 53938, "status": 200, "wire": 16640}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123459, "pk": 778114}
+{"at": "2026-12-11T17:06:55.882524+00:00", "day": "2025-04-30", "decoded": 646583, "elapsed": 1.0141664709663019, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123459, "outcome": "received", "pk": 778114, "retry_after": null, "source": 53939, "status": 200, "wire": 118370}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123460, "pk": 778115}
+{"at": "2026-12-11T17:06:58.225946+00:00", "day": "2025-04-30", "decoded": 173047, "elapsed": 1.3940333859063685, "encoding": "gzip", "event": "retention", "family": "box", "job": 123460, "outcome": "received", "pk": 778115, "retry_after": null, "source": 53940, "status": 200, "wire": 16965}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123461, "pk": 778115}
+{"at": "2026-12-11T17:07:00.607281+00:00", "day": "2025-04-30", "decoded": 593147, "elapsed": 1.1558971070917323, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123461, "outcome": "received", "pk": 778115, "retry_after": null, "source": 53941, "status": 200, "wire": 111554}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123462, "pk": 778116}
+{"at": "2026-12-11T17:07:03.033440+00:00", "day": "2025-04-30", "decoded": 172238, "elapsed": 1.3633561040041968, "encoding": "gzip", "event": "retention", "family": "box", "job": 123462, "outcome": "received", "pk": 778116, "retry_after": null, "source": 53942, "status": 200, "wire": 16776}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123463, "pk": 778116}
+{"at": "2026-12-11T17:07:05.246956+00:00", "day": "2025-04-30", "decoded": 519081, "elapsed": 1.0081697480054572, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123463, "outcome": "received", "pk": 778116, "retry_after": null, "source": 53943, "status": 200, "wire": 95676}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123464, "pk": 778117}
+{"at": "2026-12-11T17:07:07.754741+00:00", "day": "2025-04-30", "decoded": 625344, "elapsed": 1.0780285859946162, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123464, "outcome": "received", "pk": 778117, "retry_after": null, "source": 53944, "status": 200, "wire": 115604}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123465, "pk": 778118}
+{"at": "2026-12-11T17:07:10.130829+00:00", "day": "2025-04-30", "decoded": 166684, "elapsed": 1.3938656670507044, "encoding": "gzip", "event": "retention", "family": "box", "job": 123465, "outcome": "received", "pk": 778118, "retry_after": null, "source": 53945, "status": 200, "wire": 16448}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123466, "pk": 778118}
+{"at": "2026-12-11T17:07:12.409684+00:00", "day": "2025-04-30", "decoded": 515703, "elapsed": 1.0779921360081062, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123466, "outcome": "received", "pk": 778118, "retry_after": null, "source": 53946, "status": 200, "wire": 94144}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123467, "pk": 778119}
+{"at": "2026-12-11T17:07:14.903002+00:00", "day": "2025-04-30", "decoded": 169922, "elapsed": 1.2749850730178878, "encoding": "gzip", "event": "retention", "family": "box", "job": 123467, "outcome": "received", "pk": 778119, "retry_after": null, "source": 53947, "status": 200, "wire": 16273}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123468, "pk": 778119}
+{"at": "2026-12-11T17:07:17.033434+00:00", "day": "2025-04-30", "decoded": 546736, "elapsed": 1.0260689299320802, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123468, "outcome": "received", "pk": 778119, "retry_after": null, "source": 53948, "status": 200, "wire": 101251}
+{"day": "2025-04-30", "event": "request", "family": "box", "job": 123469, "pk": 778134}
+{"at": "2026-12-11T17:07:19.488797+00:00", "day": "2025-04-30", "decoded": 167333, "elapsed": 1.4203278089407831, "encoding": "gzip", "event": "retention", "family": "box", "job": 123469, "outcome": "received", "pk": 778134, "retry_after": null, "source": 53949, "status": 200, "wire": 16552}
+{"day": "2025-04-30", "event": "request", "family": "pbp", "job": 123470, "pk": 778134}
+{"at": "2026-12-11T17:07:21.741622+00:00", "day": "2025-04-30", "decoded": 554021, "elapsed": 1.1188828699523583, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123470, "outcome": "received", "pk": 778134, "retry_after": null, "source": 53950, "status": 200, "wire": 103655}
+{"day": "2025-04-30", "event": "request", "family": "savant", "job": 123471, "pk": null}
+{"at": "2026-12-11T17:07:59.584719+00:00", "day": "2025-04-30", "decoded": 3143379, "elapsed": 12.058665244025178, "encoding": "identity", "event": "retention", "family": "savant", "job": 123471, "outcome": "received", "pk": null, "retry_after": null, "source": 53951, "status": 200, "wire": 3143379}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123472, "pk": 778094}
+{"at": "2026-12-11T17:09:01.488317+00:00", "day": "2025-05-01", "decoded": 171175, "elapsed": 1.44111807201989, "encoding": "gzip", "event": "retention", "family": "box", "job": 123472, "outcome": "received", "pk": 778094, "retry_after": null, "source": 53952, "status": 200, "wire": 16066}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123473, "pk": 778094}
+{"at": "2026-12-11T17:09:03.816574+00:00", "day": "2025-05-01", "decoded": 544085, "elapsed": 1.1929299649782479, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123473, "outcome": "received", "pk": 778094, "retry_after": null, "source": 53953, "status": 200, "wire": 100913}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123474, "pk": 778095}
+{"at": "2026-12-11T17:09:06.338434+00:00", "day": "2025-05-01", "decoded": 455965, "elapsed": 1.0586202749982476, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123474, "outcome": "received", "pk": 778095, "retry_after": null, "source": 53954, "status": 200, "wire": 82614}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123475, "pk": 778096}
+{"at": "2026-12-11T17:09:08.694933+00:00", "day": "2025-05-01", "decoded": 175290, "elapsed": 1.407349538989365, "encoding": "gzip", "event": "retention", "family": "box", "job": 123475, "outcome": "received", "pk": 778096, "retry_after": null, "source": 53955, "status": 200, "wire": 16847}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123476, "pk": 778096}
+{"at": "2026-12-11T17:09:10.978445+00:00", "day": "2025-05-01", "decoded": 535009, "elapsed": 1.0399940100032836, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123476, "outcome": "received", "pk": 778096, "retry_after": null, "source": 53956, "status": 200, "wire": 97429}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123477, "pk": 778097}
+{"at": "2026-12-11T17:09:13.342399+00:00", "day": "2025-05-01", "decoded": 170823, "elapsed": 1.3236282709985971, "encoding": "gzip", "event": "retention", "family": "box", "job": 123477, "outcome": "received", "pk": 778097, "retry_after": null, "source": 53957, "status": 200, "wire": 16691}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123478, "pk": 778097}
+{"at": "2026-12-11T17:09:15.542433+00:00", "day": "2025-05-01", "decoded": 610423, "elapsed": 1.125312285963446, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123478, "outcome": "received", "pk": 778097, "retry_after": null, "source": 53958, "status": 200, "wire": 109883}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123479, "pk": 778098}
+{"at": "2026-12-11T17:09:18.030934+00:00", "day": "2025-05-01", "decoded": 168283, "elapsed": 1.3553210890386254, "encoding": "gzip", "event": "retention", "family": "box", "job": 123479, "outcome": "received", "pk": 778098, "retry_after": null, "source": 53959, "status": 200, "wire": 16403}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123480, "pk": 778098}
+{"at": "2026-12-11T17:09:20.212307+00:00", "day": "2025-05-01", "decoded": 514998, "elapsed": 1.0582694739568979, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123480, "outcome": "received", "pk": 778098, "retry_after": null, "source": 53960, "status": 200, "wire": 93970}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123481, "pk": 778099}
+{"at": "2026-12-11T17:09:22.569917+00:00", "day": "2025-05-01", "decoded": 165403, "elapsed": 1.3397251290734857, "encoding": "gzip", "event": "retention", "family": "box", "job": 123481, "outcome": "received", "pk": 778099, "retry_after": null, "source": 53961, "status": 200, "wire": 16219}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123482, "pk": 778099}
+{"at": "2026-12-11T17:09:24.759463+00:00", "day": "2025-05-01", "decoded": 522102, "elapsed": 0.9867364319507033, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123482, "outcome": "received", "pk": 778099, "retry_after": null, "source": 53962, "status": 200, "wire": 93384}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123483, "pk": 778100}
+{"at": "2026-12-11T17:09:27.086424+00:00", "day": "2025-05-01", "decoded": 169171, "elapsed": 1.39769313193392, "encoding": "gzip", "event": "retention", "family": "box", "job": 123483, "outcome": "received", "pk": 778100, "retry_after": null, "source": 53963, "status": 200, "wire": 16553}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123484, "pk": 778100}
+{"at": "2026-12-11T17:09:29.448298+00:00", "day": "2025-05-01", "decoded": 562244, "elapsed": 1.0065587409771979, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123484, "outcome": "received", "pk": 778100, "retry_after": null, "source": 53964, "status": 200, "wire": 101849}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123485, "pk": 778101}
+{"at": "2026-12-11T17:09:31.823847+00:00", "day": "2025-05-01", "decoded": 170541, "elapsed": 1.3748752078972757, "encoding": "gzip", "event": "retention", "family": "box", "job": 123485, "outcome": "received", "pk": 778101, "retry_after": null, "source": 53965, "status": 200, "wire": 16492}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123486, "pk": 778101}
+{"at": "2026-12-11T17:09:33.986930+00:00", "day": "2025-05-01", "decoded": 627876, "elapsed": 1.021339395083487, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123486, "outcome": "received", "pk": 778101, "retry_after": null, "source": 53966, "status": 200, "wire": 115407}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123487, "pk": 778103}
+{"at": "2026-12-11T17:09:36.381943+00:00", "day": "2025-05-01", "decoded": 168648, "elapsed": 1.2645220919512212, "encoding": "gzip", "event": "retention", "family": "box", "job": 123487, "outcome": "received", "pk": 778103, "retry_after": null, "source": 53967, "status": 200, "wire": 16201}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123488, "pk": 778103}
+{"at": "2026-12-11T17:09:38.528733+00:00", "day": "2025-05-01", "decoded": 609704, "elapsed": 1.005201020045206, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123488, "outcome": "received", "pk": 778103, "retry_after": null, "source": 53968, "status": 200, "wire": 115008}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123489, "pk": 778107}
+{"at": "2026-12-11T17:09:40.807158+00:00", "day": "2025-05-01", "decoded": 166935, "elapsed": 1.3318469000514597, "encoding": "gzip", "event": "retention", "family": "box", "job": 123489, "outcome": "received", "pk": 778107, "retry_after": null, "source": 53969, "status": 200, "wire": 15957}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123490, "pk": 778107}
+{"at": "2026-12-11T17:09:43.065535+00:00", "day": "2025-05-01", "decoded": 543823, "elapsed": 1.0643633180297911, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123490, "outcome": "received", "pk": 778107, "retry_after": null, "source": 53970, "status": 200, "wire": 101341}
+{"day": "2025-05-01", "event": "request", "family": "box", "job": 123491, "pk": 778108}
+{"at": "2026-12-11T17:09:45.480041+00:00", "day": "2025-05-01", "decoded": 181683, "elapsed": 1.4059328939765692, "encoding": "gzip", "event": "retention", "family": "box", "job": 123491, "outcome": "received", "pk": 778108, "retry_after": null, "source": 53971, "status": 200, "wire": 17623}
+{"day": "2025-05-01", "event": "request", "family": "pbp", "job": 123492, "pk": 778108}
+{"at": "2026-12-11T17:09:47.736982+00:00", "day": "2025-05-01", "decoded": 728463, "elapsed": 1.1488294600276276, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123492, "outcome": "received", "pk": 778108, "retry_after": null, "source": 53972, "status": 200, "wire": 136512}
+{"day": "2025-05-01", "event": "request", "family": "savant", "job": 123493, "pk": null}
+{"at": "2026-12-11T17:09:58.004026+00:00", "day": "2025-05-01", "decoded": 2125186, "elapsed": 9.544154079048894, "encoding": "identity", "event": "retention", "family": "savant", "job": 123493, "outcome": "received", "pk": null, "retry_after": null, "source": 53973, "status": 200, "wire": 2125186}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123494, "pk": 778079}
+{"at": "2026-12-11T17:10:44.539515+00:00", "day": "2025-05-02", "decoded": 169430, "elapsed": 1.4496236928971484, "encoding": "gzip", "event": "retention", "family": "box", "job": 123494, "outcome": "received", "pk": 778079, "retry_after": null, "source": 53974, "status": 200, "wire": 16399}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123495, "pk": 778079}
+{"at": "2026-12-11T17:10:46.876233+00:00", "day": "2025-05-02", "decoded": 581105, "elapsed": 1.1424420370021835, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123495, "outcome": "received", "pk": 778079, "retry_after": null, "source": 53975, "status": 200, "wire": 105989}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123496, "pk": 778080}
+{"at": "2026-12-11T17:10:49.325317+00:00", "day": "2025-05-02", "decoded": 172186, "elapsed": 1.3418363949749619, "encoding": "gzip", "event": "retention", "family": "box", "job": 123496, "outcome": "received", "pk": 778080, "retry_after": null, "source": 53976, "status": 200, "wire": 16625}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123497, "pk": 778080}
+{"at": "2026-12-11T17:10:51.464392+00:00", "day": "2025-05-02", "decoded": 585524, "elapsed": 1.0333940209820867, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123497, "outcome": "received", "pk": 778080, "retry_after": null, "source": 53977, "status": 200, "wire": 107084}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123498, "pk": 778081}
+{"at": "2026-12-11T17:10:53.841900+00:00", "day": "2025-05-02", "decoded": 173921, "elapsed": 9.150019738008268, "encoding": "gzip", "event": "retention", "family": "box", "job": 123498, "outcome": "received", "pk": 778081, "retry_after": null, "source": 53978, "status": 200, "wire": 17062}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123499, "pk": 778081}
+{"at": "2026-12-11T17:11:03.810418+00:00", "day": "2025-05-02", "decoded": 608121, "elapsed": 1.0357267109211534, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123499, "outcome": "received", "pk": 778081, "retry_after": null, "source": 53979, "status": 200, "wire": 112705}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123500, "pk": 778082}
+{"at": "2026-12-11T17:11:06.227351+00:00", "day": "2025-05-02", "decoded": 168333, "elapsed": 1.3584943489404395, "encoding": "gzip", "event": "retention", "family": "box", "job": 123500, "outcome": "received", "pk": 778082, "retry_after": null, "source": 53980, "status": 200, "wire": 16011}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123501, "pk": 778082}
+{"at": "2026-12-11T17:11:16.285023+00:00", "day": "2025-05-02", "decoded": 467883, "elapsed": 1.0202802170533687, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123501, "outcome": "received", "pk": 778082, "retry_after": null, "source": 53981, "status": 200, "wire": 85418}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123502, "pk": 778083}
+{"at": "2026-12-11T17:11:18.765405+00:00", "day": "2025-05-02", "decoded": 594094, "elapsed": 1.0564820910803974, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123502, "outcome": "received", "pk": 778083, "retry_after": null, "source": 53982, "status": 200, "wire": 108971}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123503, "pk": 778084}
+{"at": "2026-12-11T17:11:21.154947+00:00", "day": "2025-05-02", "decoded": 169523, "elapsed": 1.3330305789131671, "encoding": "gzip", "event": "retention", "family": "box", "job": 123503, "outcome": "received", "pk": 778084, "retry_after": null, "source": 53983, "status": 200, "wire": 16766}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123504, "pk": 778084}
+{"at": "2026-12-11T17:11:23.324737+00:00", "day": "2025-05-02", "decoded": 612335, "elapsed": 1.0498838080093265, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123504, "outcome": "received", "pk": 778084, "retry_after": null, "source": 53984, "status": 200, "wire": 112074}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123505, "pk": 778085}
+{"at": "2026-12-11T17:11:25.723246+00:00", "day": "2025-05-02", "decoded": 167649, "elapsed": 1.3528645009500906, "encoding": "gzip", "event": "retention", "family": "box", "job": 123505, "outcome": "received", "pk": 778085, "retry_after": null, "source": 53985, "status": 200, "wire": 16265}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123506, "pk": 778085}
+{"at": "2026-12-11T17:11:27.882171+00:00", "day": "2025-05-02", "decoded": 545204, "elapsed": 1.026332005043514, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123506, "outcome": "received", "pk": 778085, "retry_after": null, "source": 53986, "status": 200, "wire": 100141}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123507, "pk": 778086}
+{"at": "2026-12-11T17:11:30.209672+00:00", "day": "2025-05-02", "decoded": 168230, "elapsed": 1.3193426639772952, "encoding": "gzip", "event": "retention", "family": "box", "job": 123507, "outcome": "received", "pk": 778086, "retry_after": null, "source": 53987, "status": 200, "wire": 16533}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123508, "pk": 778086}
+{"at": "2026-12-11T17:11:32.390077+00:00", "day": "2025-05-02", "decoded": 488786, "elapsed": 1.0826355119934306, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123508, "outcome": "received", "pk": 778086, "retry_after": null, "source": 53988, "status": 200, "wire": 88290}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123509, "pk": 778087}
+{"at": "2026-12-11T17:11:34.808491+00:00", "day": "2025-05-02", "decoded": 170375, "elapsed": 1.3144199220696464, "encoding": "gzip", "event": "retention", "family": "box", "job": 123509, "outcome": "received", "pk": 778087, "retry_after": null, "source": 53989, "status": 200, "wire": 16362}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123510, "pk": 778087}
+{"at": "2026-12-11T17:11:37.058972+00:00", "day": "2025-05-02", "decoded": 603185, "elapsed": 1.0687962099909782, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123510, "outcome": "received", "pk": 778087, "retry_after": null, "source": 53990, "status": 200, "wire": 113953}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123511, "pk": 778088}
+{"at": "2026-12-11T17:11:39.381862+00:00", "day": "2025-05-02", "decoded": 165376, "elapsed": 1.2322774790227413, "encoding": "gzip", "event": "retention", "family": "box", "job": 123511, "outcome": "received", "pk": 778088, "retry_after": null, "source": 53991, "status": 200, "wire": 15839}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123512, "pk": 778088}
+{"at": "2026-12-11T17:11:41.422759+00:00", "day": "2025-05-02", "decoded": 496100, "elapsed": 0.9894825429655612, "encoding": "gzip", "event": "retention", "family": "pbp", "job": 123512, "outcome": "received", "pk": 778088, "retry_after": null, "source": 53992, "status": 200, "wire": 92609}
+{"day": "2025-05-02", "event": "request", "family": "box", "job": 123513, "pk": 778089}
+{"at": "2026-12-11T17:11:43.709179+00:00", "day": "2025-05-02", "decoded": 172671, "elapsed": 1.2921898069325835, "encoding": "gzip", "event": "retention", "family": "box", "job": 123513, "outcome": "received", "pk": 778089, "retry_after": null, "source": 53993, "status": 200, "wire": 17057}
+{"day": "2025-05-02", "event": "request", "family": "pbp", "job": 123514, "pk": 778089}

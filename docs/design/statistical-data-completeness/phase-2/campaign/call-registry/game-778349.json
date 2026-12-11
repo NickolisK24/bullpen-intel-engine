@@ -1,0 +1,37 @@
+{
+  "game": 778349,
+  "date": "2025-04-12",
+  "source_pins": {
+    "box": "07691c4b14810cc5ee8ead5b2feedabe97fff447cec1a794360432c652a56c12",
+    "pbp": "7e78ea27a80a5b3289c97105735ada8b339dfbf37a4467f355beee710616b3f2",
+    "schedule": "8fa213f76398cadbd599ebc8cb1ee13903f4fe33a73c80f5e4f0a89e93f7744f"
+  },
+  "official_line_count": 10,
+  "box_lines": 10,
+  "box_only": [],
+  "official_only": [],
+  "normalization": {
+    "status": "ambiguous",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  "count_differences": null,
+  "count_comparison": "Unavailable because normalization did not complete.",
+  "unresolved_ownership": [
+    {
+      "at_bat_index": 44,
+      "inning": 6,
+      "half": "bottom",
+      "first_change_index": 8,
+      "prior_thrown": 6,
+      "finishing_pitcher": 677161,
+      "replacement": 677161,
+      "official_description": "Pitching Change: Zack Kelly replaces Richard Fitts.",
+      "outgoing": null,
+      "previous_finished_half": [
+        6,
+        "top",
+        678024
+      ]
+    }
+  ]
+}

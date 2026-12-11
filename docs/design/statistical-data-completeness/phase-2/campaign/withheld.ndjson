@@ -30,3 +30,7 @@
 {"day": "2024-08-25", "game": 745212, "reason": "Unqualified game participant or inconsistent official line: 745212"}
 {"day": "2024-09-24", "games": [744802, 744876, 745441, 745526, 745605, 745688, 745851, 746093, 746336, 746421, 746504, 746581, 746743, 747068, 747149], "reason": "Unqualified game participant or inconsistent official line: 746504", "scope": "combined"}
 {"day": "2024-09-24", "game": 746504, "reason": "Unqualified game participant or inconsistent official line: 746504"}
+{"day": "2025-04-12", "games": [778341, 778345, 778346, 778347, 778348, 778349, 778350, 778351, 778352, 778353, 778354, 778355, 778357, 778359, 778362], "reason": "Unqualified game participant or inconsistent official line: 778349", "scope": "combined"}
+{"day": "2025-04-12", "game": 778349, "reason": "Unqualified game participant or inconsistent official line: 778349"}
+{"day": "2025-04-20", "games": [778232, 778234, 778235, 778236, 778237, 778239, 778240, 778241], "reason": "Unqualified game participant or inconsistent official line: 778234", "scope": "combined"}
+{"day": "2025-04-20", "game": 778234, "reason": "Unqualified game participant or inconsistent official line: 778234"}

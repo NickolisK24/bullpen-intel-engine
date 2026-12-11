@@ -8,32 +8,34 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "pbp": 1101,
-    "box": 920,
-    "savant": 97
+    "savant": 105,
+    "pbp": 1229,
+    "box": 1033
   },
   "pending": {
-    "pbp": 7233,
-    "box": 5949,
-    "savant": 701
+    "pbp": 7105,
+    "box": 5836,
+    "savant": 693
   },
-  "pending_total": 13883,
+  "pending_total": 13634,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 180,
-  "completed_bulk_checkpoints": 103,
-  "games_presented": 1101,
-  "qualified_games": 1095,
-  "qualified_appearances_added": 8795,
-  "qualified_pitches_added": 301486,
-  "qualified_pa_added": 76741,
+  "existing_boxes_reused": 194,
+  "completed_bulk_checkpoints": 114,
+  "games_presented": 1229,
+  "qualified_games": 1221,
+  "qualified_appearances_added": 9834,
+  "qualified_pitches_added": 337262,
+  "qualified_pa_added": 86107,
   "withheld_official_games": [
     744902,
     745212,
     745457,
     746504,
     746862,
-    777381
+    777381,
+    778234,
+    778349
   ],
   "withheld_daily_scopes": [
     "2024-05-29",
@@ -49,6 +51,8 @@
     "2024-09-07",
     "2024-09-22",
     "2024-09-24",
+    "2025-04-12",
+    "2025-04-30",
     "2025-06-09",
     "2025-06-23",
     "2025-07-03",
@@ -108,8 +112,14 @@
     "2025-03-29",
     "2025-04-01",
     "2025-04-03",
+    "2025-04-04",
+    "2025-04-07",
+    "2025-04-09",
     "2025-04-14",
+    "2025-04-16",
+    "2025-04-19",
     "2025-04-24",
+    "2025-05-01",
     "2025-05-08",
     "2025-06-02",
     "2025-06-16",
@@ -148,9 +158,13 @@
     "2024-08-30",
     "2024-07-10",
     "2024-09-22",
+    "2025-04-30",
     "2024-08-10",
     "2024-06-16"
   ],
+  "partitioned_dates_withheld_before_daily_request": {
+    "2025-04-20": "Full official slate requires all game projections"
+  },
   "partition_review_context": "Read-only whole-date verification uses committed per-game checkpoints. Positive public daily receipts are counted separately.",
   "daily_only_withheld_before_request": [
     "2026-08-27",
@@ -212,7 +226,7 @@
   "verified_existing_game_daily_checkpoints": [
     "2026-07-16"
   ],
-  "retained_source_scopes": 2118,
+  "retained_source_scopes": 2367,
   "withheld_or_refused_requests": 0,
-  "qualified_pa_census": "continued-execution/registered-through-2025-03-29/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2025-04-30/population.json"
 }

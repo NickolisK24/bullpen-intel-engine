@@ -1,0 +1,114 @@
+{
+  "778341": {
+    "receipt": 103010,
+    "official_arms": 6,
+    "official_throws": 265,
+    "official_pa": 72,
+    "qualified_arms": 6,
+    "qualified_throws": 265
+  },
+  "778345": {
+    "receipt": 103012,
+    "official_arms": 8,
+    "official_throws": 306,
+    "official_pa": 85,
+    "qualified_arms": 7,
+    "qualified_throws": 289
+  },
+  "778346": {
+    "receipt": 103014,
+    "official_arms": 6,
+    "official_throws": 263,
+    "official_pa": 69,
+    "qualified_arms": 6,
+    "qualified_throws": 263
+  },
+  "778347": {
+    "receipt": 103016,
+    "official_arms": 8,
+    "official_throws": 277,
+    "official_pa": 72,
+    "qualified_arms": 8,
+    "qualified_throws": 277
+  },
+  "778348": {
+    "receipt": 103018,
+    "official_arms": 8,
+    "official_throws": 297,
+    "official_pa": 68,
+    "qualified_arms": 8,
+    "qualified_throws": 297
+  },
+  "778350": {
+    "receipt": 103020,
+    "official_arms": 9,
+    "official_throws": 285,
+    "official_pa": 74,
+    "qualified_arms": 9,
+    "qualified_throws": 285
+  },
+  "778351": {
+    "receipt": 103022,
+    "official_arms": 10,
+    "official_throws": 281,
+    "official_pa": 71,
+    "qualified_arms": 10,
+    "qualified_throws": 281
+  },
+  "778352": {
+    "receipt": 103024,
+    "official_arms": 7,
+    "official_throws": 241,
+    "official_pa": 61,
+    "qualified_arms": 7,
+    "qualified_throws": 241
+  },
+  "778353": {
+    "receipt": 103026,
+    "official_arms": 11,
+    "official_throws": 350,
+    "official_pa": 83,
+    "qualified_arms": 11,
+    "qualified_throws": 350
+  },
+  "778354": {
+    "receipt": 103028,
+    "official_arms": 10,
+    "official_throws": 286,
+    "official_pa": 76,
+    "qualified_arms": 9,
+    "qualified_throws": 256
+  },
+  "778355": {
+    "receipt": 103030,
+    "official_arms": 9,
+    "official_throws": 347,
+    "official_pa": 80,
+    "qualified_arms": 9,
+    "qualified_throws": 347
+  },
+  "778357": {
+    "receipt": 103032,
+    "official_arms": 8,
+    "official_throws": 270,
+    "official_pa": 67,
+    "qualified_arms": 8,
+    "qualified_throws": 270
+  },
+  "778359": {
+    "receipt": 103034,
+    "official_arms": 9,
+    "official_throws": 296,
+    "official_pa": 72,
+    "qualified_arms": 9,
+    "qualified_throws": 296
+  },
+  "778362": {
+    "receipt": 103036,
+    "official_arms": 10,
+    "official_throws": 253,
+    "official_pa": 68,
+    "qualified_arms": 10,
+    "qualified_throws": 253
+  }
+}
