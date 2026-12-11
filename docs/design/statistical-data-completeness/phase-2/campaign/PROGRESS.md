@@ -83,3 +83,9 @@ Production verified 243,451 selected pitches in 7,227 appearances across 836 gam
 ### Checkpoints through 2024-05-29
 
 Production verified 259,670 selected pitches in 7,684 appearances across 897 games. 13,746 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2024-05-29/population.json) · [Signed recovery](continued-execution/registered-through-2024-05-29/recovery.txt) · [Database security](continued-execution/registered-through-2024-05-29/security.txt)
+
+May 29, 2024 had 16 games. Two eight-game production checkpoints served the official Game Log evidence. One daily Savant request covered both partitions. A read-only replay of the two committed game receipts reconciled 4,733 thrown pitches and excluded ten automatic events. Release speed agreed on all 4,733 throws. One pitch classification was withheld. The whole-date verification is recorded separately from a single public daily projection receipt. [Whole-date comparison](continued-execution/2024-05-29-whole-date.json) · [Isolated partition control](call-registry/partition-rehearsal.json)
+
+### Checkpoints through 2024-06-28
+
+Production verified 289,168 selected pitches in 8,548 appearances across 1,013 games. 14,610 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2024-06-28/population.json) · [Signed recovery](continued-execution/registered-through-2024-06-28/recovery.txt) · [Database security](continued-execution/registered-through-2024-06-28/security.txt)

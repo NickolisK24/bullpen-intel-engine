@@ -358,5 +358,86 @@
     "official_throws": 2302,
     "official_pa": 592,
     "wall": 52.25706676300615
+  },
+  {
+    "day": "2024-06-04",
+    "games": 15,
+    "selected_appearances": 112,
+    "selected_throws": 3832,
+    "official_throws": 4283,
+    "official_pa": 1113,
+    "wall": 159.03834111709148
+  },
+  {
+    "day": "2024-06-11",
+    "games": 15,
+    "selected_appearances": 112,
+    "selected_throws": 3752,
+    "official_throws": 4386,
+    "official_pa": 1115,
+    "wall": 111.2592066390207
+  },
+  {
+    "day": "2024-06-12",
+    "games": 15,
+    "selected_appearances": 121,
+    "selected_throws": 4039,
+    "official_throws": 4383,
+    "official_pa": 1147,
+    "wall": 361.49621537700295
+  },
+  {
+    "day": "2024-06-16",
+    "games": 8,
+    "selected_appearances": 65,
+    "selected_throws": 2070,
+    "official_throws": 2322,
+    "official_pa": 611,
+    "wall": 62.112602612003684
+  },
+  {
+    "day": "2024-06-16",
+    "games": 8,
+    "selected_appearances": 63,
+    "selected_throws": 2141,
+    "official_throws": 2267,
+    "official_pa": 594,
+    "wall": 49.39482541196048
+  },
+  {
+    "day": "2024-06-22",
+    "games": 15,
+    "selected_appearances": 101,
+    "selected_throws": 3575,
+    "official_throws": 4081,
+    "official_pa": 1082,
+    "wall": 103.61787315900438
+  },
+  {
+    "day": "2024-06-23",
+    "games": 13,
+    "selected_appearances": 96,
+    "selected_throws": 3212,
+    "official_throws": 3496,
+    "official_pa": 931,
+    "wall": 144.02880330302287
+  },
+  {
+    "day": "2024-06-24",
+    "games": 12,
+    "selected_appearances": 91,
+    "selected_throws": 3285,
+    "official_throws": 3612,
+    "official_pa": 903,
+    "wall": 85.64486960798968
+  },
+  {
+    "day": "2024-06-28",
+    "games": 15,
+    "selected_appearances": 103,
+    "selected_throws": 3592,
+    "official_throws": 4261,
+    "official_pa": 1090,
+    "wall": 333.5077699489193
   }
 ]

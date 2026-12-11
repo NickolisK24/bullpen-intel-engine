@@ -8,30 +8,34 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "pbp": 409,
-    "box": 319,
-    "savant": 45
+    "box": 427,
+    "pbp": 526,
+    "savant": 53
   },
   "pending": {
-    "pbp": 7925,
-    "box": 6550,
-    "savant": 753
+    "pbp": 7808,
+    "box": 6442,
+    "savant": 745
   },
-  "pending_total": 15228,
+  "pending_total": 14995,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 90,
-  "completed_bulk_checkpoints": 46,
-  "games_presented": 409,
-  "qualified_games": 408,
-  "qualified_appearances_added": 3297,
-  "qualified_pitches_added": 115850,
-  "qualified_pa_added": 29820,
+  "existing_boxes_reused": 99,
+  "completed_bulk_checkpoints": 55,
+  "games_presented": 526,
+  "qualified_games": 524,
+  "qualified_appearances_added": 4161,
+  "qualified_pitches_added": 145348,
+  "qualified_pa_added": 37484,
   "withheld_official_games": [
+    746862,
     777381
   ],
   "withheld_daily_scopes": [
     "2024-05-29",
+    "2024-06-04",
+    "2024-06-16",
+    "2024-06-23",
     "2025-06-09",
     "2025-06-23",
     "2025-07-03",
@@ -44,7 +48,12 @@
     "2024-05-01",
     "2024-05-12",
     "2024-05-26",
+    "2024-06-11",
+    "2024-06-12",
     "2024-06-17",
+    "2024-06-22",
+    "2024-06-24",
+    "2024-06-28",
     "2024-08-05",
     "2024-08-19",
     "2024-09-09",
@@ -86,10 +95,11 @@
   "financial_authorization_usd": 20,
   "approved_scopes_satisfied_from_prior_retention": {},
   "whole_dates_verified_across_partitions": [
-    "2024-05-29"
+    "2024-05-29",
+    "2024-06-16"
   ],
   "partition_review_context": "Read-only whole-date verification uses committed per-game checkpoints. Positive public daily receipts are counted separately.",
-  "retained_source_scopes": 773,
+  "retained_source_scopes": 1006,
   "withheld_or_refused_requests": 0,
-  "qualified_pa_census": "continued-execution/registered-through-2024-05-29/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2024-06-28/population.json"
 }
