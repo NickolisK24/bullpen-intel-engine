@@ -1,0 +1,26 @@
+{
+  "pbp": {
+    "scopes": 8353,
+    "decoded": 4866449447,
+    "stored": 1840636972,
+    "wire": 891067521,
+    "sample": 4,
+    "seconds": 7314
+  },
+  "box": {
+    "scopes": 6884,
+    "decoded": 1203653632,
+    "stored": 209891893,
+    "wire": 127353333,
+    "sample": 1,
+    "seconds": 9061
+  },
+  "savant": {
+    "scopes": 801,
+    "decoded": 1788717763,
+    "stored": 1040924660,
+    "wire": 1788717763,
+    "sample": 1,
+    "seconds": 3190
+  }
+}
