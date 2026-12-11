@@ -1,0 +1,205 @@
+{
+  "2024-04-04": {
+    "window_seconds": 62.97842195397243,
+    "db_bytes": 4382720,
+    "wal_movement_bytes": 18304408,
+    "cumulative_temp_write_bytes": 0,
+    "relation_heap_toast_and_index_delta": {
+      "payloads": [
+        2408448,
+        0
+      ],
+      "fetches": [
+        8192,
+        0
+      ],
+      "game_pitch_events": [
+        1449984,
+        229376
+      ],
+      "game_play_by_play_events": [
+        155648,
+        81920
+      ],
+      "play_by_play_processed_games": [
+        8192,
+        0
+      ],
+      "sync_runs": [
+        0,
+        8192
+      ]
+    },
+    "successful_projection_cpu_seconds": 0.6986139999999992,
+    "operator_peak_rss_bytes": 153939968,
+    "received": {
+      "pbp": 6,
+      "box": 5,
+      "savant": 1
+    },
+    "wire": 2038179,
+    "decoded": 5768911,
+    "stored_payload_column_bytes": 2320074
+  },
+  "2024-06-17": {
+    "window_seconds": 268.20979655196425,
+    "db_bytes": 6348800,
+    "wal_movement_bytes": 39025920,
+    "cumulative_temp_write_bytes": 151142184,
+    "relation_heap_toast_and_index_delta": {
+      "payloads": [
+        3588096,
+        0
+      ],
+      "fetches": [
+        0,
+        0
+      ],
+      "game_pitch_events": [
+        2031616,
+        352256
+      ],
+      "game_play_by_play_events": [
+        204800,
+        73728
+      ],
+      "play_by_play_processed_games": [
+        0,
+        0
+      ],
+      "sync_runs": [
+        0,
+        40960
+      ]
+    },
+    "successful_projection_cpu_seconds": 1.2841370000000003,
+    "operator_peak_rss_bytes": 155267072,
+    "received": {
+      "pbp": 9,
+      "box": 7,
+      "savant": 1
+    },
+    "wire": 2999302,
+    "decoded": 8390284,
+    "stored_payload_column_bytes": 3445022
+  },
+  "2026-03-27": {
+    "window_seconds": 77.54107844189275,
+    "db_bytes": 6823936,
+    "wal_movement_bytes": 17114904,
+    "cumulative_temp_write_bytes": 26411750,
+    "relation_heap_toast_and_index_delta": {
+      "payloads": [
+        2826240,
+        0
+      ],
+      "fetches": [
+        0,
+        0
+      ],
+      "game_pitch_events": [
+        3055616,
+        466944
+      ],
+      "game_play_by_play_events": [
+        270336,
+        122880
+      ],
+      "play_by_play_processed_games": [
+        8192,
+        0
+      ],
+      "sync_runs": [
+        8192,
+        0
+      ]
+    },
+    "successful_projection_cpu_seconds": 2.800282000000001,
+    "operator_peak_rss_bytes": 172822528,
+    "received": {
+      "pbp": 8,
+      "box": 7,
+      "savant": 1
+    },
+    "wire": 2394626,
+    "decoded": 7097013,
+    "stored_payload_column_bytes": 2715761
+  },
+  "2025-03-28": {
+    "window_seconds": 112.84129012795165,
+    "db_bytes": 6004736,
+    "wal_movement_bytes": 38739688,
+    "cumulative_temp_write_bytes": 57966738,
+    "relation_heap_toast_and_index_delta": {
+      "payloads": [
+        3268608,
+        0
+      ],
+      "fetches": [
+        8192,
+        0
+      ],
+      "game_pitch_events": [
+        1859584,
+        327680
+      ],
+      "game_play_by_play_events": [
+        172032,
+        98304
+      ],
+      "play_by_play_processed_games": [
+        0,
+        0
+      ],
+      "sync_runs": [
+        204800,
+        24576
+      ]
+    },
+    "successful_projection_cpu_seconds": 3.0628759999999957,
+    "operator_peak_rss_bytes": 153243648,
+    "received": {
+      "pbp": 9,
+      "box": 8,
+      "savant": 1
+    },
+    "wire": 2743612,
+    "decoded": 7993080,
+    "stored_payload_column_bytes": 3147178
+  },
+  "billing": {
+    "included_uncached_gb": 250,
+    "usd_per_gb": 0.09,
+    "spend_cap": "disabled before and during operation",
+    "billing_renewal": "2026-12-15",
+    "start_org_gb": 213.613,
+    "closing_org_gb": 214.601,
+    "reserved_days": 5,
+    "observed_recent_daily_high_gb": 12.715,
+    "shared_uncached_meter_step_gb": 0.988,
+    "refresh_interval": "up to one hour",
+    "closing_free_physical_gb": 15.7,
+    "disk_start_free_gb": 15.73,
+    "closing_database_disk_allocation_gb": 32,
+    "additional_campaign_cost_authorization_usd": 10,
+    "actual_incremental_campaign_invoice_usd": null,
+    "measured_operator_database_socket_bytes": [
+      {
+        "target": "batch.py",
+        "scope": "2026-03-27",
+        "rx": 15968982,
+        "tx": 20269905,
+        "sockets": 103,
+        "unmeasured": 0
+      },
+      {
+        "target": "batch.py",
+        "scope": "2025-03-28",
+        "rx": 14865216,
+        "tx": 21641952,
+        "sockets": 115,
+        "unmeasured": 0
+      }
+    ]
+  }
+}

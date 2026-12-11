@@ -1,0 +1,56 @@
+{
+  "by_date": {
+    "2024-04-04": {
+      "received": {
+        "pbp": 6,
+        "box": 5,
+        "savant": 1
+      },
+      "wire": 2038179,
+      "decoded": 5768911,
+      "stored_payload_column_bytes": 2320074
+    },
+    "2024-06-17": {
+      "received": {
+        "pbp": 9,
+        "box": 7,
+        "savant": 1
+      },
+      "wire": 2999302,
+      "decoded": 8390284,
+      "stored_payload_column_bytes": 3445022
+    },
+    "2026-03-27": {
+      "received": {
+        "pbp": 8,
+        "box": 7,
+        "savant": 1
+      },
+      "wire": 2394626,
+      "decoded": 7097013,
+      "stored_payload_column_bytes": 2715761
+    },
+    "2025-03-28": {
+      "received": {
+        "pbp": 9,
+        "box": 8,
+        "savant": 1
+      },
+      "wire": 2743612,
+      "decoded": 7993080,
+      "stored_payload_column_bytes": 3147178
+    }
+  },
+  "unique_scopes": 63,
+  "unique_success_receipts": 63,
+  "jobs": [
+    [
+      "done",
+      1,
+      63
+    ]
+  ],
+  "verified_digest_count": 63,
+  "unique_projection_receipts": 24,
+  "qualified_daily_receipts": 0
+}

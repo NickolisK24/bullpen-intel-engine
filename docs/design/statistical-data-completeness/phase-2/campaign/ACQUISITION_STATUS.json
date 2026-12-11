@@ -1,37 +1,48 @@
 {
-  "digest": "41f9c3cf71e909f0f2f67c27e23e167fc611f17d4db78f4ffd5101509c401f28",
-  "counts": {
+  "manifest_sha256": "41f9c3cf71e909f0f2f67c27e23e167fc611f17d4db78f4ffd5101509c401f28",
+  "manifest": "../scale-validation/remaining-requests.csv.gz",
+  "status": "paused_at_complete_date_qualification",
+  "approved": {
     "pbp": 8334,
     "box": 6869,
     "savant": 798
   },
-  "unique": 16001,
-  "matching_candidate_scopes": [],
-  "status": "in_progress",
-  "reason": "revised_egress_authorization_verified",
-  "pending": {
-    "pbp": 8328,
-    "box": 6864,
-    "savant": 797
+  "completed_unique_source_scopes": {
+    "pbp": 32,
+    "box": 27,
+    "savant": 4
   },
-  "unique_requests_executed": 12,
-  "retries": 0,
-  "failed_scopes": 0,
-  "conditional_boxes_verified_avoided": 0,
-  "completed_bulk_checkpoints": 1,
-  "reviewed_existing_checkpoint_targets": 709,
-  "unique_requests_retained": 12,
-  "qualified_games": 2,
-  "qualified_recorded_arms": 17,
-  "qualified_recorded_throws": 638,
-  "qualified_official_plate_appearances": 160,
-  "withheld_games_at_completed_checkpoints": [
+  "pending": {
+    "pbp": 8302,
+    "box": 6842,
+    "savant": 794
+  },
+  "pending_total": 15938,
+  "provider_retries": 0,
+  "conditional_box_scopes_adjudicated_avoided": 0,
+  "existing_boxes_reused": 5,
+  "completed_bulk_checkpoints": 4,
+  "games_presented": 32,
+  "qualified_games": 24,
+  "qualified_appearances_added": 203,
+  "qualified_pitches_added": 6911,
+  "qualified_pa_added": 1785,
+  "withheld_official_games": [
+    745005,
     745200,
     745843,
     745844,
-    746327
+    746215,
+    746327,
+    746543,
+    778518
   ],
-  "daily_qualification_pending": [
-    "2024-04-04"
-  ]
+  "withheld_daily_scopes": [
+    "2024-04-04",
+    "2024-06-17",
+    "2026-03-27",
+    "2025-03-28"
+  ],
+  "approved_checkpoint_targets": 709,
+  "temporary_permissions_used": 0
 }

@@ -1,0 +1,46 @@
+{
+  "source": 47141,
+  "deployed": {
+    "refusal": "Shifted pitch lacks matching call, ownership or velocity"
+  },
+  "isolated_single_alias": {
+    "matched": 2246,
+    "shifts": [
+      [
+        823243,
+        4,
+        2,
+        1
+      ],
+      [
+        823243,
+        4,
+        3,
+        2
+      ],
+      [
+        823243,
+        4,
+        4,
+        3
+      ],
+      [
+        823243,
+        4,
+        5,
+        4
+      ]
+    ]
+  },
+  "negative": {
+    "description": {
+      "refusal": "Shifted pitch lacks matching call, ownership or velocity"
+    },
+    "release_speed": {
+      "refusal": "Shifted pitch lacks matching call, ownership or velocity"
+    },
+    "pitcher": {
+      "refusal": "Shifted pitch lacks matching call, ownership or velocity"
+    }
+  }
+}
