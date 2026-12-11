@@ -1,0 +1,293 @@
+{
+  "baseline": "cfac3b740b188bb176fce5eb6eccf481fdb1af96",
+  "scope": "Complete official slates for the three retained replays and verified new checkpoints. Known provider-native values carry their existing public-use restrictions.",
+  "groups": {
+    "production_receipt": {
+      "dates": [
+        {
+          "day": "2024-05-01",
+          "receipt": 102719,
+          "source": 52287
+        },
+        {
+          "day": "2024-05-12",
+          "receipt": 102721,
+          "source": 52317
+        },
+        {
+          "day": "2024-05-26",
+          "receipt": 102723,
+          "source": 52347
+        },
+        {
+          "day": "2024-06-11",
+          "receipt": 102760,
+          "source": 52439
+        },
+        {
+          "day": "2024-06-12",
+          "receipt": 102762,
+          "source": 52469
+        },
+        {
+          "day": "2024-06-22",
+          "receipt": 102768,
+          "source": 52530
+        },
+        {
+          "day": "2024-06-24",
+          "receipt": 102796,
+          "source": 52582
+        },
+        {
+          "day": "2024-06-28",
+          "receipt": 102798,
+          "source": 52612
+        },
+        {
+          "day": "2024-07-05",
+          "receipt": 102800,
+          "source": 52642
+        },
+        {
+          "day": "2024-07-21",
+          "receipt": 102806,
+          "source": 52706
+        },
+        {
+          "day": "2024-07-22",
+          "receipt": 102808,
+          "source": 52732
+        },
+        {
+          "day": "2024-07-26",
+          "receipt": 102810,
+          "source": 52762
+        },
+        {
+          "day": "2024-07-31",
+          "receipt": 102840,
+          "source": 52819
+        },
+        {
+          "day": "2024-09-09",
+          "receipt": 102552,
+          "source": 50239
+        },
+        {
+          "day": "2024-09-16",
+          "receipt": 102554,
+          "source": 50275
+        },
+        {
+          "day": "2025-04-24",
+          "receipt": 102556,
+          "source": 50321
+        },
+        {
+          "day": "2025-05-08",
+          "receipt": 102558,
+          "source": 51363
+        },
+        {
+          "day": "2025-06-02",
+          "receipt": 102560,
+          "source": 51377
+        },
+        {
+          "day": "2025-06-16",
+          "receipt": 102581,
+          "source": 51409
+        },
+        {
+          "day": "2025-06-26",
+          "receipt": 102601,
+          "source": 51445
+        },
+        {
+          "day": "2025-06-30",
+          "receipt": 102629,
+          "source": 51716
+        },
+        {
+          "day": "2025-07-07",
+          "receipt": 102652,
+          "source": 51755
+        },
+        {
+          "day": "2025-08-21",
+          "receipt": 102680,
+          "source": 51992
+        },
+        {
+          "day": "2025-09-04",
+          "receipt": 102682,
+          "source": 52004
+        },
+        {
+          "day": "2025-09-11",
+          "receipt": 102684,
+          "source": 52020
+        },
+        {
+          "day": "2025-09-15",
+          "receipt": 102686,
+          "source": 52038
+        },
+        {
+          "day": "2025-09-18",
+          "receipt": 102688,
+          "source": 52056
+        },
+        {
+          "day": "2026-04-09",
+          "receipt": 102690,
+          "source": 52067
+        },
+        {
+          "day": "2026-04-13",
+          "receipt": 102692,
+          "source": 52085
+        },
+        {
+          "day": "2026-04-16",
+          "receipt": 102694,
+          "source": 52102
+        },
+        {
+          "day": "2026-04-20",
+          "receipt": 102697,
+          "source": 52119
+        },
+        {
+          "day": "2026-04-27",
+          "receipt": 102699,
+          "source": 52135
+        },
+        {
+          "day": "2026-05-07",
+          "receipt": 102701,
+          "source": 52150
+        },
+        {
+          "day": "2026-05-11",
+          "receipt": 102703,
+          "source": 52162
+        },
+        {
+          "day": "2026-05-21",
+          "receipt": 102705,
+          "source": 52175
+        },
+        {
+          "day": "2026-05-28",
+          "receipt": 102707,
+          "source": 52184
+        },
+        {
+          "day": "2026-06-01",
+          "receipt": 102709,
+          "source": 52201
+        },
+        {
+          "day": "2026-06-04",
+          "receipt": 102711,
+          "source": 52215
+        },
+        {
+          "day": "2026-06-08",
+          "receipt": 102713,
+          "source": 52227
+        },
+        {
+          "day": "2026-06-15",
+          "receipt": 102715,
+          "source": 52244
+        },
+        {
+          "day": "2026-07-02",
+          "receipt": 102717,
+          "source": 52257
+        }
+      ],
+      "official_thrown": 125312,
+      "automatic_excluded": 387,
+      "known": {
+        "release_speed": 125296,
+        "effective_speed": 125266,
+        "release_spin_rate": 124902,
+        "spin_axis": 124902,
+        "pfx_x": 125307,
+        "pfx_z": 125307,
+        "release_pos_x": 125307,
+        "release_pos_y": 125307,
+        "release_pos_z": 125307,
+        "release_extension": 125286,
+        "plate_x": 125307,
+        "plate_z": 125307,
+        "sz_top": 125307,
+        "sz_bot": 125307,
+        "arm_angle": 125246,
+        "api_break_z_with_gravity": 125307,
+        "api_break_x_arm": 125307
+      },
+      "agreed": {
+        "pitch_type": 125294,
+        "release_speed": 125296
+      },
+      "measurement_exceptions": {
+        "pitch_type_disagreement": 13,
+        "pitch_type_missing": 5,
+        "release_speed_missing": 5,
+        "release_speed_disagreement": 11
+      }
+    },
+    "partitioned_read_only": {
+      "dates": [
+        {
+          "day": "2024-05-29",
+          "receipt": null,
+          "source": 52379
+        },
+        {
+          "day": "2024-06-16",
+          "receipt": null,
+          "source": 52501
+        },
+        {
+          "day": "2024-07-10",
+          "receipt": null,
+          "source": 52676
+        }
+      ],
+      "official_thrown": 14055,
+      "automatic_excluded": 24,
+      "known": {
+        "release_speed": 14055,
+        "effective_speed": 14049,
+        "release_spin_rate": 14003,
+        "spin_axis": 14003,
+        "pfx_x": 14055,
+        "pfx_z": 14055,
+        "release_pos_x": 14055,
+        "release_pos_y": 14055,
+        "release_pos_z": 14055,
+        "release_extension": 14053,
+        "plate_x": 14055,
+        "plate_z": 14055,
+        "sz_top": 14055,
+        "sz_bot": 14055,
+        "arm_angle": 14052,
+        "api_break_z_with_gravity": 14055,
+        "api_break_x_arm": 14055
+      },
+      "agreed": {
+        "pitch_type": 14037,
+        "release_speed": 14055
+      },
+      "measurement_exceptions": {
+        "pitch_type_disagreement": 18
+      }
+    }
+  }
+}

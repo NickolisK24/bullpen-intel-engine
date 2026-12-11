@@ -1,0 +1,134 @@
+{
+  "through_historical_date": "2024-07-31",
+  "measurement_scope": "Resource totals since the six-checkpoint matcher release. Database WAL and temporary writes include concurrent platform activity. Socket bytes are measured operator traffic.",
+  "resources": {
+    "verified_dates": [
+      "2024-05-01",
+      "2024-05-12",
+      "2024-05-26",
+      "2024-05-29",
+      "2024-06-04",
+      "2024-06-11",
+      "2024-06-12",
+      "2024-06-16",
+      "2024-06-22",
+      "2024-06-23",
+      "2024-06-24",
+      "2024-06-28",
+      "2024-07-05",
+      "2024-07-10",
+      "2024-07-21",
+      "2024-07-22",
+      "2024-07-26",
+      "2024-07-28",
+      "2024-07-31",
+      "2024-09-09",
+      "2024-09-12",
+      "2024-09-16",
+      "2025-04-03",
+      "2025-04-14",
+      "2025-04-24",
+      "2025-05-08",
+      "2025-06-02",
+      "2025-06-09",
+      "2025-06-16",
+      "2025-06-23",
+      "2025-06-26",
+      "2025-06-30",
+      "2025-07-03",
+      "2025-07-07",
+      "2025-08-14",
+      "2025-08-21",
+      "2025-09-04",
+      "2025-09-11",
+      "2025-09-15",
+      "2025-09-18",
+      "2026-04-09",
+      "2026-04-13",
+      "2026-04-16",
+      "2026-04-20",
+      "2026-04-27",
+      "2026-05-07",
+      "2026-05-11",
+      "2026-05-21",
+      "2026-05-28",
+      "2026-06-01",
+      "2026-06-04",
+      "2026-06-08",
+      "2026-06-15",
+      "2026-07-02"
+    ],
+    "requests": {
+      "box": 479,
+      "pbp": 579,
+      "savant": 54
+    },
+    "provider_wire_bytes": 185792570,
+    "provider_decoded_bytes": 530934758,
+    "metered_database_socket_rx_bytes": 1190088648,
+    "sum_database_size_delta_bytes": 369303552,
+    "wal_movement_bytes": 1223626112,
+    "temp_write_delta": 4074662994,
+    "successful_projection_cpu_seconds": 281.9062409999998,
+    "operator_max_rss_bytes": 220495872,
+    "sum_batch_wall_seconds": 7046.392753663473,
+    "relations": {
+      "payloads": {
+        "heap_toast": 216662016,
+        "index": 147456
+      },
+      "fetches": {
+        "heap_toast": 352256,
+        "index": 385024
+      },
+      "game_pitch_events": {
+        "heap_toast": 107855872,
+        "index": 23183360
+      },
+      "game_play_by_play_events": {
+        "heap_toast": 9895936,
+        "index": 5832704
+      },
+      "play_by_play_processed_games": {
+        "heap_toast": 204800,
+        "index": 65536
+      },
+      "sync_runs": {
+        "heap_toast": 819200,
+        "index": 122880
+      }
+    },
+    "public_requests": 2304,
+    "median_public_latency_ms": 119.0,
+    "max_public_latency_ms": 747.3
+  },
+  "physical_and_billing_read_at_dispatch": {
+    "additional_checkpoint_margin_gb": 1,
+    "campaign_gb_upper_estimate": 26.733044,
+    "conservative_background_gb": 118.56,
+    "conservative_shared_overage_usd": 10.639173959999999,
+    "cpu_percent": 8.0,
+    "cycle_end": "2026-12-15",
+    "disk_used_gb": 16.66,
+    "free_gb": 15.34,
+    "org_uncached_used_gb": 221.92,
+    "ram_percent": 56.0,
+    "rate_usd_per_gb": 0.09,
+    "read_epoch": 1797000421.142787,
+    "spend_cap_enabled": false,
+    "total_budget_usd": 20,
+    "uncached_quota_free_gb": 28.080000000000013
+  },
+  "total_campaign": {
+    "checkpoints": 63,
+    "received": 1213,
+    "pending": {
+      "pbp": 7704,
+      "box": 6346,
+      "savant": 738
+    },
+    "new_qualified_games": 627,
+    "new_qualified_pitches": 172880
+  },
+  "billing_note": "Shared organization forecast through the billing boundary. The provider has not attributed a billable dollar amount to this campaign."
+}

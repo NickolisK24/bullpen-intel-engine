@@ -8,26 +8,27 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "box": 427,
-    "pbp": 526,
-    "savant": 53
+    "pbp": 645,
+    "box": 537,
+    "savant": 61
   },
   "pending": {
-    "pbp": 7808,
-    "box": 6442,
-    "savant": 745
+    "pbp": 7689,
+    "box": 6332,
+    "savant": 737
   },
-  "pending_total": 14995,
+  "pending_total": 14758,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 99,
-  "completed_bulk_checkpoints": 55,
-  "games_presented": 526,
-  "qualified_games": 524,
-  "qualified_appearances_added": 4161,
-  "qualified_pitches_added": 145348,
-  "qualified_pa_added": 37484,
+  "existing_boxes_reused": 108,
+  "completed_bulk_checkpoints": 64,
+  "games_presented": 645,
+  "qualified_games": 642,
+  "qualified_appearances_added": 5078,
+  "qualified_pitches_added": 177132,
+  "qualified_pa_added": 44650,
   "withheld_official_games": [
+    744902,
     746862,
     777381
   ],
@@ -36,6 +37,8 @@
     "2024-06-04",
     "2024-06-16",
     "2024-06-23",
+    "2024-07-10",
+    "2024-07-28",
     "2025-06-09",
     "2025-06-23",
     "2025-07-03",
@@ -54,6 +57,12 @@
     "2024-06-22",
     "2024-06-24",
     "2024-06-28",
+    "2024-07-05",
+    "2024-07-21",
+    "2024-07-22",
+    "2024-07-26",
+    "2024-07-31",
+    "2024-08-04",
     "2024-08-05",
     "2024-08-19",
     "2024-09-09",
@@ -96,10 +105,11 @@
   "approved_scopes_satisfied_from_prior_retention": {},
   "whole_dates_verified_across_partitions": [
     "2024-05-29",
+    "2024-07-10",
     "2024-06-16"
   ],
   "partition_review_context": "Read-only whole-date verification uses committed per-game checkpoints. Positive public daily receipts are counted separately.",
-  "retained_source_scopes": 1006,
+  "retained_source_scopes": 1243,
   "withheld_or_refused_requests": 0,
-  "qualified_pa_census": "continued-execution/registered-through-2024-06-28/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2024-07-31/population.json"
 }

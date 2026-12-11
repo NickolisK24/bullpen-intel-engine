@@ -1,0 +1,372 @@
+{
+ "date": "2024-07-10",
+ "official_partitions": [
+  [
+   745069,
+   745155,
+   745156,
+   745318,
+   745394,
+   745556,
+   745796,
+   745969,
+   746205
+  ],
+  [
+   746366,
+   746453,
+   746689,
+   746772,
+   746773,
+   746934,
+   747015,
+   747179
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  102802,
+  102804
+ ],
+ "source": {
+  "id": 52676,
+  "sha256": "d4a95774d5ca08f97cf5f03a67020b229b832dedd555e99256102f2a35a9a0ca",
+  "acquired": "2026-12-11T14:40:24.019043+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 130,
+  "provider_lines": 130,
+  "thrown_pitch_rows": 4733,
+  "automatic_calls": 9,
+  "differences": [],
+  "source": {
+   "id": 52676,
+   "sha256": "d4a95774d5ca08f97cf5f03a67020b229b832dedd555e99256102f2a35a9a0ca",
+   "acquired": "2026-12-11T14:40:24.019043+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 4733,
+  "known": {
+   "release_speed": 4733,
+   "effective_speed": 4731,
+   "release_spin_rate": 4731,
+   "spin_axis": 4731,
+   "pfx_x": 4733,
+   "pfx_z": 4733,
+   "release_pos_x": 4733,
+   "release_pos_y": 4733,
+   "release_pos_z": 4733,
+   "release_extension": 4732,
+   "plate_x": 4733,
+   "plate_z": 4733,
+   "sz_top": 4733,
+   "sz_bot": 4733,
+   "arm_angle": 4732,
+   "api_break_z_with_gravity": 4733,
+   "api_break_x_arm": 4733
+  },
+  "agreed": {
+   "pitch_type": 4718,
+   "release_speed": 4733
+  },
+  "field_exceptions": [
+   {
+    "game_pk": 745318,
+    "pa": 1,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FF",
+      "savant": "SI"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 5,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FC",
+      "savant": "SL"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 10,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FC",
+      "savant": "SL"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 10,
+    "savant_ordinal": 6,
+    "official_ordinal": 5,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FC",
+      "savant": "SL"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 18,
+    "savant_ordinal": 5,
+    "official_ordinal": 5,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FC",
+      "savant": "SL"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 32,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FC",
+      "savant": "SL"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 35,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FF",
+      "savant": "SI"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 43,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "CH",
+      "savant": "FS"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 55,
+    "savant_ordinal": 4,
+    "official_ordinal": 3,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FF",
+      "savant": "FC"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 57,
+    "savant_ordinal": 4,
+    "official_ordinal": 4,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FF",
+      "savant": "FC"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 57,
+    "savant_ordinal": 7,
+    "official_ordinal": 7,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FF",
+      "savant": "FC"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 59,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FF",
+      "savant": "FC"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 60,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FF",
+      "savant": "FC"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 69,
+    "savant_ordinal": 3,
+    "official_ordinal": 3,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "SL",
+      "savant": "CU"
+     }
+    }
+   },
+   {
+    "game_pk": 745318,
+    "pa": 78,
+    "savant_ordinal": 5,
+    "official_ordinal": 5,
+    "official_source": 52650,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "SL",
+      "savant": "CU"
+     }
+    }
+   }
+  ],
+  "automatic_call_ordinal_adjustments": [
+   [
+    745318,
+    10,
+    6,
+    5
+   ],
+   [
+    745318,
+    10,
+    7,
+    6
+   ],
+   [
+    745318,
+    55,
+    2,
+    1
+   ],
+   [
+    745318,
+    55,
+    3,
+    2
+   ],
+   [
+    745318,
+    55,
+    4,
+    3
+   ],
+   [
+    747015,
+    57,
+    2,
+    1
+   ],
+   [
+    747015,
+    57,
+    3,
+    2
+   ],
+   [
+    747015,
+    57,
+    4,
+    3
+   ],
+   [
+    747179,
+    10,
+    2,
+    1
+   ],
+   [
+    747179,
+    10,
+    3,
+    2
+   ]
+  ],
+  "final_sources": [
+   10347,
+   52643,
+   52645,
+   52647,
+   52649,
+   52651,
+   52653,
+   52655,
+   52657,
+   52659,
+   52661,
+   52663,
+   52665,
+   52667,
+   52670,
+   52672,
+   52674
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2024-07-10",
+  "provider_source_id": 52676,
+  "provider_sha256": "57ab00864ca853da36c12d693baabc91135753c412461aafea2e311790c57121",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}
