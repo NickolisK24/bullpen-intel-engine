@@ -126,3 +126,13 @@
 {"target": "batch20.py", "scope": "2024-05-12", "rx": 18958792, "tx": 34732374, "sockets": 142, "unmeasured": 0}
 {"target": "closebatch.py", "scope": "2024-05-12", "rx": 11328456, "tx": 17938, "sockets": 1, "unmeasured": 0}
 {"target": "measure.py", "scope": "2024-05-12", "rx": 24152, "tx": 3154, "sockets": 1, "unmeasured": 0}
+{"target": "batch20.py", "scope": "2024-05-26", "rx": 18533573, "tx": 33787949, "sockets": 142, "unmeasured": 0}
+{"target": "closebatch.py", "scope": "2024-05-26", "rx": 11025240, "tx": 17938, "sockets": 1, "unmeasured": 0}
+{"target": "measure.py", "scope": "2024-05-26", "rx": 23679, "tx": 3150, "sockets": 1, "unmeasured": 0}
+{"target": "batch20.py", "scope": "2024-05-29", "rx": 8189668, "tx": 15197328, "sockets": 76, "unmeasured": 0}
+{"target": "closebatch.py", "scope": "2024-05-29", "rx": 6195920, "tx": 10084, "sockets": 1, "unmeasured": 0}
+{"target": "measure.py", "scope": "2024-05-29", "rx": 16514, "tx": 3007, "sockets": 1, "unmeasured": 0}
+{"target": "batch20.py", "scope": "2024-05-29", "rx": 8016822, "tx": 14760628, "sockets": 79, "unmeasured": 0}
+{"target": "closebatch.py", "scope": "2024-05-29", "rx": 5871705, "tx": 10085, "sockets": 1, "unmeasured": 0}
+{"target": "measure.py", "scope": "2024-05-29", "rx": 15225, "tx": 3007, "sockets": 1, "unmeasured": 0}
+{"target": "split_daily.py", "scope": "2024-05-29", "rx": 16353044, "tx": 7206501, "sockets": 6, "unmeasured": 0}
