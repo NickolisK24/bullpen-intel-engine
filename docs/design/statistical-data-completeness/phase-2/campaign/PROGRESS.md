@@ -71,3 +71,11 @@ Production verified 221,428 selected pitches in 6,574 appearances across 762 gam
 ### Checkpoints through 2026-05-28
 
 Production verified 229,978 selected pitches in 6,828 appearances across 791 games. 12,890 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2026-05-28/population.json) · [Signed recovery](continued-execution/registered-through-2026-05-28/recovery.txt) · [Database security](continued-execution/registered-through-2026-05-28/security.txt)
+
+### Checkpoints through 2026-06-15
+
+Production verified 240,740 selected pitches in 7,141 appearances across 827 games. 13,203 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2026-06-15/population.json) · [Signed recovery](continued-execution/registered-through-2026-06-15/recovery.txt) · [Database security](continued-execution/registered-through-2026-06-15/security.txt)
+
+### Checkpoints through 2026-07-02
+
+Production verified 243,451 selected pitches in 7,227 appearances across 836 games. 13,289 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2026-07-02/population.json) · [Signed recovery](continued-execution/registered-through-2026-07-02/recovery.txt) · [Database security](continued-execution/registered-through-2026-07-02/security.txt)

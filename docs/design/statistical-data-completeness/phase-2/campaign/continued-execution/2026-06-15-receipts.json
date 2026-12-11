@@ -1,0 +1,112 @@
+[
+  {
+    "receipt": 102715,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 75,
+      "provider_lines": 75,
+      "thrown_pitch_rows": 2788,
+      "automatic_calls": 3,
+      "differences": [],
+      "source": {
+        "id": 52244,
+        "sha256": "33141b522bde8b938e6e95cc965e5becaec169b404b8ffb61527597fe7af6193",
+        "acquired": "2026-12-11T13:50:57.882735+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 2788,
+      "known": {
+        "release_speed": 2788,
+        "effective_speed": 2787,
+        "release_spin_rate": 2787,
+        "spin_axis": 2787,
+        "pfx_x": 2788,
+        "pfx_z": 2788,
+        "release_pos_x": 2788,
+        "release_pos_y": 2788,
+        "release_pos_z": 2788,
+        "release_extension": 2787,
+        "plate_x": 2788,
+        "plate_z": 2788,
+        "sz_top": 2788,
+        "sz_bot": 2788,
+        "arm_angle": 2787,
+        "api_break_z_with_gravity": 2788,
+        "api_break_x_arm": 2788
+      },
+      "agreed": {
+        "pitch_type": 2788,
+        "release_speed": 2788
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          822887,
+          64,
+          2,
+          1
+        ],
+        [
+          822887,
+          64,
+          3,
+          2
+        ],
+        [
+          823046,
+          41,
+          2,
+          1
+        ],
+        [
+          823046,
+          41,
+          3,
+          2
+        ],
+        [
+          823046,
+          41,
+          4,
+          3
+        ],
+        [
+          823046,
+          41,
+          5,
+          4
+        ],
+        [
+          823938,
+          30,
+          3,
+          2
+        ],
+        [
+          823938,
+          30,
+          4,
+          3
+        ],
+        [
+          823938,
+          30,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        8784,
+        9010,
+        9460,
+        10161,
+        52230,
+        52232,
+        52234,
+        52237,
+        52239,
+        52241
+      ]
+    }
+  }
+]

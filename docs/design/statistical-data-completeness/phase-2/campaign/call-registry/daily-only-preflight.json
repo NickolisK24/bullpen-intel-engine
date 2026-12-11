@@ -1,0 +1,654 @@
+{
+  "2026-07-16": {
+    "schedule": 8480,
+    "games": 1,
+    "markers_with_source": 1,
+    "missing_marker_or_source": [],
+    "other_game_states": {}
+  },
+  "2026-08-27": {
+    "schedule": 8299,
+    "games": 7,
+    "markers_with_source": 7,
+    "missing_marker_or_source": [],
+    "other_game_states": {}
+  },
+  "2026-08-28": {
+    "schedule": 8166,
+    "games": 15,
+    "markers_with_source": 3,
+    "missing_marker_or_source": [
+      822691,
+      822769,
+      822935,
+      823013,
+      823178,
+      823504,
+      823583,
+      823666,
+      823744,
+      823985,
+      824231,
+      824396
+    ],
+    "other_game_states": {}
+  },
+  "2026-08-29": {
+    "schedule": 8165,
+    "games": 17,
+    "markers_with_source": 6,
+    "missing_marker_or_source": [
+      822690,
+      822770,
+      823011,
+      823176,
+      823177,
+      823501,
+      823539,
+      823582,
+      823741,
+      824874,
+      824961
+    ],
+    "other_game_states": {}
+  },
+  "2026-08-30": {
+    "schedule": 8173,
+    "games": 14,
+    "markers_with_source": 6,
+    "missing_marker_or_source": [
+      822688,
+      822766,
+      822933,
+      823010,
+      823502,
+      823987,
+      824876,
+      824959
+    ],
+    "other_game_states": {}
+  },
+  "2026-08-31": {
+    "schedule": 8161,
+    "games": 12,
+    "markers_with_source": 4,
+    "missing_marker_or_source": [
+      822855,
+      823982,
+      824149,
+      824314,
+      824473,
+      824719,
+      824911,
+      825040
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-01": {
+    "schedule": 8194,
+    "games": 15,
+    "markers_with_source": 1,
+    "missing_marker_or_source": [
+      822687,
+      822854,
+      822929,
+      823340,
+      823661,
+      823908,
+      823984,
+      824070,
+      824148,
+      824313,
+      824472,
+      824633,
+      824716,
+      825038
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-02": {
+    "schedule": 8189,
+    "games": 15,
+    "markers_with_source": 4,
+    "missing_marker_or_source": [
+      822851,
+      822931,
+      823339,
+      823660,
+      823983,
+      824068,
+      824147,
+      824390,
+      824470,
+      824634,
+      824717
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-03": {
+    "schedule": 8160,
+    "games": 9,
+    "markers_with_source": 3,
+    "missing_marker_or_source": [
+      823095,
+      823337,
+      823907,
+      824144,
+      824632,
+      824796
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-04": {
+    "schedule": 8159,
+    "games": 16,
+    "markers_with_source": 8,
+    "missing_marker_or_source": [
+      823093,
+      823338,
+      823418,
+      823579,
+      824311,
+      824424,
+      824554,
+      824797
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-05": {
+    "schedule": 8150,
+    "games": 15,
+    "markers_with_source": 7,
+    "missing_marker_or_source": [
+      822850,
+      823257,
+      823335,
+      823577,
+      823823,
+      823904,
+      824310,
+      824553
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-06": {
+    "schedule": 8158,
+    "games": 15,
+    "markers_with_source": 9,
+    "missing_marker_or_source": [
+      822848,
+      823091,
+      824065,
+      824309,
+      824469,
+      824552
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-07": {
+    "schedule": 8199,
+    "games": 11,
+    "markers_with_source": 10,
+    "missing_marker_or_source": [
+      823415
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-08": {
+    "schedule": 8188,
+    "games": 15,
+    "markers_with_source": 5,
+    "missing_marker_or_source": [
+      823174,
+      823414,
+      823500,
+      823821,
+      823901,
+      824063,
+      824228,
+      824551,
+      824792,
+      824875
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-09": {
+    "schedule": 8187,
+    "games": 15,
+    "markers_with_source": 12,
+    "missing_marker_or_source": [
+      823739,
+      824549,
+      824956
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-10": {
+    "schedule": 8404,
+    "games": 5,
+    "markers_with_source": 5,
+    "missing_marker_or_source": [],
+    "other_game_states": {}
+  },
+  "2026-09-11": {
+    "schedule": 8149,
+    "games": 15,
+    "markers_with_source": 13,
+    "missing_marker_or_source": [
+      823498,
+      824227
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-12": {
+    "schedule": 8157,
+    "games": 15,
+    "markers_with_source": 14,
+    "missing_marker_or_source": [
+      824224
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-13": {
+    "schedule": 8156,
+    "games": 15,
+    "markers_with_source": 11,
+    "missing_marker_or_source": [
+      822682,
+      823008,
+      823815,
+      824225
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-14": {
+    "schedule": 8231,
+    "games": 10,
+    "markers_with_source": 8,
+    "missing_marker_or_source": [
+      823575,
+      824386
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-15": {
+    "schedule": 8186,
+    "games": 15,
+    "markers_with_source": 12,
+    "missing_marker_or_source": [
+      822762,
+      822925,
+      824627
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-16": {
+    "schedule": 8193,
+    "games": 15,
+    "markers_with_source": 14,
+    "missing_marker_or_source": [
+      822680
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-17": {
+    "schedule": 8148,
+    "games": 9,
+    "markers_with_source": 9,
+    "missing_marker_or_source": [],
+    "other_game_states": {}
+  },
+  "2026-09-18": {
+    "schedule": 8172,
+    "games": 15,
+    "markers_with_source": 13,
+    "missing_marker_or_source": [
+      823331,
+      824463
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-19": {
+    "schedule": 8198,
+    "games": 15,
+    "markers_with_source": 15,
+    "missing_marker_or_source": [],
+    "other_game_states": {}
+  },
+  "2026-09-20": {
+    "schedule": 8164,
+    "games": 15,
+    "markers_with_source": 14,
+    "missing_marker_or_source": [
+      823001
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-21": {
+    "schedule": 8330,
+    "games": 3,
+    "markers_with_source": 3,
+    "missing_marker_or_source": [],
+    "other_game_states": {}
+  },
+  "2026-09-22": {
+    "schedule": 8185,
+    "games": 16,
+    "markers_with_source": 15,
+    "missing_marker_or_source": [
+      824709
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-23": {
+    "schedule": 8147,
+    "games": 16,
+    "markers_with_source": 16,
+    "missing_marker_or_source": [],
+    "other_game_states": {}
+  },
+  "2026-09-24": {
+    "schedule": 8171,
+    "games": 12,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      822842,
+      823087,
+      823326,
+      823411,
+      823493,
+      823895,
+      824059,
+      824298,
+      824623,
+      824707,
+      824866,
+      824950
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-25": {
+    "schedule": 598,
+    "games": 17,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      822681,
+      822760,
+      823085,
+      823167,
+      823248,
+      823409,
+      823489,
+      823491,
+      823652,
+      823735,
+      823816,
+      824058,
+      824220,
+      824544,
+      824703,
+      824706,
+      824947
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-26": {
+    "schedule": 8232,
+    "games": 13,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      822678,
+      822759,
+      823083,
+      823165,
+      823245,
+      823407,
+      823653,
+      823733,
+      823813,
+      824057,
+      824219,
+      824543,
+      824949
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-27": {
+    "schedule": 599,
+    "games": 15,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      822679,
+      822761,
+      823084,
+      823164,
+      823246,
+      823408,
+      823490,
+      823650,
+      823731,
+      823814,
+      824055,
+      824217,
+      824542,
+      824705,
+      824948
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-29": {
+    "schedule": 127,
+    "games": 4,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849843,
+      849845,
+      849849,
+      849851
+    ],
+    "other_game_states": {}
+  },
+  "2026-09-30": {
+    "schedule": 132,
+    "games": 4,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849841,
+      849842,
+      849846,
+      849848
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-01": {
+    "schedule": 137,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849844
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-03": {
+    "schedule": 139,
+    "games": 4,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849828,
+      849829,
+      849830,
+      849835
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-04": {
+    "schedule": 144,
+    "games": 2,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849823,
+      849825
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-05": {
+    "schedule": 147,
+    "games": 2,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849834,
+      849839
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-06": {
+    "schedule": 150,
+    "games": 2,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849819,
+      849826
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-07": {
+    "schedule": 153,
+    "games": 4,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849822,
+      849827,
+      849833,
+      849838
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-08": {
+    "schedule": 158,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849832
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-10": {
+    "schedule": 160,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849831
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-11": {
+    "schedule": 162,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849809
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-12": {
+    "schedule": 164,
+    "games": 2,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849812,
+      849820
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-13": {
+    "schedule": 167,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849813
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-14": {
+    "schedule": 169,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849811
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-15": {
+    "schedule": 171,
+    "games": 2,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849810,
+      849818
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-17": {
+    "schedule": 174,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849816
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-18": {
+    "schedule": 176,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849817
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-19": {
+    "schedule": 178,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849815
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-23": {
+    "schedule": 198,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849805
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-24": {
+    "schedule": 200,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849802
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-26": {
+    "schedule": 202,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849804
+    ],
+    "other_game_states": {}
+  },
+  "2026-10-27": {
+    "schedule": 204,
+    "games": 1,
+    "markers_with_source": 0,
+    "missing_marker_or_source": [
+      849803
+    ],
+    "other_game_states": {}
+  }
+}
