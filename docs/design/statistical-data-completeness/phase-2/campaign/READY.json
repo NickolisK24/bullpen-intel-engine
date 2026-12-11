@@ -1,0 +1,16 @@
+{
+  "read_epoch": 1796959598.408326,
+  "free_gb": 15.73,
+  "uncached_quota_free_gb": 36.387,
+  "rate_usd_per_gb": 0.09,
+  "cycle_end": "2026-12-15",
+  "spend_cap_enabled": false,
+  "conservative_background_gb": 63.575,
+  "campaign_gb_upper_estimate": 16,
+  "additional_checkpoint_margin_gb": 1,
+  "conservative_shared_overage_usd": 3.9769200000000002,
+  "manifest_sha256": "41f9c3cf71e909f0f2f67c27e23e167fc611f17d4db78f4ffd5101509c401f28",
+  "max_egress_usd": 10,
+  "permission_preflight": "clean",
+  "recovery_tip": 5880
+}

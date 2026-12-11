@@ -7,17 +7,31 @@
   },
   "unique": 16001,
   "matching_candidate_scopes": [],
-  "status": "paused_before_bulk_dispatch",
-  "reason": "forecast_shared_uncached_egress_exposure",
+  "status": "in_progress",
+  "reason": "revised_egress_authorization_verified",
   "pending": {
-    "pbp": 8334,
-    "box": 6869,
-    "savant": 798
+    "pbp": 8328,
+    "box": 6864,
+    "savant": 797
   },
-  "unique_requests_executed": 0,
+  "unique_requests_executed": 12,
   "retries": 0,
   "failed_scopes": 0,
   "conditional_boxes_verified_avoided": 0,
-  "completed_bulk_checkpoints": 0,
-  "reviewed_existing_checkpoint_targets": 709
+  "completed_bulk_checkpoints": 1,
+  "reviewed_existing_checkpoint_targets": 709,
+  "unique_requests_retained": 12,
+  "qualified_games": 2,
+  "qualified_recorded_arms": 17,
+  "qualified_recorded_throws": 638,
+  "qualified_official_plate_appearances": 160,
+  "withheld_games_at_completed_checkpoints": [
+    745200,
+    745843,
+    745844,
+    746327
+  ],
+  "daily_qualification_pending": [
+    "2024-04-04"
+  ]
 }
