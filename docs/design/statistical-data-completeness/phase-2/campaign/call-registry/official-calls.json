@@ -1,0 +1,77 @@
+[
+  [
+    "*B",
+    "Ball In Dirt",
+    3568
+  ],
+  [
+    "B",
+    "Ball",
+    58141
+  ],
+  [
+    "C",
+    "Called Strike",
+    28086
+  ],
+  [
+    "D",
+    "In play, no out",
+    6512
+  ],
+  [
+    "E",
+    "In play, run(s)",
+    3865
+  ],
+  [
+    "F",
+    "Foul",
+    31465
+  ],
+  [
+    "H",
+    "Hit By Pitch",
+    523
+  ],
+  [
+    "L",
+    "Foul Bunt",
+    373
+  ],
+  [
+    "M",
+    "Missed Bunt",
+    54
+  ],
+  [
+    "O",
+    "Foul Tip",
+    7
+  ],
+  [
+    "P",
+    "Pitchout",
+    12
+  ],
+  [
+    "S",
+    "Swinging Strike",
+    18296
+  ],
+  [
+    "T",
+    "Foul Tip",
+    1767
+  ],
+  [
+    "W",
+    "Swinging Strike (Blocked)",
+    989
+  ],
+  [
+    "X",
+    "In play, out(s)",
+    19608
+  ]
+]
