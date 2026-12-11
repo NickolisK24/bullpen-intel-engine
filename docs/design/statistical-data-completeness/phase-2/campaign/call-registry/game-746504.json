@@ -1,0 +1,37 @@
+{
+  "game": 746504,
+  "date": "2024-09-24",
+  "source_pins": {
+    "box": "29b547c18d588838244fead97c7e3535232aba112ddd3acc43f0ec6895ab1b49",
+    "pbp": "040882c208957e5389b2b19ec6cb4f1395674d8b83595a436a6ba42354dad096",
+    "schedule": "9b026dde050eef7f41bd081cb98cbf3c72a34a42b7e6fb4fa2a57a0a5c4ea75e"
+  },
+  "official_line_count": 9,
+  "box_lines": 9,
+  "box_only": [],
+  "official_only": [],
+  "normalization": {
+    "status": "ambiguous",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  "count_differences": null,
+  "count_comparison": "Unavailable because normalization did not complete.",
+  "unresolved_ownership": [
+    {
+      "at_bat_index": 48,
+      "inning": 7,
+      "half": "top",
+      "first_change_index": 2,
+      "prior_thrown": 1,
+      "finishing_pitcher": 680767,
+      "replacement": 680767,
+      "official_description": "Pitching Change: Victor Vodnik replaces Ryan Feltner.",
+      "outgoing": null,
+      "previous_finished_half": [
+        6,
+        "bottom",
+        667463
+      ]
+    }
+  ]
+}

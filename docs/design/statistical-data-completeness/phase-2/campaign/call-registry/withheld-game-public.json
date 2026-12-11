@@ -1,0 +1,29 @@
+{
+  "date": "2024-08-25",
+  "game": 745212,
+  "pitcher_mlb": 663546,
+  "official": 42,
+  "coverage": {
+    "batter_sequence": false,
+    "processed_plays": false,
+    "reconciled_pitches": false
+  },
+  "pitch_rows": 0,
+  "calls": [
+    {
+      "section": "appearances",
+      "bytes": 1857,
+      "ms": 290.9
+    },
+    {
+      "section": "745212",
+      "bytes": 1080,
+      "ms": 131.4
+    },
+    {
+      "section": "pitches",
+      "bytes": 940,
+      "ms": 219.4
+    }
+  ]
+}

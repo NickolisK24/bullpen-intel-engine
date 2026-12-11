@@ -8,29 +8,30 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "box": 679,
-    "pbp": 804,
-    "savant": 73
+    "box": 894,
+    "pbp": 1069,
+    "savant": 92
   },
   "pending": {
-    "pbp": 7530,
-    "box": 6190,
-    "savant": 725
+    "pbp": 7265,
+    "box": 5975,
+    "savant": 706
   },
-  "pending_total": 14445,
+  "pending_total": 13946,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 124,
-  "completed_bulk_checkpoints": 77,
-  "games_presented": 804,
-  "qualified_games": 799,
-  "qualified_appearances_added": 6288,
-  "qualified_pitches_added": 218975,
-  "qualified_pa_added": 56517,
+  "existing_boxes_reused": 174,
+  "completed_bulk_checkpoints": 98,
+  "games_presented": 1069,
+  "qualified_games": 1063,
+  "qualified_appearances_added": 8514,
+  "qualified_pitches_added": 292664,
+  "qualified_pa_added": 75293,
   "withheld_official_games": [
     744902,
     745212,
     745457,
+    746504,
     746862,
     777381
   ],
@@ -45,6 +46,9 @@
     "2024-08-24",
     "2024-08-25",
     "2024-08-30",
+    "2024-09-07",
+    "2024-09-22",
+    "2024-09-24",
     "2025-06-09",
     "2025-06-23",
     "2025-07-03",
@@ -78,9 +82,25 @@
     "2024-08-23",
     "2024-08-29",
     "2024-08-31",
+    "2024-09-01",
+    "2024-09-02",
+    "2024-09-03",
+    "2024-09-04",
+    "2024-09-08",
     "2024-09-09",
+    "2024-09-11",
     "2024-09-12",
+    "2024-09-13",
+    "2024-09-14",
+    "2024-09-15",
     "2024-09-16",
+    "2024-09-17",
+    "2024-09-18",
+    "2024-09-19",
+    "2024-09-20",
+    "2024-09-27",
+    "2024-09-28",
+    "2024-10-14",
     "2025-03-28",
     "2025-04-03",
     "2025-04-14",
@@ -119,8 +139,10 @@
   "approved_scopes_satisfied_from_prior_retention": {},
   "whole_dates_verified_across_partitions": [
     "2024-05-29",
+    "2024-09-07",
     "2024-08-30",
     "2024-07-10",
+    "2024-09-22",
     "2024-08-10",
     "2024-06-16"
   ],
@@ -185,7 +207,7 @@
   "verified_existing_game_daily_checkpoints": [
     "2026-07-16"
   ],
-  "retained_source_scopes": 1556,
+  "retained_source_scopes": 2055,
   "withheld_or_refused_requests": 0,
-  "qualified_pa_census": "continued-execution/registered-through-2024-08-31/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2024-09-28/population.json"
 }

@@ -1,0 +1,96 @@
+[
+  {
+    "receipt": 102944,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 124,
+      "provider_lines": 124,
+      "thrown_pitch_rows": 4406,
+      "automatic_calls": 21,
+      "differences": [],
+      "source": {
+        "id": 53407,
+        "sha256": "dec777f3a4e2fe8c488707ff14e27ebb1bbee7cb7de8022f03741cce37be5c89",
+        "acquired": "2026-12-11T16:05:37.853635+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4406,
+      "known": {
+        "release_speed": 4406,
+        "effective_speed": 4406,
+        "release_spin_rate": 4406,
+        "spin_axis": 4406,
+        "pfx_x": 4406,
+        "pfx_z": 4406,
+        "release_pos_x": 4406,
+        "release_pos_y": 4406,
+        "release_pos_z": 4406,
+        "release_extension": 4406,
+        "plate_x": 4406,
+        "plate_z": 4406,
+        "sz_top": 4406,
+        "sz_bot": 4406,
+        "arm_angle": 4405,
+        "api_break_z_with_gravity": 4406,
+        "api_break_x_arm": 4406
+      },
+      "agreed": {
+        "pitch_type": 4405,
+        "release_speed": 4406
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 747148,
+          "pa": 2,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 53406,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745689,
+          73,
+          2,
+          1
+        ],
+        [
+          745689,
+          73,
+          3,
+          2
+        ],
+        [
+          746740,
+          26,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        9321,
+        9422,
+        9870,
+        53380,
+        53382,
+        53384,
+        53388,
+        53390,
+        53392,
+        53394,
+        53396,
+        53398,
+        53400,
+        53402,
+        53404
+      ]
+    }
+  }
+]

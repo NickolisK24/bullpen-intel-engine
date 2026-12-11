@@ -1,0 +1,96 @@
+[
+  {
+    "receipt": 102926,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 140,
+      "provider_lines": 140,
+      "thrown_pitch_rows": 4472,
+      "automatic_calls": 15,
+      "differences": [],
+      "source": {
+        "id": 53191,
+        "sha256": "8c5a1dcca4c7fb3bf32ded556bae60099cf6a1c52d209e1db07c89710eebb270",
+        "acquired": "2026-12-11T15:37:22.024536+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4472,
+      "known": {
+        "release_speed": 4471,
+        "effective_speed": 4472,
+        "release_spin_rate": 4472,
+        "spin_axis": 4472,
+        "pfx_x": 4472,
+        "pfx_z": 4472,
+        "release_pos_x": 4472,
+        "release_pos_y": 4472,
+        "release_pos_z": 4472,
+        "release_extension": 4472,
+        "plate_x": 4472,
+        "plate_z": 4472,
+        "sz_top": 4472,
+        "sz_bot": 4472,
+        "arm_angle": 4471,
+        "api_break_z_with_gravity": 4472,
+        "api_break_x_arm": 4472
+      },
+      "agreed": {
+        "pitch_type": 4472,
+        "release_speed": 4471
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 746426,
+          "pa": 40,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 53181,
+          "fields": {
+            "release_speed": {
+              "status": "disagreement",
+              "official": 92.4,
+              "savant": "92.5"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          744806,
+          65,
+          2,
+          1
+        ],
+        [
+          744806,
+          65,
+          3,
+          2
+        ],
+        [
+          746183,
+          56,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        8727,
+        10263,
+        53163,
+        53165,
+        53167,
+        53169,
+        53171,
+        53173,
+        53175,
+        53178,
+        53180,
+        53182,
+        53184,
+        53186,
+        53188
+      ]
+    }
+  }
+]

@@ -105,3 +105,7 @@ The full check covered all 467 scheduled games on the 55 daily-only dates, inclu
 ### Checkpoints through 2024-08-31
 
 Production verified 362,795 selected pitches in 10,675 appearances across 1,288 games. 16,737 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2024-08-31/population.json) · [Signed recovery](continued-execution/registered-through-2024-08-31/recovery.txt) · [Database security](continued-execution/registered-through-2024-08-31/security.txt)
+
+### Checkpoints through 2024-09-28
+
+Production verified 436,112 selected pitches in 12,889 appearances across 1,550 games. 18,951 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2024-09-28/population.json) · [Signed recovery](continued-execution/registered-through-2024-09-28/recovery.txt) · [Database security](continued-execution/registered-through-2024-09-28/security.txt)
