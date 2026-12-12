@@ -183,3 +183,7 @@ Dispatch stopped at checkpoint 292. Seven live batter sequences still positively
 ### Checkpoints through 2026-07-31
 
 Production verified 1,206,670 selected pitches in 35,300 appearances across 4,206 games. 38,939 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2026-07-31/population.json) · [Signed recovery](continued-execution/registered-through-2026-07-31/recovery.txt) · [Database security](continued-execution/registered-through-2026-07-31/security.txt)
+
+### Checkpoints through 2026-08-26
+
+Production verified 1,292,446 selected pitches in 37,835 appearances across 4,497 games. 38,939 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2026-08-26/population.json) · [Signed recovery](continued-execution/registered-through-2026-08-26/recovery.txt) · [Database security](continued-execution/registered-through-2026-08-26/security.txt)

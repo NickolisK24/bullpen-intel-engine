@@ -1,0 +1,117 @@
+[
+  {
+    "receipt": 104915,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 134,
+      "provider_lines": 134,
+      "thrown_pitch_rows": 4468,
+      "automatic_calls": 19,
+      "differences": [],
+      "source": {
+        "id": 61584,
+        "sha256": "cccb75ea84eb9ea73f84213b7f91247c4d6705e2ae00c1692a63e7f4506fd77b",
+        "acquired": "2026-12-12T04:37:10.576614+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4468,
+      "known": {
+        "release_speed": 4468,
+        "effective_speed": 4468,
+        "release_spin_rate": 4468,
+        "spin_axis": 4468,
+        "pfx_x": 4468,
+        "pfx_z": 4468,
+        "release_pos_x": 4468,
+        "release_pos_y": 4468,
+        "release_pos_z": 4468,
+        "release_extension": 4468,
+        "plate_x": 4468,
+        "plate_z": 4468,
+        "sz_top": 4468,
+        "sz_bot": 4468,
+        "arm_angle": 4468,
+        "api_break_z_with_gravity": 4468,
+        "api_break_x_arm": 4468
+      },
+      "agreed": {
+        "pitch_type": 4468,
+        "release_speed": 4468
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823187,
+          43,
+          2,
+          1
+        ],
+        [
+          823187,
+          43,
+          3,
+          2
+        ],
+        [
+          823263,
+          73,
+          4,
+          3
+        ],
+        [
+          823263,
+          73,
+          5,
+          4
+        ],
+        [
+          823263,
+          73,
+          6,
+          5
+        ],
+        [
+          823263,
+          73,
+          7,
+          6
+        ],
+        [
+          823263,
+          73,
+          8,
+          7
+        ],
+        [
+          823263,
+          73,
+          9,
+          8
+        ],
+        [
+          823916,
+          59,
+          2,
+          1
+        ]
+      ],
+      "final_sources": [
+        8582,
+        8683,
+        8734,
+        8848,
+        8972,
+        9119,
+        9132,
+        9372,
+        9434,
+        9717,
+        9742,
+        9839,
+        9848,
+        9926,
+        9945
+      ]
+    }
+  }
+]

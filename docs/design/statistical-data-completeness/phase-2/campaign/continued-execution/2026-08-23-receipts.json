@@ -1,0 +1,105 @@
+[
+  {
+    "receipt": 105056,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 136,
+      "provider_lines": 136,
+      "thrown_pitch_rows": 4580,
+      "automatic_calls": 18,
+      "differences": [],
+      "source": {
+        "id": 61981,
+        "sha256": "73007d167045dfc69544ca275788e22818198c5715049b62c1e7a166a209ecfa",
+        "acquired": "2026-12-12T05:08:16.244573+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4580,
+      "known": {
+        "release_speed": 4580,
+        "effective_speed": 4562,
+        "release_spin_rate": 4580,
+        "spin_axis": 4580,
+        "pfx_x": 4580,
+        "pfx_z": 4580,
+        "release_pos_x": 4580,
+        "release_pos_y": 4580,
+        "release_pos_z": 4580,
+        "release_extension": 4580,
+        "plate_x": 4580,
+        "plate_z": 4580,
+        "sz_top": 4580,
+        "sz_bot": 4580,
+        "arm_angle": 4256,
+        "api_break_z_with_gravity": 4580,
+        "api_break_x_arm": 4580
+      },
+      "agreed": {
+        "pitch_type": 4580,
+        "release_speed": 4580
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823099,
+          48,
+          2,
+          1
+        ],
+        [
+          823099,
+          48,
+          3,
+          2
+        ],
+        [
+          824315,
+          3,
+          2,
+          1
+        ],
+        [
+          824315,
+          3,
+          3,
+          2
+        ],
+        [
+          824315,
+          3,
+          4,
+          3
+        ],
+        [
+          824315,
+          3,
+          5,
+          4
+        ],
+        [
+          824315,
+          3,
+          6,
+          5
+        ]
+      ],
+      "final_sources": [
+        8577,
+        8650,
+        8804,
+        8885,
+        8999,
+        9141,
+        9302,
+        9366,
+        9498,
+        9647,
+        9648,
+        9878,
+        9997,
+        10098,
+        10169
+      ]
+    }
+  }
+]

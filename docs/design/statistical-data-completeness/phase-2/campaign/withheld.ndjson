@@ -112,3 +112,29 @@
 {"day": "2026-07-26", "game": 824246, "reason": "Final 824246 requires replacement of normalized play events"}
 {"day": "2026-07-29", "games": [823677, 823837, 823924, 824002, 824242, 824487, 824567, 824973], "reason": "Final 824487 requires replacement of normalized play events", "scope": "combined"}
 {"day": "2026-07-29", "game": 824487, "reason": "Final 824487 requires replacement of normalized play events"}
+{"day": "2026-08-01", "games": [822781, 822944, 823109, 823269, 823594, 823920, 824000, 824162, 824326, 824405, 824485, 824649, 824808, 824890, 824972], "reason": "Final 824485 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-01", "game": 824485, "reason": "Final 824485 requires replacement of normalized play events"}
+{"day": "2026-08-02", "game": 824807, "marker": [375, "failed"], "reason": "Existing checkpoint requires individual failed-state review"}
+{"day": "2026-08-04", "games": [822865, 823108, 823432, 823517, 823756, 824084, 824161, 824321, 824403, 824484, 824645, 824731, 824805, 824888, 825054], "reason": "Game 823517 requires a protected events_seen correction (66 to 65); existing four-column scope withheld", "scope": "combined"}
+{"day": "2026-08-04", "game": 823517, "reason": "Game 823517 requires a protected events_seen correction (66 to 65); existing four-column scope withheld"}
+{"day": "2026-08-04", "game": 824805, "reason": "Final 824805 requires replacement of normalized play events"}
+{"day": "2026-08-05", "games": [822866, 823106, 823429, 823516, 823753, 824082, 824158, 824322, 824402, 824482, 824646, 824728, 824806, 824889, 825052], "reason": "Final 824082 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-05", "game": 824082, "reason": "Final 824082 requires replacement of normalized play events"}
+{"day": "2026-08-06", "games": [823105, 823430, 823754, 824080, 824401, 824481, 824664, 824729, 824804, 824885, 825053], "reason": "Final 823754 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-06", "game": 823754, "reason": "Final 823754 requires replacement of normalized play events"}
+{"day": "2026-08-07", "games": [822699, 822863, 823024, 823103, 823191, 823266, 823349, 823428, 823515, 823750, 823836, 824081, 824566, 824727, 825051], "reason": "Final 823024 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-07", "game": 823024, "reason": "Final 823024 requires replacement of normalized play events"}
+{"day": "2026-08-09", "games": [822700, 822862, 823020, 823104, 823190, 823268, 823345, 823425, 823513, 823751, 823835, 824078, 824564, 824724, 825050], "reason": "Final 823190 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-09", "game": 823190, "reason": "Final 823190 requires replacement of normalized play events"}
+{"day": "2026-08-15", "games": [822775, 822941, 823184, 823347, 823588, 823671, 823914, 823990, 824157, 824239, 824400, 824480, 824644, 824884, 824966], "reason": "Final 824239 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-15", "game": 824239, "reason": "Final 824239 requires replacement of normalized play events"}
+{"day": "2026-08-18", "games": [822859, 822938, 823341, 823423, 823586, 823667, 823749, 824075, 824154, 824319, 824398, 824475, 824639, 824723, 824803], "reason": "Final 823586 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-18", "game": 823586, "reason": "Final 823586 requires replacement of normalized play events"}
+{"day": "2026-08-18", "game": 823749, "reason": "Final 823749 requires replacement of normalized play events"}
+{"day": "2026-08-19", "games": [822860, 822937, 823342, 823424, 823587, 823664, 823748, 824076, 824155, 824318, 824394, 824476, 824640, 824722, 824801], "reason": "Final 822860 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-19", "game": 822860, "reason": "Final 822860 requires replacement of normalized play events"}
+{"day": "2026-08-21", "games": [822857, 823101, 823262, 823420, 823510, 823746, 823830, 823911, 824072, 824152, 824317, 824559, 824721, 824800, 825045], "reason": "Unqualified game participant or inconsistent official line: 823420", "scope": "combined"}
+{"day": "2026-08-21", "game": 823420, "reason": "Unqualified game participant or inconsistent official line: 823420"}
+{"day": "2026-08-21", "game": 824072, "reason": "Final 824072 requires replacement of normalized play events"}
+{"day": "2026-08-25", "games": [822693, 822773, 823016, 823098, 823181, 823259, 823505, 823585, 823826, 823989, 824233, 824556, 824881, 824962, 825042], "reason": "Final 823016 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-25", "game": 823016, "reason": "Final 823016 requires replacement of normalized play events"}
