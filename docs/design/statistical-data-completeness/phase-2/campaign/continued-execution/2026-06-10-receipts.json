@@ -1,0 +1,1290 @@
+[
+  {
+    "receipt": 104272,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 134,
+      "provider_lines": 134,
+      "thrown_pitch_rows": 4557,
+      "automatic_calls": 16,
+      "differences": [],
+      "source": {
+        "id": 60282,
+        "sha256": "3b47f56c8309ffc87f90e98347a7e7aff183a8d3ba8f79ce410c77c7e6321e22",
+        "acquired": "2026-12-12T00:57:20.887606+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4557,
+      "known": {
+        "release_speed": 4495,
+        "effective_speed": 4478,
+        "release_spin_rate": 4425,
+        "spin_axis": 4425,
+        "pfx_x": 4495,
+        "pfx_z": 4495,
+        "release_pos_x": 4495,
+        "release_pos_y": 4495,
+        "release_pos_z": 4495,
+        "release_extension": 4485,
+        "plate_x": 4495,
+        "plate_z": 4495,
+        "sz_top": 4495,
+        "sz_bot": 4495,
+        "arm_angle": 4485,
+        "api_break_z_with_gravity": 4495,
+        "api_break_x_arm": 4495
+      },
+      "agreed": {
+        "pitch_type": 4495,
+        "release_speed": 4495
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 824996,
+          "pa": 14,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 14,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 15,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 15,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 15,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 15,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 16,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 16,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 16,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 17,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 18,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 18,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 18,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 18,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 18,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 18,
+          "savant_ordinal": 6,
+          "official_ordinal": 6,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 19,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 19,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 19,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 19,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 19,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 19,
+          "savant_ordinal": 6,
+          "official_ordinal": 6,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 20,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 20,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 20,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 20,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 21,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 21,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 21,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 21,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 21,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 21,
+          "savant_ordinal": 6,
+          "official_ordinal": 6,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 21,
+          "savant_ordinal": 7,
+          "official_ordinal": 7,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 21,
+          "savant_ordinal": 8,
+          "official_ordinal": 8,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 6,
+          "official_ordinal": 6,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 7,
+          "official_ordinal": 7,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 8,
+          "official_ordinal": 8,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 9,
+          "official_ordinal": 9,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 22,
+          "savant_ordinal": 10,
+          "official_ordinal": 10,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 23,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 23,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 23,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 23,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 23,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 24,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 24,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 24,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 24,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 25,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 25,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 25,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 26,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 26,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 26,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 26,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 26,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 824996,
+          "pa": 26,
+          "savant_ordinal": 6,
+          "official_ordinal": 6,
+          "official_source": 60281,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823215,
+          35,
+          2,
+          1
+        ],
+        [
+          823215,
+          35,
+          3,
+          2
+        ],
+        [
+          823215,
+          35,
+          4,
+          3
+        ],
+        [
+          823215,
+          35,
+          5,
+          4
+        ],
+        [
+          823215,
+          35,
+          6,
+          5
+        ],
+        [
+          823287,
+          60,
+          2,
+          1
+        ],
+        [
+          823287,
+          60,
+          3,
+          2
+        ],
+        [
+          823618,
+          13,
+          2,
+          1
+        ]
+      ],
+      "final_sources": [
+        8777,
+        8891,
+        9115,
+        9233,
+        9291,
+        9512,
+        9612,
+        10270,
+        10356,
+        60261,
+        60263,
+        60268,
+        60271,
+        60273,
+        60279
+      ]
+    }
+  }
+]

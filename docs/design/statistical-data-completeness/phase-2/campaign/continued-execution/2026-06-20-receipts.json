@@ -1,0 +1,104 @@
+[
+  {
+    "receipt": 104301,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 117,
+      "provider_lines": 117,
+      "thrown_pitch_rows": 4222,
+      "automatic_calls": 8,
+      "differences": [],
+      "source": {
+        "id": 60627,
+        "sha256": "0cb085a6aed758d6b4f1b09b000cecdad82c68f9211ac8c20d37de2a9a70ca83",
+        "acquired": "2026-12-12T01:11:53.556483+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4222,
+      "known": {
+        "release_speed": 4222,
+        "effective_speed": 4212,
+        "release_spin_rate": 4213,
+        "spin_axis": 4213,
+        "pfx_x": 4222,
+        "pfx_z": 4222,
+        "release_pos_x": 4222,
+        "release_pos_y": 4222,
+        "release_pos_z": 4222,
+        "release_extension": 4213,
+        "plate_x": 4222,
+        "plate_z": 4222,
+        "sz_top": 4222,
+        "sz_bot": 4222,
+        "arm_angle": 4213,
+        "api_break_z_with_gravity": 4222,
+        "api_break_x_arm": 4222
+      },
+      "agreed": {
+        "pitch_type": 4222,
+        "release_speed": 4222
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823532,
+          8,
+          2,
+          1
+        ],
+        [
+          823854,
+          16,
+          2,
+          1
+        ],
+        [
+          823854,
+          16,
+          3,
+          2
+        ],
+        [
+          824180,
+          5,
+          3,
+          2
+        ],
+        [
+          824180,
+          5,
+          4,
+          3
+        ],
+        [
+          824180,
+          8,
+          4,
+          3
+        ],
+        [
+          824180,
+          8,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        8780,
+        9024,
+        9659,
+        9731,
+        9966,
+        10133,
+        10261,
+        60606,
+        60608,
+        60612,
+        60615,
+        60617,
+        60620,
+        60624
+      ]
+    }
+  }
+]

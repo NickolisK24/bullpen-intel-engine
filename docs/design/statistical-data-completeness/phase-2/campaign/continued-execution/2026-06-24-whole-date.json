@@ -1,0 +1,45 @@
+{
+ "date": "2026-06-24",
+ "official_partitions": [
+  [
+   822719,
+   822798,
+   822965,
+   823041,
+   823208,
+   823284,
+   823367,
+   823611
+  ],
+  [
+   823613,
+   823691,
+   823850,
+   824018,
+   824259,
+   824341,
+   824500,
+   824583
+  ]
+ ],
+ "status": "withheld",
+ "reason": "Pitch call or outcome disagrees",
+ "official_receipts": [
+  104303,
+  104316
+ ],
+ "source": {
+  "id": 60853,
+  "sha256": "2816a9de7c9cadc56282e9c168a8d125147e8a40db0d1245af886af6766a7e42",
+  "acquired": "2026-12-12T01:19:36.726425+00:00"
+ },
+ "event": {
+  "game": 823611,
+  "pa": 55,
+  "ordinal": 1,
+  "official_call": "VC",
+  "official_description": "Automatic Ball - Catcher Pitch Timer Violation",
+  "savant_description": "automatic_ball",
+  "savant_outcome": "B"
+ }
+}
