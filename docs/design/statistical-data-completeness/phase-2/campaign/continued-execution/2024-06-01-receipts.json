@@ -1,0 +1,111 @@
+[
+  {
+    "receipt": 106425,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 127,
+      "provider_lines": 127,
+      "thrown_pitch_rows": 4388,
+      "automatic_calls": 11,
+      "differences": [],
+      "source": {
+        "id": 71213,
+        "sha256": "42311c93dc12aa843efb54f201f608a250d52da2ad2d46d5a7510d2d049b3536",
+        "acquired": "2026-12-12T15:24:39.399206+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4388,
+      "known": {
+        "release_speed": 4388,
+        "effective_speed": 4387,
+        "release_spin_rate": 4388,
+        "spin_axis": 4388,
+        "pfx_x": 4388,
+        "pfx_z": 4388,
+        "release_pos_x": 4388,
+        "release_pos_y": 4388,
+        "release_pos_z": 4388,
+        "release_extension": 4387,
+        "plate_x": 4388,
+        "plate_z": 4388,
+        "sz_top": 4388,
+        "sz_bot": 4388,
+        "arm_angle": 4386,
+        "api_break_z_with_gravity": 4388,
+        "api_break_x_arm": 4388
+      },
+      "agreed": {
+        "pitch_type": 4388,
+        "release_speed": 4388
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745980,
+          74,
+          2,
+          1
+        ],
+        [
+          745980,
+          74,
+          3,
+          2
+        ],
+        [
+          746384,
+          34,
+          2,
+          1
+        ],
+        [
+          746384,
+          34,
+          3,
+          2
+        ],
+        [
+          746384,
+          34,
+          4,
+          3
+        ],
+        [
+          746384,
+          34,
+          5,
+          4
+        ],
+        [
+          746384,
+          34,
+          6,
+          5
+        ],
+        [
+          746384,
+          34,
+          7,
+          6
+        ]
+      ],
+      "final_sources": [
+        71183,
+        71185,
+        71187,
+        71189,
+        71191,
+        71193,
+        71195,
+        71197,
+        71199,
+        71201,
+        71203,
+        71205,
+        71207,
+        71209,
+        71211
+      ]
+    }
+  }
+]

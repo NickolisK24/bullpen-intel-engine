@@ -2089,6 +2089,24 @@
   "schedule": 35894,
   "status": "withheld_dated_schedule_postponement"
  },
+ "2024-06-15": {
+  "official_games": 15,
+  "postponed_games": [
+   745891
+  ],
+  "ready": false,
+  "schedule": 8498,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2024-06-25": {
+  "official_games": 15,
+  "postponed_games": [
+   745157
+  ],
+  "ready": false,
+  "schedule": 35911,
+  "status": "withheld_dated_schedule_postponement"
+ },
  "2025-07-10": {
   "games": {
    "777156": {

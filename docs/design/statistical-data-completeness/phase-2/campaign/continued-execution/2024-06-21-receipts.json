@@ -1,0 +1,104 @@
+[
+  {
+    "receipt": 106479,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 120,
+      "provider_lines": 120,
+      "thrown_pitch_rows": 4176,
+      "automatic_calls": 6,
+      "differences": [],
+      "source": {
+        "id": 71534,
+        "sha256": "984163a8c62d995e443ef4e24e37c8bf0890d7b8a9da3c0b65463f0efdee2559",
+        "acquired": "2026-12-12T15:58:52.656466+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4176,
+      "known": {
+        "release_speed": 4176,
+        "effective_speed": 4174,
+        "release_spin_rate": 4176,
+        "spin_axis": 4176,
+        "pfx_x": 4176,
+        "pfx_z": 4176,
+        "release_pos_x": 4176,
+        "release_pos_y": 4176,
+        "release_pos_z": 4176,
+        "release_extension": 4176,
+        "plate_x": 4176,
+        "plate_z": 4176,
+        "sz_top": 4176,
+        "sz_bot": 4176,
+        "arm_angle": 4175,
+        "api_break_z_with_gravity": 4176,
+        "api_break_x_arm": 4176
+      },
+      "agreed": {
+        "pitch_type": 4176,
+        "release_speed": 4176
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745562,
+          60,
+          2,
+          1
+        ],
+        [
+          745562,
+          60,
+          3,
+          2
+        ],
+        [
+          745562,
+          60,
+          4,
+          3
+        ],
+        [
+          746131,
+          28,
+          2,
+          1
+        ],
+        [
+          746131,
+          28,
+          3,
+          2
+        ],
+        [
+          746375,
+          77,
+          5,
+          4
+        ],
+        [
+          746861,
+          46,
+          3,
+          2
+        ]
+      ],
+      "final_sources": [
+        71506,
+        71508,
+        71510,
+        71512,
+        71514,
+        71516,
+        71518,
+        71520,
+        71522,
+        71524,
+        71526,
+        71528,
+        71530,
+        71532
+      ]
+    }
+  }
+]

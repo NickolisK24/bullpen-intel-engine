@@ -8,25 +8,25 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "pbp": 6503,
-    "savant": 354,
-    "box": 5231
+    "box": 5460,
+    "pbp": 6734,
+    "savant": 366
   },
   "pending": {
-    "pbp": 1831,
-    "box": 1636,
-    "savant": 444
+    "pbp": 1600,
+    "box": 1407,
+    "savant": 432
   },
-  "pending_total": 3911,
+  "pending_total": 3439,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 1232,
-  "completed_bulk_checkpoints": 604,
-  "games_presented": 6506,
-  "qualified_games": 6428,
-  "qualified_appearances_added": 43874,
-  "qualified_pitches_added": 1491382,
-  "qualified_pa_added": 340597,
+  "existing_boxes_reused": 1234,
+  "completed_bulk_checkpoints": 620,
+  "games_presented": 6737,
+  "qualified_games": 6658,
+  "qualified_appearances_added": 45644,
+  "qualified_pitches_added": 1552559,
+  "qualified_pa_added": 356417,
   "withheld_official_games": [
     716721,
     716883,
@@ -43,6 +43,7 @@
     718354,
     718458,
     744902,
+    745007,
     745212,
     745457,
     745519,
@@ -238,16 +239,28 @@
     "2024-05-25",
     "2024-05-26",
     "2024-05-31",
+    "2024-06-01",
+    "2024-06-02",
     "2024-06-03",
+    "2024-06-07",
+    "2024-06-08",
+    "2024-06-09",
     "2024-06-10",
     "2024-06-11",
     "2024-06-12",
+    "2024-06-13",
+    "2024-06-14",
     "2024-06-17",
+    "2024-06-18",
+    "2024-06-19",
     "2024-06-20",
+    "2024-06-21",
     "2024-06-22",
     "2024-06-24",
     "2024-06-27",
     "2024-06-28",
+    "2024-06-29",
+    "2024-06-30",
     "2024-07-05",
     "2024-07-08",
     "2024-07-21",
@@ -567,7 +580,7 @@
   "verified_existing_game_daily_checkpoints": [
     "2026-07-16"
   ],
-  "retained_source_scopes": 12088,
+  "retained_source_scopes": 12560,
   "withheld_or_refused_requests": 2,
-  "qualified_pa_census": "continued-execution/registered-through-2024-05-31/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2024-06-30/population.json"
 }

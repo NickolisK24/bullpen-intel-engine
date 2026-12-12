@@ -1,0 +1,107 @@
+[
+  {
+    "receipt": 106468,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 87,
+      "provider_lines": 87,
+      "thrown_pitch_rows": 3103,
+      "automatic_calls": 7,
+      "differences": [],
+      "source": {
+        "id": 71385,
+        "sha256": "07cd14d9d19e0ab1e6ada0a01ebcadded7d8931e721b7aa3e18709d07f5fa58e",
+        "acquired": "2026-12-12T15:41:52.898316+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 3103,
+      "known": {
+        "release_speed": 3103,
+        "effective_speed": 3103,
+        "release_spin_rate": 3103,
+        "spin_axis": 3103,
+        "pfx_x": 3103,
+        "pfx_z": 3103,
+        "release_pos_x": 3103,
+        "release_pos_y": 3103,
+        "release_pos_z": 3103,
+        "release_extension": 3103,
+        "plate_x": 3103,
+        "plate_z": 3103,
+        "sz_top": 3103,
+        "sz_bot": 3103,
+        "arm_angle": 3103,
+        "api_break_z_with_gravity": 3103,
+        "api_break_x_arm": 3103
+      },
+      "agreed": {
+        "pitch_type": 3103,
+        "release_speed": 3103
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745075,
+          37,
+          2,
+          1
+        ],
+        [
+          745075,
+          37,
+          3,
+          2
+        ],
+        [
+          745075,
+          37,
+          4,
+          3
+        ],
+        [
+          745894,
+          64,
+          2,
+          1
+        ],
+        [
+          745894,
+          64,
+          3,
+          2
+        ],
+        [
+          747026,
+          41,
+          3,
+          2
+        ],
+        [
+          747026,
+          41,
+          4,
+          3
+        ],
+        [
+          747026,
+          41,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        71363,
+        71365,
+        71367,
+        71369,
+        71371,
+        71373,
+        71375,
+        71377,
+        71379,
+        71381,
+        71383
+      ]
+    }
+  }
+]
