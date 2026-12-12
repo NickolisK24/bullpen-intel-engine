@@ -4858,5 +4858,14 @@
     "official_throws": 258,
     "official_pa": 69,
     "wall": 8.456163577968255
+  },
+  {
+    "day": "2023-10-01",
+    "games": 11,
+    "selected_appearances": 21,
+    "selected_throws": 385,
+    "official_throws": 3376,
+    "official_pa": 865,
+    "wall": 79.16230875207111
   }
 ]

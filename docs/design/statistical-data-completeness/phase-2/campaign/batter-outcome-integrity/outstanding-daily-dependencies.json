@@ -11051,6 +11051,52 @@
   "schedule": 8529,
   "withheld_planned_games": []
  },
+ "2023-10-01": {
+  "missing_official": [
+   {
+    "game": 716353,
+    "source": "boxscore"
+   },
+   {
+    "game": 716353,
+    "source": "playByPlay"
+   },
+   {
+    "game": 716355,
+    "source": "boxscore"
+   },
+   {
+    "game": 716355,
+    "source": "playByPlay"
+   },
+   {
+    "game": 716360,
+    "source": "boxscore"
+   },
+   {
+    "game": 716360,
+    "source": "playByPlay"
+   },
+   {
+    "game": 716364,
+    "source": "boxscore"
+   },
+   {
+    "game": 716364,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   716353,
+   716355,
+   716360,
+   716364
+  ],
+  "planned_games": 11,
+  "schedule": 44042,
+  "withheld_planned_games": []
+ },
  "2024-04-11": {
   "missing_official": [
    {
