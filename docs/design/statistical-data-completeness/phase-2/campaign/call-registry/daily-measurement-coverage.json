@@ -375,6 +375,11 @@
           "source": 54172
         },
         {
+          "day": "2025-05-15",
+          "receipt": 105800,
+          "source": 67515
+        },
+        {
           "day": "2025-05-16",
           "receipt": 103171,
           "source": 54234
@@ -393,6 +398,11 @@
           "day": "2025-05-27",
           "receipt": 103211,
           "source": 54379
+        },
+        {
+          "day": "2025-05-29",
+          "receipt": 105804,
+          "source": 67541
         },
         {
           "day": "2025-05-31",
@@ -1125,30 +1135,30 @@
           "source": 62013
         }
       ],
-      "official_thrown": 834811,
-      "automatic_excluded": 2850,
+      "official_thrown": 837994,
+      "automatic_excluded": 2858,
       "known": {
-        "release_speed": 834224,
-        "effective_speed": 833744,
-        "release_spin_rate": 831525,
-        "spin_axis": 831524,
-        "pfx_x": 834275,
-        "pfx_z": 834275,
-        "release_pos_x": 834277,
-        "release_pos_y": 834277,
-        "release_pos_z": 834277,
-        "release_extension": 833977,
-        "plate_x": 834279,
-        "plate_z": 834279,
-        "sz_top": 834279,
-        "sz_bot": 834279,
-        "arm_angle": 832110,
-        "api_break_z_with_gravity": 834275,
-        "api_break_x_arm": 834275
+        "release_speed": 837407,
+        "effective_speed": 836927,
+        "release_spin_rate": 834708,
+        "spin_axis": 834707,
+        "pfx_x": 837458,
+        "pfx_z": 837458,
+        "release_pos_x": 837460,
+        "release_pos_y": 837460,
+        "release_pos_z": 837460,
+        "release_extension": 837160,
+        "plate_x": 837462,
+        "plate_z": 837462,
+        "sz_top": 837462,
+        "sz_bot": 837462,
+        "arm_angle": 835293,
+        "api_break_z_with_gravity": 837458,
+        "api_break_x_arm": 837458
       },
       "agreed": {
-        "pitch_type": 834181,
-        "release_speed": 834224
+        "pitch_type": 837364,
+        "release_speed": 837407
       },
       "measurement_exceptions": {
         "release_speed_disagreement": 52,

@@ -1,0 +1,108 @@
+[
+  {
+    "receipt": 105800,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 38,
+      "provider_lines": 38,
+      "thrown_pitch_rows": 1588,
+      "automatic_calls": 2,
+      "differences": [],
+      "source": {
+        "id": 67515,
+        "sha256": "24d1fe08daa4207420cf696a6dd5b533dee662bccac44b95826a1f2bff301a27",
+        "acquired": "2026-12-12T10:50:03.932940+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 1588,
+      "known": {
+        "release_speed": 1588,
+        "effective_speed": 1588,
+        "release_spin_rate": 1588,
+        "spin_axis": 1588,
+        "pfx_x": 1588,
+        "pfx_z": 1588,
+        "release_pos_x": 1588,
+        "release_pos_y": 1588,
+        "release_pos_z": 1588,
+        "release_extension": 1588,
+        "plate_x": 1588,
+        "plate_z": 1588,
+        "sz_top": 1588,
+        "sz_bot": 1588,
+        "arm_angle": 1588,
+        "api_break_z_with_gravity": 1588,
+        "api_break_x_arm": 1588
+      },
+      "agreed": {
+        "pitch_type": 1588,
+        "release_speed": 1588
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          777913,
+          51,
+          2,
+          1
+        ],
+        [
+          777913,
+          51,
+          3,
+          2
+        ],
+        [
+          777913,
+          51,
+          4,
+          3
+        ],
+        [
+          777913,
+          51,
+          5,
+          4
+        ],
+        [
+          777946,
+          47,
+          2,
+          1
+        ],
+        [
+          777946,
+          47,
+          3,
+          2
+        ],
+        [
+          777946,
+          47,
+          4,
+          3
+        ],
+        [
+          777946,
+          47,
+          5,
+          4
+        ],
+        [
+          777946,
+          47,
+          6,
+          5
+        ]
+      ],
+      "final_sources": [
+        67503,
+        67505,
+        67507,
+        67509,
+        67511,
+        67513
+      ]
+    }
+  }
+]

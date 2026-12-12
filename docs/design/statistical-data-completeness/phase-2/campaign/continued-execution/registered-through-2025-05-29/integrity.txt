@@ -1,0 +1,1 @@
+Verified original receipt 35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191 chain length 34 tip 5886 root 5849 edition ('success', 'published', 5886, datetime.date(2026, 10, 28)) account and immutable-publication checksums all match
