@@ -1,0 +1,66 @@
+{
+  "822889": {
+    "receipt": 105828,
+    "official_arms": 11,
+    "official_throws": 326,
+    "official_pa": 82,
+    "qualified_arms": 11,
+    "qualified_throws": 326
+  },
+  "823125": {
+    "receipt": 105828,
+    "official_arms": 5,
+    "official_throws": 230,
+    "official_pa": 64,
+    "qualified_arms": 5,
+    "qualified_throws": 230
+  },
+  "823448": {
+    "receipt": 105828,
+    "official_arms": 9,
+    "official_throws": 335,
+    "official_pa": 79,
+    "qualified_arms": 9,
+    "qualified_throws": 335
+  },
+  "823533": {
+    "receipt": 105828,
+    "official_arms": 6,
+    "official_throws": 239,
+    "official_pa": 67,
+    "qualified_arms": 6,
+    "qualified_throws": 239
+  },
+  "823772": {
+    "receipt": 105828,
+    "official_arms": 10,
+    "official_throws": 350,
+    "official_pa": 83,
+    "qualified_arms": 10,
+    "qualified_throws": 350
+  },
+  "824098": {
+    "receipt": 105828,
+    "official_arms": 7,
+    "official_throws": 351,
+    "official_pa": 92,
+    "qualified_arms": 7,
+    "qualified_throws": 351
+  },
+  "824748": {
+    "receipt": 105828,
+    "official_arms": 6,
+    "official_throws": 238,
+    "official_pa": 69,
+    "qualified_arms": 6,
+    "qualified_throws": 238
+  },
+  "824989": {
+    "receipt": 105828,
+    "official_arms": 6,
+    "official_throws": 300,
+    "official_pa": 71,
+    "qualified_arms": 6,
+    "qualified_throws": 300
+  }
+}

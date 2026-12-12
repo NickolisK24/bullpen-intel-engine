@@ -1,0 +1,375 @@
+{
+ "2025-07-10": {
+  "games": {
+   "777156": {
+    "final_revision": 15829,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67560,
+     329,
+     329,
+     329
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67559,
+     "pbp": 67560
+    },
+    "status": "game_binding_verified"
+   },
+   "777158": {
+    "final_revision": 15830,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67562,
+     311,
+     311,
+     311
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67561,
+     "pbp": 67562
+    },
+    "status": "game_binding_verified"
+   },
+   "777159": {
+    "final_revision": 15831,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67564,
+     318,
+     318,
+     318
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67563,
+     "pbp": 67564
+    },
+    "status": "game_binding_verified"
+   },
+   "777164": {
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     56475,
+     254,
+     254,
+     254
+    ],
+    "official_status": "Postponed",
+    "outside_game_manifest": true,
+    "reason": "Incompatible schedule and confirmed final: None",
+    "sources": {
+     "box": 56474,
+     "pbp": 56475
+    },
+    "status": "binding_withheld"
+   },
+   "777165": {
+    "final_revision": 6183,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67565,
+     274,
+     274,
+     274
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 8863,
+     "pbp": 67565
+    },
+    "status": "game_binding_verified"
+   },
+   "777166": {
+    "final_revision": 15832,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67567,
+     268,
+     268,
+     268
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67566,
+     "pbp": 67567
+    },
+    "status": "game_binding_verified"
+   },
+   "777167": {
+    "final_revision": 15833,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67569,
+     286,
+     286,
+     286
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67568,
+     "pbp": 67569
+    },
+    "status": "game_binding_verified"
+   },
+   "777168": {
+    "final_revision": 15834,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67571,
+     284,
+     284,
+     284
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67570,
+     "pbp": 67571
+    },
+    "status": "game_binding_verified"
+   },
+   "777169": {
+    "final_revision": 15835,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67573,
+     317,
+     317,
+     317
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67572,
+     "pbp": 67573
+    },
+    "status": "game_binding_verified"
+   },
+   "777170": {
+    "final_revision": 15836,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67575,
+     261,
+     261,
+     261
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67574,
+     "pbp": 67575
+    },
+    "status": "game_binding_verified"
+   },
+   "777181": {
+    "final_revision": 7021,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67576,
+     290,
+     290,
+     290
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 9701,
+     "pbp": 67576
+    },
+    "status": "game_binding_verified"
+   }
+  },
+  "ready": false,
+  "schedule": 8323
+ },
+ "2026-06-11": {
+  "games": {
+   "823371": {
+    "final_revision": 7623,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67605,
+     359,
+     359,
+     359
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 10303,
+     "pbp": 67605
+    },
+    "status": "game_binding_verified"
+   },
+   "823619": {
+    "final_revision": 7268,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67606,
+     287,
+     287,
+     287
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 9948,
+     "pbp": 67606
+    },
+    "status": "game_binding_verified"
+   },
+   "823855": {
+    "final_revision": 7612,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67607,
+     234,
+     234,
+     234
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 10292,
+     "pbp": 67607
+    },
+    "status": "game_binding_verified"
+   },
+   "824101": {
+    "final_revision": 15850,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67609,
+     258,
+     258,
+     258
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67608,
+     "pbp": 67609
+    },
+    "status": "game_binding_verified"
+   },
+   "824265": {
+    "final_revision": 15851,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67611,
+     257,
+     257,
+     257
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67610,
+     "pbp": 67611
+    },
+    "status": "game_binding_verified"
+   },
+   "824346": {
+    "final_revision": 6323,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67612,
+     291,
+     291,
+     291
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 9003,
+     "pbp": 67612
+    },
+    "status": "game_binding_verified"
+   },
+   "824589": {
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     61069,
+     268,
+     268,
+     268
+    ],
+    "official_status": "Postponed",
+    "outside_game_manifest": true,
+    "reason": "Incompatible schedule and confirmed final: None",
+    "sources": {
+     "box": 10250,
+     "pbp": 61069
+    },
+    "status": "binding_withheld"
+   },
+   "824827": {
+    "final_revision": 15852,
+    "game_type": "R",
+    "marker": [
+     "fully_processed",
+     "final_and_usable",
+     67614,
+     281,
+     281,
+     281
+    ],
+    "official_status": "Final",
+    "outside_game_manifest": false,
+    "sources": {
+     "box": 67613,
+     "pbp": 67614
+    },
+    "status": "game_binding_verified"
+   }
+  },
+  "ready": false,
+  "schedule": 8355
+ }
+}

@@ -9155,6 +9155,31 @@
   "schedule": 8323,
   "withheld_planned_games": []
  },
+ "2026-06-11": {
+  "missing_official": [],
+  "official_games": 8,
+  "outside_manifest": [
+   824589
+  ],
+  "planned_games": 7,
+  "schedule": 8355,
+  "withheld_planned_games": []
+ },
+ "2026-06-18": {
+  "missing_official": [
+   {
+    "game": 824911,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 9,
+  "outside_manifest": [
+   824911
+  ],
+  "planned_games": 8,
+  "schedule": 8512,
+  "withheld_planned_games": []
+ },
  "2026-07-11": {
   "missing_official": [],
   "official_games": 16,
