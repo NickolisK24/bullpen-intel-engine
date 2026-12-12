@@ -1,0 +1,106 @@
+{
+ "markers": [
+  [
+   813037,
+   "fully_processed",
+   269,
+   269,
+   72,
+   72,
+   75689,
+   "e2962c9194aba8913fc24799a74b35d5e299a9035b15f5a25d67f26910208702"
+  ]
+ ],
+ "scope": [
+  [
+   592332,
+   567,
+   813037,
+   "L",
+   "2025-10-20",
+   141,
+   19,
+   19,
+   "fully_processed",
+   "L",
+   "2025-10-20",
+   true
+  ],
+  [
+   622554,
+   673,
+   813037,
+   "L",
+   "2025-10-20",
+   141,
+   7,
+   7,
+   "fully_processed",
+   "L",
+   "2025-10-20",
+   true
+  ],
+  [
+   656546,
+   564,
+   813037,
+   "L",
+   "2025-10-20",
+   141,
+   17,
+   17,
+   "fully_processed",
+   "L",
+   "2025-10-20",
+   true
+  ],
+  [
+   686973,
+   569,
+   813037,
+   "L",
+   "2025-10-20",
+   141,
+   13,
+   13,
+   "fully_processed",
+   "L",
+   "2025-10-20",
+   true
+  ]
+ ],
+ "measurements": [
+  {
+   "game": 813037,
+   "pitches": 269,
+   "pitchers": 10,
+   "fair_balls": 50,
+   "pitch_type_code": 269,
+   "start_speed": 269,
+   "spin_rate": 269,
+   "spin_direction": 269,
+   "extension": 269,
+   "plate_x": 269,
+   "plate_z": 269,
+   "strike_zone_top": 269,
+   "strike_zone_bottom": 269,
+   "release_position_x": 269,
+   "release_position_y": 269,
+   "release_position_z": 269,
+   "break_vertical_induced": 269,
+   "break_vertical": 269,
+   "break_horizontal": 269,
+   "acceleration_x": 269,
+   "acceleration_y": 269,
+   "acceleration_z": 269,
+   "pitch_number": 269,
+   "batter_mlb_id": 269,
+   "is_in_play": 269,
+   "launch_speed": 50,
+   "launch_angle": 50,
+   "total_distance": 50,
+   "fair_launch_speed": 50,
+   "fair_launch_angle": 50
+  }
+ ]
+}

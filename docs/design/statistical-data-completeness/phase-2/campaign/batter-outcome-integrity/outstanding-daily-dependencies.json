@@ -12724,6 +12724,25 @@
   "schedule": 44062,
   "withheld_planned_games": []
  },
+ "2026-04-02": {
+  "missing_official": [
+   {
+    "game": 824621,
+    "source": "boxscore"
+   },
+   {
+    "game": 824621,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 4,
+  "outside_manifest": [
+   824621
+  ],
+  "planned_games": 3,
+  "schedule": 8526,
+  "withheld_planned_games": []
+ },
  "2026-06-11": {
   "missing_official": [],
   "official_games": 8,
