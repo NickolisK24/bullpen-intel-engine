@@ -27,3 +27,9 @@ The guarded campaign projector records the scoped disagreement after the refused
 At the July 31 campaign boundary, the bound official boxscore fields also matched the seven public pitching lines. Game 822875 subsequently exercised the refusal handler during ordinary campaign execution. The public sequence retained its order and withheld at-bat 58.
 
 Game 823519 requires changing a fifth protected checkpoint column. The bound source has 61 plays while marker 204 records 62 seen and 61 stored. The projector rolled back. The before and restored permission journals matched, with no leases, outstanding locks or orphaned checkpoints. A read-only preflight now checks this condition before attempting projection and preserves the batter-refusal check. The campaign reused the retained sources and continued with independently supported games.
+
+## Post-release public readback
+
+Across the remaining 2026 dates processed after checkpoint 292, Game Log withheld 27 additional contradicted outcomes in 27 games. Each affected appearance returned an ordered batter sequence with the disputed outcome set to null. The game-specific readbacks sit alongside this report. The seven original reproductions are recorded separately in [public-result.json](public-result.json).
+
+The July 2023 campaign milestone verified 1,331,639 qualified pitches in 39,285 appearances. It also verified the 63,511 Phase 1 signatures, account and immutable publication checksums, database security and signed recovery. The [monthly register](../PROGRESS.md) records subsequent measurements. The [daily source dependency register](outstanding-daily-dependencies.json) identifies missing official evidence that prevents a full daily Savant reconciliation. Independently qualified game evidence remains available.
