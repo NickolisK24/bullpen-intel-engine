@@ -252,49 +252,54 @@
     "2026-07-03",
     "2026-07-06",
     "2026-07-23",
-    "2026-07-30"
+    "2026-07-30",
+    "2026-08-03",
+    "2026-08-10",
+    "2026-08-13",
+    "2026-08-20",
+    "2026-08-24"
   ],
   "requests": {
-    "box": 2681,
-    "pbp": 3419,
-    "savant": 252
+    "box": 2682,
+    "pbp": 3465,
+    "savant": 257
   },
-  "provider_wire_bytes": 1095074438,
-  "provider_decoded_bytes": 3135659532,
-  "metered_database_socket_rx_bytes": 7054669604,
-  "sum_database_size_delta_bytes": 2191466496,
-  "wal_movement_bytes": 6919445568,
-  "temp_write_delta": 31667086950,
-  "successful_projection_cpu_seconds": 1602.9981789999993,
+  "provider_wire_bytes": 1109336056,
+  "provider_decoded_bytes": 3172489192,
+  "metered_database_socket_rx_bytes": 7135825794,
+  "sum_database_size_delta_bytes": 2220449792,
+  "wal_movement_bytes": 6975127728,
+  "temp_write_delta": 31989136031,
+  "successful_projection_cpu_seconds": 1629.033734999999,
   "operator_max_rss_bytes": 232198144,
-  "sum_batch_wall_seconds": 40246.09498130204,
+  "sum_batch_wall_seconds": 40587.74021800305,
   "relations": {
     "payloads": {
-      "heap_toast": 1269358592,
-      "index": 753664
+      "heap_toast": 1286012928,
+      "index": 778240
     },
     "fetches": {
-      "heap_toast": 2277376,
+      "heap_toast": 2285568,
       "index": 2326528
     },
     "game_pitch_events": {
-      "heap_toast": 665845760,
-      "index": 129499136
+      "heap_toast": 675864576,
+      "index": 131547136
     },
     "game_play_by_play_events": {
       "heap_toast": 60727296,
       "index": 31293440
     },
     "play_by_play_processed_games": {
-      "heap_toast": 1384448,
+      "heap_toast": 1400832,
       "index": 344064
     },
     "sync_runs": {
-      "heap_toast": 4194304,
-      "index": 425984
+      "heap_toast": 4251648,
+      "index": 434176
     }
   },
-  "public_requests": 13604,
-  "median_public_latency_ms": 129.6,
+  "public_requests": 13776,
+  "median_public_latency_ms": 129.3,
   "max_public_latency_ms": 969.7
 }

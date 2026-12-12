@@ -8,24 +8,24 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "box": 2725,
-    "pbp": 3470,
-    "savant": 259
+    "pbp": 3516,
+    "box": 2726,
+    "savant": 264
   },
   "pending": {
-    "pbp": 4864,
-    "box": 4144,
-    "savant": 539
+    "pbp": 4818,
+    "box": 4143,
+    "savant": 534
   },
-  "pending_total": 9547,
+  "pending_total": 9495,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 737,
-  "completed_bulk_checkpoints": 281,
-  "games_presented": 3470,
-  "qualified_games": 3452,
-  "qualified_appearances_added": 28684,
-  "qualified_pitches_added": 985097,
+  "existing_boxes_reused": 779,
+  "completed_bulk_checkpoints": 286,
+  "games_presented": 3516,
+  "qualified_games": 3495,
+  "qualified_appearances_added": 29031,
+  "qualified_pitches_added": 997997,
   "qualified_pa_added": 252336,
   "withheld_official_games": [
     744902,
@@ -42,8 +42,11 @@
     777869,
     778234,
     778349,
+    822934,
     823317,
     823388,
+    823992,
+    824074,
     824678,
     825022
   ],
@@ -106,10 +109,12 @@
     "2026-05-19",
     "2026-05-20",
     "2026-05-27",
-    "2026-06-24"
+    "2026-06-24",
+    "2026-08-20",
+    "2026-08-24"
   ],
   "approved_checkpoint_targets": 709,
-  "temporary_permissions_used": 3,
+  "temporary_permissions_used": 27,
   "qualified_daily_scopes": [
     "2024-04-04",
     "2024-05-01",
@@ -310,7 +315,10 @@
     "2026-07-06",
     "2026-07-16",
     "2026-07-23",
-    "2026-07-30"
+    "2026-07-30",
+    "2026-08-03",
+    "2026-08-10",
+    "2026-08-13"
   ],
   "retained_reconciliation_report": "reconciliation/REPORT.md",
   "matcher_report": "matcher-integrity/REPORT.md",
@@ -402,7 +410,7 @@
   "verified_existing_game_daily_checkpoints": [
     "2026-07-16"
   ],
-  "retained_source_scopes": 6454,
+  "retained_source_scopes": 6506,
   "withheld_or_refused_requests": 0,
-  "qualified_pa_census": "continued-execution/registered-through-2026-07-30/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2026-08-24/population.json"
 }

@@ -71,3 +71,8 @@
 {"day": "2026-05-20", "games": [822735, 822977, 823057, 823134, 823299, 823462, 823547, 823703, 823866, 824032, 824111, 824273, 824355, 824678, 825084], "reason": "Unqualified game participant or inconsistent official line: 824678", "scope": "combined"}
 {"day": "2026-05-20", "game": 824678, "reason": "Unqualified game participant or inconsistent official line: 824678"}
 {"day": "2026-05-27", "games": [822809, 822897, 823217, 823295, 823376, 823626, 823783, 823947, 824104, 824270, 824432, 824596, 824756, 824836, 825003], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2026-08-20", "games": [822861, 822934, 823747, 824074, 824153, 824395, 824474, 824589, 824802], "reason": "Final 822934 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-20", "game": 822934, "reason": "Final 822934 requires replacement of normalized play events"}
+{"day": "2026-08-20", "game": 824074, "reason": "Final 824074 requires replacement of normalized play events"}
+{"day": "2026-08-24", "games": [822695, 823097, 823183, 823260, 823828, 823992, 824235, 824557, 824964, 825041], "reason": "Final 823992 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-08-24", "game": 823992, "reason": "Final 823992 requires replacement of normalized play events"}

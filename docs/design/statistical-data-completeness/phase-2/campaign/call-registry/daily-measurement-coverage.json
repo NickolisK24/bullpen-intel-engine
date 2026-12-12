@@ -958,38 +958,53 @@
           "day": "2026-07-30",
           "receipt": 104337,
           "source": 61030
+        },
+        {
+          "day": "2026-08-03",
+          "receipt": 104339,
+          "source": 61040
+        },
+        {
+          "day": "2026-08-10",
+          "receipt": 104341,
+          "source": 61051
+        },
+        {
+          "day": "2026-08-13",
+          "receipt": 104343,
+          "source": 61061
         }
       ],
-      "official_thrown": 734963,
-      "automatic_excluded": 2497,
+      "official_thrown": 742933,
+      "automatic_excluded": 2515,
       "known": {
-        "release_speed": 734622,
-        "effective_speed": 734212,
-        "release_spin_rate": 732263,
-        "spin_axis": 732262,
-        "pfx_x": 734666,
-        "pfx_z": 734666,
-        "release_pos_x": 734668,
-        "release_pos_y": 734668,
-        "release_pos_z": 734668,
-        "release_extension": 734382,
-        "plate_x": 734670,
-        "plate_z": 734670,
-        "sz_top": 734670,
-        "sz_bot": 734670,
-        "arm_angle": 733370,
-        "api_break_z_with_gravity": 734666,
-        "api_break_x_arm": 734666
+        "release_speed": 742591,
+        "effective_speed": 742170,
+        "release_spin_rate": 740232,
+        "spin_axis": 740231,
+        "pfx_x": 742636,
+        "pfx_z": 742636,
+        "release_pos_x": 742638,
+        "release_pos_y": 742638,
+        "release_pos_z": 742638,
+        "release_extension": 742351,
+        "plate_x": 742640,
+        "plate_z": 742640,
+        "sz_top": 742640,
+        "sz_bot": 742640,
+        "arm_angle": 741034,
+        "api_break_z_with_gravity": 742636,
+        "api_break_x_arm": 742636
       },
       "agreed": {
-        "pitch_type": 734585,
-        "release_speed": 734622
+        "pitch_type": 742555,
+        "release_speed": 742591
       },
       "measurement_exceptions": {
         "pitch_type_disagreement": 85,
         "pitch_type_missing": 293,
         "release_speed_missing": 296,
-        "release_speed_disagreement": 45
+        "release_speed_disagreement": 46
       }
     },
     "partitioned_read_only": {
