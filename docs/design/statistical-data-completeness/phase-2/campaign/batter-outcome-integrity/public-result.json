@@ -1,0 +1,86 @@
+[
+  {
+    "game": 822934,
+    "at_bat_index": 26,
+    "stale": 409,
+    "coverage": {
+      "batter_outcome_status": "partial",
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "batter_count": 25
+  },
+  {
+    "game": 824074,
+    "at_bat_index": 74,
+    "stale": 409,
+    "coverage": {
+      "batter_outcome_status": "partial",
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "batter_count": 6
+  },
+  {
+    "game": 823992,
+    "at_bat_index": 19,
+    "stale": 409,
+    "coverage": {
+      "batter_outcome_status": "partial",
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "batter_count": 25
+  },
+  {
+    "game": 824903,
+    "at_bat_index": 24,
+    "stale": 409,
+    "coverage": {
+      "batter_outcome_status": "partial",
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "batter_count": 24
+  },
+  {
+    "game": 824983,
+    "at_bat_index": 76,
+    "stale": 409,
+    "coverage": {
+      "batter_outcome_status": "partial",
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "batter_count": 5
+  },
+  {
+    "game": 823525,
+    "at_bat_index": 42,
+    "stale": 409,
+    "coverage": {
+      "batter_outcome_status": "partial",
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "batter_count": 7
+  },
+  {
+    "game": 823035,
+    "at_bat_index": 65,
+    "stale": 409,
+    "coverage": {
+      "batter_outcome_status": "partial",
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "batter_count": 8
+  }
+]

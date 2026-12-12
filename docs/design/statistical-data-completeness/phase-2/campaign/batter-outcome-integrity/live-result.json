@@ -1,0 +1,180 @@
+[
+  {
+    "game": 822934,
+    "source": 61063,
+    "reviews": [
+      {
+        "id": 27917,
+        "evidence": {
+          "game": 822934,
+          "pitcher": 669456,
+          "marker": "876bfe66510c461e9f63a28fc77160872ac06bf0579499269b2968c6f202f7d7",
+          "reviewed_fingerprint": "41a72de18b9478831b90ff5c2b290d7db2a9ac74e7b6a3e96c37a026f8d6537b",
+          "source": 61063,
+          "digest": "7f8dad177f92f8103e3789335d3161c6886f13024f2ced82fbdd415d48d37146",
+          "acquired": "2026-12-12T01:54:30.046645+00:00",
+          "box": "4e7b62067aec81e8baa671de52123a965be7fa972bd8248fcf414dd00c1eb02f",
+          "schedule": "8c76a6739f05ae7eb9c84d345ce33c269b65c2160f4f33cba7e92e9d157c2566",
+          "sequence_withheld": false,
+          "withheld_outcomes": [
+            26
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 824074,
+    "source": 61065,
+    "reviews": [
+      {
+        "id": 27918,
+        "evidence": {
+          "game": 824074,
+          "pitcher": 656240,
+          "marker": "586822a4e5833cb28345b7694489bea285c3602186d2b478055da8e7c30f490f",
+          "reviewed_fingerprint": "6a66b8f83a6cb3591b956fe9f008ad8b2aa438e3be59f3349442805db726f774",
+          "source": 61065,
+          "digest": "af0b1045a30698111f4640eb94e04dfeb985a7b385f402c339a1d87a5cde38ac",
+          "acquired": "2026-12-12T01:54:35.032053+00:00",
+          "box": "86ce05dc67508d3c89591af60a1e487659f213f03eb128b7224c6fe44234a94f",
+          "schedule": "8c76a6739f05ae7eb9c84d345ce33c269b65c2160f4f33cba7e92e9d157c2566",
+          "sequence_withheld": false,
+          "withheld_outcomes": [
+            74
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823992,
+    "source": 61077,
+    "reviews": [
+      {
+        "id": 27919,
+        "evidence": {
+          "game": 823992,
+          "pitcher": 691946,
+          "marker": "29eaeb508d70144922e09e9656d6130d43fd55addf776ae5bf18c6d1d34ad013",
+          "reviewed_fingerprint": "45da23360fcf75a897482fe72122a31cc1216abfb614a7e2d400441d6da54dc2",
+          "source": 61077,
+          "digest": "c8fa3e16c30a44bb3f39eacdf98ac854af10183df72400e3cfaef8bc593df77a",
+          "acquired": "2026-12-12T01:56:23.275048+00:00",
+          "box": "a6b1e7405d99bf18ea4c52c1a896644e547af97e1a0e8a9182a94e91e59e53c4",
+          "schedule": "14ca88404b8c65c135433c81e3070ad4b9a05aaef2f2c5af1cc12c1827036432",
+          "sequence_withheld": false,
+          "withheld_outcomes": [
+            19
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823043,
+    "source": 61087,
+    "reviews": []
+  },
+  {
+    "game": 823690,
+    "source": 61094,
+    "reviews": []
+  },
+  {
+    "game": 824903,
+    "source": 61121,
+    "reviews": [
+      {
+        "id": 27920,
+        "evidence": {
+          "game": 824903,
+          "pitcher": 640455,
+          "marker": "3955ff99ab871678ad92af15ac6ae77b922ff8bdabc7b320dd11ac9667a583df",
+          "reviewed_fingerprint": "faa99f75cea7213ef6a73a4983005c0da7aa3b6f77f20cd5bf00e2e01925d257",
+          "source": 61121,
+          "digest": "0ff52e09edecc8d0b3bc660d2bbdb855d6fe889f463ad43ff03badaff2c673c7",
+          "acquired": "2026-12-12T02:07:32.517848+00:00",
+          "box": "581ddc97fc4b6a99c36353b9f96dcf65e7c42009f3dafc98c753a4a1afb70d0a",
+          "schedule": "c35d26bb78eceba027d61a057d58b25f85f3aa64fbe7907f7eed693b2e33ec3b",
+          "sequence_withheld": false,
+          "withheld_outcomes": [
+            24
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 824983,
+    "source": 61122,
+    "reviews": [
+      {
+        "id": 27921,
+        "evidence": {
+          "game": 824983,
+          "pitcher": 676604,
+          "marker": "2c5f29e64dd35da16877fd56751cd9d3c123bc09f2986404fc2cecff7e4116ae",
+          "reviewed_fingerprint": "5919411e88645498b1d2f9905d21f77ad410e107230f5711847d5274c49db078",
+          "source": 61122,
+          "digest": "7a38b68a94e2268ce83d6a480c2164597a0a30263bc15d09d9942b674550dff8",
+          "acquired": "2026-12-12T02:07:35.196974+00:00",
+          "box": "4326f268790e014a9a2e407044c1a809e4f47dc27d79edbbd4f0408af8aa9d9d",
+          "schedule": "c35d26bb78eceba027d61a057d58b25f85f3aa64fbe7907f7eed693b2e33ec3b",
+          "sequence_withheld": false,
+          "withheld_outcomes": [
+            76
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823525,
+    "source": 61128,
+    "reviews": [
+      {
+        "id": 27922,
+        "evidence": {
+          "game": 823525,
+          "pitcher": 666808,
+          "marker": "1fa5ed907e5a331db6dfeae163a4fcce4fe765f29902ae48ed65dbb8c7cc39da",
+          "reviewed_fingerprint": "febc8eefa3462a2e14feeb03b6d60f8e5233de5b7543817af72ddb6961e6e9e1",
+          "source": 61128,
+          "digest": "531e123da2a6989b933cfbc885308a1d842296825f64beac53541dfa161ab464",
+          "acquired": "2026-12-12T02:09:58.956377+00:00",
+          "box": "2be4faea6a584bc97c70b111c94a30d5870ffd0f86532b34befb7dfcab269ccf",
+          "schedule": "b0fc6051d571b783f2a093cad650282eb7a4e524080958b553c95881a0d14354",
+          "sequence_withheld": false,
+          "withheld_outcomes": [
+            42
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823035,
+    "source": 61152,
+    "reviews": [
+      {
+        "id": 27923,
+        "evidence": {
+          "game": 823035,
+          "pitcher": 663494,
+          "marker": "bcb046a225227b1c0010bbad42f273182c86639077a67e5f0981d0dcbf173bd6",
+          "reviewed_fingerprint": "94c3d56a3acaf7be116f480952c097186237454558c7361d71845dc59ef7d769",
+          "source": 61152,
+          "digest": "9358a8aac1b809f9504417676d4c42c87aa91102c620d9683d8d8895c6785c16",
+          "acquired": "2026-12-12T02:12:52.472529+00:00",
+          "box": "4df225aff77182624d4ec9395ae10770bd5a50b3c3bd714fc5d778635ccf301c",
+          "schedule": "8d6f8b7bbe7928a1f24b6bb26da96944187d8b8d6accf207eb298ead07ee27f1",
+          "sequence_withheld": false,
+          "withheld_outcomes": [
+            65
+          ]
+        }
+      }
+    ]
+  }
+]
