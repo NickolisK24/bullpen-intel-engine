@@ -1,0 +1,96 @@
+[
+  {
+    "receipt": 104109,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 129,
+      "provider_lines": 129,
+      "thrown_pitch_rows": 4250,
+      "automatic_calls": 26,
+      "differences": [],
+      "source": {
+        "id": 58731,
+        "sha256": "3170ae3463afd55914cde8f0a35b85ed68b7274e284ce4c17f1471b2452bc936",
+        "acquired": "2026-12-11T23:49:12.636806+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4250,
+      "known": {
+        "release_speed": 4250,
+        "effective_speed": 4250,
+        "release_spin_rate": 4173,
+        "spin_axis": 4173,
+        "pfx_x": 4250,
+        "pfx_z": 4250,
+        "release_pos_x": 4250,
+        "release_pos_y": 4250,
+        "release_pos_z": 4250,
+        "release_extension": 4250,
+        "plate_x": 4250,
+        "plate_z": 4250,
+        "sz_top": 4250,
+        "sz_bot": 4250,
+        "arm_angle": 4250,
+        "api_break_z_with_gravity": 4250,
+        "api_break_x_arm": 4250
+      },
+      "agreed": {
+        "pitch_type": 4249,
+        "release_speed": 4250
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 823793,
+          "pa": 50,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 58714,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FC",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823954,
+          30,
+          3,
+          2
+        ],
+        [
+          823954,
+          30,
+          4,
+          3
+        ],
+        [
+          823954,
+          30,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        8644,
+        8998,
+        58703,
+        58705,
+        58707,
+        58709,
+        58711,
+        58713,
+        58715,
+        58717,
+        58719,
+        58721,
+        58724,
+        58727,
+        58729
+      ]
+    }
+  }
+]

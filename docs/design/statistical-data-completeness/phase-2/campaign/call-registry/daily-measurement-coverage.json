@@ -735,9 +735,24 @@
           "source": 58565
         },
         {
+          "day": "2026-05-01",
+          "receipt": 103985,
+          "source": 58593
+        },
+        {
+          "day": "2026-05-06",
+          "receipt": 104071,
+          "source": 58674
+        },
+        {
           "day": "2026-05-07",
           "receipt": 102701,
           "source": 52150
+        },
+        {
+          "day": "2026-05-10",
+          "receipt": 104109,
+          "source": 58731
         },
         {
           "day": "2026-05-11",
@@ -745,14 +760,74 @@
           "source": 52162
         },
         {
+          "day": "2026-05-12",
+          "receipt": 104111,
+          "source": 58758
+        },
+        {
+          "day": "2026-05-13",
+          "receipt": 104113,
+          "source": 58785
+        },
+        {
+          "day": "2026-05-14",
+          "receipt": 104115,
+          "source": 58804
+        },
+        {
+          "day": "2026-05-15",
+          "receipt": 104117,
+          "source": 58831
+        },
+        {
+          "day": "2026-05-16",
+          "receipt": 104123,
+          "source": 59115
+        },
+        {
+          "day": "2026-05-17",
+          "receipt": 104125,
+          "source": 59142
+        },
+        {
+          "day": "2026-05-18",
+          "receipt": 104127,
+          "source": 59168
+        },
+        {
           "day": "2026-05-21",
           "receipt": 102705,
           "source": 52175
         },
         {
+          "day": "2026-05-25",
+          "receipt": 104199,
+          "source": 59499
+        },
+        {
+          "day": "2026-05-26",
+          "receipt": 104201,
+          "source": 59526
+        },
+        {
           "day": "2026-05-28",
           "receipt": 102707,
           "source": 52184
+        },
+        {
+          "day": "2026-05-29",
+          "receipt": 104234,
+          "source": 59575
+        },
+        {
+          "day": "2026-05-30",
+          "receipt": 104247,
+          "source": 59858
+        },
+        {
+          "day": "2026-05-31",
+          "receipt": 104249,
+          "source": 59882
         },
         {
           "day": "2026-06-01",
@@ -785,35 +860,35 @@
           "source": 53020
         }
       ],
-      "official_thrown": 591242,
-      "automatic_excluded": 2091,
+      "official_thrown": 655040,
+      "automatic_excluded": 2259,
       "known": {
-        "release_speed": 591033,
-        "effective_speed": 590710,
-        "release_spin_rate": 589366,
-        "spin_axis": 589364,
-        "pfx_x": 591070,
-        "pfx_z": 591070,
-        "release_pos_x": 591071,
-        "release_pos_y": 591071,
-        "release_pos_z": 591071,
-        "release_extension": 590831,
-        "plate_x": 591073,
-        "plate_z": 591073,
-        "sz_top": 591073,
-        "sz_bot": 591073,
-        "arm_angle": 589847,
-        "api_break_z_with_gravity": 591070,
-        "api_break_x_arm": 591070
+        "release_speed": 654830,
+        "effective_speed": 654494,
+        "release_spin_rate": 652565,
+        "spin_axis": 652563,
+        "pfx_x": 654866,
+        "pfx_z": 654866,
+        "release_pos_x": 654868,
+        "release_pos_y": 654868,
+        "release_pos_z": 654868,
+        "release_extension": 654628,
+        "plate_x": 654870,
+        "plate_z": 654870,
+        "sz_top": 654870,
+        "sz_bot": 654870,
+        "arm_angle": 653626,
+        "api_break_z_with_gravity": 654866,
+        "api_break_x_arm": 654866
       },
       "agreed": {
-        "pitch_type": 590996,
-        "release_speed": 591033
+        "pitch_type": 654789,
+        "release_speed": 654830
       },
       "measurement_exceptions": {
-        "pitch_type_disagreement": 77,
-        "pitch_type_missing": 169,
-        "release_speed_missing": 171,
+        "pitch_type_disagreement": 81,
+        "pitch_type_missing": 170,
+        "release_speed_missing": 172,
         "release_speed_disagreement": 38
       }
     },

@@ -63,3 +63,11 @@
 {"day": "2026-04-14", "game": 825022, "reason": "Final 825022 refused its selected pitch projection"}
 {"day": "2026-04-18", "games": [822751, 823151, 823394, 823474, 823558, 823721, 823882, 824049, 824206, 824372, 824451, 824694, 824775, 825020, 825098], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
 {"day": "2026-04-19", "games": [822750, 823150, 823393, 823475, 823556, 823718, 823881, 824047, 824205, 824371, 824452, 824691, 824777, 825018, 825100], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2026-05-02", "games": [822746, 822988, 823067, 823144, 823308, 823388, 823554, 823715, 823876, 824042, 824284, 824365, 824685, 824771, 825014], "reason": "Unqualified game participant or inconsistent official line: 823388", "scope": "combined"}
+{"day": "2026-05-02", "game": 823388, "reason": "Unqualified game participant or inconsistent official line: 823388"}
+{"day": "2026-05-03", "games": [822742, 822987, 823065, 823145, 823307, 823387, 823555, 823711, 823875, 824043, 824285, 824364, 824687, 824769, 825013], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2026-05-08", "games": [822822, 822904, 823225, 823303, 823466, 823794, 823871, 823957, 824116, 824443, 824522, 824607, 824768, 824846, 825088], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2026-05-19", "games": [822736, 822979, 823059, 823136, 823302, 823464, 823548, 823704, 823865, 824033, 824112, 824276, 824356, 824677, 825086], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2026-05-20", "games": [822735, 822977, 823057, 823134, 823299, 823462, 823547, 823703, 823866, 824032, 824111, 824273, 824355, 824678, 825084], "reason": "Unqualified game participant or inconsistent official line: 824678", "scope": "combined"}
+{"day": "2026-05-20", "game": 824678, "reason": "Unqualified game participant or inconsistent official line: 824678"}
+{"day": "2026-05-27", "games": [822809, 822897, 823217, 823295, 823376, 823626, 823783, 823947, 824104, 824270, 824432, 824596, 824756, 824836, 825003], "reason": "Pitch call or outcome disagrees", "scope": "combined"}

@@ -8,25 +8,25 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "box": 2380,
-    "pbp": 2875,
-    "savant": 217
+    "box": 2600,
+    "pbp": 3183,
+    "savant": 238
   },
   "pending": {
-    "pbp": 5459,
-    "box": 4489,
-    "savant": 581
+    "pbp": 5151,
+    "box": 4269,
+    "savant": 560
   },
-  "pending_total": 10529,
+  "pending_total": 9980,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 489,
-  "completed_bulk_checkpoints": 238,
-  "games_presented": 2875,
-  "qualified_games": 2859,
-  "qualified_appearances_added": 23696,
-  "qualified_pitches_added": 811582,
-  "qualified_pa_added": 209087,
+  "existing_boxes_reused": 575,
+  "completed_bulk_checkpoints": 259,
+  "games_presented": 3183,
+  "qualified_games": 3165,
+  "qualified_appearances_added": 26252,
+  "qualified_pitches_added": 900350,
+  "qualified_pa_added": 232212,
   "withheld_official_games": [
     744902,
     745212,
@@ -43,6 +43,8 @@
     778234,
     778349,
     823317,
+    823388,
+    824678,
     825022
   ],
   "withheld_daily_scopes": [
@@ -97,7 +99,13 @@
     "2026-04-14",
     "2026-04-18",
     "2026-04-19",
-    "2026-04-26"
+    "2026-04-26",
+    "2026-05-02",
+    "2026-05-03",
+    "2026-05-08",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-27"
   ],
   "approved_checkpoint_targets": 709,
   "temporary_permissions_used": 0,
@@ -257,10 +265,25 @@
     "2026-04-27",
     "2026-04-28",
     "2026-04-30",
+    "2026-05-01",
+    "2026-05-06",
     "2026-05-07",
+    "2026-05-10",
     "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-16",
+    "2026-05-17",
+    "2026-05-18",
     "2026-05-21",
+    "2026-05-25",
+    "2026-05-26",
     "2026-05-28",
+    "2026-05-29",
+    "2026-05-30",
+    "2026-05-31",
     "2026-06-01",
     "2026-06-04",
     "2026-06-08",
@@ -358,7 +381,7 @@
   "verified_existing_game_daily_checkpoints": [
     "2026-07-16"
   ],
-  "retained_source_scopes": 5472,
+  "retained_source_scopes": 6021,
   "withheld_or_refused_requests": 0,
-  "qualified_pa_census": "continued-execution/registered-through-2026-04-30/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2026-05-31/population.json"
 }

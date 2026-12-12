@@ -1,0 +1,123 @@
+[
+  {
+    "receipt": 104071,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 125,
+      "provider_lines": 125,
+      "thrown_pitch_rows": 4305,
+      "automatic_calls": 19,
+      "differences": [],
+      "source": {
+        "id": 58674,
+        "sha256": "7b27dd5603438c5e31e97ad91324ce04682392f7e9e21952f200e3e10bb2b4e8",
+        "acquired": "2026-12-11T23:40:21.026279+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4305,
+      "known": {
+        "release_speed": 4305,
+        "effective_speed": 4305,
+        "release_spin_rate": 4305,
+        "spin_axis": 4305,
+        "pfx_x": 4305,
+        "pfx_z": 4305,
+        "release_pos_x": 4305,
+        "release_pos_y": 4305,
+        "release_pos_z": 4305,
+        "release_extension": 4305,
+        "plate_x": 4305,
+        "plate_z": 4305,
+        "sz_top": 4305,
+        "sz_bot": 4305,
+        "arm_angle": 4304,
+        "api_break_z_with_gravity": 4305,
+        "api_break_x_arm": 4305
+      },
+      "agreed": {
+        "pitch_type": 4305,
+        "release_speed": 4305
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          823141,
+          10,
+          7,
+          6
+        ],
+        [
+          823226,
+          47,
+          2,
+          1
+        ],
+        [
+          823226,
+          47,
+          3,
+          2
+        ],
+        [
+          823226,
+          47,
+          4,
+          3
+        ],
+        [
+          823226,
+          47,
+          5,
+          4
+        ],
+        [
+          823226,
+          47,
+          6,
+          5
+        ],
+        [
+          823226,
+          47,
+          7,
+          6
+        ],
+        [
+          823226,
+          47,
+          8,
+          7
+        ],
+        [
+          824198,
+          65,
+          4,
+          3
+        ],
+        [
+          824198,
+          65,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        9503,
+        9631,
+        10432,
+        58648,
+        58650,
+        58652,
+        58654,
+        58656,
+        58658,
+        58660,
+        58662,
+        58666,
+        58668,
+        58670,
+        58672
+      ]
+    }
+  }
+]

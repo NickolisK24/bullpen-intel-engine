@@ -1,0 +1,105 @@
+[
+  {
+    "receipt": 104247,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 126,
+      "provider_lines": 126,
+      "thrown_pitch_rows": 4467,
+      "automatic_calls": 6,
+      "differences": [],
+      "source": {
+        "id": 59858,
+        "sha256": "4c27a85a8b03a20b67f674a9e4558afac7988cd784dce47d2619f8464f7e8b0c",
+        "acquired": "2026-12-12T00:36:07.023526+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4467,
+      "known": {
+        "release_speed": 4467,
+        "effective_speed": 4466,
+        "release_spin_rate": 4465,
+        "spin_axis": 4465,
+        "pfx_x": 4467,
+        "pfx_z": 4467,
+        "release_pos_x": 4467,
+        "release_pos_y": 4467,
+        "release_pos_z": 4467,
+        "release_extension": 4467,
+        "plate_x": 4467,
+        "plate_z": 4467,
+        "sz_top": 4467,
+        "sz_bot": 4467,
+        "arm_angle": 4467,
+        "api_break_z_with_gravity": 4467,
+        "api_break_x_arm": 4467
+      },
+      "agreed": {
+        "pitch_type": 4467,
+        "release_speed": 4467
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          822975,
+          19,
+          4,
+          3
+        ],
+        [
+          822975,
+          19,
+          5,
+          4
+        ],
+        [
+          822975,
+          19,
+          6,
+          5
+        ],
+        [
+          822975,
+          19,
+          7,
+          6
+        ],
+        [
+          823622,
+          1,
+          2,
+          1
+        ],
+        [
+          823622,
+          1,
+          3,
+          2
+        ],
+        [
+          823622,
+          1,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        8795,
+        8904,
+        9383,
+        10122,
+        59832,
+        59834,
+        59836,
+        59838,
+        59842,
+        59844,
+        59847,
+        59850,
+        59852,
+        59854,
+        59856
+      ]
+    }
+  }
+]
