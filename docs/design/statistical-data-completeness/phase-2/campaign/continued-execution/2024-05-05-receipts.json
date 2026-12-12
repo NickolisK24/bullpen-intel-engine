@@ -1,0 +1,180 @@
+[
+  {
+    "receipt": 106253,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 130,
+      "provider_lines": 130,
+      "thrown_pitch_rows": 4331,
+      "automatic_calls": 10,
+      "differences": [],
+      "source": {
+        "id": 70679,
+        "sha256": "79d80d527f639909d21657e4e4e2b3ee849f5b45e1b5157fa2fce3645a2ff373",
+        "acquired": "2026-12-12T14:23:46.039233+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4331,
+      "known": {
+        "release_speed": 4330,
+        "effective_speed": 4331,
+        "release_spin_rate": 4331,
+        "spin_axis": 4331,
+        "pfx_x": 4331,
+        "pfx_z": 4331,
+        "release_pos_x": 4331,
+        "release_pos_y": 4331,
+        "release_pos_z": 4331,
+        "release_extension": 4331,
+        "plate_x": 4331,
+        "plate_z": 4331,
+        "sz_top": 4331,
+        "sz_bot": 4331,
+        "arm_angle": 4329,
+        "api_break_z_with_gravity": 4331,
+        "api_break_x_arm": 4331
+      },
+      "agreed": {
+        "pitch_type": 4325,
+        "release_speed": 4330
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 745587,
+          "pa": 40,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 70658,
+          "fields": {
+            "release_speed": {
+              "status": "disagreement",
+              "official": 90.9,
+              "savant": "90.8"
+            }
+          }
+        },
+        {
+          "game_pk": 746395,
+          "pa": 37,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 70670,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SI",
+              "savant": "CH"
+            }
+          }
+        },
+        {
+          "game_pk": 746395,
+          "pa": 45,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 70670,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SI",
+              "savant": "CH"
+            }
+          }
+        },
+        {
+          "game_pk": 746395,
+          "pa": 45,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 70670,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FS",
+              "savant": "CH"
+            }
+          }
+        },
+        {
+          "game_pk": 746395,
+          "pa": 45,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 70670,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FS",
+              "savant": "CH"
+            }
+          }
+        },
+        {
+          "game_pk": 746395,
+          "pa": 55,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 70670,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "ST"
+            }
+          }
+        },
+        {
+          "game_pk": 746395,
+          "pa": 55,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 70670,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "ST"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745103,
+          45,
+          4,
+          3
+        ],
+        [
+          745103,
+          45,
+          5,
+          4
+        ],
+        [
+          745103,
+          45,
+          6,
+          5
+        ]
+      ],
+      "final_sources": [
+        70649,
+        70651,
+        70653,
+        70655,
+        70657,
+        70659,
+        70661,
+        70663,
+        70665,
+        70667,
+        70669,
+        70671,
+        70673,
+        70675,
+        70677
+      ]
+    }
+  }
+]

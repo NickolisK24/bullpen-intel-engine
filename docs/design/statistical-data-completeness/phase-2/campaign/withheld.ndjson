@@ -182,3 +182,7 @@
 {"day": "2024-04-21", "game": 746572, "reason": "Unqualified game participant or inconsistent official line: 746572"}
 {"day": "2024-04-22", "game": 745519, "reason": "Retained source refused"}
 {"day": "2024-04-23", "games": [744863, 745026, 745102, 745193, 745348, 745516, 745754, 745917, 746246, 746321, 746566, 746647, 746722, 746888, 747130], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2024-05-07", "games": [744859, 745095, 745186, 745508, 745586, 745668, 745752, 745915, 746147, 746315, 746559, 746638, 746718, 746885, 747126], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2024-05-11", "games": [744943, 745096, 745262, 745344, 745422, 745505, 745828, 745994, 746069, 746232, 746480, 746554, 746797, 746963, 747041], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2024-05-17", "games": [744934, 745016, 745178, 745335, 745579, 745747, 746065, 746148, 746310, 746388, 746641, 746878, 747037, 747122, 747201], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2024-05-20", "games": [744857, 744935, 745093, 745181, 745746, 746066, 746146, 746307, 746390, 746637, 747119, 747121], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
