@@ -12846,6 +12846,21 @@
    824921
   ]
  },
+ "2026-06-06": {
+  "missing_official": [
+   {
+    "game": 823539,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   823539
+  ],
+  "planned_games": 14,
+  "schedule": 8405,
+  "withheld_planned_games": []
+ },
  "2026-06-11": {
   "missing_official": [],
   "official_games": 8,
@@ -12855,6 +12870,53 @@
   "planned_games": 7,
   "schedule": 8355,
   "withheld_planned_games": []
+ },
+ "2026-06-14": {
+  "missing_official": [
+   {
+    "game": 824424,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   824424
+  ],
+  "planned_games": 14,
+  "schedule": 8272,
+  "withheld_planned_games": []
+ },
+ "2026-06-16": {
+  "missing_official": [
+   {
+    "game": 824912,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   824912
+  ],
+  "planned_games": 14,
+  "schedule": 8309,
+  "withheld_planned_games": []
+ },
+ "2026-06-17": {
+  "missing_official": [
+   {
+    "game": 824912,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   824912
+  ],
+  "planned_games": 14,
+  "schedule": 8240,
+  "withheld_planned_games": [
+   823044
+  ]
  },
  "2026-06-18": {
   "missing_official": [
@@ -12869,6 +12931,36 @@
   ],
   "planned_games": 8,
   "schedule": 8512,
+  "withheld_planned_games": []
+ },
+ "2026-06-21": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   824664
+  ],
+  "planned_games": 14,
+  "schedule": 8320,
+  "withheld_planned_games": []
+ },
+ "2026-06-22": {
+  "missing_official": [],
+  "official_games": 13,
+  "outside_manifest": [
+   823613
+  ],
+  "planned_games": 12,
+  "schedule": 8239,
+  "withheld_planned_games": []
+ },
+ "2026-06-25": {
+  "missing_official": [],
+  "official_games": 9,
+  "outside_manifest": [
+   823042
+  ],
+  "planned_games": 8,
+  "schedule": 8366,
   "withheld_planned_games": []
  },
  "2026-07-07": {
