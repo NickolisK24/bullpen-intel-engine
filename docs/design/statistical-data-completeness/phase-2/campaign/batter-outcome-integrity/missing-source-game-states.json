@@ -656,13 +656,6 @@
    "distinct_session": null,
    "official_date": "2023-04-16",
    "official_state": "Final"
-  },
-  "718558": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2023-07-24",
-   "official_state": "Postponed"
   }
  },
  "2023-04-17": {
@@ -1283,13 +1276,6 @@
    "distinct_session": null,
    "official_date": "2023-05-02",
    "official_state": "Final"
-  },
-  "718348": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2023-05-03",
-   "official_state": "Postponed"
   }
  },
  "2023-05-03": {
@@ -2709,13 +2695,6 @@
    "official_date": "2023-06-08",
    "official_state": "Final"
   },
-  "717847": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2023-06-22",
-   "official_state": "Postponed"
-  },
   "717848": {
    "abstract_state": "Final",
    "competition": "R",
@@ -2907,13 +2886,6 @@
    "distinct_session": null,
    "official_date": "2023-06-13",
    "official_state": "Final"
-  },
-  "717784": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2023-06-14",
-   "official_state": "Postponed"
   },
   "717787": {
    "abstract_state": "Final",
@@ -4553,13 +4525,6 @@
    "distinct_session": null,
    "official_date": "2023-07-26",
    "official_state": "Final"
-  },
-  "717247": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2023-07-27",
-   "official_state": "Postponed"
   },
   "717248": {
    "abstract_state": "Final",
@@ -7720,33 +7685,9 @@
  "2024-03-28": {},
  "2024-04-02": {},
  "2024-04-03": {},
- "2024-04-07": {
-  "745927": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2024-08-09",
-   "official_state": "Postponed"
-  }
- },
- "2024-04-10": {
-  "747139": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2024-09-30",
-   "official_state": "Postponed"
-  }
- },
- "2024-04-11": {
-  "746490": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2024-04-13",
-   "official_state": "Postponed"
-  }
- },
+ "2024-04-07": {},
+ "2024-04-10": {},
+ "2024-04-11": {},
  "2024-04-12": {},
  "2024-04-16": {},
  "2024-04-18": {},
@@ -7764,15 +7705,7 @@
  "2024-04-29": {},
  "2024-05-08": {},
  "2024-05-13": {},
- "2024-05-14": {
-  "747039": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2024-07-29",
-   "official_state": "Postponed"
-  }
- },
+ "2024-05-14": {},
  "2024-05-18": {},
  "2024-05-21": {
   "745180": {
@@ -7792,34 +7725,10 @@
    "official_state": "Final"
   }
  },
- "2024-05-24": {
-  "745175": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2024-07-13",
-   "official_state": "Postponed"
-  }
- },
- "2024-05-27": {
-  "745816": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2024-05-28",
-   "official_state": "Postponed"
-  }
- },
+ "2024-05-24": {},
+ "2024-05-27": {},
  "2024-05-28": {},
- "2024-06-05": {
-  "746628": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2024-08-26",
-   "official_state": "Postponed"
-  }
- },
+ "2024-06-05": {},
  "2024-06-15": {},
  "2024-06-25": {},
  "2024-06-26": {
@@ -7868,15 +7777,7 @@
  "2024-09-06": {},
  "2024-09-21": {},
  "2024-09-25": {},
- "2024-09-26": {
-  "747139": {
-   "abstract_state": "Final",
-   "competition": "R",
-   "distinct_session": null,
-   "official_date": "2024-09-30",
-   "official_state": "Postponed"
-  }
- },
+ "2024-09-26": {},
  "2024-09-29": {
   "746577": {
    "abstract_state": "Final",
@@ -8119,7 +8020,16 @@
    "official_state": "Final"
   }
  },
+ "2025-04-05": {},
+ "2025-04-06": {},
+ "2025-04-11": {},
+ "2025-04-18": {},
  "2025-04-20": {},
+ "2025-04-23": {},
+ "2025-04-25": {},
+ "2025-04-26": {},
+ "2025-04-29": {},
+ "2025-05-03": {},
  "2025-05-05": {
   "778046": {
    "abstract_state": "Final",

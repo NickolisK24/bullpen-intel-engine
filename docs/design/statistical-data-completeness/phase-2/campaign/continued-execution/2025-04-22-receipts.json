@@ -1,0 +1,111 @@
+[
+  {
+    "receipt": 106900,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 130,
+      "provider_lines": 130,
+      "thrown_pitch_rows": 4444,
+      "automatic_calls": 20,
+      "differences": [],
+      "source": {
+        "id": 74386,
+        "sha256": "ff3689e36aacd8bb524bb11add41cd5a954e143675b23a8a02f40a5dfc431f1f",
+        "acquired": "2026-12-12T19:12:46.507689+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4444,
+      "known": {
+        "release_speed": 4444,
+        "effective_speed": 4442,
+        "release_spin_rate": 4444,
+        "spin_axis": 4444,
+        "pfx_x": 4444,
+        "pfx_z": 4444,
+        "release_pos_x": 4444,
+        "release_pos_y": 4444,
+        "release_pos_z": 4444,
+        "release_extension": 4442,
+        "plate_x": 4444,
+        "plate_z": 4444,
+        "sz_top": 4444,
+        "sz_bot": 4444,
+        "arm_angle": 4442,
+        "api_break_z_with_gravity": 4444,
+        "api_break_x_arm": 4444
+      },
+      "agreed": {
+        "pitch_type": 4444,
+        "release_speed": 4444
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          778222,
+          33,
+          4,
+          3
+        ],
+        [
+          778224,
+          50,
+          2,
+          1
+        ],
+        [
+          778224,
+          50,
+          3,
+          2
+        ],
+        [
+          778224,
+          50,
+          4,
+          3
+        ],
+        [
+          778224,
+          50,
+          5,
+          4
+        ],
+        [
+          778224,
+          50,
+          6,
+          5
+        ],
+        [
+          778224,
+          50,
+          7,
+          6
+        ],
+        [
+          778224,
+          50,
+          8,
+          7
+        ]
+      ],
+      "final_sources": [
+        74356,
+        74358,
+        74360,
+        74362,
+        74364,
+        74366,
+        74368,
+        74370,
+        74372,
+        74374,
+        74376,
+        74378,
+        74380,
+        74382,
+        74384
+      ]
+    }
+  }
+]

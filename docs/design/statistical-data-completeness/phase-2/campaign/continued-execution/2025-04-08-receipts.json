@@ -1,0 +1,105 @@
+[
+  {
+    "receipt": 106843,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 128,
+      "provider_lines": 128,
+      "thrown_pitch_rows": 4327,
+      "automatic_calls": 27,
+      "differences": [],
+      "source": {
+        "id": 73981,
+        "sha256": "1ede45e2c7d800a8ddd8d853210f7270f889dec6e9b91dcb74d0a9ce01caf1ba",
+        "acquired": "2026-12-12T18:53:52.484073+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4327,
+      "known": {
+        "release_speed": 4327,
+        "effective_speed": 4325,
+        "release_spin_rate": 4326,
+        "spin_axis": 4326,
+        "pfx_x": 4327,
+        "pfx_z": 4327,
+        "release_pos_x": 4327,
+        "release_pos_y": 4327,
+        "release_pos_z": 4327,
+        "release_extension": 4325,
+        "plate_x": 4327,
+        "plate_z": 4327,
+        "sz_top": 4327,
+        "sz_bot": 4327,
+        "arm_angle": 4245,
+        "api_break_z_with_gravity": 4327,
+        "api_break_x_arm": 4327
+      },
+      "agreed": {
+        "pitch_type": 4327,
+        "release_speed": 4327
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          778402,
+          28,
+          5,
+          4
+        ],
+        [
+          778404,
+          63,
+          3,
+          2
+        ],
+        [
+          778404,
+          63,
+          4,
+          3
+        ],
+        [
+          778407,
+          54,
+          2,
+          1
+        ],
+        [
+          778407,
+          54,
+          3,
+          2
+        ],
+        [
+          778407,
+          54,
+          4,
+          3
+        ],
+        [
+          778407,
+          57,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        73951,
+        73953,
+        73955,
+        73957,
+        73959,
+        73961,
+        73963,
+        73965,
+        73967,
+        73969,
+        73971,
+        73973,
+        73975,
+        73977,
+        73979
+      ]
+    }
+  }
+]

@@ -1,0 +1,176 @@
+{
+ "date": "2025-04-27",
+ "official_partitions": [
+  [
+   778136,
+   778144,
+   778145,
+   778146,
+   778147,
+   778148,
+   778149,
+   778150
+  ],
+  [
+   778151,
+   778152,
+   778153,
+   778155,
+   778156,
+   778157,
+   778158,
+   778170
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  106933,
+  106935
+ ],
+ "source": {
+  "id": 74704,
+  "sha256": "45918df95934d5be6309a91fcaf6bf2fab5d388e3b9132eb62a7908d9e93b923",
+  "acquired": "2026-12-12T19:33:22.151280+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 135,
+  "provider_lines": 135,
+  "thrown_pitch_rows": 4687,
+  "automatic_calls": 3,
+  "differences": [],
+  "source": {
+   "id": 74704,
+   "sha256": "45918df95934d5be6309a91fcaf6bf2fab5d388e3b9132eb62a7908d9e93b923",
+   "acquired": "2026-12-12T19:33:22.151280+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 4687,
+  "known": {
+   "release_speed": 4686,
+   "effective_speed": 4687,
+   "release_spin_rate": 4687,
+   "spin_axis": 4687,
+   "pfx_x": 4554,
+   "pfx_z": 4687,
+   "release_pos_x": 4687,
+   "release_pos_y": 4687,
+   "release_pos_z": 4687,
+   "release_extension": 4687,
+   "plate_x": 4687,
+   "plate_z": 4687,
+   "sz_top": 4687,
+   "sz_bot": 4687,
+   "arm_angle": 4685,
+   "api_break_z_with_gravity": 4554,
+   "api_break_x_arm": 4554
+  },
+  "agreed": {
+   "pitch_type": 4686,
+   "release_speed": 4686
+  },
+  "field_exceptions": [
+   {
+    "game_pk": 778149,
+    "pa": 73,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 74685,
+    "fields": {
+     "pitch_type": {
+      "status": "disagreement",
+      "official": "FF",
+      "savant": "PO"
+     }
+    }
+   },
+   {
+    "game_pk": 778158,
+    "pa": 10,
+    "savant_ordinal": 1,
+    "official_ordinal": 1,
+    "official_source": 74701,
+    "fields": {
+     "release_speed": {
+      "status": "disagreement",
+      "official": 93.1,
+      "savant": "93"
+     }
+    }
+   }
+  ],
+  "automatic_call_ordinal_adjustments": [
+   [
+    778136,
+    35,
+    2,
+    1
+   ],
+   [
+    778136,
+    35,
+    3,
+    2
+   ],
+   [
+    778136,
+    35,
+    4,
+    3
+   ],
+   [
+    778136,
+    35,
+    5,
+    4
+   ],
+   [
+    778150,
+    10,
+    7,
+    6
+   ],
+   [
+    778170,
+    48,
+    2,
+    1
+   ],
+   [
+    778170,
+    48,
+    3,
+    2
+   ],
+   [
+    778170,
+    48,
+    4,
+    3
+   ]
+  ],
+  "final_sources": [
+   74672,
+   74674,
+   74676,
+   74678,
+   74680,
+   74682,
+   74684,
+   74686,
+   74688,
+   74690,
+   74692,
+   74694,
+   74696,
+   74698,
+   74700,
+   74702
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2025-04-27",
+  "provider_source_id": 74704,
+  "provider_sha256": "5aaab5dbb32a393c8023cc71317b22d91c6e042ebfadac9ad5b33e54d1d0db14",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}
