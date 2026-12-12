@@ -7866,6 +7866,8 @@
   }
  },
  "2024-09-06": {},
+ "2024-09-21": {},
+ "2024-09-25": {},
  "2024-09-26": {
   "747139": {
    "abstract_state": "Final",
@@ -7873,6 +7875,31 @@
    "distinct_session": null,
    "official_date": "2024-09-30",
    "official_state": "Postponed"
+  }
+ },
+ "2024-09-29": {
+  "746577": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": null,
+   "official_date": "2024-09-29",
+   "official_state": "Cancelled"
+  }
+ },
+ "2024-10-01": {
+  "775340": {
+   "abstract_state": "Final",
+   "competition": "F",
+   "distinct_session": null,
+   "official_date": "2024-10-01",
+   "official_state": "Final"
+  },
+  "775343": {
+   "abstract_state": "Final",
+   "competition": "F",
+   "distinct_session": null,
+   "official_date": "2024-10-01",
+   "official_state": "Final"
   }
  },
  "2025-04-20": {},

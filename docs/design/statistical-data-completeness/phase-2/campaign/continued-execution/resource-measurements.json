@@ -353,11 +353,16 @@
     "2024-09-18",
     "2024-09-19",
     "2024-09-20",
+    "2024-09-21",
     "2024-09-22",
     "2024-09-24",
+    "2024-09-25",
     "2024-09-26",
     "2024-09-27",
     "2024-09-28",
+    "2024-09-29",
+    "2024-09-30",
+    "2024-10-01",
     "2024-10-14",
     "2024-10-17",
     "2024-10-25",
@@ -617,46 +622,46 @@
     "2026-08-26"
   ],
   "requests": {
-    "box": 5879,
-    "pbp": 7149,
-    "savant": 381
+    "box": 5919,
+    "pbp": 7195,
+    "savant": 382
   },
-  "provider_wire_bytes": 1882456345,
-  "provider_decoded_bytes": 6163356022,
-  "metered_database_socket_rx_bytes": 14056184946,
-  "sum_database_size_delta_bytes": 4383342592,
-  "wal_movement_bytes": 14366443888,
-  "temp_write_delta": 71327442165,
-  "successful_projection_cpu_seconds": 3333.8161450000007,
+  "provider_wire_bytes": 1888572817,
+  "provider_decoded_bytes": 6197392092,
+  "metered_database_socket_rx_bytes": 14138637611,
+  "sum_database_size_delta_bytes": 4408827904,
+  "wal_movement_bytes": 14447425448,
+  "temp_write_delta": 71829924098,
+  "successful_projection_cpu_seconds": 3352.864973,
   "operator_max_rss_bytes": 233275392,
-  "sum_batch_wall_seconds": 85563.2581488908,
+  "sum_batch_wall_seconds": 86127.240538824,
   "relations": {
     "payloads": {
-      "heap_toast": 2426757120,
-      "index": 1564672
+      "heap_toast": 2438889472,
+      "index": 1572864
     },
     "fetches": {
-      "heap_toast": 4947968,
-      "index": 5857280
+      "heap_toast": 5029888,
+      "index": 5971968
     },
     "game_pitch_events": {
-      "heap_toast": 1432723456,
-      "index": 264413184
+      "heap_toast": 1441931264,
+      "index": 266027008
     },
     "game_play_by_play_events": {
-      "heap_toast": 119562240,
-      "index": 58900480
+      "heap_toast": 120381440,
+      "index": 59195392
     },
     "play_by_play_processed_games": {
-      "heap_toast": 2826240,
-      "index": 688128
+      "heap_toast": 2850816,
+      "index": 696320
     },
     "sync_runs": {
-      "heap_toast": 10240000,
+      "heap_toast": 10289152,
       "index": 851968
     }
   },
-  "public_requests": 28276,
+  "public_requests": 28460,
   "median_public_latency_ms": 119.1,
   "max_public_latency_ms": 1795.7
 }
