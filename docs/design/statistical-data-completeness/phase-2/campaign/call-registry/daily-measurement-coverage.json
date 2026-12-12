@@ -95,6 +95,11 @@
           "source": 52642
         },
         {
+          "day": "2024-07-08",
+          "receipt": 105764,
+          "source": 67296
+        },
+        {
           "day": "2024-07-21",
           "receipt": 102806,
           "source": 52706
@@ -103,6 +108,11 @@
           "day": "2024-07-22",
           "receipt": 102808,
           "source": 52732
+        },
+        {
+          "day": "2024-07-25",
+          "receipt": 105766,
+          "source": 67313
         },
         {
           "day": "2024-07-26",
@@ -1075,34 +1085,34 @@
           "source": 62013
         }
       ],
-      "official_thrown": 810553,
-      "automatic_excluded": 2760,
+      "official_thrown": 814834,
+      "automatic_excluded": 2770,
       "known": {
-        "release_speed": 809967,
-        "effective_speed": 809499,
-        "release_spin_rate": 807269,
-        "spin_axis": 807268,
-        "pfx_x": 810017,
-        "pfx_z": 810017,
-        "release_pos_x": 810019,
-        "release_pos_y": 810019,
-        "release_pos_z": 810019,
-        "release_extension": 809721,
-        "plate_x": 810021,
-        "plate_z": 810021,
-        "sz_top": 810021,
-        "sz_bot": 810021,
-        "arm_angle": 807855,
-        "api_break_z_with_gravity": 810017,
-        "api_break_x_arm": 810017
+        "release_speed": 814247,
+        "effective_speed": 813780,
+        "release_spin_rate": 811549,
+        "spin_axis": 811548,
+        "pfx_x": 814298,
+        "pfx_z": 814298,
+        "release_pos_x": 814300,
+        "release_pos_y": 814300,
+        "release_pos_z": 814300,
+        "release_extension": 814002,
+        "plate_x": 814302,
+        "plate_z": 814302,
+        "sz_top": 814302,
+        "sz_bot": 814302,
+        "arm_angle": 812136,
+        "api_break_z_with_gravity": 814298,
+        "api_break_x_arm": 814298
       },
       "agreed": {
-        "pitch_type": 809926,
-        "release_speed": 809967
+        "pitch_type": 814206,
+        "release_speed": 814247
       },
       "measurement_exceptions": {
-        "release_speed_disagreement": 51,
-        "pitch_type_disagreement": 95,
+        "release_speed_disagreement": 52,
+        "pitch_type_disagreement": 96,
         "pitch_type_missing": 532,
         "release_speed_missing": 535
       }

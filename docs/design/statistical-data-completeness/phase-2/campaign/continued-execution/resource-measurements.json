@@ -167,9 +167,11 @@
     "2024-06-27",
     "2024-06-28",
     "2024-07-05",
+    "2024-07-08",
     "2024-07-10",
     "2024-07-21",
     "2024-07-22",
+    "2024-07-25",
     "2024-07-26",
     "2024-07-28",
     "2024-07-31",
@@ -451,46 +453,46 @@
     "2026-08-26"
   ],
   "requests": {
-    "box": 4010,
-    "pbp": 5261,
-    "savant": 301
+    "box": 4025,
+    "pbp": 5276,
+    "savant": 303
   },
-  "provider_wire_bytes": 1437052314,
-  "provider_decoded_bytes": 4552309826,
-  "metered_database_socket_rx_bytes": 10333261355,
-  "sum_database_size_delta_bytes": 3224723456,
-  "wal_movement_bytes": 10647014568,
-  "temp_write_delta": 51537534579,
-  "successful_projection_cpu_seconds": 2474.523016999998,
+  "provider_wire_bytes": 1441841848,
+  "provider_decoded_bytes": 4566182253,
+  "metered_database_socket_rx_bytes": 10363093890,
+  "sum_database_size_delta_bytes": 3234324480,
+  "wal_movement_bytes": 10714540160,
+  "temp_write_delta": 51795209934,
+  "successful_projection_cpu_seconds": 2482.036052999998,
   "operator_max_rss_bytes": 232198144,
-  "sum_batch_wall_seconds": 62740.88583492034,
+  "sum_batch_wall_seconds": 63121.896610172465,
   "relations": {
     "payloads": {
-      "heap_toast": 1812316160,
-      "index": 1155072
+      "heap_toast": 1818066944,
+      "index": 1163264
     },
     "fetches": {
       "heap_toast": 3784704,
       "index": 4423680
     },
     "game_pitch_events": {
-      "heap_toast": 1033142272,
-      "index": 195182592
+      "heap_toast": 1036050432,
+      "index": 195633152
     },
     "game_play_by_play_events": {
-      "heap_toast": 83320832,
-      "index": 41615360
+      "heap_toast": 83582976,
+      "index": 41689088
     },
     "play_by_play_processed_games": {
       "heap_toast": 2088960,
       "index": 499712
     },
     "sync_runs": {
-      "heap_toast": 7077888,
+      "heap_toast": 7102464,
       "index": 671744
     }
   },
-  "public_requests": 20780,
-  "median_public_latency_ms": 122.4,
+  "public_requests": 20840,
+  "median_public_latency_ms": 122.3,
   "max_public_latency_ms": 1795.7
 }

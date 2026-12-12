@@ -4282,5 +4282,23 @@
     "official_throws": 2558,
     "official_pa": 673,
     "wall": 85.8942606159253
+  },
+  {
+    "day": "2024-07-08",
+    "games": 7,
+    "selected_appearances": 50,
+    "selected_throws": 1706,
+    "official_throws": 1943,
+    "official_pa": 522,
+    "wall": 309.98976649704855
+  },
+  {
+    "day": "2024-07-25",
+    "games": 8,
+    "selected_appearances": 60,
+    "selected_throws": 2093,
+    "official_throws": 2338,
+    "official_pa": 588,
+    "wall": 71.0210087550804
   }
 ]
