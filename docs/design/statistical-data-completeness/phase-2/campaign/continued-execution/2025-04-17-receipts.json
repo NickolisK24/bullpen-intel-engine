@@ -1,0 +1,106 @@
+[
+  {
+    "receipt": 105792,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 85,
+      "provider_lines": 85,
+      "thrown_pitch_rows": 2915,
+      "automatic_calls": 7,
+      "differences": [],
+      "source": {
+        "id": 67450,
+        "sha256": "11b4a88cbdf417b2c2dfcd6daeb26353cb65721da6f0ee4a82bc32035534509f",
+        "acquired": "2026-12-12T10:39:43.610598+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 2915,
+      "known": {
+        "release_speed": 2915,
+        "effective_speed": 2915,
+        "release_spin_rate": 2915,
+        "spin_axis": 2915,
+        "pfx_x": 2915,
+        "pfx_z": 2915,
+        "release_pos_x": 2915,
+        "release_pos_y": 2915,
+        "release_pos_z": 2915,
+        "release_extension": 2915,
+        "plate_x": 2915,
+        "plate_z": 2915,
+        "sz_top": 2915,
+        "sz_bot": 2915,
+        "arm_angle": 2914,
+        "api_break_z_with_gravity": 2915,
+        "api_break_x_arm": 2915
+      },
+      "agreed": {
+        "pitch_type": 2915,
+        "release_speed": 2915
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          778279,
+          48,
+          3,
+          2
+        ],
+        [
+          778279,
+          48,
+          4,
+          3
+        ],
+        [
+          778281,
+          23,
+          2,
+          1
+        ],
+        [
+          778281,
+          23,
+          3,
+          2
+        ],
+        [
+          778281,
+          23,
+          4,
+          3
+        ],
+        [
+          778281,
+          23,
+          5,
+          4
+        ],
+        [
+          778281,
+          23,
+          6,
+          5
+        ],
+        [
+          778291,
+          43,
+          2,
+          1
+        ]
+      ],
+      "final_sources": [
+        67430,
+        67432,
+        67434,
+        67436,
+        67438,
+        67440,
+        67442,
+        67444,
+        67446,
+        67448
+      ]
+    }
+  }
+]
