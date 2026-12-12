@@ -8160,6 +8160,76 @@
   }
  },
  "2025-08-18": {},
+ "2025-09-30": {
+  "813072": {
+   "abstract_state": "Final",
+   "competition": "F",
+   "distinct_session": null,
+   "official_date": "2025-09-30",
+   "official_state": "Final"
+  }
+ },
+ "2025-10-01": {
+  "813071": {
+   "abstract_state": "Final",
+   "competition": "F",
+   "distinct_session": null,
+   "official_date": "2025-10-01",
+   "official_state": "Final"
+  }
+ },
+ "2025-10-02": {
+  "813073": {
+   "abstract_state": "Final",
+   "competition": "F",
+   "distinct_session": null,
+   "official_date": "2025-10-02",
+   "official_state": "Final"
+  }
+ },
+ "2025-10-04": {
+  "813047": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2025-10-04",
+   "official_state": "Final"
+  },
+  "813058": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2025-10-04",
+   "official_state": "Final"
+  }
+ },
+ "2025-10-05": {
+  "813057": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2025-10-05",
+   "official_state": "Final"
+  }
+ },
+ "2025-10-07": {
+  "813056": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2025-10-07",
+   "official_state": "Final"
+  }
+ },
+ "2025-10-08": {
+  "813055": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2025-10-08",
+   "official_state": "Final"
+  }
+ },
  "2026-06-11": {},
  "2026-06-18": {
   "824911": {

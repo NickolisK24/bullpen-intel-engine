@@ -12582,6 +12582,148 @@
   "schedule": 8516,
   "withheld_planned_games": []
  },
+ "2025-09-30": {
+  "missing_official": [
+   {
+    "game": 813072,
+    "source": "boxscore"
+   },
+   {
+    "game": 813072,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 4,
+  "outside_manifest": [
+   813072
+  ],
+  "planned_games": 3,
+  "schedule": 8206,
+  "withheld_planned_games": []
+ },
+ "2025-10-01": {
+  "missing_official": [
+   {
+    "game": 813071,
+    "source": "boxscore"
+   },
+   {
+    "game": 813071,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 4,
+  "outside_manifest": [
+   813071
+  ],
+  "planned_games": 3,
+  "schedule": 44058,
+  "withheld_planned_games": []
+ },
+ "2025-10-02": {
+  "missing_official": [
+   {
+    "game": 813073,
+    "source": "boxscore"
+   },
+   {
+    "game": 813073,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 3,
+  "outside_manifest": [
+   813073
+  ],
+  "planned_games": 2,
+  "schedule": 8560,
+  "withheld_planned_games": []
+ },
+ "2025-10-04": {
+  "missing_official": [
+   {
+    "game": 813047,
+    "source": "boxscore"
+   },
+   {
+    "game": 813047,
+    "source": "playByPlay"
+   },
+   {
+    "game": 813058,
+    "source": "boxscore"
+   },
+   {
+    "game": 813058,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 4,
+  "outside_manifest": [
+   813047,
+   813058
+  ],
+  "planned_games": 2,
+  "schedule": 8556,
+  "withheld_planned_games": []
+ },
+ "2025-10-05": {
+  "missing_official": [
+   {
+    "game": 813057,
+    "source": "boxscore"
+   },
+   {
+    "game": 813057,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 2,
+  "outside_manifest": [
+   813057
+  ],
+  "planned_games": 1,
+  "schedule": 44059,
+  "withheld_planned_games": []
+ },
+ "2025-10-07": {
+  "missing_official": [
+   {
+    "game": 813056,
+    "source": "boxscore"
+   },
+   {
+    "game": 813056,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 2,
+  "outside_manifest": [
+   813056
+  ],
+  "planned_games": 1,
+  "schedule": 44061,
+  "withheld_planned_games": []
+ },
+ "2025-10-08": {
+  "missing_official": [
+   {
+    "game": 813055,
+    "source": "boxscore"
+   },
+   {
+    "game": 813055,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 4,
+  "outside_manifest": [
+   813055
+  ],
+  "planned_games": 3,
+  "schedule": 44062,
+  "withheld_planned_games": []
+ },
  "2026-06-11": {
   "missing_official": [],
   "official_games": 8,

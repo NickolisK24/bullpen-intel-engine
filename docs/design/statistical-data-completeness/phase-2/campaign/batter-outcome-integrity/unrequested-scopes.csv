@@ -31,44 +31,14 @@ pbp,2025-10-17,https://statsapi.mlb.com/api/v1/game/813039/playByPlay,813039,awa
 box,2025-10-17,https://statsapi.mlb.com/api/v1/game/813039/boxscore,813039,awaiting game checkpoint
 pbp,2025-10-12,https://statsapi.mlb.com/api/v1/game/813040/playByPlay,813040,awaiting game checkpoint
 box,2025-10-12,https://statsapi.mlb.com/api/v1/game/813040/boxscore,813040,awaiting game checkpoint
-pbp,2025-10-08,https://statsapi.mlb.com/api/v1/game/813041/playByPlay,813041,awaiting game checkpoint
-box,2025-10-08,https://statsapi.mlb.com/api/v1/game/813041/boxscore,813041,awaiting game checkpoint
 pbp,2025-10-09,https://statsapi.mlb.com/api/v1/game/813042/playByPlay,813042,awaiting game checkpoint
 box,2025-10-09,https://statsapi.mlb.com/api/v1/game/813042/boxscore,813042,awaiting game checkpoint
 pbp,2025-10-13,https://statsapi.mlb.com/api/v1/game/813044/playByPlay,813044,awaiting game checkpoint
 box,2025-10-13,https://statsapi.mlb.com/api/v1/game/813044/boxscore,813044,awaiting game checkpoint
 pbp,2025-10-11,https://statsapi.mlb.com/api/v1/game/813046/playByPlay,813046,awaiting game checkpoint
 box,2025-10-11,https://statsapi.mlb.com/api/v1/game/813046/boxscore,813046,awaiting game checkpoint
-pbp,2025-10-06,https://statsapi.mlb.com/api/v1/game/813048/playByPlay,813048,awaiting game checkpoint
-box,2025-10-06,https://statsapi.mlb.com/api/v1/game/813048/boxscore,813048,awaiting game checkpoint
-pbp,2025-10-08,https://statsapi.mlb.com/api/v1/game/813049/playByPlay,813049,awaiting game checkpoint
-box,2025-10-08,https://statsapi.mlb.com/api/v1/game/813049/boxscore,813049,awaiting game checkpoint
 pbp,2025-10-09,https://statsapi.mlb.com/api/v1/game/813050/playByPlay,813050,awaiting game checkpoint
 box,2025-10-09,https://statsapi.mlb.com/api/v1/game/813050/boxscore,813050,awaiting game checkpoint
-pbp,2025-10-04,https://statsapi.mlb.com/api/v1/game/813051/playByPlay,813051,awaiting game checkpoint
-box,2025-10-04,https://statsapi.mlb.com/api/v1/game/813051/boxscore,813051,awaiting game checkpoint
-pbp,2025-10-06,https://statsapi.mlb.com/api/v1/game/813052/playByPlay,813052,awaiting game checkpoint
-box,2025-10-06,https://statsapi.mlb.com/api/v1/game/813052/boxscore,813052,awaiting game checkpoint
-pbp,2025-10-02,https://statsapi.mlb.com/api/v1/game/813059/playByPlay,813059,awaiting game checkpoint
-pbp,2025-10-08,https://statsapi.mlb.com/api/v1/game/813060/playByPlay,813060,awaiting game checkpoint
-box,2025-10-08,https://statsapi.mlb.com/api/v1/game/813060/boxscore,813060,awaiting game checkpoint
-pbp,2025-10-07,https://statsapi.mlb.com/api/v1/game/813061/playByPlay,813061,awaiting game checkpoint
-box,2025-10-07,https://statsapi.mlb.com/api/v1/game/813061/boxscore,813061,awaiting game checkpoint
-pbp,2025-10-05,https://statsapi.mlb.com/api/v1/game/813062/playByPlay,813062,awaiting game checkpoint
-box,2025-10-05,https://statsapi.mlb.com/api/v1/game/813062/boxscore,813062,awaiting game checkpoint
-pbp,2025-10-04,https://statsapi.mlb.com/api/v1/game/813063/playByPlay,813063,awaiting game checkpoint
-pbp,2025-10-01,https://statsapi.mlb.com/api/v1/game/813064/playByPlay,813064,awaiting game checkpoint
-box,2025-10-01,https://statsapi.mlb.com/api/v1/game/813064/boxscore,813064,awaiting game checkpoint
-pbp,2025-10-02,https://statsapi.mlb.com/api/v1/game/813065/playByPlay,813065,awaiting game checkpoint
-box,2025-10-02,https://statsapi.mlb.com/api/v1/game/813065/boxscore,813065,awaiting game checkpoint
-pbp,2025-09-30,https://statsapi.mlb.com/api/v1/game/813066/playByPlay,813066,awaiting game checkpoint
-box,2025-09-30,https://statsapi.mlb.com/api/v1/game/813066/boxscore,813066,awaiting game checkpoint
-pbp,2025-10-01,https://statsapi.mlb.com/api/v1/game/813068/playByPlay,813068,awaiting game checkpoint
-box,2025-10-01,https://statsapi.mlb.com/api/v1/game/813068/boxscore,813068,awaiting game checkpoint
-pbp,2025-09-30,https://statsapi.mlb.com/api/v1/game/813069/playByPlay,813069,awaiting game checkpoint
-pbp,2025-10-01,https://statsapi.mlb.com/api/v1/game/813070/playByPlay,813070,awaiting game checkpoint
-box,2025-10-01,https://statsapi.mlb.com/api/v1/game/813070/boxscore,813070,awaiting game checkpoint
-pbp,2025-09-30,https://statsapi.mlb.com/api/v1/game/813074/playByPlay,813074,awaiting game checkpoint
 pbp,2026-07-28,https://statsapi.mlb.com/api/v1/game/822703/playByPlay,822703,awaiting game checkpoint
 pbp,2026-07-27,https://statsapi.mlb.com/api/v1/game/822705/playByPlay,822705,awaiting game checkpoint
 pbp,2026-07-10,https://statsapi.mlb.com/api/v1/game/822709/playByPlay,822709,awaiting game checkpoint
@@ -839,14 +809,13 @@ savant,2025-07-25,https://baseballsavant.mlb.com/statcast_search/csv?all=true&ga
 savant,2025-08-02,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-08-02&game_date_lt=2025-08-02&player_type=pitcher&type=details,,official sources missing from complete date
 savant,2025-08-03,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-08-03&game_date_lt=2025-08-03&player_type=pitcher&type=details,,official sources missing from complete date
 savant,2025-08-18,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-08-18&game_date_lt=2025-08-18&player_type=pitcher&type=details,,withheld_dated_schedule_postponement
-savant,2025-09-30,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-09-30&game_date_lt=2025-09-30&player_type=pitcher&type=details,,awaiting remaining game checkpoints
-savant,2025-10-01,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-01&game_date_lt=2025-10-01&player_type=pitcher&type=details,,awaiting remaining game checkpoints
-savant,2025-10-02,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-02&game_date_lt=2025-10-02&player_type=pitcher&type=details,,awaiting remaining game checkpoints
-savant,2025-10-04,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-04&game_date_lt=2025-10-04&player_type=pitcher&type=details,,awaiting remaining game checkpoints
-savant,2025-10-05,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-05&game_date_lt=2025-10-05&player_type=pitcher&type=details,,awaiting remaining game checkpoints
-savant,2025-10-06,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-06&game_date_lt=2025-10-06&player_type=pitcher&type=details,,awaiting remaining game checkpoints
-savant,2025-10-07,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-07&game_date_lt=2025-10-07&player_type=pitcher&type=details,,awaiting remaining game checkpoints
-savant,2025-10-08,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-08&game_date_lt=2025-10-08&player_type=pitcher&type=details,,awaiting remaining game checkpoints
+savant,2025-09-30,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-09-30&game_date_lt=2025-09-30&player_type=pitcher&type=details,,official sources missing from complete date
+savant,2025-10-01,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-01&game_date_lt=2025-10-01&player_type=pitcher&type=details,,official sources missing from complete date
+savant,2025-10-02,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-02&game_date_lt=2025-10-02&player_type=pitcher&type=details,,official sources missing from complete date
+savant,2025-10-04,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-04&game_date_lt=2025-10-04&player_type=pitcher&type=details,,official sources missing from complete date
+savant,2025-10-05,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-05&game_date_lt=2025-10-05&player_type=pitcher&type=details,,official sources missing from complete date
+savant,2025-10-07,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-07&game_date_lt=2025-10-07&player_type=pitcher&type=details,,official sources missing from complete date
+savant,2025-10-08,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-08&game_date_lt=2025-10-08&player_type=pitcher&type=details,,official sources missing from complete date
 savant,2025-10-09,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-09&game_date_lt=2025-10-09&player_type=pitcher&type=details,,awaiting remaining game checkpoints
 savant,2025-10-11,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-11&game_date_lt=2025-10-11&player_type=pitcher&type=details,,awaiting remaining game checkpoints
 savant,2025-10-12,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-12&game_date_lt=2025-10-12&player_type=pitcher&type=details,,awaiting remaining game checkpoints
