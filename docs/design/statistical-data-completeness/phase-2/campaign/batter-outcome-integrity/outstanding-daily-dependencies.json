@@ -12532,6 +12532,56 @@
   "schedule": 35988,
   "withheld_planned_games": []
  },
+ "2025-08-02": {
+  "missing_official": [
+   {
+    "game": 776907,
+    "source": "boxscore"
+   },
+   {
+    "game": 776907,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   776907
+  ],
+  "planned_games": 14,
+  "schedule": 35990,
+  "withheld_planned_games": [
+   776904
+  ]
+ },
+ "2025-08-03": {
+  "missing_official": [
+   {
+    "game": 776907,
+    "source": "boxscore"
+   },
+   {
+    "game": 776907,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   776907
+  ],
+  "planned_games": 14,
+  "schedule": 8552,
+  "withheld_planned_games": []
+ },
+ "2025-08-18": {
+  "missing_official": [],
+  "official_games": 13,
+  "outside_manifest": [
+   776691
+  ],
+  "planned_games": 12,
+  "schedule": 8516,
+  "withheld_planned_games": []
+ },
  "2026-06-11": {
   "missing_official": [],
   "official_games": 8,
