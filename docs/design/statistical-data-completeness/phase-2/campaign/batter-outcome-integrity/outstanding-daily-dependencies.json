@@ -9145,6 +9145,16 @@
   "schedule": 8442,
   "withheld_planned_games": []
  },
+ "2025-07-10": {
+  "missing_official": [],
+  "official_games": 11,
+  "outside_manifest": [
+   777164
+  ],
+  "planned_games": 10,
+  "schedule": 8323,
+  "withheld_planned_games": []
+ },
  "2026-07-11": {
   "missing_official": [],
   "official_games": 16,

@@ -162,3 +162,5 @@
 {"day": "2024-05-30", "games": [745081, 745249, 745819, 745898, 745985, 746225, 746954, 747114], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
 {"day": "2024-06-06", "games": [744844, 744923, 745174, 745408, 745495, 745657, 745738, 746631, 746707, 746784], "reason": "Ambiguous automatic-call participant", "scope": "combined"}
 {"day": "2024-08-01", "games": [746196, 746442, 746607, 746849, 747092], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2025-06-12", "games": [777532, 777533, 777534, 777536, 777540, 777541, 777544, 777546], "reason": "Unqualified game participant or inconsistent official line: 777532", "scope": "combined"}
+{"day": "2025-06-12", "game": 777532, "reason": "Unqualified game participant or inconsistent official line: 777532"}
