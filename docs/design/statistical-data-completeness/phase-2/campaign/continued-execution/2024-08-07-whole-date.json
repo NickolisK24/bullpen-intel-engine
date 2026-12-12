@@ -1,0 +1,27 @@
+{
+ "date": "2024-08-07",
+ "official_partitions": [
+  [
+   744822,
+   744903,
+   744981,
+   745142,
+   745223,
+   745469,
+   745630,
+   745709,
+   745713
+  ],
+  [
+   746031,
+   746115,
+   746272,
+   746521,
+   746602,
+   746604,
+   747085
+  ]
+ ],
+ "status": "withheld",
+ "reason": "Full official slate requires all game projections"
+}

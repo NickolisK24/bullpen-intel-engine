@@ -1,0 +1,1 @@
+projector, superuser, RLS bypass, create roles, table owner membership, RLS enabled ('baseballos_v3_projector', False, False, False, False, True)
