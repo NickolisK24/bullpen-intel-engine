@@ -588,12 +588,14 @@
     "2025-10-29",
     "2025-10-31",
     "2025-11-01",
+    "2026-03-25",
     "2026-03-26",
     "2026-03-28",
     "2026-03-30",
     "2026-03-31",
     "2026-04-01",
     "2026-04-02",
+    "2026-04-03",
     "2026-04-04",
     "2026-04-05",
     "2026-04-06",
@@ -613,6 +615,7 @@
     "2026-04-20",
     "2026-04-21",
     "2026-04-22",
+    "2026-04-23",
     "2026-04-24",
     "2026-04-25",
     "2026-04-26",
@@ -623,6 +626,7 @@
     "2026-05-01",
     "2026-05-02",
     "2026-05-03",
+    "2026-05-04",
     "2026-05-05",
     "2026-05-06",
     "2026-05-07",
@@ -689,15 +693,21 @@
     "2026-07-07",
     "2026-07-08",
     "2026-07-09",
+    "2026-07-10",
     "2026-07-11",
     "2026-07-12",
+    "2026-07-17",
+    "2026-07-18",
     "2026-07-19",
     "2026-07-20",
+    "2026-07-21",
     "2026-07-22",
     "2026-07-23",
     "2026-07-24",
     "2026-07-25",
     "2026-07-26",
+    "2026-07-27",
+    "2026-07-28",
     "2026-07-29",
     "2026-07-30",
     "2026-07-31",
@@ -729,46 +739,46 @@
     "2026-08-26"
   ],
   "requests": {
-    "box": 6766,
-    "pbp": 8162,
+    "box": 6789,
+    "pbp": 8244,
     "savant": 432
   },
-  "provider_wire_bytes": 2078511529,
-  "provider_decoded_bytes": 6978651596,
-  "metered_database_socket_rx_bytes": 16033904853,
-  "sum_database_size_delta_bytes": 4931387392,
-  "wal_movement_bytes": 16787293136,
-  "temp_write_delta": 82260657528,
-  "successful_projection_cpu_seconds": 3805.8986700000005,
+  "provider_wire_bytes": 2087699742,
+  "provider_decoded_bytes": 7031047623,
+  "metered_database_socket_rx_bytes": 16170246611,
+  "sum_database_size_delta_bytes": 4973527040,
+  "wal_movement_bytes": 16955986584,
+  "temp_write_delta": 83330332752,
+  "successful_projection_cpu_seconds": 3850.8825459999994,
   "operator_max_rss_bytes": 237539328,
-  "sum_batch_wall_seconds": 98421.4372156387,
+  "sum_batch_wall_seconds": 99471.16196888161,
   "relations": {
     "payloads": {
-      "heap_toast": 2729074688,
-      "index": 1761280
+      "heap_toast": 2748661760,
+      "index": 1802240
     },
     "fetches": {
-      "heap_toast": 5791744,
-      "index": 7086080
+      "heap_toast": 5808128,
+      "index": 7102464
     },
     "game_pitch_events": {
-      "heap_toast": 1609187328,
-      "index": 296714240
+      "heap_toast": 1628405760,
+      "index": 299327488
     },
     "game_play_by_play_events": {
       "heap_toast": 135274496,
       "index": 66502656
     },
     "play_by_play_processed_games": {
-      "heap_toast": 3293184,
+      "heap_toast": 3317760,
       "index": 753664
     },
     "sync_runs": {
-      "heap_toast": 12722176,
+      "heap_toast": 12836864,
       "index": 974848
     }
   },
-  "public_requests": 32296,
-  "median_public_latency_ms": 118.4,
+  "public_requests": 32596,
+  "median_public_latency_ms": 118.3,
   "max_public_latency_ms": 1795.7
 }

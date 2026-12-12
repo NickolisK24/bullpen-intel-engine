@@ -1,0 +1,82 @@
+{
+  "2026-04-23": {
+    "parameters": {
+      "endDate": "2026-04-23",
+      "sportId": 1,
+      "startDate": "2026-04-23"
+    },
+    "accepted_source": null,
+    "latest_source": null,
+    "games": {
+      "822745": "no_accepted_daily_schedule",
+      "822912": "no_accepted_daily_schedule",
+      "823233": "no_accepted_daily_schedule",
+      "823639": "no_accepted_daily_schedule",
+      "824288": "no_accepted_daily_schedule",
+      "824368": "no_accepted_daily_schedule",
+      "824689": "no_accepted_daily_schedule",
+      "824770": "no_accepted_daily_schedule",
+      "825096": "no_accepted_daily_schedule"
+    }
+  },
+  "2026-03-25": {
+    "parameters": {
+      "endDate": "2026-03-25",
+      "sportId": 1,
+      "startDate": "2026-03-25"
+    },
+    "accepted_source": null,
+    "latest_source": null,
+    "games": {
+      "823244": "no_accepted_daily_schedule"
+    }
+  },
+  "2026-04-03": {
+    "parameters": {
+      "endDate": "2026-04-03",
+      "sportId": 1,
+      "startDate": "2026-04-03"
+    },
+    "accepted_source": null,
+    "latest_source": null,
+    "games": {
+      "822758": "no_accepted_daily_schedule",
+      "822919": "no_accepted_daily_schedule",
+      "823240": "no_accepted_daily_schedule",
+      "823406": "no_accepted_daily_schedule",
+      "823568": "no_accepted_daily_schedule",
+      "823732": "no_accepted_daily_schedule",
+      "824056": "no_accepted_daily_schedule",
+      "824299": "no_accepted_daily_schedule",
+      "824377": "no_accepted_daily_schedule",
+      "824458": "no_accepted_daily_schedule",
+      "824621": "no_accepted_daily_schedule",
+      "824786": "no_accepted_daily_schedule",
+      "825026": "no_accepted_daily_schedule",
+      "825103": "no_accepted_daily_schedule"
+    }
+  },
+  "2026-05-04": {
+    "parameters": {
+      "endDate": "2026-05-04",
+      "sportId": 1,
+      "startDate": "2026-05-04"
+    },
+    "accepted_source": null,
+    "latest_source": null,
+    "games": {
+      "822984": "no_accepted_daily_schedule",
+      "823064": "no_accepted_daily_schedule",
+      "823143": "no_accepted_daily_schedule",
+      "823228": "no_accepted_daily_schedule",
+      "823552": "no_accepted_daily_schedule",
+      "823874": "no_accepted_daily_schedule",
+      "824039": "no_accepted_daily_schedule",
+      "824120": "no_accepted_daily_schedule",
+      "824201": "no_accepted_daily_schedule",
+      "824283": "no_accepted_daily_schedule",
+      "824363": "no_accepted_daily_schedule",
+      "824684": "no_accepted_daily_schedule"
+    }
+  }
+}

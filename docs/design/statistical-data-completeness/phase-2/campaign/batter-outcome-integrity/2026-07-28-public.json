@@ -1,0 +1,36 @@
+[
+  {
+    "game": 823350,
+    "appearances": [
+      {
+        "revision": 34726,
+        "coverage": {
+          "batter_outcome_status": "partial",
+          "batter_sequence": true,
+          "processed_plays": true,
+          "reconciled_pitches": false
+        },
+        "withheld": [
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "game": 823838,
+    "appearances": [
+      {
+        "revision": 34727,
+        "coverage": {
+          "batter_outcome_status": "partial",
+          "batter_sequence": true,
+          "processed_plays": true,
+          "reconciled_pitches": false
+        },
+        "withheld": [
+          27
+        ]
+      }
+    ]
+  }
+]

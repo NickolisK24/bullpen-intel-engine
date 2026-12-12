@@ -218,3 +218,50 @@
 {"day": "2026-05-24", "game": 824921, "reason": "Unqualified game participant or inconsistent official line: 824921"}
 {"day": "2026-06-17", "games": [822721, 823044, 823127, 823450, 823536, 823774, 823940, 824178, 824503, 824668, 824746, 824913, 824992, 825072], "reason": "Recorded pitching lines disagree with the confirmed box", "scope": "combined"}
 {"day": "2026-06-17", "game": 823044, "reason": "Recorded pitching lines disagree with the confirmed box"}
+{"day": "2026-07-10", "games": [822709, 822878, 822955, 823033, 823200, 823278, 823604, 823685, 823845, 823927, 824252, 824493, 824575, 824817], "reason": "Unqualified game participant or inconsistent official line: 823033", "scope": "combined"}
+{"day": "2026-07-10", "game": 822878, "reason": "Final 822878 requires replacement of normalized play events"}
+{"day": "2026-07-10", "game": 823033, "reason": "Unqualified game participant or inconsistent official line: 823033"}
+{"day": "2026-07-17", "games": [822789, 823115, 823524, 823766, 824009, 824090, 824170, 824332, 824655, 824737, 824766, 824901, 824981, 825060], "reason": "Final 825060 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-07-17", "game": 825060, "reason": "Final 825060 requires replacement of normalized play events"}
+{"day": "2026-07-27", "games": [822705, 822868, 823025, 823195, 823353, 823597, 823839, 824001, 824245, 824570, 824977], "reason": "Final 823025 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-07-27", "game": 823025, "reason": "Final 823025 requires replacement of normalized play events"}
+{"day": "2026-07-27", "game": 824570, "reason": "Final 824570 requires replacement of normalized play events"}
+{"day": "2026-07-28", "games": [822703, 822949, 823026, 823193, 823275, 823350, 823676, 823838, 823923, 824003, 824243, 824489, 824490, 824569, 824976], "reason": "Final 823350 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-07-28", "game": 823350, "reason": "Final 823350 requires replacement of normalized play events"}
+{"day": "2026-07-28", "game": 823838, "reason": "Final 823838 requires replacement of normalized play events"}
+{"day": "2026-04-23", "game": 822745, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-23", "game": 822912, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-23", "game": 823233, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-23", "game": 823639, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-23", "game": 824288, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-23", "game": 824368, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-23", "game": 824689, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-23", "game": 824770, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-23", "game": 825096, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-03-25", "game": 823244, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 822758, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 822919, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 823240, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 823406, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 823568, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 823732, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 824056, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 824299, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 824377, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 824458, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 824621, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 824786, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 825026, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-04-03", "game": 825103, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 822984, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 823064, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 823143, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 823228, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 823552, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 823874, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 824039, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 824120, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 824201, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 824283, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 824363, "reason": "Missing qualified dated schedule or distinct completion session"}
+{"day": "2026-05-04", "game": 824684, "reason": "Missing qualified dated schedule or distinct completion session"}

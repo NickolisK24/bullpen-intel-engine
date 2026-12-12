@@ -1,0 +1,442 @@
+[
+ {
+  "game": 822860,
+  "review": 28012,
+  "pitcher": 668390,
+  "sequence_withheld": false,
+  "outcomes": [
+   42
+  ],
+  "source": 61661,
+  "source_digest_matches": true
+ },
+ {
+  "game": 822875,
+  "review": 27932,
+  "pitcher": 660853,
+  "sequence_withheld": false,
+  "outcomes": [
+   58
+  ],
+  "source": 61213,
+  "source_digest_matches": true
+ },
+ {
+  "game": 822878,
+  "review": 34703,
+  "pitcher": 687911,
+  "sequence_withheld": false,
+  "outcomes": [
+   64
+  ],
+  "source": 76042,
+  "source_digest_matches": true
+ },
+ {
+  "game": 822934,
+  "review": 27917,
+  "pitcher": 669456,
+  "sequence_withheld": false,
+  "outcomes": [
+   26
+  ],
+  "source": 61063,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823016,
+  "review": 28066,
+  "pitcher": 669461,
+  "sequence_withheld": false,
+  "outcomes": [
+   0
+  ],
+  "source": 61984,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823024,
+  "review": 28005,
+  "pitcher": 663372,
+  "sequence_withheld": false,
+  "outcomes": [
+   17
+  ],
+  "source": 61504,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823025,
+  "review": 34722,
+  "pitcher": 690928,
+  "sequence_withheld": false,
+  "outcomes": [
+   47
+  ],
+  "source": 76116,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823028,
+  "review": 27988,
+  "pitcher": 622088,
+  "sequence_withheld": false,
+  "outcomes": [
+   61
+  ],
+  "source": 61372,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823035,
+  "review": 27923,
+  "pitcher": 663494,
+  "sequence_withheld": false,
+  "outcomes": [
+   65
+  ],
+  "source": 61152,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823113,
+  "review": 27947,
+  "pitcher": 592662,
+  "sequence_withheld": false,
+  "outcomes": [
+   8
+  ],
+  "source": 61257,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823190,
+  "review": 28007,
+  "pitcher": 640448,
+  "sequence_withheld": false,
+  "outcomes": [
+   47
+  ],
+  "source": 61538,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823196,
+  "review": 27976,
+  "pitcher": 681217,
+  "sequence_withheld": false,
+  "outcomes": [
+   81
+  ],
+  "source": 61332,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823350,
+  "review": 34726,
+  "pitcher": 696149,
+  "sequence_withheld": false,
+  "outcomes": [
+   13
+  ],
+  "source": 76134,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823433,
+  "review": 27989,
+  "pitcher": 642232,
+  "sequence_withheld": false,
+  "outcomes": [
+   53
+  ],
+  "source": 61376,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823434,
+  "review": 27977,
+  "pitcher": 666200,
+  "sequence_withheld": false,
+  "outcomes": [
+   28
+  ],
+  "source": 61335,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823436,
+  "review": 27957,
+  "pitcher": 689147,
+  "sequence_withheld": false,
+  "outcomes": [
+   50
+  ],
+  "source": 61282,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823525,
+  "review": 27922,
+  "pitcher": 666808,
+  "sequence_withheld": false,
+  "outcomes": [
+   42
+  ],
+  "source": 61128,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823586,
+  "review": 28010,
+  "pitcher": 804267,
+  "sequence_withheld": false,
+  "outcomes": [
+   36
+  ],
+  "source": 61649,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823749,
+  "review": 28011,
+  "pitcher": 690986,
+  "sequence_withheld": false,
+  "outcomes": [
+   34
+  ],
+  "source": 61651,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823754,
+  "review": 28004,
+  "pitcher": 677952,
+  "sequence_withheld": false,
+  "outcomes": [
+   37
+  ],
+  "source": 61492,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823838,
+  "review": 34727,
+  "pitcher": 605400,
+  "sequence_withheld": false,
+  "outcomes": [
+   27
+  ],
+  "source": 76137,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823841,
+  "review": 27984,
+  "pitcher": 681190,
+  "sequence_withheld": false,
+  "outcomes": [
+   22
+  ],
+  "source": 61360,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823843,
+  "review": 27978,
+  "pitcher": 806188,
+  "sequence_withheld": false,
+  "outcomes": [
+   29
+  ],
+  "source": 61341,
+  "source_digest_matches": true
+ },
+ {
+  "game": 823992,
+  "review": 27919,
+  "pitcher": 691946,
+  "sequence_withheld": false,
+  "outcomes": [
+   19
+  ],
+  "source": 61077,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824072,
+  "review": 28065,
+  "pitcher": 675512,
+  "sequence_withheld": false,
+  "outcomes": [
+   32
+  ],
+  "source": 61685,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824074,
+  "review": 27918,
+  "pitcher": 656240,
+  "sequence_withheld": false,
+  "outcomes": [
+   74
+  ],
+  "source": 61065,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824082,
+  "review": 28002,
+  "pitcher": 702070,
+  "sequence_withheld": false,
+  "outcomes": [
+   21
+  ],
+  "source": 61478,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824087,
+  "review": 27958,
+  "pitcher": 668873,
+  "sequence_withheld": false,
+  "outcomes": [
+   72
+  ],
+  "source": 61289,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824239,
+  "review": 28009,
+  "pitcher": 675512,
+  "sequence_withheld": false,
+  "outcomes": [
+   21
+  ],
+  "source": 61610,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824246,
+  "review": 27990,
+  "pitcher": 621381,
+  "sequence_withheld": false,
+  "outcomes": [
+   45
+  ],
+  "source": 61382,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824485,
+  "review": 27998,
+  "pitcher": 671096,
+  "sequence_withheld": false,
+  "outcomes": [
+   19
+  ],
+  "source": 61435,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824487,
+  "review": 27993,
+  "pitcher": 663903,
+  "sequence_withheld": false,
+  "outcomes": [
+   35
+  ],
+  "source": 61402,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824570,
+  "review": 34723,
+  "pitcher": 666808,
+  "sequence_withheld": false,
+  "outcomes": [
+   76
+  ],
+  "source": 76125,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824736,
+  "review": 27959,
+  "pitcher": 669358,
+  "sequence_withheld": false,
+  "outcomes": [
+   48
+  ],
+  "source": 61295,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824805,
+  "review": 28001,
+  "pitcher": 552640,
+  "sequence_withheld": false,
+  "outcomes": [
+   57
+  ],
+  "source": 61469,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824814,
+  "review": 27943,
+  "pitcher": 669358,
+  "sequence_withheld": false,
+  "outcomes": [
+   12
+  ],
+  "source": 61253,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824903,
+  "review": 27920,
+  "pitcher": 640455,
+  "sequence_withheld": false,
+  "outcomes": [
+   24
+  ],
+  "source": 61121,
+  "source_digest_matches": true
+ },
+ {
+  "game": 824983,
+  "review": 27921,
+  "pitcher": 676604,
+  "sequence_withheld": false,
+  "outcomes": [
+   76
+  ],
+  "source": 61122,
+  "source_digest_matches": true
+ },
+ {
+  "game": 825058,
+  "review": 27960,
+  "pitcher": 805299,
+  "sequence_withheld": false,
+  "outcomes": [
+   71
+  ],
+  "source": 61297,
+  "source_digest_matches": true
+ },
+ {
+  "game": 825060,
+  "review": 34711,
+  "pitcher": 623149,
+  "sequence_withheld": false,
+  "outcomes": [
+   67
+  ],
+  "source": 76078,
+  "source_digest_matches": true
+ }
+]

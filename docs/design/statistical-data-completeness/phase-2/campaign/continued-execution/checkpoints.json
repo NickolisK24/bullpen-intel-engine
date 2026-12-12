@@ -6901,5 +6901,95 @@
     "official_throws": 2352,
     "official_pa": 604,
     "wall": 50.96795541292522
+  },
+  {
+    "day": "2026-07-10",
+    "games": 12,
+    "selected_appearances": 105,
+    "selected_throws": 3486,
+    "official_throws": 3486,
+    "official_pa": 895,
+    "wall": 255.46790475398302
+  },
+  {
+    "day": "2026-07-17",
+    "games": 13,
+    "selected_appearances": 112,
+    "selected_throws": 3946,
+    "official_throws": 3946,
+    "official_pa": 997,
+    "wall": 142.66882146405987
+  },
+  {
+    "day": "2026-07-18",
+    "games": 15,
+    "selected_appearances": 137,
+    "selected_throws": 4301,
+    "official_throws": 4301,
+    "official_pa": 1138,
+    "wall": 74.61665134702343
+  },
+  {
+    "day": "2026-07-21",
+    "games": 13,
+    "selected_appearances": 109,
+    "selected_throws": 3865,
+    "official_throws": 3865,
+    "official_pa": 985,
+    "wall": 66.41699474700727
+  },
+  {
+    "day": "2026-07-27",
+    "games": 9,
+    "selected_appearances": 81,
+    "selected_throws": 2650,
+    "official_throws": 2650,
+    "official_pa": 686,
+    "wall": 118.28472396102734
+  },
+  {
+    "day": "2026-07-28",
+    "games": 13,
+    "selected_appearances": 112,
+    "selected_throws": 3925,
+    "official_throws": 3925,
+    "official_pa": 985,
+    "wall": 390.41082315100357
+  },
+  {
+    "day": "2026-04-23",
+    "games": 0,
+    "selected_appearances": 0,
+    "selected_throws": 0,
+    "official_throws": 0,
+    "official_pa": 0,
+    "wall": 0.4426870399620384
+  },
+  {
+    "day": "2026-03-25",
+    "games": 0,
+    "selected_appearances": 0,
+    "selected_throws": 0,
+    "official_throws": 0,
+    "official_pa": 0,
+    "wall": 0.45929634291678667
+  },
+  {
+    "day": "2026-04-03",
+    "games": 0,
+    "selected_appearances": 0,
+    "selected_throws": 0,
+    "official_throws": 0,
+    "official_pa": 0,
+    "wall": 0.46013603697065264
+  },
+  {
+    "day": "2026-05-04",
+    "games": 0,
+    "selected_appearances": 0,
+    "selected_throws": 0,
+    "official_throws": 0,
+    "official_pa": 0,
+    "wall": 0.4967143989633769
   }
 ]

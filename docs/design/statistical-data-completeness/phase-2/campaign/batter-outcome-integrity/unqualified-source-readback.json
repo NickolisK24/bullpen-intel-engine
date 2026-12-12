@@ -1,0 +1,30 @@
+{
+  "refused": [
+    {
+      "source": 64980,
+      "endpoint": "/game/717633/boxscore",
+      "digest": "590747308e86b52c4117eaa613bf7ba7e27385755e515f6bd15005f02ba33535",
+      "outcome": "received",
+      "fetch_reason": null,
+      "refusal": "invalid_single_game_stat"
+    },
+    {
+      "source": 70364,
+      "endpoint": "/game/745519/boxscore",
+      "digest": "cdb7a965bbc7885b66c3302df952237120363edd0a0827c4b97e51c9a76edadc",
+      "outcome": "received",
+      "fetch_reason": null,
+      "refusal": "duplicate pitching line for one pitcher in one game"
+    }
+  ],
+  "failed_marker": {
+    "id": 375,
+    "game": 824807,
+    "status": "failed",
+    "finality": "final_and_usable",
+    "events_seen": 51,
+    "events_stored": 50,
+    "pitches_seen": 0,
+    "pitches_stored": 0
+  }
+}

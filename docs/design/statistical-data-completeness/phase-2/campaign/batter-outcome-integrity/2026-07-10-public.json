@@ -1,0 +1,19 @@
+[
+  {
+    "game": 822878,
+    "appearances": [
+      {
+        "revision": 34703,
+        "coverage": {
+          "batter_outcome_status": "partial",
+          "batter_sequence": true,
+          "processed_plays": true,
+          "reconciled_pitches": false
+        },
+        "withheld": [
+          64
+        ]
+      }
+    ]
+  }
+]

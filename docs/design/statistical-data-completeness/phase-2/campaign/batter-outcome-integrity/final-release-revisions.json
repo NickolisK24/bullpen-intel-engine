@@ -1,0 +1,17 @@
+{
+  "frontend": {
+    "id": "dpl_7oZAs1NF3naehSipjqg3b2YYj5gq",
+    "commit": "37c55398b55121c2f90c01f1d54d27d997d72042",
+    "state": "READY"
+  },
+  "api": {
+    "id": "dep-dcebpsl9el5s73a6kbng",
+    "commit": "f6a71f215b1d60dd4f56cb57a7424c7bbd7df647",
+    "status": "live"
+  },
+  "writer": {
+    "id": "dep-dcbkdiuk1f9s738nib5g",
+    "commit": "300e846642b5644a133bfd904ce3caf7d74247fc",
+    "status": "live"
+  }
+}
