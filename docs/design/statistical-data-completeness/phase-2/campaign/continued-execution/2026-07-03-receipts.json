@@ -1,0 +1,103 @@
+[
+  {
+    "receipt": 104331,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 112,
+      "provider_lines": 112,
+      "thrown_pitch_rows": 3915,
+      "automatic_calls": 11,
+      "differences": [],
+      "source": {
+        "id": 61000,
+        "sha256": "a5b28372f5a4c7ff401aee0ef8a3a2c0e5c4ab0abc91955631cb046c11a8ed53",
+        "acquired": "2026-12-12T01:37:18.032000+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 3915,
+      "known": {
+        "release_speed": 3915,
+        "effective_speed": 3906,
+        "release_spin_rate": 3915,
+        "spin_axis": 3915,
+        "pfx_x": 3915,
+        "pfx_z": 3915,
+        "release_pos_x": 3915,
+        "release_pos_y": 3915,
+        "release_pos_z": 3915,
+        "release_extension": 3907,
+        "plate_x": 3915,
+        "plate_z": 3915,
+        "sz_top": 3915,
+        "sz_bot": 3915,
+        "arm_angle": 3907,
+        "api_break_z_with_gravity": 3915,
+        "api_break_x_arm": 3915
+      },
+      "agreed": {
+        "pitch_type": 3915,
+        "release_speed": 3915
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          824417,
+          56,
+          2,
+          1
+        ],
+        [
+          824417,
+          56,
+          3,
+          2
+        ],
+        [
+          824417,
+          56,
+          4,
+          3
+        ],
+        [
+          824417,
+          56,
+          5,
+          4
+        ],
+        [
+          824417,
+          56,
+          6,
+          5
+        ],
+        [
+          824904,
+          2,
+          5,
+          4
+        ],
+        [
+          824904,
+          2,
+          6,
+          5
+        ]
+      ],
+      "final_sources": [
+        8854,
+        9012,
+        9138,
+        9529,
+        9595,
+        9959,
+        10154,
+        60982,
+        60986,
+        60988,
+        60991,
+        60995,
+        60997
+      ]
+    }
+  }
+]

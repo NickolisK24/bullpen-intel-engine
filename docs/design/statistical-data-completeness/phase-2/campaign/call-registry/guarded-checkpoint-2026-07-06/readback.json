@@ -1,0 +1,48 @@
+{
+  "receipt": 104333,
+  "start": 104332,
+  "games": {
+    "822712": {
+      "marker": 26,
+      "pitch_count": 303
+    },
+    "822958": {
+      "marker": 25,
+      "pitch_count": 258
+    },
+    "823036": {
+      "marker": 28,
+      "pitch_count": 277
+    },
+    "823205": {
+      "marker": 30,
+      "pitch_count": 240
+    },
+    "823282": {
+      "marker": 29,
+      "pitch_count": 285
+    },
+    "823930": {
+      "marker": 31,
+      "pitch_count": 324
+    },
+    "824089": {
+      "marker": 24,
+      "pitch_count": 362
+    },
+    "824900": {
+      "marker": 27,
+      "pitch_count": 388
+    }
+  },
+  "daily": 61012,
+  "official_throws": 2437,
+  "automatic_calls": 20,
+  "agreed": {
+    "pitch_type": 2437,
+    "release_speed": 2436
+  },
+  "plate_appearances": 643,
+  "selected_appearances": 65,
+  "selected_throws": 2437
+}

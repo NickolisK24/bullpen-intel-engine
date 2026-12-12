@@ -247,49 +247,52 @@
     "2026-06-28",
     "2026-06-29",
     "2026-06-30",
-    "2026-07-02"
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-03",
+    "2026-07-06"
   ],
   "requests": {
-    "box": 2664,
-    "pbp": 3369,
-    "savant": 247
+    "box": 2680,
+    "pbp": 3404,
+    "savant": 250
   },
-  "provider_wire_bytes": 1079377087,
-  "provider_decoded_bytes": 3093124206,
-  "metered_database_socket_rx_bytes": 6943414033,
-  "sum_database_size_delta_bytes": 2164523008,
-  "wal_movement_bytes": 6814648552,
-  "temp_write_delta": 30823721479,
-  "successful_projection_cpu_seconds": 1576.4244059999992,
+  "provider_wire_bytes": 1090494189,
+  "provider_decoded_bytes": 3123740641,
+  "metered_database_socket_rx_bytes": 7026409086,
+  "sum_database_size_delta_bytes": 2182340608,
+  "wal_movement_bytes": 6891119040,
+  "temp_write_delta": 31344578614,
+  "successful_projection_cpu_seconds": 1594.5296159999991,
   "operator_max_rss_bytes": 232198144,
-  "sum_batch_wall_seconds": 39466.90141316794,
+  "sum_batch_wall_seconds": 39950.805556948995,
   "relations": {
     "payloads": {
-      "heap_toast": 1253875712,
+      "heap_toast": 1264017408,
       "index": 753664
     },
     "fetches": {
-      "heap_toast": 2260992,
-      "index": 2318336
+      "heap_toast": 2269184,
+      "index": 2326528
     },
     "game_pitch_events": {
-      "heap_toast": 657440768,
-      "index": 127721472
+      "heap_toast": 662872064,
+      "index": 128819200
     },
     "game_play_by_play_events": {
       "heap_toast": 60727296,
-      "index": 30867456
+      "index": 31293440
     },
     "play_by_play_processed_games": {
-      "heap_toast": 1368064,
+      "heap_toast": 1376256,
       "index": 344064
     },
     "sync_runs": {
-      "heap_toast": 3825664,
-      "index": 393216
+      "heap_toast": 4177920,
+      "index": 417792
     }
   },
-  "public_requests": 13404,
-  "median_public_latency_ms": 129.8,
+  "public_requests": 13544,
+  "median_public_latency_ms": 129.6,
   "max_public_latency_ms": 969.7
 }

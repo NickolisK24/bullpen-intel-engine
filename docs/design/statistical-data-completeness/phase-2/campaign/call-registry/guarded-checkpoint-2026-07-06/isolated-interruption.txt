@@ -1,0 +1,4 @@
+reject grants restored
+committed_abort grants restored
+two manifest targets, same receipt 90
+physical projector connection closed after independent restoration

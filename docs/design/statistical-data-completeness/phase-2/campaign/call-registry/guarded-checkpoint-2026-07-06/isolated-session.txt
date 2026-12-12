@@ -1,0 +1,4 @@
+reject grants restored
+success grants restored
+two manifest targets, same receipt 88
+physical projector connection closed after independent restoration
