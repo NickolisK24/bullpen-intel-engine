@@ -1,0 +1,103 @@
+[
+  {
+    "receipt": 106066,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 116,
+      "provider_lines": 116,
+      "thrown_pitch_rows": 3940,
+      "automatic_calls": 12,
+      "differences": [],
+      "source": {
+        "id": 69468,
+        "sha256": "5fb0e3eaf06fd9fea5b22366ef7e5df3e90129ca8d367565eaee53b0952308ea",
+        "acquired": "2026-12-12T12:55:48.639863+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 3940,
+      "known": {
+        "release_speed": 3940,
+        "effective_speed": 3939,
+        "release_spin_rate": 3915,
+        "spin_axis": 3915,
+        "pfx_x": 3940,
+        "pfx_z": 3940,
+        "release_pos_x": 3940,
+        "release_pos_y": 3940,
+        "release_pos_z": 3940,
+        "release_extension": 3940,
+        "plate_x": 3940,
+        "plate_z": 3940,
+        "sz_top": 3940,
+        "sz_bot": 3940,
+        "arm_angle": 3937,
+        "api_break_z_with_gravity": 3940,
+        "api_break_x_arm": 3940
+      },
+      "agreed": {
+        "pitch_type": 3940,
+        "release_speed": 3940
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          746733,
+          69,
+          2,
+          1
+        ],
+        [
+          746733,
+          69,
+          3,
+          2
+        ],
+        [
+          746733,
+          69,
+          4,
+          3
+        ],
+        [
+          747143,
+          75,
+          2,
+          1
+        ],
+        [
+          747143,
+          75,
+          3,
+          2
+        ],
+        [
+          747143,
+          75,
+          4,
+          3
+        ],
+        [
+          747143,
+          75,
+          5,
+          4
+        ]
+      ],
+      "final_sources": [
+        69442,
+        69444,
+        69446,
+        69448,
+        69450,
+        69452,
+        69454,
+        69456,
+        69458,
+        69460,
+        69462,
+        69464,
+        69466
+      ]
+    }
+  }
+]

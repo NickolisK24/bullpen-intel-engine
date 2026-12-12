@@ -1,0 +1,220 @@
+{
+ "date": "2024-04-13",
+ "official_partitions": [
+  [
+   744953,
+   745110,
+   745272,
+   745594,
+   745676,
+   745839,
+   746082,
+   746161,
+   746405
+  ],
+  [
+   746489,
+   746490,
+   746656,
+   746658,
+   746811,
+   746979,
+   747054,
+   747215
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  106163,
+  106165
+ ],
+ "source": {
+  "id": 70133,
+  "sha256": "05abb5987556fe803c9075db38d4055e68c0671658ca58a562fcbda87e58618d",
+  "acquired": "2026-12-12T13:24:28.311850+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 141,
+  "provider_lines": 141,
+  "thrown_pitch_rows": 5031,
+  "automatic_calls": 23,
+  "differences": [],
+  "source": {
+   "id": 70133,
+   "sha256": "05abb5987556fe803c9075db38d4055e68c0671658ca58a562fcbda87e58618d",
+   "acquired": "2026-12-12T13:24:28.311850+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 5031,
+  "known": {
+   "release_speed": 5029,
+   "effective_speed": 5030,
+   "release_spin_rate": 5031,
+   "spin_axis": 5031,
+   "pfx_x": 5031,
+   "pfx_z": 5031,
+   "release_pos_x": 5031,
+   "release_pos_y": 5031,
+   "release_pos_z": 5031,
+   "release_extension": 5031,
+   "plate_x": 5031,
+   "plate_z": 5031,
+   "sz_top": 5031,
+   "sz_bot": 5031,
+   "arm_angle": 5031,
+   "api_break_z_with_gravity": 5031,
+   "api_break_x_arm": 5031
+  },
+  "agreed": {
+   "pitch_type": 5031,
+   "release_speed": 5029
+  },
+  "field_exceptions": [
+   {
+    "game_pk": 746490,
+    "pa": 14,
+    "savant_ordinal": 3,
+    "official_ordinal": 3,
+    "official_source": 70120,
+    "fields": {
+     "release_speed": {
+      "status": "disagreement",
+      "official": 82.2,
+      "savant": "82.3"
+     }
+    }
+   },
+   {
+    "game_pk": 747054,
+    "pa": 1,
+    "savant_ordinal": 2,
+    "official_ordinal": 2,
+    "official_source": 70130,
+    "fields": {
+     "release_speed": {
+      "status": "disagreement",
+      "official": 93.9,
+      "savant": "93.8"
+     }
+    }
+   }
+  ],
+  "automatic_call_ordinal_adjustments": [
+   [
+    745594,
+    12,
+    3,
+    2
+   ],
+   [
+    745594,
+    12,
+    4,
+    3
+   ],
+   [
+    746658,
+    30,
+    3,
+    2
+   ],
+   [
+    746658,
+    30,
+    4,
+    3
+   ],
+   [
+    746658,
+    55,
+    3,
+    2
+   ],
+   [
+    746811,
+    63,
+    2,
+    1
+   ],
+   [
+    746811,
+    63,
+    3,
+    2
+   ],
+   [
+    746811,
+    63,
+    4,
+    3
+   ],
+   [
+    746811,
+    63,
+    5,
+    4
+   ],
+   [
+    746979,
+    46,
+    5,
+    4
+   ],
+   [
+    746979,
+    46,
+    6,
+    5
+   ],
+   [
+    746979,
+    46,
+    7,
+    6
+   ],
+   [
+    747054,
+    32,
+    2,
+    1
+   ],
+   [
+    747054,
+    32,
+    3,
+    2
+   ],
+   [
+    747054,
+    32,
+    4,
+    3
+   ]
+  ],
+  "final_sources": [
+   70099,
+   70101,
+   70103,
+   70105,
+   70107,
+   70109,
+   70111,
+   70113,
+   70115,
+   70117,
+   70119,
+   70121,
+   70123,
+   70125,
+   70127,
+   70129,
+   70131
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2024-04-13",
+  "provider_source_id": 70133,
+  "provider_sha256": "0e717add7ec8fa47b25c99a1cb7838ee42c00fccaa6bc494d4738142c377a0ef",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}

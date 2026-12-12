@@ -1,0 +1,186 @@
+{
+ "date": "2024-04-17",
+ "official_partitions": [
+  [
+   744948,
+   745105,
+   745267,
+   745591,
+   745671,
+   745836,
+   746005,
+   746076
+  ],
+  [
+   746159,
+   746401,
+   746487,
+   746807,
+   746809,
+   746973,
+   747049,
+   747212
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  106174,
+  106176
+ ],
+ "source": {
+  "id": 70256,
+  "sha256": "861635bd639eac60baf1a699050d34935ed962809318be4184ed0c5eae61e097",
+  "acquired": "2026-12-12T13:39:27.999209+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 129,
+  "provider_lines": 129,
+  "thrown_pitch_rows": 4554,
+  "automatic_calls": 16,
+  "differences": [],
+  "source": {
+   "id": 70256,
+   "sha256": "861635bd639eac60baf1a699050d34935ed962809318be4184ed0c5eae61e097",
+   "acquired": "2026-12-12T13:39:27.999209+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 4554,
+  "known": {
+   "release_speed": 4553,
+   "effective_speed": 4554,
+   "release_spin_rate": 4554,
+   "spin_axis": 4554,
+   "pfx_x": 4554,
+   "pfx_z": 4554,
+   "release_pos_x": 4554,
+   "release_pos_y": 4554,
+   "release_pos_z": 4554,
+   "release_extension": 4554,
+   "plate_x": 4554,
+   "plate_z": 4554,
+   "sz_top": 4554,
+   "sz_bot": 4554,
+   "arm_angle": 4554,
+   "api_break_z_with_gravity": 4554,
+   "api_break_x_arm": 4554
+  },
+  "agreed": {
+   "pitch_type": 4554,
+   "release_speed": 4553
+  },
+  "field_exceptions": [
+   {
+    "game_pk": 745105,
+    "pa": 19,
+    "savant_ordinal": 1,
+    "official_ordinal": 1,
+    "official_source": 70227,
+    "fields": {
+     "release_speed": {
+      "status": "disagreement",
+      "official": 83.2,
+      "savant": "83.3"
+     }
+    }
+   }
+  ],
+  "automatic_call_ordinal_adjustments": [
+   [
+    744948,
+    57,
+    2,
+    1
+   ],
+   [
+    744948,
+    57,
+    3,
+    2
+   ],
+   [
+    744948,
+    57,
+    4,
+    3
+   ],
+   [
+    745591,
+    11,
+    2,
+    1
+   ],
+   [
+    745591,
+    11,
+    3,
+    2
+   ],
+   [
+    746159,
+    39,
+    2,
+    1
+   ],
+   [
+    746159,
+    39,
+    3,
+    2
+   ],
+   [
+    746159,
+    39,
+    4,
+    3
+   ],
+   [
+    746159,
+    39,
+    5,
+    4
+   ],
+   [
+    746159,
+    39,
+    6,
+    5
+   ],
+   [
+    747049,
+    63,
+    5,
+    4
+   ],
+   [
+    747049,
+    63,
+    6,
+    5
+   ]
+  ],
+  "final_sources": [
+   70224,
+   70226,
+   70228,
+   70230,
+   70232,
+   70234,
+   70236,
+   70238,
+   70240,
+   70242,
+   70244,
+   70246,
+   70248,
+   70250,
+   70252,
+   70254
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2024-04-17",
+  "provider_source_id": 70256,
+  "provider_sha256": "053825f06647340b259e664b7ebc921b45165daa61fc2a02d89c4641e7a41078",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}

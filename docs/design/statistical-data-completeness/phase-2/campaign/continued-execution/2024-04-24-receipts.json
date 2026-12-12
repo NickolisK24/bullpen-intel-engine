@@ -1,0 +1,430 @@
+[
+  {
+    "receipt": 106235,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 130,
+      "provider_lines": 130,
+      "thrown_pitch_rows": 4422,
+      "automatic_calls": 15,
+      "differences": [],
+      "source": {
+        "id": 70440,
+        "sha256": "fb1c46640fd0b44dd64561c28055d8ae10736b610efb8eb1ed50a4b1c1b57443",
+        "acquired": "2026-12-12T13:57:16.823510+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4422,
+      "known": {
+        "release_speed": 4422,
+        "effective_speed": 4422,
+        "release_spin_rate": 4422,
+        "spin_axis": 4422,
+        "pfx_x": 4422,
+        "pfx_z": 4422,
+        "release_pos_x": 4422,
+        "release_pos_y": 4422,
+        "release_pos_z": 4422,
+        "release_extension": 4422,
+        "plate_x": 4422,
+        "plate_z": 4422,
+        "sz_top": 4422,
+        "sz_bot": 4422,
+        "arm_angle": 4421,
+        "api_break_z_with_gravity": 4422,
+        "api_break_x_arm": 4422
+      },
+      "agreed": {
+        "pitch_type": 4404,
+        "release_speed": 4422
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 746317,
+          "pa": 6,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 70429,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "PO"
+            }
+          }
+        },
+        {
+          "game_pk": 746725,
+          "pa": 39,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 70435,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "PO"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 23,
+          "savant_ordinal": 7,
+          "official_ordinal": 7,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SI",
+              "savant": "CH"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 38,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "SI"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 40,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "SI"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 57,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 57,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 60,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 60,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 60,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 60,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 60,
+          "savant_ordinal": 7,
+          "official_ordinal": 7,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 60,
+          "savant_ordinal": 8,
+          "official_ordinal": 8,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 69,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 69,
+          "savant_ordinal": 5,
+          "official_ordinal": 4,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 70,
+          "savant_ordinal": 4,
+          "official_ordinal": 4,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 70,
+          "savant_ordinal": 6,
+          "official_ordinal": 6,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        },
+        {
+          "game_pk": 747132,
+          "pa": 71,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 70439,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FC"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745028,
+          6,
+          2,
+          1
+        ],
+        [
+          745028,
+          6,
+          3,
+          2
+        ],
+        [
+          745028,
+          6,
+          4,
+          3
+        ],
+        [
+          745099,
+          43,
+          2,
+          1
+        ],
+        [
+          745099,
+          43,
+          3,
+          2
+        ],
+        [
+          745099,
+          43,
+          4,
+          3
+        ],
+        [
+          745099,
+          43,
+          5,
+          4
+        ],
+        [
+          745099,
+          43,
+          6,
+          5
+        ],
+        [
+          745188,
+          51,
+          2,
+          1
+        ],
+        [
+          745188,
+          51,
+          3,
+          2
+        ],
+        [
+          745188,
+          51,
+          4,
+          3
+        ],
+        [
+          745188,
+          51,
+          5,
+          4
+        ],
+        [
+          745188,
+          51,
+          6,
+          5
+        ],
+        [
+          746889,
+          73,
+          2,
+          1
+        ],
+        [
+          747132,
+          27,
+          2,
+          1
+        ],
+        [
+          747132,
+          27,
+          3,
+          2
+        ],
+        [
+          747132,
+          27,
+          4,
+          3
+        ],
+        [
+          747132,
+          69,
+          5,
+          4
+        ],
+        [
+          747132,
+          69,
+          6,
+          5
+        ]
+      ],
+      "final_sources": [
+        70410,
+        70412,
+        70414,
+        70416,
+        70418,
+        70420,
+        70422,
+        70424,
+        70426,
+        70428,
+        70430,
+        70432,
+        70434,
+        70436,
+        70438
+      ]
+    }
+  }
+]

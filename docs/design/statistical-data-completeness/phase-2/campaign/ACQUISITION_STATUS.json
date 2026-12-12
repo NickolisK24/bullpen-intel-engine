@@ -8,25 +8,25 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "pbp": 5836,
-    "box": 4566,
-    "savant": 326
+    "pbp": 6211,
+    "box": 4941,
+    "savant": 342
   },
   "pending": {
-    "pbp": 2498,
-    "box": 2302,
-    "savant": 472
+    "pbp": 2123,
+    "box": 1926,
+    "savant": 456
   },
-  "pending_total": 5272,
+  "pending_total": 4505,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
   "existing_boxes_reused": 1230,
-  "completed_bulk_checkpoints": 552,
-  "games_presented": 5838,
-  "qualified_games": 5764,
-  "qualified_appearances_added": 39182,
-  "qualified_pitches_added": 1323052,
-  "qualified_pa_added": 297153,
+  "completed_bulk_checkpoints": 584,
+  "games_presented": 6214,
+  "qualified_games": 6136,
+  "qualified_appearances_added": 41763,
+  "qualified_pitches_added": 1416562,
+  "qualified_pa_added": 321204,
   "withheld_official_games": [
     716721,
     716883,
@@ -45,8 +45,12 @@
     744902,
     745212,
     745457,
+    745519,
     745599,
     746504,
+    746572,
+    746731,
+    746734,
     746862,
     776604,
     777076,
@@ -106,6 +110,12 @@
   "withheld_daily_scopes": [
     "2024-03-29",
     "2024-03-30",
+    "2024-04-06",
+    "2024-04-13",
+    "2024-04-17",
+    "2024-04-20",
+    "2024-04-23",
+    "2024-04-30",
     "2024-05-02",
     "2024-05-29",
     "2024-05-30",
@@ -197,8 +207,18 @@
   "temporary_permissions_used": 401,
   "qualified_daily_scopes": [
     "2024-03-31",
+    "2024-04-01",
     "2024-04-04",
+    "2024-04-05",
+    "2024-04-08",
+    "2024-04-09",
+    "2024-04-14",
+    "2024-04-15",
+    "2024-04-24",
     "2024-04-25",
+    "2024-04-26",
+    "2024-04-27",
+    "2024-04-28",
     "2024-05-01",
     "2024-05-06",
     "2024-05-09",
@@ -447,6 +467,7 @@
     "2025-09-20",
     "2024-07-10",
     "2025-08-19",
+    "2024-04-17",
     "2025-07-29",
     "2025-05-24",
     "2025-07-26",
@@ -454,10 +475,13 @@
     "2025-04-30",
     "2024-08-10",
     "2025-05-14",
+    "2024-04-20",
     "2025-07-11",
     "2025-09-16",
+    "2024-04-13",
     "2026-04-26",
     "2025-05-04",
+    "2024-04-30",
     "2026-04-05",
     "2024-06-16"
   ],
@@ -467,6 +491,7 @@
     "2026-07-19": "Full official slate requires all game projections",
     "2025-04-20": "Full official slate requires all game projections",
     "2026-07-22": "Full official slate requires all game projections",
+    "2024-04-21": "Full official slate requires all game projections",
     "2026-07-29": "Full official slate requires all game projections"
   },
   "partition_review_context": "Read-only whole-date verification uses committed per-game checkpoints. Positive public daily receipts are counted separately.",
@@ -530,7 +555,7 @@
   "verified_existing_game_daily_checkpoints": [
     "2026-07-16"
   ],
-  "retained_source_scopes": 10728,
-  "withheld_or_refused_requests": 1,
-  "qualified_pa_census": "continued-execution/registered-through-2024-03-31/population.json"
+  "retained_source_scopes": 11494,
+  "withheld_or_refused_requests": 2,
+  "qualified_pa_census": "continued-execution/registered-through-2024-04-30/population.json"
 }

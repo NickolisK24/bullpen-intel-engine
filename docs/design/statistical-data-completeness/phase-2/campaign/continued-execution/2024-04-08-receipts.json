@@ -1,0 +1,184 @@
+[
+  {
+    "receipt": 106144,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 111,
+      "provider_lines": 111,
+      "thrown_pitch_rows": 3927,
+      "automatic_calls": 7,
+      "differences": [],
+      "source": {
+        "id": 69810,
+        "sha256": "e53662a393c3242c9238ecc0621c1c170dd4ac07da1f2ce1b5492775ef27170b",
+        "acquired": "2026-12-12T13:09:19.815505+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 3927,
+      "known": {
+        "release_speed": 3925,
+        "effective_speed": 3925,
+        "release_spin_rate": 3921,
+        "spin_axis": 3921,
+        "pfx_x": 3925,
+        "pfx_z": 3925,
+        "release_pos_x": 3925,
+        "release_pos_y": 3925,
+        "release_pos_z": 3925,
+        "release_extension": 3925,
+        "plate_x": 3925,
+        "plate_z": 3925,
+        "sz_top": 3925,
+        "sz_bot": 3925,
+        "arm_angle": 3924,
+        "api_break_z_with_gravity": 3925,
+        "api_break_x_arm": 3925
+      },
+      "agreed": {
+        "pitch_type": 3922,
+        "release_speed": 3925
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 745520,
+          "pa": 58,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 69795,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 745520,
+          "pa": 58,
+          "savant_ordinal": 6,
+          "official_ordinal": 6,
+          "official_source": 69795,
+          "fields": {
+            "pitch_type": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            },
+            "release_speed": {
+              "status": "missing",
+              "official": null,
+              "savant": ""
+            }
+          }
+        },
+        {
+          "game_pk": 746654,
+          "pa": 4,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 69805,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FF"
+            }
+          }
+        },
+        {
+          "game_pk": 746654,
+          "pa": 7,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 69805,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SI",
+              "savant": "CH"
+            }
+          }
+        },
+        {
+          "game_pk": 746654,
+          "pa": 15,
+          "savant_ordinal": 1,
+          "official_ordinal": 1,
+          "official_source": 69805,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "SL",
+              "savant": "FF"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745034,
+          12,
+          2,
+          1
+        ],
+        [
+          745034,
+          12,
+          3,
+          2
+        ],
+        [
+          745034,
+          12,
+          4,
+          3
+        ],
+        [
+          745034,
+          12,
+          5,
+          4
+        ],
+        [
+          745034,
+          12,
+          6,
+          5
+        ],
+        [
+          745194,
+          47,
+          5,
+          4
+        ],
+        [
+          745520,
+          28,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        69784,
+        69786,
+        69788,
+        69790,
+        69792,
+        69794,
+        69796,
+        69798,
+        69800,
+        69802,
+        69804,
+        69806,
+        69808
+      ]
+    }
+  }
+]

@@ -174,3 +174,11 @@
 {"day": "2023-07-15", "game": 717397, "reason": "Unqualified game participant or inconsistent official line: 717397"}
 {"day": "2024-03-30", "games": [745037, 745119, 745278, 745436, 745599, 745684, 745850, 746087, 746168, 746333, 746410, 746736, 746818, 747063, 747221], "reason": "Unqualified game participant or inconsistent official line: 745599", "scope": "combined"}
 {"day": "2024-03-30", "game": 745599, "reason": "Unqualified game participant or inconsistent official line: 745599"}
+{"day": "2024-04-06", "games": [744873, 745031, 745197, 745359, 745522, 745766, 745926, 746006, 746248, 746329, 746498, 746575, 746731, 746896, 747140], "reason": "Recorded pitching lines disagree with the confirmed box", "scope": "combined"}
+{"day": "2024-04-06", "game": 746731, "reason": "Recorded pitching lines disagree with the confirmed box"}
+{"day": "2024-04-07", "games": [744871, 745032, 745198, 745362, 745523, 745765, 746003, 746251, 746330, 746493, 746574, 746734, 746895, 747141], "reason": "Final 746734 refused its selected pitch projection", "scope": "combined"}
+{"day": "2024-04-07", "game": 746734, "reason": "Final 746734 refused its selected pitch projection"}
+{"day": "2024-04-21", "games": [746154, 746316, 746568, 746572, 746652, 746727, 746894, 747133], "reason": "Unqualified game participant or inconsistent official line: 746572", "scope": "combined"}
+{"day": "2024-04-21", "game": 746572, "reason": "Unqualified game participant or inconsistent official line: 746572"}
+{"day": "2024-04-22", "game": 745519, "reason": "Retained source refused"}
+{"day": "2024-04-23", "games": [744863, 745026, 745102, 745193, 745348, 745516, 745754, 745917, 746246, 746321, 746566, 746647, 746722, 746888, 747130], "reason": "Pitch call or outcome disagrees", "scope": "combined"}

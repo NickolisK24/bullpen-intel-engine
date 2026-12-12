@@ -11344,6 +11344,67 @@
   "schedule": 8465,
   "withheld_planned_games": []
  },
+ "2024-04-02": {
+  "missing_official": [],
+  "official_games": 14,
+  "outside_manifest": [
+   745844
+  ],
+  "planned_games": 13,
+  "schedule": 35844,
+  "withheld_planned_games": []
+ },
+ "2024-04-03": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   745843,
+   746816
+  ],
+  "planned_games": 13,
+  "schedule": 35845,
+  "withheld_planned_games": []
+ },
+ "2024-04-07": {
+  "missing_official": [
+   {
+    "game": 745927,
+    "source": "boxscore"
+   },
+   {
+    "game": 745927,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   745927
+  ],
+  "planned_games": 14,
+  "schedule": 35848,
+  "withheld_planned_games": [
+   746734
+  ]
+ },
+ "2024-04-10": {
+  "missing_official": [
+   {
+    "game": 747139,
+    "source": "boxscore"
+   },
+   {
+    "game": 747139,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 14,
+  "outside_manifest": [
+   747139
+  ],
+  "planned_games": 13,
+  "schedule": 35851,
+  "withheld_planned_games": []
+ },
  "2024-04-11": {
   "missing_official": [
    {
@@ -11362,6 +11423,85 @@
   ],
   "planned_games": 5,
   "schedule": 35852,
+  "withheld_planned_games": []
+ },
+ "2024-04-12": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   746656
+  ],
+  "planned_games": 14,
+  "schedule": 35853,
+  "withheld_planned_games": []
+ },
+ "2024-04-16": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   746809
+  ],
+  "planned_games": 14,
+  "schedule": 35857,
+  "withheld_planned_games": []
+ },
+ "2024-04-18": {
+  "missing_official": [],
+  "official_games": 5,
+  "outside_manifest": [
+   746891
+  ],
+  "planned_games": 4,
+  "schedule": 35859,
+  "withheld_planned_games": []
+ },
+ "2024-04-19": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   746572
+  ],
+  "planned_games": 14,
+  "schedule": 35860,
+  "withheld_planned_games": []
+ },
+ "2024-04-21": {
+  "missing_official": [],
+  "official_games": 16,
+  "outside_manifest": [],
+  "planned_games": 16,
+  "schedule": 35862,
+  "withheld_planned_games": [
+   746572
+  ]
+ },
+ "2024-04-22": {
+  "missing_official": [
+   {
+    "game": 745519,
+    "source": "boxscore"
+   },
+   {
+    "game": 745519,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 11,
+  "outside_manifest": [],
+  "planned_games": 11,
+  "schedule": 35863,
+  "withheld_planned_games": [
+   745519
+  ]
+ },
+ "2024-04-29": {
+  "missing_official": [],
+  "official_games": 12,
+  "outside_manifest": [
+   746481
+  ],
+  "planned_games": 11,
+  "schedule": 35870,
   "withheld_planned_games": []
  },
  "2024-05-27": {
