@@ -1,4 +1,60 @@
 {
+ "2023-03-30": {
+  "missing_official": [
+   {
+    "game": 718770,
+    "source": "boxscore"
+   },
+   {
+    "game": 718770,
+    "source": "playByPlay"
+   },
+   {
+    "game": 718778,
+    "source": "boxscore"
+   },
+   {
+    "game": 718778,
+    "source": "playByPlay"
+   },
+   {
+    "game": 718781,
+    "source": "boxscore"
+   },
+   {
+    "game": 718781,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 15,
+  "outside_manifest": [
+   718770,
+   718778,
+   718781
+  ],
+  "planned_games": 12,
+  "schedule": 39416,
+  "withheld_planned_games": []
+ },
+ "2023-03-31": {
+  "missing_official": [
+   {
+    "game": 718771,
+    "source": "boxscore"
+   },
+   {
+    "game": 718771,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 5,
+  "outside_manifest": [
+   718771
+  ],
+  "planned_games": 4,
+  "schedule": 43946,
+  "withheld_planned_games": []
+ },
  "2023-04-01": {
   "missing_official": [
    {
