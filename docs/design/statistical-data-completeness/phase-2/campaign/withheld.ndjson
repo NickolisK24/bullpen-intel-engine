@@ -155,3 +155,5 @@
 {"day": "2023-08-20", "game": 716929, "reason": "Unqualified game participant or inconsistent official line: 716929"}
 {"day": "2023-08-23", "games": [716874, 716877, 716878, 716880, 716881, 716883, 716884, 716885], "reason": "Unqualified game participant or inconsistent official line: 716883", "scope": "combined"}
 {"day": "2023-08-23", "game": 716883, "reason": "Unqualified game participant or inconsistent official line: 716883"}
+{"day": "2023-09-04", "games": [716681, 716713, 716718, 716721, 716724, 716726], "reason": "Unqualified game participant or inconsistent official line: 716721", "scope": "combined"}
+{"day": "2023-09-04", "game": 716721, "reason": "Unqualified game participant or inconsistent official line: 716721"}
