@@ -1,0 +1,26 @@
+{
+ "date": "2026-07-19",
+ "official_partitions": [
+  [
+   822786,
+   823439,
+   823521,
+   823523,
+   823764,
+   824007,
+   824086
+  ],
+  [
+   824168,
+   824330,
+   824411,
+   824653,
+   824739,
+   824897,
+   824978,
+   825057
+  ]
+ ],
+ "status": "withheld",
+ "reason": "Full official slate requires all game projections"
+}

@@ -1,0 +1,3 @@
+grants [('accepted_pitch_observation_sequence', True), ('accepted_pitch_source_authority', False), ('attempt_count', True), ('current_pitch_count', False), ('events_seen', False), ('first_pitch_at', True), ('last_attempted_at', True), ('pitch_fingerprint', True), ('pitches_seen', False), ('pitches_stored', False), ('processed_at', True), ('sync_run_id', True), ('updated_at', True)]
+marker [(204, 823519, 62, 61, None, 0, 0, None, '3ef9c89d5c742281b0fe2f2e3f9de77c351c0a85c121c6fe2db0c20d104514e3')]
+manifest candidates; differing raw and stored counts; still unprojected: (709, 3, 3)

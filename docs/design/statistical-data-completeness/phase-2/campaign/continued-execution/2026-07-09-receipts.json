@@ -1,0 +1,94 @@
+[
+  {
+    "receipt": 104519,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 113,
+      "provider_lines": 113,
+      "thrown_pitch_rows": 3696,
+      "automatic_calls": 11,
+      "differences": [],
+      "source": {
+        "id": 61210,
+        "sha256": "1e6ee683e1256e2010c30b75df765d72edd46ae72a7658ad75d9ab380af0af4a",
+        "acquired": "2026-12-12T03:22:39.348046+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 3696,
+      "known": {
+        "release_speed": 3696,
+        "effective_speed": 3695,
+        "release_spin_rate": 3696,
+        "spin_axis": 3696,
+        "pfx_x": 3696,
+        "pfx_z": 3696,
+        "release_pos_x": 3696,
+        "release_pos_y": 3696,
+        "release_pos_z": 3696,
+        "release_extension": 3696,
+        "plate_x": 3696,
+        "plate_z": 3696,
+        "sz_top": 3696,
+        "sz_bot": 3696,
+        "arm_angle": 3696,
+        "api_break_z_with_gravity": 3696,
+        "api_break_x_arm": 3696
+      },
+      "agreed": {
+        "pitch_type": 3695,
+        "release_speed": 3696
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 824494,
+          "pa": 63,
+          "savant_ordinal": 5,
+          "official_ordinal": 5,
+          "official_source": 61206,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          822954,
+          46,
+          6,
+          5
+        ],
+        [
+          823034,
+          76,
+          3,
+          2
+        ],
+        [
+          823034,
+          76,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        8964,
+        9206,
+        9473,
+        9837,
+        10010,
+        10048,
+        10093,
+        61192,
+        61196,
+        61201,
+        61203,
+        61205,
+        61207
+      ]
+    }
+  }
+]

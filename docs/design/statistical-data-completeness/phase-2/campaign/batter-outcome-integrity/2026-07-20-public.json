@@ -1,0 +1,70 @@
+[
+  {
+    "game": 823436,
+    "appearances": [
+      {
+        "revision": 27957,
+        "coverage": {
+          "batter_outcome_status": "partial",
+          "batter_sequence": true,
+          "processed_plays": true,
+          "reconciled_pitches": false
+        },
+        "withheld": [
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "game": 824087,
+    "appearances": [
+      {
+        "revision": 27958,
+        "coverage": {
+          "batter_outcome_status": "partial",
+          "batter_sequence": true,
+          "processed_plays": true,
+          "reconciled_pitches": false
+        },
+        "withheld": [
+          72
+        ]
+      }
+    ]
+  },
+  {
+    "game": 824736,
+    "appearances": [
+      {
+        "revision": 27959,
+        "coverage": {
+          "batter_outcome_status": "partial",
+          "batter_sequence": true,
+          "processed_plays": true,
+          "reconciled_pitches": false
+        },
+        "withheld": [
+          48
+        ]
+      }
+    ]
+  },
+  {
+    "game": 825058,
+    "appearances": [
+      {
+        "revision": 27960,
+        "coverage": {
+          "batter_outcome_status": "partial",
+          "batter_sequence": true,
+          "processed_plays": true,
+          "reconciled_pitches": false
+        },
+        "withheld": [
+          71
+        ]
+      }
+    ]
+  }
+]

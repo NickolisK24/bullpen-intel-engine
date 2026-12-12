@@ -23,3 +23,7 @@ The backend revision and both nine-job hosted CI runs are recorded alongside the
 ## Future checkpoints
 
 The guarded campaign projector records the scoped disagreement after the refused transaction rolls back and before releasing exclusive writer authority. The public reader withholds the affected scoring claim, or the affected sequence when its identity or order cannot be established. A newer qualified source must revalidate the stored sequence before a hold clears. Each historical checkpoint checks public responses for newly recorded batter-outcome holds.
+
+At the July 31 campaign boundary, the bound official boxscore fields also matched the seven public pitching lines. Game 822875 subsequently exercised the refusal handler during ordinary campaign execution. The public sequence retained its order and withheld at-bat 58.
+
+Game 823519 requires changing a fifth protected checkpoint column. The bound source has 61 plays while marker 204 records 62 seen and 61 stored. The projector rolled back. The before and restored permission journals matched, with no leases, outstanding locks or orphaned checkpoints. A read-only preflight now checks this condition before attempting projection and preserves the batter-refusal check. The campaign reused the retained sources and continued with independently supported games.

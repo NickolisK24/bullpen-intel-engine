@@ -179,3 +179,7 @@ Production verified 1,145,683 selected pitches in 33,526 appearances across 3,99
 ### Public batter-outcome verification hold
 
 Dispatch stopped at checkpoint 292. Seven live batter sequences still positively reported an outcome that disagrees with newly retained official evidence. The production pitch census reached 1,162,662 across 34,024 appearances. [Reproductions, pending inventory and decision](call-registry/public-outcome-hold/REPORT.md)
+
+### Checkpoints through 2026-07-31
+
+Production verified 1,206,670 selected pitches in 35,300 appearances across 4,206 games. 38,939 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2026-07-31/population.json) · [Signed recovery](continued-execution/registered-through-2026-07-31/recovery.txt) · [Database security](continued-execution/registered-through-2026-07-31/security.txt)
