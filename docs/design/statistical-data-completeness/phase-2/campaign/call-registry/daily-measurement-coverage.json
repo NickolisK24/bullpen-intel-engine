@@ -5,6 +5,11 @@
     "production_receipt": {
       "dates": [
         {
+          "day": "2024-03-31",
+          "receipt": 106043,
+          "source": 69104
+        },
+        {
           "day": "2024-04-25",
           "receipt": 105660,
           "source": 67072
@@ -1145,34 +1150,34 @@
           "source": 62013
         }
       ],
-      "official_thrown": 841731,
-      "automatic_excluded": 2864,
+      "official_thrown": 846128,
+      "automatic_excluded": 2876,
       "known": {
-        "release_speed": 841144,
-        "effective_speed": 840663,
-        "release_spin_rate": 838444,
-        "spin_axis": 838443,
-        "pfx_x": 841195,
-        "pfx_z": 841195,
-        "release_pos_x": 841197,
-        "release_pos_y": 841197,
-        "release_pos_z": 841197,
-        "release_extension": 840896,
-        "plate_x": 841199,
-        "plate_z": 841199,
-        "sz_top": 841199,
-        "sz_bot": 841199,
-        "arm_angle": 839024,
-        "api_break_z_with_gravity": 841195,
-        "api_break_x_arm": 841195
+        "release_speed": 845539,
+        "effective_speed": 845060,
+        "release_spin_rate": 842833,
+        "spin_axis": 842832,
+        "pfx_x": 845592,
+        "pfx_z": 845592,
+        "release_pos_x": 845594,
+        "release_pos_y": 845594,
+        "release_pos_z": 845594,
+        "release_extension": 845293,
+        "plate_x": 845596,
+        "plate_z": 845596,
+        "sz_top": 845596,
+        "sz_bot": 845596,
+        "arm_angle": 843421,
+        "api_break_z_with_gravity": 845592,
+        "api_break_x_arm": 845592
       },
       "agreed": {
-        "pitch_type": 841101,
-        "release_speed": 841144
+        "pitch_type": 845497,
+        "release_speed": 845539
       },
       "measurement_exceptions": {
-        "release_speed_disagreement": 52,
-        "pitch_type_disagreement": 98,
+        "release_speed_disagreement": 54,
+        "pitch_type_disagreement": 99,
         "pitch_type_missing": 532,
         "release_speed_missing": 535
       }
