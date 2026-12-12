@@ -384,7 +384,12 @@
     "2024-10-28",
     "2024-10-29",
     "2024-10-30",
+    "2025-03-18",
+    "2025-03-19",
+    "2025-03-27",
     "2025-03-29",
+    "2025-03-30",
+    "2025-03-31",
     "2025-04-01",
     "2025-04-03",
     "2025-04-04",
@@ -639,46 +644,46 @@
     "2026-08-26"
   ],
   "requests": {
-    "box": 5941,
-    "pbp": 7220,
-    "savant": 394
+    "box": 5984,
+    "pbp": 7263,
+    "savant": 397
   },
-  "provider_wire_bytes": 1894672689,
-  "provider_decoded_bytes": 6218624942,
-  "metered_database_socket_rx_bytes": 14187439786,
-  "sum_database_size_delta_bytes": 4424081408,
-  "wal_movement_bytes": 14534289624,
-  "temp_write_delta": 72251863983,
-  "successful_projection_cpu_seconds": 3369.8831070000006,
+  "provider_wire_bytes": 1908252021,
+  "provider_decoded_bytes": 6259471139,
+  "metered_database_socket_rx_bytes": 14288278966,
+  "sum_database_size_delta_bytes": 4452638720,
+  "wal_movement_bytes": 14653840240,
+  "temp_write_delta": 73100065527,
+  "successful_projection_cpu_seconds": 3394.711126,
   "operator_max_rss_bytes": 233275392,
-  "sum_batch_wall_seconds": 86707.27618356713,
+  "sum_batch_wall_seconds": 87486.34610842715,
   "relations": {
     "payloads": {
-      "heap_toast": 2446950400,
-      "index": 1581056
+      "heap_toast": 2463432704,
+      "index": 1589248
     },
     "fetches": {
-      "heap_toast": 5128192,
-      "index": 6160384
+      "heap_toast": 5234688,
+      "index": 6332416
     },
     "game_pitch_events": {
-      "heap_toast": 1446920192,
-      "index": 266928128
+      "heap_toast": 1455439872,
+      "index": 268263424
     },
     "game_play_by_play_events": {
-      "heap_toast": 120832000,
-      "index": 59359232
+      "heap_toast": 121585664,
+      "index": 59670528
     },
     "play_by_play_processed_games": {
-      "heap_toast": 2859008,
+      "heap_toast": 2875392,
       "index": 696320
     },
     "sync_runs": {
-      "heap_toast": 10387456,
+      "heap_toast": 10747904,
       "index": 851968
     }
   },
-  "public_requests": 28560,
+  "public_requests": 28728,
   "median_public_latency_ms": 119.1,
   "max_public_latency_ms": 1795.7
 }

@@ -12024,6 +12024,233 @@
   "schedule": 8398,
   "withheld_planned_games": []
  },
+ "2025-03-18": {
+  "missing_official": [
+   {
+    "game": 778716,
+    "source": "boxscore"
+   },
+   {
+    "game": 778716,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778783,
+    "source": "boxscore"
+   },
+   {
+    "game": 778783,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778812,
+    "source": "boxscore"
+   },
+   {
+    "game": 778812,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778870,
+    "source": "boxscore"
+   },
+   {
+    "game": 778870,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778921,
+    "source": "boxscore"
+   },
+   {
+    "game": 778921,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778979,
+    "source": "boxscore"
+   },
+   {
+    "game": 778979,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779001,
+    "source": "boxscore"
+   },
+   {
+    "game": 779001,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779025,
+    "source": "boxscore"
+   },
+   {
+    "game": 779025,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779043,
+    "source": "boxscore"
+   },
+   {
+    "game": 779043,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779062,
+    "source": "boxscore"
+   },
+   {
+    "game": 779062,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779119,
+    "source": "boxscore"
+   },
+   {
+    "game": 779119,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 12,
+  "outside_manifest": [
+   778716,
+   778783,
+   778812,
+   778870,
+   778921,
+   778979,
+   779001,
+   779025,
+   779043,
+   779062,
+   779119
+  ],
+  "planned_games": 1,
+  "schedule": 35952,
+  "withheld_planned_games": []
+ },
+ "2025-03-19": {
+  "missing_official": [
+   {
+    "game": 778715,
+    "source": "boxscore"
+   },
+   {
+    "game": 778715,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778768,
+    "source": "boxscore"
+   },
+   {
+    "game": 778768,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778782,
+    "source": "boxscore"
+   },
+   {
+    "game": 778782,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778813,
+    "source": "boxscore"
+   },
+   {
+    "game": 778813,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778900,
+    "source": "boxscore"
+   },
+   {
+    "game": 778900,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778917,
+    "source": "boxscore"
+   },
+   {
+    "game": 778917,
+    "source": "playByPlay"
+   },
+   {
+    "game": 778964,
+    "source": "boxscore"
+   },
+   {
+    "game": 778964,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779002,
+    "source": "boxscore"
+   },
+   {
+    "game": 779002,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779042,
+    "source": "boxscore"
+   },
+   {
+    "game": 779042,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779058,
+    "source": "boxscore"
+   },
+   {
+    "game": 779058,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779088,
+    "source": "boxscore"
+   },
+   {
+    "game": 779088,
+    "source": "playByPlay"
+   },
+   {
+    "game": 779150,
+    "source": "boxscore"
+   },
+   {
+    "game": 779150,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 13,
+  "outside_manifest": [
+   778715,
+   778768,
+   778782,
+   778813,
+   778900,
+   778917,
+   778964,
+   779002,
+   779042,
+   779058,
+   779088,
+   779150
+  ],
+  "planned_games": 1,
+  "schedule": 35953,
+  "withheld_planned_games": []
+ },
  "2025-04-20": {
   "missing_official": [],
   "official_games": 16,
