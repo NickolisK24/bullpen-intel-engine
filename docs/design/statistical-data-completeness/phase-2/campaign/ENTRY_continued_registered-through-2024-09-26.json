@@ -1,0 +1,106 @@
+[
+  {
+    "year": "2023",
+    "round": "R",
+    "relief": 2765,
+    "inning": 2212,
+    "score_margin": 2212
+  },
+  {
+    "year": "2024",
+    "round": "D",
+    "relief": 93,
+    "inning": 10,
+    "score_margin": 10
+  },
+  {
+    "year": "2024",
+    "round": "F",
+    "relief": 18
+  },
+  {
+    "year": "2024",
+    "round": "L",
+    "relief": 63,
+    "inning": 24,
+    "score_margin": 24
+  },
+  {
+    "year": "2024",
+    "round": "R",
+    "relief": 13993,
+    "inning": 5762,
+    "score_margin": 5762
+  },
+  {
+    "year": "2024",
+    "round": "W",
+    "relief": 48,
+    "inning": 23,
+    "score_margin": 23
+  },
+  {
+    "year": "2025",
+    "round": "D",
+    "relief": 46
+  },
+  {
+    "year": "2025",
+    "round": "F",
+    "relief": 42
+  },
+  {
+    "year": "2025",
+    "round": "L",
+    "relief": 22
+  },
+  {
+    "year": "2025",
+    "round": "R",
+    "relief": 15435,
+    "inning": 10412,
+    "score_margin": 10412
+  },
+  {
+    "year": "2025",
+    "round": "W",
+    "relief": 23
+  },
+  {
+    "year": "2026",
+    "round": "D",
+    "relief": 130,
+    "inning": 130,
+    "score_margin": 130
+  },
+  {
+    "year": "2026",
+    "round": "F",
+    "relief": 66,
+    "inning": 66,
+    "score_margin": 66
+  },
+  {
+    "year": "2026",
+    "round": "L",
+    "relief": 84,
+    "inning": 84,
+    "score_margin": 84
+  },
+  {
+    "year": "2026",
+    "round": "R",
+    "relief": 15935,
+    "inning": 14328,
+    "score_margin": 14328,
+    "outs": 1396,
+    "bases": 0
+  },
+  {
+    "year": "2026",
+    "round": "W",
+    "relief": 46,
+    "inning": 46,
+    "score_margin": 46
+  }
+]

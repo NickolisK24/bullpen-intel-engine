@@ -1496,3 +1496,6 @@
 {"target": "batch20.py", "scope": "2024-09-05", "rx": 11125470, "tx": 20008672, "sockets": 91, "unmeasured": 0}
 {"target": "closebatch.py", "scope": "2024-09-05", "rx": 6497184, "tx": 11207, "sockets": 1, "unmeasured": 0}
 {"target": "measure.py", "scope": "2024-09-05", "rx": 17087, "tx": 3028, "sockets": 1, "unmeasured": 0}
+{"target": "batch20.py", "scope": "2024-09-26", "rx": 18396451, "tx": 17608358, "sockets": 82, "unmeasured": 0}
+{"target": "closebatch.py", "scope": "2024-09-26", "rx": 7035540, "tx": 11206, "sockets": 1, "unmeasured": 0}
+{"target": "measure.py", "scope": "2024-09-26", "rx": 18951, "tx": 3028, "sockets": 1, "unmeasured": 0}
