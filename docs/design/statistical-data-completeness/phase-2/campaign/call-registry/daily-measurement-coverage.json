@@ -45,6 +45,16 @@
           "source": 52347
         },
         {
+          "day": "2024-06-03",
+          "receipt": 105705,
+          "source": 67207
+        },
+        {
+          "day": "2024-06-10",
+          "receipt": 105753,
+          "source": 67243
+        },
+        {
           "day": "2024-06-11",
           "receipt": 102760,
           "source": 52439
@@ -55,6 +65,11 @@
           "source": 52469
         },
         {
+          "day": "2024-06-20",
+          "receipt": 105755,
+          "source": 67262
+        },
+        {
           "day": "2024-06-22",
           "receipt": 102768,
           "source": 52530
@@ -63,6 +78,11 @@
           "day": "2024-06-24",
           "receipt": 102796,
           "source": 52582
+        },
+        {
+          "day": "2024-06-27",
+          "receipt": 105757,
+          "source": 67281
         },
         {
           "day": "2024-06-28",
@@ -1055,36 +1075,36 @@
           "source": 62013
         }
       ],
-      "official_thrown": 801176,
-      "automatic_excluded": 2736,
+      "official_thrown": 810553,
+      "automatic_excluded": 2760,
       "known": {
-        "release_speed": 800662,
-        "effective_speed": 800209,
-        "release_spin_rate": 798293,
-        "spin_axis": 798292,
-        "pfx_x": 800711,
-        "pfx_z": 800711,
-        "release_pos_x": 800713,
-        "release_pos_y": 800713,
-        "release_pos_z": 800713,
-        "release_extension": 800417,
-        "plate_x": 800715,
-        "plate_z": 800715,
-        "sz_top": 800715,
-        "sz_bot": 800715,
-        "arm_angle": 798768,
-        "api_break_z_with_gravity": 800711,
-        "api_break_x_arm": 800711
+        "release_speed": 809967,
+        "effective_speed": 809499,
+        "release_spin_rate": 807269,
+        "spin_axis": 807268,
+        "pfx_x": 810017,
+        "pfx_z": 810017,
+        "release_pos_x": 810019,
+        "release_pos_y": 810019,
+        "release_pos_z": 810019,
+        "release_extension": 809721,
+        "plate_x": 810021,
+        "plate_z": 810021,
+        "sz_top": 810021,
+        "sz_bot": 810021,
+        "arm_angle": 807855,
+        "api_break_z_with_gravity": 810017,
+        "api_break_x_arm": 810017
       },
       "agreed": {
-        "pitch_type": 800621,
-        "release_speed": 800662
+        "pitch_type": 809926,
+        "release_speed": 809967
       },
       "measurement_exceptions": {
-        "release_speed_disagreement": 50,
-        "pitch_type_disagreement": 94,
-        "pitch_type_missing": 461,
-        "release_speed_missing": 464
+        "release_speed_disagreement": 51,
+        "pitch_type_disagreement": 95,
+        "pitch_type_missing": 532,
+        "release_speed_missing": 535
       }
     },
     "partitioned_read_only": {
