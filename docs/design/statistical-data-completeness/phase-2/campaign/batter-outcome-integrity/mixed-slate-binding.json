@@ -2318,6 +2318,61 @@
   "schedule": 8344,
   "status": "withheld_dated_schedule_postponement"
  },
+ "2025-05-06": {
+  "official_games": 16,
+  "postponed_games": [
+   778029
+  ],
+  "ready": false,
+  "schedule": 8439,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2025-05-13": {
+  "official_games": 15,
+  "postponed_games": [
+   777938,
+   777933
+  ],
+  "ready": false,
+  "schedule": 8458,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2025-05-20": {
+  "official_games": 15,
+  "postponed_games": [
+   777839
+  ],
+  "ready": false,
+  "schedule": 8482,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2025-05-23": {
+  "official_games": 16,
+  "postponed_games": [
+   777809
+  ],
+  "ready": false,
+  "schedule": 8555,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2025-05-28": {
+  "official_games": 15,
+  "postponed_games": [
+   777735
+  ],
+  "ready": false,
+  "schedule": 8394,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2025-06-04": {
+  "official_games": 15,
+  "postponed_games": [
+   777642
+  ],
+  "ready": false,
+  "schedule": 8419,
+  "status": "withheld_dated_schedule_postponement"
+ },
  "2025-07-10": {
   "games": {
    "777156": {

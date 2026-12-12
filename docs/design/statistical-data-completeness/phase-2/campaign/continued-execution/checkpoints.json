@@ -6253,5 +6253,95 @@
     "official_throws": 4042,
     "official_pa": 1045,
     "wall": 107.26220943697263
+  },
+  {
+    "day": "2025-05-06",
+    "games": 15,
+    "selected_appearances": 134,
+    "selected_throws": 4438,
+    "official_throws": 4509,
+    "official_pa": 1154,
+    "wall": 122.69731941702776
+  },
+  {
+    "day": "2025-05-13",
+    "games": 13,
+    "selected_appearances": 118,
+    "selected_throws": 3814,
+    "official_throws": 3850,
+    "official_pa": 989,
+    "wall": 353.15051743295044
+  },
+  {
+    "day": "2025-05-19",
+    "games": 11,
+    "selected_appearances": 87,
+    "selected_throws": 3109,
+    "official_throws": 3133,
+    "official_pa": 828,
+    "wall": 65.33907972404268
+  },
+  {
+    "day": "2025-05-20",
+    "games": 14,
+    "selected_appearances": 116,
+    "selected_throws": 3841,
+    "official_throws": 3928,
+    "official_pa": 1013,
+    "wall": 102.79868029395584
+  },
+  {
+    "day": "2025-05-21",
+    "games": 14,
+    "selected_appearances": 126,
+    "selected_throws": 4152,
+    "official_throws": 4181,
+    "official_pa": 1080,
+    "wall": 88.01209264597856
+  },
+  {
+    "day": "2025-05-23",
+    "games": 15,
+    "selected_appearances": 138,
+    "selected_throws": 4468,
+    "official_throws": 4576,
+    "official_pa": 1174,
+    "wall": 98.83261803200003
+  },
+  {
+    "day": "2025-05-26",
+    "games": 12,
+    "selected_appearances": 94,
+    "selected_throws": 3301,
+    "official_throws": 3318,
+    "official_pa": 877,
+    "wall": 90.641949270037
+  },
+  {
+    "day": "2025-05-28",
+    "games": 14,
+    "selected_appearances": 120,
+    "selected_throws": 4056,
+    "official_throws": 4097,
+    "official_pa": 1056,
+    "wall": 365.1682403709274
+  },
+  {
+    "day": "2025-06-04",
+    "games": 14,
+    "selected_appearances": 114,
+    "selected_throws": 3951,
+    "official_throws": 3979,
+    "official_pa": 1009,
+    "wall": 121.22789330105297
+  },
+  {
+    "day": "2025-06-06",
+    "games": 14,
+    "selected_appearances": 118,
+    "selected_throws": 3892,
+    "official_throws": 3909,
+    "official_pa": 1035,
+    "wall": 91.86459543695673
   }
 ]
