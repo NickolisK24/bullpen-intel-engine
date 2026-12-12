@@ -212,3 +212,7 @@
 {"day": "2025-10-16", "games": [813033, 813035], "reason": "Pitch order or ownership disagrees", "scope": "combined"}
 {"day": "2026-04-29", "games": [822821, 822907, 823312, 823392, 823633, 823717, 823796, 823958, 824445, 824525, 824608, 824930, 825015], "reason": "Final 823717 refused its selected pitch projection", "scope": "combined"}
 {"day": "2026-04-29", "game": 823717, "reason": "Final 823717 refused its selected pitch projection"}
+{"day": "2026-05-05", "games": [822743, 822986, 823142, 823227, 823469, 823553, 823873, 824040, 824119, 824200, 824281, 824682, 825092], "reason": "Final 824682 refused its selected pitch projection", "scope": "combined"}
+{"day": "2026-05-05", "game": 824682, "reason": "Final 824682 refused its selected pitch projection"}
+{"day": "2026-05-24", "games": [822813, 823220, 823297, 823459, 823544, 823786, 823861, 824028, 824108, 824676, 824759, 824839, 824840, 824921, 825081], "reason": "Unqualified game participant or inconsistent official line: 824921", "scope": "combined"}
+{"day": "2026-05-24", "game": 824921, "reason": "Unqualified game participant or inconsistent official line: 824921"}

@@ -8242,6 +8242,27 @@
  "2026-04-04": {},
  "2026-04-25": {},
  "2026-04-29": {},
+ "2026-05-05": {},
+ "2026-05-09": {
+  "824766": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": null,
+   "official_date": "2026-07-17",
+   "official_state": "Postponed"
+  }
+ },
+ "2026-05-22": {},
+ "2026-05-23": {
+  "823543": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": null,
+   "official_date": "2026-09-22",
+   "official_state": "Postponed"
+  }
+ },
+ "2026-05-24": {},
  "2026-06-11": {},
  "2026-06-18": {
   "824911": {
