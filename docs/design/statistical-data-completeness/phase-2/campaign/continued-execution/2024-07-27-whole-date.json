@@ -1,0 +1,135 @@
+{
+ "date": "2024-07-27",
+ "official_partitions": [
+  [
+   744908,
+   745059,
+   745150,
+   745307,
+   745310,
+   745553,
+   745793,
+   745966
+  ],
+  [
+   746203,
+   746278,
+   746362,
+   746446,
+   746768,
+   746931,
+   747006,
+   747171
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  106606,
+  106608
+ ],
+ "source": {
+  "id": 72111,
+  "sha256": "6cd4b375e51007195942169ce9cdefc7f1ac013492fa2332ab673d27e0afa3bf",
+  "acquired": "2026-12-12T17:06:18.094327+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 127,
+  "provider_lines": 127,
+  "thrown_pitch_rows": 4764,
+  "automatic_calls": 7,
+  "differences": [],
+  "source": {
+   "id": 72111,
+   "sha256": "6cd4b375e51007195942169ce9cdefc7f1ac013492fa2332ab673d27e0afa3bf",
+   "acquired": "2026-12-12T17:06:18.094327+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 4764,
+  "known": {
+   "release_speed": 4764,
+   "effective_speed": 4764,
+   "release_spin_rate": 4762,
+   "spin_axis": 4762,
+   "pfx_x": 4764,
+   "pfx_z": 4764,
+   "release_pos_x": 4764,
+   "release_pos_y": 4764,
+   "release_pos_z": 4764,
+   "release_extension": 4764,
+   "plate_x": 4764,
+   "plate_z": 4764,
+   "sz_top": 4764,
+   "sz_bot": 4764,
+   "arm_angle": 4764,
+   "api_break_z_with_gravity": 4764,
+   "api_break_x_arm": 4764
+  },
+  "agreed": {
+   "pitch_type": 4764,
+   "release_speed": 4764
+  },
+  "field_exceptions": [],
+  "automatic_call_ordinal_adjustments": [
+   [
+    746278,
+    58,
+    2,
+    1
+   ],
+   [
+    746278,
+    58,
+    3,
+    2
+   ],
+   [
+    746362,
+    30,
+    2,
+    1
+   ],
+   [
+    746362,
+    30,
+    3,
+    2
+   ],
+   [
+    746362,
+    30,
+    4,
+    3
+   ],
+   [
+    746362,
+    30,
+    5,
+    4
+   ]
+  ],
+  "final_sources": [
+   72079,
+   72081,
+   72083,
+   72085,
+   72087,
+   72089,
+   72091,
+   72093,
+   72095,
+   72097,
+   72099,
+   72101,
+   72103,
+   72105,
+   72107,
+   72109
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2024-07-27",
+  "provider_source_id": 72111,
+  "provider_sha256": "7997262b6720ca37f1aee2e5f4123c1efaf8736bb446b3e7ab88af89d758b407",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}

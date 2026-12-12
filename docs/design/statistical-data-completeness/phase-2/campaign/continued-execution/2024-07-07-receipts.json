@@ -1,0 +1,108 @@
+[
+  {
+    "receipt": 106528,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 124,
+      "provider_lines": 124,
+      "thrown_pitch_rows": 4392,
+      "automatic_calls": 20,
+      "differences": [],
+      "source": {
+        "id": 71816,
+        "sha256": "3f14c53f6fd1be741d6d8f4084705e91eacfc2de062b9c7747f5c60e336ecee5",
+        "acquired": "2026-12-12T16:34:02.232606+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4392,
+      "known": {
+        "release_speed": 4392,
+        "effective_speed": 4391,
+        "release_spin_rate": 4338,
+        "spin_axis": 4338,
+        "pfx_x": 4392,
+        "pfx_z": 4392,
+        "release_pos_x": 4392,
+        "release_pos_y": 4392,
+        "release_pos_z": 4392,
+        "release_extension": 4392,
+        "plate_x": 4392,
+        "plate_z": 4392,
+        "sz_top": 4392,
+        "sz_bot": 4392,
+        "arm_angle": 4392,
+        "api_break_z_with_gravity": 4392,
+        "api_break_x_arm": 4392
+      },
+      "agreed": {
+        "pitch_type": 4391,
+        "release_speed": 4392
+      },
+      "field_exceptions": [
+        {
+          "game_pk": 745637,
+          "pa": 68,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 71797,
+          "fields": {
+            "pitch_type": {
+              "status": "disagreement",
+              "official": "FF",
+              "savant": "PO"
+            }
+          }
+        }
+      ],
+      "automatic_call_ordinal_adjustments": [
+        [
+          745723,
+          2,
+          8,
+          7
+        ],
+        [
+          745723,
+          2,
+          9,
+          8
+        ],
+        [
+          746122,
+          49,
+          2,
+          1
+        ],
+        [
+          746122,
+          49,
+          3,
+          2
+        ],
+        [
+          746122,
+          49,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        71786,
+        71788,
+        71790,
+        71792,
+        71794,
+        71796,
+        71798,
+        71800,
+        71802,
+        71804,
+        71806,
+        71808,
+        71810,
+        71812,
+        71814
+      ]
+    }
+  }
+]

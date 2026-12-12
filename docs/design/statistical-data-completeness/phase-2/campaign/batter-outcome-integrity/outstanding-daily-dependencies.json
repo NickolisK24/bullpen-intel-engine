@@ -11695,6 +11695,47 @@
   "schedule": 35912,
   "withheld_planned_games": []
  },
+ "2024-07-09": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   745155,
+   746773
+  ],
+  "planned_games": 13,
+  "schedule": 35923,
+  "withheld_planned_games": []
+ },
+ "2024-07-19": {
+  "missing_official": [],
+  "official_games": 14,
+  "outside_manifest": [
+   747093
+  ],
+  "planned_games": 13,
+  "schedule": 35928,
+  "withheld_planned_games": []
+ },
+ "2024-07-23": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   747090
+  ],
+  "planned_games": 14,
+  "schedule": 35930,
+  "withheld_planned_games": []
+ },
+ "2024-07-24": {
+  "missing_official": [],
+  "official_games": 16,
+  "outside_manifest": [
+   747090
+  ],
+  "planned_games": 15,
+  "schedule": 8484,
+  "withheld_planned_games": []
+ },
  "2024-09-26": {
   "missing_official": [
    {
@@ -11713,6 +11754,16 @@
   "planned_games": 9,
   "schedule": 8493,
   "withheld_planned_games": []
+ },
+ "2025-04-20": {
+  "missing_official": [],
+  "official_games": 16,
+  "outside_manifest": [],
+  "planned_games": 16,
+  "schedule": 8180,
+  "withheld_planned_games": [
+   778234
+  ]
  },
  "2025-05-05": {
   "missing_official": [
@@ -11786,6 +11837,16 @@
   "planned_games": 8,
   "schedule": 8512,
   "withheld_planned_games": []
+ },
+ "2026-07-07": {
+  "missing_official": [],
+  "official_games": 16,
+  "outside_manifest": [],
+  "planned_games": 16,
+  "schedule": 8268,
+  "withheld_planned_games": [
+   823035
+  ]
  },
  "2026-07-11": {
   "missing_official": [],

@@ -1,0 +1,105 @@
+{
+ "date": "2024-07-13",
+ "official_partitions": [
+  [
+   745067,
+   745152,
+   745175,
+   745311,
+   745392,
+   745549,
+   745798,
+   745963
+  ],
+  [
+   746202,
+   746369,
+   746447,
+   746687,
+   746766,
+   746930,
+   747013,
+   747177
+  ]
+ ],
+ "status": "whole_date_verified_read_only",
+ "official_receipts": [
+  106564,
+  106566
+ ],
+ "source": {
+  "id": 71931,
+  "sha256": "d70197d65c700ef1ffe333a208cdbf185a624e8d4f74a90b7d1669e992bcd257",
+  "acquired": "2026-12-12T16:48:11.013206+00:00"
+ },
+ "review": {
+  "status": "pitch_counts_match",
+  "official_lines": 140,
+  "provider_lines": 140,
+  "thrown_pitch_rows": 4732,
+  "automatic_calls": 13,
+  "differences": [],
+  "source": {
+   "id": 71931,
+   "sha256": "d70197d65c700ef1ffe333a208cdbf185a624e8d4f74a90b7d1669e992bcd257",
+   "acquired": "2026-12-12T16:48:11.013206+00:00"
+  },
+  "method": "historical-pitch-agreement-v2",
+  "field_denominator": 4732,
+  "known": {
+   "release_speed": 4732,
+   "effective_speed": 4732,
+   "release_spin_rate": 4732,
+   "spin_axis": 4732,
+   "pfx_x": 4732,
+   "pfx_z": 4732,
+   "release_pos_x": 4732,
+   "release_pos_y": 4732,
+   "release_pos_z": 4732,
+   "release_extension": 4732,
+   "plate_x": 4732,
+   "plate_z": 4732,
+   "sz_top": 4732,
+   "sz_bot": 4732,
+   "arm_angle": 4731,
+   "api_break_z_with_gravity": 4732,
+   "api_break_x_arm": 4732
+  },
+  "agreed": {
+   "pitch_type": 4732,
+   "release_speed": 4732
+  },
+  "field_exceptions": [],
+  "automatic_call_ordinal_adjustments": [
+   [
+    746687,
+    43,
+    2,
+    1
+   ]
+  ],
+  "final_sources": [
+   71899,
+   71901,
+   71903,
+   71905,
+   71907,
+   71909,
+   71911,
+   71913,
+   71915,
+   71917,
+   71919,
+   71921,
+   71923,
+   71925,
+   71927,
+   71929
+  ],
+  "capture": "phase2-frozen-41f9c3cf/2024-07-13",
+  "provider_source_id": 71931,
+  "provider_sha256": "8dc71eb871dc17e78ade38ccb44cd0176f72c10f0c73146dd8e7606f1e5babe7",
+  "evidence_context": "independently_observed_historical_slate"
+ },
+ "public_daily_receipt": null
+}

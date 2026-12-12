@@ -2107,6 +2107,43 @@
   "schedule": 35911,
   "status": "withheld_dated_schedule_postponement"
  },
+ "2024-07-09": {
+  "official_games": 15,
+  "postponed_games": [
+   745155,
+   746773
+  ],
+  "ready": false,
+  "schedule": 35923,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2024-07-19": {
+  "official_games": 14,
+  "postponed_games": [
+   747093
+  ],
+  "ready": false,
+  "schedule": 35928,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2024-07-23": {
+  "official_games": 15,
+  "postponed_games": [
+   747090
+  ],
+  "ready": false,
+  "schedule": 35930,
+  "status": "withheld_dated_schedule_postponement"
+ },
+ "2024-07-24": {
+  "official_games": 16,
+  "postponed_games": [
+   747090
+  ],
+  "ready": false,
+  "schedule": 8484,
+  "status": "withheld_dated_schedule_postponement"
+ },
  "2025-07-10": {
   "games": {
    "777156": {
