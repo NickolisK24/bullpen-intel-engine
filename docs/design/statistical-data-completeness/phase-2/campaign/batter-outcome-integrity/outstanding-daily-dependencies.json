@@ -9069,6 +9069,25 @@
   "schedule": 35852,
   "withheld_planned_games": []
  },
+ "2024-05-27": {
+  "missing_official": [
+   {
+    "game": 745816,
+    "source": "boxscore"
+   },
+   {
+    "game": 745816,
+    "source": "playByPlay"
+   }
+  ],
+  "official_games": 11,
+  "outside_manifest": [
+   745816
+  ],
+  "planned_games": 10,
+  "schedule": 35893,
+  "withheld_planned_games": []
+ },
  "2026-07-11": {
   "missing_official": [],
   "official_games": 16,
