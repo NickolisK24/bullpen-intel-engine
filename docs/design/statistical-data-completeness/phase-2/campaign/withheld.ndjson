@@ -164,3 +164,9 @@
 {"day": "2024-08-01", "games": [746196, 746442, 746607, 746849, 747092], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
 {"day": "2025-06-12", "games": [777532, 777533, 777534, 777536, 777540, 777541, 777544, 777546], "reason": "Unqualified game participant or inconsistent official line: 777532", "scope": "combined"}
 {"day": "2025-06-12", "game": 777532, "reason": "Unqualified game participant or inconsistent official line: 777532"}
+{"day": "2023-04-23", "games": [718450, 718451, 718453, 718454, 718457, 718458, 718459, 718460, 718461, 718462, 718463, 718465], "reason": "Unqualified game participant or inconsistent official line: 718458", "scope": "combined"}
+{"day": "2023-04-23", "game": 718458, "reason": "Unqualified game participant or inconsistent official line: 718458"}
+{"day": "2023-04-30", "games": [718354, 718356, 718357, 718358, 718359, 718360, 718362, 718363, 718364, 718367, 718370], "reason": "Unqualified game participant or inconsistent official line: 718354", "scope": "combined"}
+{"day": "2023-04-30", "game": 718354, "reason": "Unqualified game participant or inconsistent official line: 718354"}
+{"day": "2023-05-01", "games": [718343, 718349, 718350, 718361], "reason": "Unqualified game participant or inconsistent official line: 718343", "scope": "combined"}
+{"day": "2023-05-01", "game": 718343, "reason": "Unqualified game participant or inconsistent official line: 718343"}
