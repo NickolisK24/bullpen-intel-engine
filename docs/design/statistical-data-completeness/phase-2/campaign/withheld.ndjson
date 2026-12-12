@@ -203,3 +203,6 @@
 {"day": "2025-04-15", "games": [778302, 778305, 778306, 778307, 778308, 778309, 778310, 778311, 778312, 778313, 778314, 778316, 778317, 778318, 778319], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
 {"day": "2025-04-26", "games": [778154, 778159, 778160, 778161, 778162, 778163, 778164, 778165], "reason": "Unqualified game participant or inconsistent official line: 778160", "scope": "combined"}
 {"day": "2025-04-26", "game": 778160, "reason": "Unqualified game participant or inconsistent official line: 778160"}
+{"day": "2025-06-14", "games": [777506, 777507, 777508, 777509, 777510, 777511, 777512, 777513, 777514, 777515, 777516, 777517, 777518, 777519, 777523], "reason": "Pitch call or outcome disagrees", "scope": "combined"}
+{"day": "2025-06-18", "games": [777453, 777454, 777456, 777457, 777460, 777461, 777462, 777463, 777465, 777466, 777470, 777474], "reason": "Unqualified game participant or inconsistent official line: 777474", "scope": "combined"}
+{"day": "2025-06-18", "game": 777474, "reason": "Unqualified game participant or inconsistent official line: 777474"}

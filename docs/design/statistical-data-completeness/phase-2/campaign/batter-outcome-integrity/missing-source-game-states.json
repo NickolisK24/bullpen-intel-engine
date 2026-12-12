@@ -8081,6 +8081,54 @@
    "official_state": "Final"
   }
  },
+ "2025-06-07": {
+  "777623": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": "2025-06-06T23:10:00Z",
+   "official_date": "2025-06-06",
+   "official_state": "Final"
+  }
+ },
+ "2025-06-18": {
+  "777459": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": null,
+   "official_date": "2025-08-18",
+   "official_state": "Postponed"
+  }
+ },
+ "2025-07-01": {
+  "777284": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": null,
+   "official_date": "2025-07-02",
+   "official_state": "Postponed"
+  },
+  "777289": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": null,
+   "official_date": "2025-07-02",
+   "official_state": "Postponed"
+  },
+  "777290": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": null,
+   "official_date": "2025-07-02",
+   "official_state": "Postponed"
+  },
+  "777294": {
+   "abstract_state": "Final",
+   "competition": "R",
+   "distinct_session": "2025-07-02T18:30:00Z",
+   "official_date": "2025-07-01",
+   "official_state": "Final"
+  }
+ },
  "2025-07-10": {},
  "2026-06-11": {},
  "2026-06-18": {

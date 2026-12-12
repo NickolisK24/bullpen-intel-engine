@@ -770,6 +770,11 @@
           "source": 55120
         },
         {
+          "day": "2025-06-13",
+          "receipt": 106967,
+          "source": 75074
+        },
+        {
           "day": "2025-06-15",
           "receipt": 103301,
           "source": 55406
@@ -785,9 +790,19 @@
           "source": 55436
         },
         {
+          "day": "2025-06-20",
+          "receipt": 107040,
+          "source": 75193
+        },
+        {
           "day": "2025-06-21",
           "receipt": 103305,
           "source": 55464
+        },
+        {
+          "day": "2025-06-22",
+          "receipt": 107042,
+          "source": 75224
         },
         {
           "day": "2025-06-24",
@@ -1470,34 +1485,34 @@
           "source": 62013
         }
       ],
-      "official_thrown": 1063487,
-      "automatic_excluded": 3631,
+      "official_thrown": 1076867,
+      "automatic_excluded": 3666,
       "known": {
-        "release_speed": 1062881,
-        "effective_speed": 1061683,
-        "release_spin_rate": 1059306,
-        "spin_axis": 1059305,
-        "pfx_x": 1062948,
-        "pfx_z": 1062948,
-        "release_pos_x": 1062950,
-        "release_pos_y": 1062950,
-        "release_pos_z": 1062950,
-        "release_extension": 1062002,
-        "plate_x": 1062952,
-        "plate_z": 1062952,
-        "sz_top": 1062952,
-        "sz_bot": 1062952,
-        "arm_angle": 1059299,
-        "api_break_z_with_gravity": 1062948,
-        "api_break_x_arm": 1062948
+        "release_speed": 1076260,
+        "effective_speed": 1075060,
+        "release_spin_rate": 1072685,
+        "spin_axis": 1072684,
+        "pfx_x": 1076328,
+        "pfx_z": 1076328,
+        "release_pos_x": 1076330,
+        "release_pos_y": 1076330,
+        "release_pos_z": 1076330,
+        "release_extension": 1075382,
+        "plate_x": 1076332,
+        "plate_z": 1076332,
+        "sz_top": 1076332,
+        "sz_bot": 1076332,
+        "arm_angle": 1072664,
+        "api_break_z_with_gravity": 1076328,
+        "api_break_x_arm": 1076328
       },
       "agreed": {
-        "pitch_type": 1062802,
-        "release_speed": 1062881
+        "pitch_type": 1076181,
+        "release_speed": 1076260
       },
       "measurement_exceptions": {
-        "release_speed_disagreement": 68,
-        "pitch_type_disagreement": 150,
+        "release_speed_disagreement": 69,
+        "pitch_type_disagreement": 151,
         "pitch_type_missing": 535,
         "release_speed_missing": 538
       }
@@ -1600,6 +1615,11 @@
           "source": 54322
         },
         {
+          "day": "2025-06-19",
+          "receipt": null,
+          "source": 75162
+        },
+        {
           "day": "2025-07-11",
           "receipt": null,
           "source": 56476
@@ -1645,30 +1665,30 @@
           "source": 58517
         }
       ],
-      "official_thrown": 132718,
-      "automatic_excluded": 387,
+      "official_thrown": 137505,
+      "automatic_excluded": 409,
       "known": {
-        "release_speed": 132708,
-        "effective_speed": 132656,
-        "release_spin_rate": 132353,
-        "spin_axis": 132353,
-        "pfx_x": 132583,
-        "pfx_z": 132716,
-        "release_pos_x": 132716,
-        "release_pos_y": 132716,
-        "release_pos_z": 132716,
-        "release_extension": 132705,
-        "plate_x": 132716,
-        "plate_z": 132716,
-        "sz_top": 132716,
-        "sz_bot": 132716,
-        "arm_angle": 132364,
-        "api_break_z_with_gravity": 132583,
-        "api_break_x_arm": 132583
+        "release_speed": 137495,
+        "effective_speed": 137443,
+        "release_spin_rate": 137140,
+        "spin_axis": 137140,
+        "pfx_x": 137370,
+        "pfx_z": 137503,
+        "release_pos_x": 137503,
+        "release_pos_y": 137503,
+        "release_pos_z": 137503,
+        "release_extension": 137492,
+        "plate_x": 137503,
+        "plate_z": 137503,
+        "sz_top": 137503,
+        "sz_bot": 137503,
+        "arm_angle": 137151,
+        "api_break_z_with_gravity": 137370,
+        "api_break_x_arm": 137370
       },
       "agreed": {
-        "pitch_type": 132658,
-        "release_speed": 132708
+        "pitch_type": 137445,
+        "release_speed": 137495
       },
       "measurement_exceptions": {
         "release_speed_disagreement": 8,
