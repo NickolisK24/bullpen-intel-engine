@@ -147,3 +147,11 @@
 {"day": "2023-06-27", "game": 717594, "reason": "Unqualified game participant or inconsistent official line: 717594"}
 {"day": "2023-06-28", "games": [717577, 717578, 717579, 717582, 717583, 717585, 717586, 717587, 717589], "reason": "Final 717579 refused its selected pitch projection", "scope": "combined"}
 {"day": "2023-06-28", "game": 717579, "reason": "Final 717579 refused its selected pitch projection"}
+{"day": "2023-08-09", "games": [717057, 717060, 717061, 717063, 717065, 717066, 717067, 717070], "reason": "Unqualified game participant or inconsistent official line: 717057", "scope": "combined"}
+{"day": "2023-08-09", "game": 717057, "reason": "Unqualified game participant or inconsistent official line: 717057"}
+{"day": "2023-08-19", "games": [716909, 716926, 716930, 716932, 716933, 716935, 716936, 716939, 716941], "reason": "Unqualified game participant or inconsistent official line: 716941", "scope": "combined"}
+{"day": "2023-08-19", "game": 716941, "reason": "Unqualified game participant or inconsistent official line: 716941"}
+{"day": "2023-08-20", "games": [716914, 716916, 716920, 716922, 716924, 716929], "reason": "Unqualified game participant or inconsistent official line: 716929", "scope": "combined"}
+{"day": "2023-08-20", "game": 716929, "reason": "Unqualified game participant or inconsistent official line: 716929"}
+{"day": "2023-08-23", "games": [716874, 716877, 716878, 716880, 716881, 716883, 716884, 716885], "reason": "Unqualified game participant or inconsistent official line: 716883", "scope": "combined"}
+{"day": "2023-08-23", "game": 716883, "reason": "Unqualified game participant or inconsistent official line: 716883"}
