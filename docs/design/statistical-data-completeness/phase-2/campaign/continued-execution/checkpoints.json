@@ -6766,5 +6766,32 @@
     "official_throws": 920,
     "official_pa": 234,
     "wall": 61.21455780696124
+  },
+  {
+    "day": "2026-04-04",
+    "games": 15,
+    "selected_appearances": 134,
+    "selected_throws": 4601,
+    "official_throws": 4601,
+    "official_pa": 1145,
+    "wall": 90.03135282092262
+  },
+  {
+    "day": "2026-04-25",
+    "games": 14,
+    "selected_appearances": 134,
+    "selected_throws": 4387,
+    "official_throws": 4387,
+    "official_pa": 1124,
+    "wall": 93.76855280995369
+  },
+  {
+    "day": "2026-04-29",
+    "games": 12,
+    "selected_appearances": 96,
+    "selected_throws": 3524,
+    "official_throws": 3524,
+    "official_pa": 913,
+    "wall": 117.12961642700247
   }
 ]

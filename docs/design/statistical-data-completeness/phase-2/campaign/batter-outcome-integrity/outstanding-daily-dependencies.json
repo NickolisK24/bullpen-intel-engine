@@ -12743,6 +12743,39 @@
   "schedule": 8526,
   "withheld_planned_games": []
  },
+ "2026-04-04": {
+  "missing_official": [],
+  "official_games": 16,
+  "outside_manifest": [
+   824460
+  ],
+  "planned_games": 15,
+  "schedule": 8474,
+  "withheld_planned_games": []
+ },
+ "2026-04-25": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   823637
+  ],
+  "planned_games": 14,
+  "schedule": 8200,
+  "withheld_planned_games": []
+ },
+ "2026-04-29": {
+  "missing_official": [],
+  "official_games": 15,
+  "outside_manifest": [
+   823471,
+   824850
+  ],
+  "planned_games": 13,
+  "schedule": 8228,
+  "withheld_planned_games": [
+   823717
+  ]
+ },
  "2026-06-11": {
   "missing_official": [],
   "official_games": 8,
