@@ -157,3 +157,4 @@
 {"day": "2023-08-23", "game": 716883, "reason": "Unqualified game participant or inconsistent official line: 716883"}
 {"day": "2023-09-04", "games": [716681, 716713, 716718, 716721, 716724, 716726], "reason": "Unqualified game participant or inconsistent official line: 716721", "scope": "combined"}
 {"day": "2023-09-04", "game": 716721, "reason": "Unqualified game participant or inconsistent official line: 716721"}
+{"day": "2024-03-29", "games": [745117, 745276, 745435, 745604, 745682, 745848, 746091, 746167, 746412, 747223], "reason": "Pitch order or ownership disagrees", "scope": "combined"}

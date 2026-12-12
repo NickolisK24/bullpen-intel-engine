@@ -8,25 +8,25 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "box": 3930,
-    "pbp": 5189,
-    "savant": 295
+    "pbp": 5214,
+    "box": 3955,
+    "savant": 297
   },
   "pending": {
-    "pbp": 3145,
-    "box": 2938,
-    "savant": 503
+    "pbp": 3120,
+    "box": 2913,
+    "savant": 501
   },
-  "pending_total": 6586,
+  "pending_total": 6534,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
   "existing_boxes_reused": 1219,
-  "completed_bulk_checkpoints": 467,
-  "games_presented": 5191,
-  "qualified_games": 5123,
-  "qualified_appearances_added": 35986,
-  "qualified_pitches_added": 1216372,
-  "qualified_pa_added": 269669,
+  "completed_bulk_checkpoints": 470,
+  "games_presented": 5216,
+  "qualified_games": 5148,
+  "qualified_appearances_added": 36156,
+  "qualified_pitches_added": 1222362,
+  "qualified_pa_added": 271189,
   "withheld_official_games": [
     716721,
     716883,
@@ -98,6 +98,7 @@
     825058
   ],
   "withheld_daily_scopes": [
+    "2024-03-29",
     "2024-05-29",
     "2024-06-04",
     "2024-06-16",
@@ -184,6 +185,7 @@
   "temporary_permissions_used": 401,
   "qualified_daily_scopes": [
     "2024-04-04",
+    "2024-04-25",
     "2024-05-01",
     "2024-05-12",
     "2024-05-26",
@@ -493,7 +495,7 @@
   "verified_existing_game_daily_checkpoints": [
     "2026-07-16"
   ],
-  "retained_source_scopes": 9414,
+  "retained_source_scopes": 9466,
   "withheld_or_refused_requests": 1,
-  "qualified_pa_census": "continued-execution/registered-through-2023-09-30/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2024-04-25/population.json"
 }

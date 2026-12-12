@@ -5,6 +5,11 @@
     "production_receipt": {
       "dates": [
         {
+          "day": "2024-04-25",
+          "receipt": 105660,
+          "source": 67072
+        },
+        {
           "day": "2024-05-01",
           "receipt": 102719,
           "source": 52287
@@ -1030,36 +1035,36 @@
           "source": 62013
         }
       ],
-      "official_thrown": 789298,
-      "automatic_excluded": 2704,
+      "official_thrown": 792122,
+      "automatic_excluded": 2707,
       "known": {
-        "release_speed": 788952,
-        "effective_speed": 788501,
-        "release_spin_rate": 786584,
-        "spin_axis": 786583,
-        "pfx_x": 789000,
-        "pfx_z": 789000,
-        "release_pos_x": 789002,
-        "release_pos_y": 789002,
-        "release_pos_z": 789002,
-        "release_extension": 788707,
-        "plate_x": 789004,
-        "plate_z": 789004,
-        "sz_top": 789004,
-        "sz_bot": 789004,
-        "arm_angle": 787065,
-        "api_break_z_with_gravity": 789000,
-        "api_break_x_arm": 789000
+        "release_speed": 791775,
+        "effective_speed": 791325,
+        "release_spin_rate": 789408,
+        "spin_axis": 789407,
+        "pfx_x": 791824,
+        "pfx_z": 791824,
+        "release_pos_x": 791826,
+        "release_pos_y": 791826,
+        "release_pos_z": 791826,
+        "release_extension": 791531,
+        "plate_x": 791828,
+        "plate_z": 791828,
+        "sz_top": 791828,
+        "sz_bot": 791828,
+        "arm_angle": 789889,
+        "api_break_z_with_gravity": 791824,
+        "api_break_x_arm": 791824
       },
       "agreed": {
-        "pitch_type": 788912,
-        "release_speed": 788952
+        "pitch_type": 791736,
+        "release_speed": 791775
       },
       "measurement_exceptions": {
+        "release_speed_disagreement": 50,
         "pitch_type_disagreement": 92,
         "pitch_type_missing": 294,
-        "release_speed_missing": 297,
-        "release_speed_disagreement": 49
+        "release_speed_missing": 297
       }
     },
     "partitioned_read_only": {
