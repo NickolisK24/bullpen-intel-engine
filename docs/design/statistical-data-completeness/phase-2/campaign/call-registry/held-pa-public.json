@@ -1,0 +1,177 @@
+[
+  {
+    "game": 822934,
+    "pitcher": 574,
+    "day": "2026-08-20",
+    "at_bat_index": 26,
+    "source": 61063,
+    "matched_batter_rows": [
+      {
+        "at_bat_index": 26,
+        "batter_mlb_id": 802415,
+        "begins_stint": false,
+        "event_index": 26,
+        "event_type_code": "single",
+        "half_inning": "bottom",
+        "inning": 4,
+        "outs_at_event": null
+      }
+    ],
+    "coverage": {
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "source_event": "field_error"
+  },
+  {
+    "game": 824074,
+    "pitcher": 796,
+    "day": "2026-08-20",
+    "at_bat_index": 74,
+    "source": 61065,
+    "matched_batter_rows": [
+      {
+        "at_bat_index": 74,
+        "batter_mlb_id": 677951,
+        "begins_stint": false,
+        "event_index": 74,
+        "event_type_code": "field_error",
+        "half_inning": "bottom",
+        "inning": 8,
+        "outs_at_event": null
+      }
+    ],
+    "coverage": {
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "source_event": "single"
+  },
+  {
+    "game": 823992,
+    "pitcher": 6,
+    "day": "2026-08-24",
+    "at_bat_index": 19,
+    "source": 61077,
+    "matched_batter_rows": [
+      {
+        "at_bat_index": 19,
+        "batter_mlb_id": 694197,
+        "begins_stint": false,
+        "event_index": 19,
+        "event_type_code": "caught_stealing_home",
+        "half_inning": "top",
+        "inning": 3,
+        "outs_at_event": null
+      }
+    ],
+    "coverage": {
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "source_event": "pickoff_caught_stealing_home"
+  },
+  {
+    "game": 824903,
+    "pitcher": 359,
+    "day": "2026-07-04",
+    "at_bat_index": 24,
+    "source": 61121,
+    "matched_batter_rows": [
+      {
+        "at_bat_index": 24,
+        "batter_mlb_id": 642201,
+        "begins_stint": false,
+        "event_index": 24,
+        "event_type_code": "double",
+        "half_inning": "bottom",
+        "inning": 3,
+        "outs_at_event": null
+      }
+    ],
+    "coverage": {
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "source_event": "field_error"
+  },
+  {
+    "game": 824983,
+    "pitcher": 703,
+    "day": "2026-07-04",
+    "at_bat_index": 76,
+    "source": 61122,
+    "matched_batter_rows": [
+      {
+        "at_bat_index": 76,
+        "batter_mlb_id": 703607,
+        "begins_stint": false,
+        "event_index": 76,
+        "event_type_code": "single",
+        "half_inning": "bottom",
+        "inning": 9,
+        "outs_at_event": null
+      }
+    ],
+    "coverage": {
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "source_event": "field_error"
+  },
+  {
+    "game": 823525,
+    "pitcher": 710,
+    "day": "2026-07-05",
+    "at_bat_index": 42,
+    "source": 61128,
+    "matched_batter_rows": [
+      {
+        "at_bat_index": 42,
+        "batter_mlb_id": 668952,
+        "begins_stint": false,
+        "event_index": 42,
+        "event_type_code": "field_error",
+        "half_inning": "top",
+        "inning": 6,
+        "outs_at_event": null
+      }
+    ],
+    "coverage": {
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "source_event": "single"
+  },
+  {
+    "game": 823035,
+    "pitcher": 768,
+    "day": "2026-07-07",
+    "at_bat_index": 65,
+    "source": 61152,
+    "matched_batter_rows": [
+      {
+        "at_bat_index": 65,
+        "batter_mlb_id": 683734,
+        "begins_stint": false,
+        "event_index": 65,
+        "event_type_code": "field_error",
+        "half_inning": "top",
+        "inning": 8,
+        "outs_at_event": null
+      }
+    ],
+    "coverage": {
+      "batter_sequence": true,
+      "processed_plays": true,
+      "reconciled_pitches": false
+    },
+    "source_event": "single"
+  }
+]

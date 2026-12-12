@@ -1,0 +1,249 @@
+[
+  {
+    "game": 822934,
+    "date": "2026-08-20",
+    "official_pbp": 61063,
+    "existing_rows": 74,
+    "normalized_rows": 74,
+    "stored_fingerprint": "876bfe66510c461e9f63a28fc77160872ac06bf0579499269b2968c6f202f7d7",
+    "recomputed_fingerprint": "41a72de18b9478831b90ff5c2b290d7db2a9ac74e7b6a3e96c37a026f8d6537b",
+    "differing_fields_by_event_index": {
+      "event_type_code": 1
+    },
+    "examples": [
+      {
+        "at_bat": 26,
+        "pitcher": 669456,
+        "local": 574,
+        "changes": {
+          "event_type_code": [
+            "single",
+            "field_error"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 824074,
+    "date": "2026-08-20",
+    "official_pbp": 61065,
+    "existing_rows": 80,
+    "normalized_rows": 80,
+    "stored_fingerprint": "586822a4e5833cb28345b7694489bea285c3602186d2b478055da8e7c30f490f",
+    "recomputed_fingerprint": "6a66b8f83a6cb3591b956fe9f008ad8b2aa438e3be59f3349442805db726f774",
+    "differing_fields_by_event_index": {
+      "event_type_code": 1
+    },
+    "examples": [
+      {
+        "at_bat": 74,
+        "pitcher": 656240,
+        "local": 796,
+        "changes": {
+          "event_type_code": [
+            "field_error",
+            "single"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823992,
+    "date": "2026-08-24",
+    "official_pbp": 61077,
+    "existing_rows": 72,
+    "normalized_rows": 72,
+    "stored_fingerprint": "29eaeb508d70144922e09e9656d6130d43fd55addf776ae5bf18c6d1d34ad013",
+    "recomputed_fingerprint": "45da23360fcf75a897482fe72122a31cc1216abfb614a7e2d400441d6da54dc2",
+    "differing_fields_by_event_index": {
+      "event_type_code": 1
+    },
+    "examples": [
+      {
+        "at_bat": 19,
+        "pitcher": 691946,
+        "local": 6,
+        "changes": {
+          "event_type_code": [
+            "caught_stealing_home",
+            "pickoff_caught_stealing_home"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823043,
+    "date": "2026-06-23",
+    "official_pbp": 61087,
+    "existing_rows": 76,
+    "normalized_rows": 76,
+    "stored_fingerprint": "a706e25ea916a0db19e014f95669758dbee611244ac1468daae5fa1a26f2d004",
+    "recomputed_fingerprint": "d18a72278b697a738d849d095082d4955e9a1a0aa3c7c3ac60e76523a9463473",
+    "differing_fields_by_event_index": {
+      "pitcher_id": 6
+    },
+    "examples": [
+      {
+        "at_bat": 47,
+        "pitcher": 691008,
+        "local": 1013,
+        "changes": {
+          "pitcher_id": [
+            null,
+            1013
+          ]
+        }
+      },
+      {
+        "at_bat": 48,
+        "pitcher": 691008,
+        "local": 1013,
+        "changes": {
+          "pitcher_id": [
+            null,
+            1013
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823690,
+    "date": "2026-06-23",
+    "official_pbp": 61094,
+    "existing_rows": 88,
+    "normalized_rows": 88,
+    "stored_fingerprint": "22d6b3316a2833aa7a6a622c5a0dce28351aaf9480dcbc8c690a32e1b2ba75e4",
+    "recomputed_fingerprint": "3c660f753d427e2bc19b3c46290eba89cecd5f928d2a66298c6b8b89d2dc8805",
+    "differing_fields_by_event_index": {
+      "pitcher_id": 25
+    },
+    "examples": [
+      {
+        "at_bat": 18,
+        "pitcher": 608723,
+        "local": 964,
+        "changes": {
+          "pitcher_id": [
+            null,
+            964
+          ]
+        }
+      },
+      {
+        "at_bat": 19,
+        "pitcher": 608723,
+        "local": 964,
+        "changes": {
+          "pitcher_id": [
+            null,
+            964
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 824903,
+    "date": "2026-07-04",
+    "official_pbp": 61121,
+    "existing_rows": 85,
+    "normalized_rows": 85,
+    "stored_fingerprint": "3955ff99ab871678ad92af15ac6ae77b922ff8bdabc7b320dd11ac9667a583df",
+    "recomputed_fingerprint": "faa99f75cea7213ef6a73a4983005c0da7aa3b6f77f20cd5bf00e2e01925d257",
+    "differing_fields_by_event_index": {
+      "event_type_code": 1
+    },
+    "examples": [
+      {
+        "at_bat": 24,
+        "pitcher": 640455,
+        "local": 359,
+        "changes": {
+          "event_type_code": [
+            "double",
+            "field_error"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 824983,
+    "date": "2026-07-04",
+    "official_pbp": 61122,
+    "existing_rows": 80,
+    "normalized_rows": 80,
+    "stored_fingerprint": "2c5f29e64dd35da16877fd56751cd9d3c123bc09f2986404fc2cecff7e4116ae",
+    "recomputed_fingerprint": "5919411e88645498b1d2f9905d21f77ad410e107230f5711847d5274c49db078",
+    "differing_fields_by_event_index": {
+      "event_type_code": 1
+    },
+    "examples": [
+      {
+        "at_bat": 76,
+        "pitcher": 676604,
+        "local": 703,
+        "changes": {
+          "event_type_code": [
+            "single",
+            "field_error"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823525,
+    "date": "2026-07-05",
+    "official_pbp": 61128,
+    "existing_rows": 75,
+    "normalized_rows": 75,
+    "stored_fingerprint": "1fa5ed907e5a331db6dfeae163a4fcce4fe765f29902ae48ed65dbb8c7cc39da",
+    "recomputed_fingerprint": "febc8eefa3462a2e14feeb03b6d60f8e5233de5b7543817af72ddb6961e6e9e1",
+    "differing_fields_by_event_index": {
+      "event_type_code": 1
+    },
+    "examples": [
+      {
+        "at_bat": 42,
+        "pitcher": 666808,
+        "local": 710,
+        "changes": {
+          "event_type_code": [
+            "field_error",
+            "single"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "game": 823035,
+    "date": "2026-07-07",
+    "official_pbp": 61152,
+    "existing_rows": 78,
+    "normalized_rows": 78,
+    "stored_fingerprint": "bcb046a225227b1c0010bbad42f273182c86639077a67e5f0981d0dcbf173bd6",
+    "recomputed_fingerprint": "94c3d56a3acaf7be116f480952c097186237454558c7361d71845dc59ef7d769",
+    "differing_fields_by_event_index": {
+      "event_type_code": 1
+    },
+    "examples": [
+      {
+        "at_bat": 65,
+        "pitcher": 663494,
+        "local": 768,
+        "changes": {
+          "event_type_code": [
+            "field_error",
+            "single"
+          ]
+        }
+      }
+    ]
+  }
+]

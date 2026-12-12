@@ -1,0 +1,33 @@
+{
+  "existing_game_daily_checkpoints": 1,
+  "checkpoints": 280,
+  "requests": {
+    "box": 2668,
+    "pbp": 3490,
+    "savant": 256
+  },
+  "provider_wire": 1113965097,
+  "provider_decoded": 3188096096,
+  "socket_rx": 7160110416,
+  "database_delta": 2241437696,
+  "wall_seconds": 41018.06635652622,
+  "peak_operator_rss": 232198144,
+  "public_requests": 13856,
+  "public_median_ms": 129.3,
+  "freshest_qualified_population": "continued-execution/public-outcome-hold/population.json",
+  "pending": {
+    "pbp": 4742,
+    "box": 4115,
+    "savant": 530
+  },
+  "cumulative": {
+    "qualified_games": 3565,
+    "qualified_appearances_added": 29637,
+    "qualified_pitches_added": 1018842
+  },
+  "new": {
+    "qualified_games": 3463,
+    "qualified_appearances_added": 28846,
+    "qualified_pitches_added": 991180
+  }
+}

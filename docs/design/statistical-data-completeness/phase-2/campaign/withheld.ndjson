@@ -76,3 +76,14 @@
 {"day": "2026-08-20", "game": 824074, "reason": "Final 824074 requires replacement of normalized play events"}
 {"day": "2026-08-24", "games": [822695, 823097, 823183, 823260, 823828, 823992, 824235, 824557, 824964, 825041], "reason": "Final 823992 requires replacement of normalized play events", "scope": "combined"}
 {"day": "2026-08-24", "game": 823992, "reason": "Final 823992 requires replacement of normalized play events"}
+{"day": "2026-06-23", "games": [822718, 822799, 822963, 823043, 823210, 823286, 823365, 823614, 823690, 823849, 824017, 824262, 824340, 824501, 824584], "reason": "Final 823043 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-06-23", "game": 823043, "reason": "Final 823043 requires replacement of normalized play events"}
+{"day": "2026-06-23", "game": 823690, "reason": "Final 823690 requires replacement of normalized play events"}
+{"day": "2026-07-04", "games": [822716, 822882, 823118, 823526, 823932, 824012, 824092, 824171, 824334, 824415, 824499, 824658, 824903, 824983, 825063], "reason": "Final 824903 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-07-04", "game": 824903, "reason": "Final 824903 requires replacement of normalized play events"}
+{"day": "2026-07-04", "game": 824983, "reason": "Final 824983 requires replacement of normalized play events"}
+{"day": "2026-07-05", "games": [822715, 822879, 823117, 823525, 823931, 824010, 824091, 824172, 824333, 824413, 824497, 824656, 824902, 824980, 825061], "reason": "Final 823525 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-07-05", "game": 823525, "reason": "Final 823525 requires replacement of normalized play events"}
+{"day": "2026-07-07", "games": [822713, 822881, 822956, 823035, 823062, 823203, 823280, 823361], "reason": "Final 823035 requires replacement of normalized play events", "scope": "combined"}
+{"day": "2026-07-07", "game": 823035, "reason": "Final 823035 requires replacement of normalized play events"}
+{"day": "2026-07-08", "games": [822710, 822880, 822957, 823032, 823202, 823279, 823360, 823605, 823684, 823848, 823928, 824253, 824496, 824578, 824815], "reason": "Pitch call or outcome disagrees", "scope": "combined"}

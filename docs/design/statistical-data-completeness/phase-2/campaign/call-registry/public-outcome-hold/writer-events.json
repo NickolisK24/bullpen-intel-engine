@@ -1,0 +1,22 @@
+[
+  {
+    "details": {
+      "cronJobRunId": "crn-daaer0e7bikc7388ghag-29950695",
+      "status": "successful"
+    },
+    "id": "evt-dceat1vlk1mc73fe9jpg",
+    "serviceId": "crn-daaer0e7bikc7388ghag",
+    "timestamp": "2026-12-12T02:16:39.014939Z",
+    "type": "cron_job_run_ended"
+  },
+  {
+    "details": {
+      "cronJobRunId": "crn-daaer0e7bikc7388ghag-29950680",
+      "status": "successful"
+    },
+    "id": "evt-dceamd7lk1mc73fe2q7g",
+    "serviceId": "crn-daaer0e7bikc7388ghag",
+    "timestamp": "2026-12-12T02:02:28.021769Z",
+    "type": "cron_job_run_ended"
+  }
+]
