@@ -8,25 +8,25 @@
     "savant": 798
   },
   "completed_unique_source_scopes": {
-    "pbp": 7783,
-    "box": 6468,
-    "savant": 416
+    "box": 6587,
+    "pbp": 7904,
+    "savant": 421
   },
   "pending": {
-    "pbp": 551,
-    "box": 399,
-    "savant": 382
+    "pbp": 430,
+    "box": 280,
+    "savant": 377
   },
-  "pending_total": 1332,
+  "pending_total": 1087,
   "provider_retries": 0,
   "conditional_box_scopes_adjudicated_avoided": 0,
-  "existing_boxes_reused": 1275,
-  "completed_bulk_checkpoints": 720,
-  "games_presented": 7786,
-  "qualified_games": 7700,
-  "qualified_appearances_added": 54067,
-  "qualified_pitches_added": 1839407,
-  "qualified_pa_added": 429389,
+  "existing_boxes_reused": 1277,
+  "completed_bulk_checkpoints": 729,
+  "games_presented": 7907,
+  "qualified_games": 7821,
+  "qualified_appearances_added": 55068,
+  "qualified_pitches_added": 1873771,
+  "qualified_pa_added": 439153,
   "withheld_official_games": [
     716721,
     716883,
@@ -409,9 +409,14 @@
     "2025-07-05",
     "2025-07-06",
     "2025-07-07",
+    "2025-07-12",
+    "2025-07-13",
     "2025-07-18",
+    "2025-07-19",
+    "2025-07-21",
     "2025-07-22",
     "2025-07-24",
+    "2025-07-27",
     "2025-07-28",
     "2025-08-01",
     "2025-08-05",
@@ -577,6 +582,7 @@
     "2026-07-07": "Full official slate requires all game projections",
     "2026-07-19": "Full official slate requires all game projections",
     "2025-04-20": "Full official slate requires all game projections",
+    "2025-07-02": "Incomplete official slate",
     "2025-04-26": "Full official slate requires all game projections",
     "2026-07-22": "Full official slate requires all game projections",
     "2024-04-21": "Full official slate requires all game projections",
@@ -644,7 +650,7 @@
   "verified_existing_game_daily_checkpoints": [
     "2026-07-16"
   ],
-  "retained_source_scopes": 14667,
+  "retained_source_scopes": 14912,
   "withheld_or_refused_requests": 2,
-  "qualified_pa_census": "continued-execution/registered-through-2025-06-22/population.json"
+  "qualified_pa_census": "continued-execution/registered-through-2025-07-27/population.json"
 }

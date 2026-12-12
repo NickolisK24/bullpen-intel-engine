@@ -1,0 +1,111 @@
+[
+  {
+    "receipt": 107072,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 134,
+      "provider_lines": 134,
+      "thrown_pitch_rows": 4291,
+      "automatic_calls": 25,
+      "differences": [],
+      "source": {
+        "id": 75401,
+        "sha256": "0e12f9dd9c76d4cfaa9640617c257517a7942e4cd06480ded79ebbeafcbf09bd",
+        "acquired": "2026-12-12T20:57:40.020097+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 4291,
+      "known": {
+        "release_speed": 4291,
+        "effective_speed": 4290,
+        "release_spin_rate": 4291,
+        "spin_axis": 4291,
+        "pfx_x": 4291,
+        "pfx_z": 4291,
+        "release_pos_x": 4291,
+        "release_pos_y": 4291,
+        "release_pos_z": 4291,
+        "release_extension": 4291,
+        "plate_x": 4291,
+        "plate_z": 4291,
+        "sz_top": 4291,
+        "sz_bot": 4291,
+        "arm_angle": 4291,
+        "api_break_z_with_gravity": 4291,
+        "api_break_x_arm": 4291
+      },
+      "agreed": {
+        "pitch_type": 4291,
+        "release_speed": 4291
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [
+        [
+          777091,
+          15,
+          2,
+          1
+        ],
+        [
+          777091,
+          15,
+          3,
+          2
+        ],
+        [
+          777091,
+          15,
+          4,
+          3
+        ],
+        [
+          777091,
+          15,
+          5,
+          4
+        ],
+        [
+          777091,
+          15,
+          6,
+          5
+        ],
+        [
+          777093,
+          56,
+          2,
+          1
+        ],
+        [
+          777093,
+          56,
+          3,
+          2
+        ],
+        [
+          777093,
+          56,
+          4,
+          3
+        ]
+      ],
+      "final_sources": [
+        75371,
+        75373,
+        75375,
+        75377,
+        75379,
+        75381,
+        75383,
+        75385,
+        75387,
+        75389,
+        75391,
+        75393,
+        75395,
+        75397,
+        75399
+      ]
+    }
+  }
+]
