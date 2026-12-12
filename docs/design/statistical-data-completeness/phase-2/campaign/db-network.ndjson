@@ -860,3 +860,9 @@
 {"target": "recover_checkpoint.py", "scope": "2026-07-06", "rx": 6710886, "tx": 169236, "sockets": 55, "unmeasured": 0}
 {"target": "closebatch.py", "scope": "2026-07-06", "rx": 6341706, "tx": 10082, "sockets": 1, "unmeasured": 0}
 {"target": "measure.py", "scope": "2026-07-06", "rx": 16169, "tx": 3007, "sockets": 1, "unmeasured": 0}
+{"target": "batch20.py", "scope": "2026-07-23", "rx": 5821387, "tx": 10313080, "sockets": 46, "unmeasured": 0}
+{"target": "closebatch.py", "scope": "2026-07-23", "rx": 3874314, "tx": 6719, "sockets": 1, "unmeasured": 0}
+{"target": "measure.py", "scope": "2026-07-23", "rx": 12687, "tx": 2944, "sockets": 1, "unmeasured": 0}
+{"target": "batch20.py", "scope": "2026-07-30", "rx": 10951029, "tx": 19397141, "sockets": 73, "unmeasured": 0}
+{"target": "closebatch.py", "scope": "2026-07-30", "rx": 7581944, "tx": 12322, "sockets": 1, "unmeasured": 0}
+{"target": "measure.py", "scope": "2026-07-30", "rx": 19157, "tx": 3049, "sockets": 1, "unmeasured": 0}

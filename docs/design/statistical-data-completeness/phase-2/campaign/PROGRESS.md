@@ -163,3 +163,7 @@ Production verified 1,114,104 selected pitches in 32,652 appearances across 3,89
 ### July 6 checkpoint recovery
 
 Eight games reconciled to 2,437 official pitches under the original receipt. A retained-only replay restored the local progress record. Independent security, publication, appearance and recovery checks passed. [Recovery report](call-registry/guarded-checkpoint-2026-07-06/REPORT.md)
+
+### Checkpoints through 2026-07-30
+
+Production verified 1,128,917 selected pitches in 33,071 appearances across 3,941 games. 38,939 appearances had qualified batter sequences. All 63,511 Phase 1 signatures matched. [Measurement coverage](continued-execution/registered-through-2026-07-30/population.json) · [Signed recovery](continued-execution/registered-through-2026-07-30/recovery.txt) · [Database security](continued-execution/registered-through-2026-07-30/security.txt)

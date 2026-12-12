@@ -2455,5 +2455,23 @@
     "official_throws": 2437,
     "official_pa": 643,
     "wall": 21.85892591101583
+  },
+  {
+    "day": "2026-07-23",
+    "games": 5,
+    "selected_appearances": 44,
+    "selected_throws": 1477,
+    "official_throws": 1477,
+    "official_pa": 388,
+    "wall": 230.08458517293911
+  },
+  {
+    "day": "2026-07-30",
+    "games": 10,
+    "selected_appearances": 85,
+    "selected_throws": 2905,
+    "official_throws": 2905,
+    "official_pa": 751,
+    "wall": 65.20483918010723
   }
 ]
