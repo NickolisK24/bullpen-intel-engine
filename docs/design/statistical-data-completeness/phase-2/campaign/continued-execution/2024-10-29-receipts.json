@@ -1,0 +1,48 @@
+[
+  {
+    "receipt": 106774,
+    "daily": {
+      "status": "pitch_counts_match",
+      "official_lines": 10,
+      "provider_lines": 10,
+      "thrown_pitch_rows": 308,
+      "automatic_calls": 0,
+      "differences": [],
+      "source": {
+        "id": 73258,
+        "sha256": "cbc499c25e6e6a3423b11c056f2291b7d58b8da465c880964b36f41cdfd392aa",
+        "acquired": "2026-12-12T18:22:51.656976+00:00"
+      },
+      "method": "historical-pitch-agreement-v2",
+      "field_denominator": 308,
+      "known": {
+        "release_speed": 308,
+        "effective_speed": 308,
+        "release_spin_rate": 308,
+        "spin_axis": 308,
+        "pfx_x": 308,
+        "pfx_z": 308,
+        "release_pos_x": 308,
+        "release_pos_y": 308,
+        "release_pos_z": 308,
+        "release_extension": 308,
+        "plate_x": 308,
+        "plate_z": 308,
+        "sz_top": 308,
+        "sz_bot": 308,
+        "arm_angle": 308,
+        "api_break_z_with_gravity": 308,
+        "api_break_x_arm": 308
+      },
+      "agreed": {
+        "pitch_type": 308,
+        "release_speed": 308
+      },
+      "field_exceptions": [],
+      "automatic_call_ordinal_adjustments": [],
+      "final_sources": [
+        73256
+      ]
+    }
+  }
+]

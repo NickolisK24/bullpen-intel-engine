@@ -7902,6 +7902,58 @@
    "official_state": "Final"
   }
  },
+ "2024-10-02": {
+  "775339": {
+   "abstract_state": "Final",
+   "competition": "F",
+   "distinct_session": null,
+   "official_date": "2024-10-02",
+   "official_state": "Final"
+  },
+  "775341": {
+   "abstract_state": "Final",
+   "competition": "F",
+   "distinct_session": null,
+   "official_date": "2024-10-02",
+   "official_state": "Final"
+  }
+ },
+ "2024-10-05": {
+  "775318": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2024-10-05",
+   "official_state": "Final"
+  }
+ },
+ "2024-10-06": {
+  "775319": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2024-10-06",
+   "official_state": "Final"
+  }
+ },
+ "2024-10-08": {
+  "775316": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2024-10-08",
+   "official_state": "Final"
+  }
+ },
+ "2024-10-09": {
+  "775313": {
+   "abstract_state": "Final",
+   "competition": "D",
+   "distinct_session": null,
+   "official_date": "2024-10-09",
+   "official_state": "Final"
+  }
+ },
  "2025-04-20": {},
  "2025-05-05": {
   "778046": {

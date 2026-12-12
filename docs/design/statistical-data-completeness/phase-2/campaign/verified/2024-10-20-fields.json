@@ -1,0 +1,120 @@
+{
+ "markers": [
+  [
+   775302,
+   "fully_processed",
+   310,
+   310,
+   88,
+   88,
+   73251,
+   "e6783f317668163f691fd6af8431b33f346c89d759a2cfdb5b647e4519c3cc9d"
+  ]
+ ],
+ "scope": [
+  [
+   518489,
+   1443,
+   775302,
+   "L",
+   "2024-10-20",
+   119,
+   17,
+   17,
+   "fully_processed",
+   "L",
+   "2024-10-20",
+   true
+  ],
+  [
+   543339,
+   1454,
+   775302,
+   "L",
+   "2024-10-20",
+   119,
+   14,
+   14,
+   "fully_processed",
+   "L",
+   "2024-10-20",
+   true
+  ],
+  [
+   595014,
+   282,
+   775302,
+   "L",
+   "2024-10-20",
+   119,
+   27,
+   27,
+   "fully_processed",
+   "L",
+   "2024-10-20",
+   true
+  ],
+  [
+   607455,
+   582,
+   775302,
+   "L",
+   "2024-10-20",
+   119,
+   26,
+   26,
+   "fully_processed",
+   "L",
+   "2024-10-20",
+   true
+  ],
+  [
+   656629,
+   1453,
+   775302,
+   "L",
+   "2024-10-20",
+   119,
+   25,
+   25,
+   "fully_processed",
+   "L",
+   "2024-10-20",
+   true
+  ]
+ ],
+ "measurements": [
+  {
+   "game": 775302,
+   "pitches": 310,
+   "pitchers": 14,
+   "fair_balls": 61,
+   "pitch_type_code": 310,
+   "start_speed": 310,
+   "spin_rate": 310,
+   "spin_direction": 310,
+   "extension": 310,
+   "plate_x": 310,
+   "plate_z": 310,
+   "strike_zone_top": 310,
+   "strike_zone_bottom": 310,
+   "release_position_x": 310,
+   "release_position_y": 310,
+   "release_position_z": 310,
+   "break_vertical_induced": 310,
+   "break_vertical": 310,
+   "break_horizontal": 310,
+   "acceleration_x": 310,
+   "acceleration_y": 310,
+   "acceleration_z": 310,
+   "pitch_number": 310,
+   "batter_mlb_id": 310,
+   "is_in_play": 310,
+   "launch_speed": 61,
+   "launch_angle": 61,
+   "total_distance": 61,
+   "fair_launch_speed": 61,
+   "fair_launch_angle": 61
+  }
+ ]
+}

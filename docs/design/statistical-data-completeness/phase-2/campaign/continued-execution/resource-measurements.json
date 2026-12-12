@@ -363,10 +363,27 @@
     "2024-09-29",
     "2024-09-30",
     "2024-10-01",
+    "2024-10-02",
+    "2024-10-05",
+    "2024-10-06",
+    "2024-10-07",
+    "2024-10-08",
+    "2024-10-09",
+    "2024-10-10",
+    "2024-10-11",
+    "2024-10-13",
     "2024-10-14",
+    "2024-10-15",
+    "2024-10-16",
     "2024-10-17",
+    "2024-10-18",
+    "2024-10-19",
+    "2024-10-20",
     "2024-10-25",
+    "2024-10-26",
     "2024-10-28",
+    "2024-10-29",
+    "2024-10-30",
     "2025-03-29",
     "2025-04-01",
     "2025-04-03",
@@ -622,46 +639,46 @@
     "2026-08-26"
   ],
   "requests": {
-    "box": 5919,
-    "pbp": 7195,
-    "savant": 382
+    "box": 5941,
+    "pbp": 7220,
+    "savant": 394
   },
-  "provider_wire_bytes": 1888572817,
-  "provider_decoded_bytes": 6197392092,
-  "metered_database_socket_rx_bytes": 14138637611,
-  "sum_database_size_delta_bytes": 4408827904,
-  "wal_movement_bytes": 14447425448,
-  "temp_write_delta": 71829924098,
-  "successful_projection_cpu_seconds": 3352.864973,
+  "provider_wire_bytes": 1894672689,
+  "provider_decoded_bytes": 6218624942,
+  "metered_database_socket_rx_bytes": 14187439786,
+  "sum_database_size_delta_bytes": 4424081408,
+  "wal_movement_bytes": 14534289624,
+  "temp_write_delta": 72251863983,
+  "successful_projection_cpu_seconds": 3369.8831070000006,
   "operator_max_rss_bytes": 233275392,
-  "sum_batch_wall_seconds": 86127.240538824,
+  "sum_batch_wall_seconds": 86707.27618356713,
   "relations": {
     "payloads": {
-      "heap_toast": 2438889472,
-      "index": 1572864
+      "heap_toast": 2446950400,
+      "index": 1581056
     },
     "fetches": {
-      "heap_toast": 5029888,
-      "index": 5971968
+      "heap_toast": 5128192,
+      "index": 6160384
     },
     "game_pitch_events": {
-      "heap_toast": 1441931264,
-      "index": 266027008
+      "heap_toast": 1446920192,
+      "index": 266928128
     },
     "game_play_by_play_events": {
-      "heap_toast": 120381440,
-      "index": 59195392
+      "heap_toast": 120832000,
+      "index": 59359232
     },
     "play_by_play_processed_games": {
-      "heap_toast": 2850816,
+      "heap_toast": 2859008,
       "index": 696320
     },
     "sync_runs": {
-      "heap_toast": 10289152,
+      "heap_toast": 10387456,
       "index": 851968
     }
   },
-  "public_requests": 28460,
+  "public_requests": 28560,
   "median_public_latency_ms": 119.1,
   "max_public_latency_ms": 1795.7
 }
