@@ -1,0 +1,1225 @@
+season,competition,population,field,denominator,observed,missing,interpretation
+2023,R,PP02 complete official sequences,pitch_type_code,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,start_speed,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,spin_rate,83381,82797,584,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,spin_direction,83381,82797,584,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,extension,83381,83241,140,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,plate_x,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,plate_z,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,strike_zone_top,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,strike_zone_bottom,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,release_position_x,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,release_position_y,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,release_position_z,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,acceleration_x,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,acceleration_y,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,acceleration_z,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,break_horizontal,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,break_vertical,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,break_vertical_induced,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,pitch_number,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,batter_mlb_id,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,balls_after_pitch,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,strikes_after_pitch,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,call_code,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,is_ball,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,is_strike,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,is_in_play,83381,83381,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,batted_ball_event_type,13960,13960,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,batted_ball_trajectory,13960,13959,1,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,batted_ball_hardness,13960,13960,0,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,zone,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,pfx_x,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,pfx_z,83381,83355,26,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,in_play_launch_speed,13960,13915,45,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,in_play_launch_angle,13960,13926,34,native MLB field in complete sequences
+2023,R,PP02 complete official sequences,in_play_total_distance,13960,13925,35,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,pitch_type_code,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,start_speed,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,spin_rate,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,spin_direction,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,extension,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,plate_x,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,plate_z,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,strike_zone_top,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,strike_zone_bottom,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,release_position_x,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,release_position_y,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,release_position_z,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,acceleration_x,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,acceleration_y,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,acceleration_z,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,break_horizontal,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,break_vertical,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,break_vertical_induced,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,pitch_number,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,batter_mlb_id,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,balls_after_pitch,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,strikes_after_pitch,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,call_code,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,is_ball,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,is_strike,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,is_in_play,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,batted_ball_event_type,447,447,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,batted_ball_trajectory,447,447,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,batted_ball_hardness,447,447,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,zone,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,pfx_x,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,pfx_z,2494,2494,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,in_play_launch_speed,447,447,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,in_play_launch_angle,447,447,0,native MLB field in complete sequences
+2024,D,PP02 complete official sequences,in_play_total_distance,447,447,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,pitch_type_code,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,start_speed,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,spin_rate,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,spin_direction,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,extension,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,plate_x,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,plate_z,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,strike_zone_top,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,strike_zone_bottom,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,release_position_x,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,release_position_y,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,release_position_z,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,acceleration_x,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,acceleration_y,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,acceleration_z,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,break_horizontal,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,break_vertical,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,break_vertical_induced,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,pitch_number,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,batter_mlb_id,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,balls_after_pitch,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,strikes_after_pitch,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,call_code,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,is_ball,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,is_strike,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,is_in_play,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,batted_ball_event_type,96,96,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,batted_ball_trajectory,96,96,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,batted_ball_hardness,96,96,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,zone,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,pfx_x,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,pfx_z,518,518,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,in_play_launch_speed,96,96,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,in_play_launch_angle,96,96,0,native MLB field in complete sequences
+2024,F,PP02 complete official sequences,in_play_total_distance,96,96,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,pitch_type_code,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,start_speed,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,spin_rate,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,spin_direction,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,extension,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,plate_x,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,plate_z,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,strike_zone_top,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,strike_zone_bottom,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,release_position_x,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,release_position_y,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,release_position_z,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,acceleration_x,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,acceleration_y,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,acceleration_z,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,break_horizontal,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,break_vertical,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,break_vertical_induced,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,pitch_number,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,batter_mlb_id,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,balls_after_pitch,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,strikes_after_pitch,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,call_code,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,is_ball,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,is_strike,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,is_in_play,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,batted_ball_event_type,308,308,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,batted_ball_trajectory,308,308,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,batted_ball_hardness,308,308,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,zone,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,pfx_x,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,pfx_z,1890,1890,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,in_play_launch_speed,308,307,1,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,in_play_launch_angle,308,308,0,native MLB field in complete sequences
+2024,L,PP02 complete official sequences,in_play_total_distance,308,308,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,pitch_type_code,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,start_speed,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,spin_rate,637517,633837,3680,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,spin_direction,637517,633837,3680,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,extension,637517,636301,1216,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,plate_x,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,plate_z,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,strike_zone_top,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,strike_zone_bottom,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,release_position_x,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,release_position_y,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,release_position_z,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,acceleration_x,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,acceleration_y,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,acceleration_z,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,break_horizontal,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,break_vertical,637517,637072,445,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,break_vertical_induced,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,pitch_number,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,batter_mlb_id,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,balls_after_pitch,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,strikes_after_pitch,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,call_code,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,is_ball,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,is_strike,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,is_in_play,637517,637517,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,batted_ball_event_type,111207,111207,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,batted_ball_trajectory,111207,111203,4,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,batted_ball_hardness,111207,111207,0,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,zone,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,pfx_x,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,pfx_z,637517,637077,440,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,in_play_launch_speed,111207,110805,402,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,in_play_launch_angle,111207,110866,341,native MLB field in complete sequences
+2024,R,PP02 complete official sequences,in_play_total_distance,111207,110800,407,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,pitch_type_code,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,start_speed,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,spin_rate,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,spin_direction,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,extension,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,plate_x,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,plate_z,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,strike_zone_top,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,strike_zone_bottom,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,release_position_x,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,release_position_y,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,release_position_z,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,acceleration_x,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,acceleration_y,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,acceleration_z,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,break_horizontal,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,break_vertical,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,break_vertical_induced,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,pitch_number,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,batter_mlb_id,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,balls_after_pitch,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,strikes_after_pitch,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,call_code,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,is_ball,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,is_strike,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,is_in_play,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,batted_ball_event_type,201,201,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,batted_ball_trajectory,201,201,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,batted_ball_hardness,201,201,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,zone,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,pfx_x,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,pfx_z,1274,1274,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,in_play_launch_speed,201,201,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,in_play_launch_angle,201,201,0,native MLB field in complete sequences
+2024,W,PP02 complete official sequences,in_play_total_distance,201,201,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,pitch_type_code,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,start_speed,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,spin_rate,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,spin_direction,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,extension,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,plate_x,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,plate_z,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,strike_zone_top,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,strike_zone_bottom,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,release_position_x,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,release_position_y,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,release_position_z,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,acceleration_x,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,acceleration_y,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,acceleration_z,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,break_horizontal,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,break_vertical,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,break_vertical_induced,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,pitch_number,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,batter_mlb_id,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,balls_after_pitch,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,strikes_after_pitch,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,call_code,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,is_ball,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,is_strike,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,is_in_play,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,batted_ball_event_type,206,206,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,batted_ball_trajectory,206,206,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,batted_ball_hardness,206,206,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,zone,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,pfx_x,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,pfx_z,1113,1113,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,in_play_launch_speed,206,205,1,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,in_play_launch_angle,206,206,0,native MLB field in complete sequences
+2025,D,PP02 complete official sequences,in_play_total_distance,206,206,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,pitch_type_code,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,start_speed,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,spin_rate,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,spin_direction,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,extension,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,plate_x,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,plate_z,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,strike_zone_top,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,strike_zone_bottom,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,release_position_x,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,release_position_y,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,release_position_z,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,acceleration_x,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,acceleration_y,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,acceleration_z,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,break_horizontal,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,break_vertical,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,break_vertical_induced,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,pitch_number,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,batter_mlb_id,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,balls_after_pitch,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,strikes_after_pitch,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,call_code,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,is_ball,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,is_strike,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,is_in_play,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,batted_ball_event_type,186,186,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,batted_ball_trajectory,186,186,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,batted_ball_hardness,186,186,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,zone,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,pfx_x,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,pfx_z,1189,1189,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,in_play_launch_speed,186,186,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,in_play_launch_angle,186,186,0,native MLB field in complete sequences
+2025,F,PP02 complete official sequences,in_play_total_distance,186,186,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,pitch_type_code,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,start_speed,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,spin_rate,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,spin_direction,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,extension,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,plate_x,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,plate_z,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,strike_zone_top,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,strike_zone_bottom,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,release_position_x,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,release_position_y,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,release_position_z,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,acceleration_x,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,acceleration_y,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,acceleration_z,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,break_horizontal,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,break_vertical,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,break_vertical_induced,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,pitch_number,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,batter_mlb_id,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,balls_after_pitch,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,strikes_after_pitch,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,call_code,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,is_ball,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,is_strike,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,is_in_play,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,batted_ball_event_type,89,89,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,batted_ball_trajectory,89,89,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,batted_ball_hardness,89,89,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,zone,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,pfx_x,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,pfx_z,603,603,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,in_play_launch_speed,89,89,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,in_play_launch_angle,89,89,0,native MLB field in complete sequences
+2025,L,PP02 complete official sequences,in_play_total_distance,89,89,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,pitch_type_code,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,start_speed,691220,691095,125,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,spin_rate,691220,689403,1817,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,spin_direction,691220,689403,1817,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,extension,691220,691037,183,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,plate_x,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,plate_z,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,strike_zone_top,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,strike_zone_bottom,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,release_position_x,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,release_position_y,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,release_position_z,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,acceleration_x,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,acceleration_y,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,acceleration_z,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,break_horizontal,691220,690965,255,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,break_vertical,691220,690965,255,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,break_vertical_induced,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,pitch_number,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,batter_mlb_id,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,balls_after_pitch,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,strikes_after_pitch,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,call_code,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,is_ball,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,is_strike,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,is_in_play,691220,691220,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,batted_ball_event_type,121378,121378,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,batted_ball_trajectory,121378,121370,8,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,batted_ball_hardness,121378,121378,0,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,zone,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,pfx_x,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,pfx_z,691220,691098,122,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,in_play_launch_speed,121378,120948,430,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,in_play_launch_angle,121378,121027,351,native MLB field in complete sequences
+2025,R,PP02 complete official sequences,in_play_total_distance,121378,120984,394,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,pitch_type_code,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,start_speed,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,spin_rate,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,spin_direction,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,extension,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,plate_x,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,plate_z,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,strike_zone_top,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,strike_zone_bottom,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,release_position_x,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,release_position_y,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,release_position_z,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,acceleration_x,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,acceleration_y,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,acceleration_z,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,break_horizontal,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,break_vertical,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,break_vertical_induced,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,pitch_number,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,batter_mlb_id,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,balls_after_pitch,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,strikes_after_pitch,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,call_code,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,is_ball,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,is_strike,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,is_in_play,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,batted_ball_event_type,132,132,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,batted_ball_trajectory,132,132,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,batted_ball_hardness,132,132,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,zone,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,pfx_x,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,pfx_z,817,817,0,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,in_play_launch_speed,132,131,1,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,in_play_launch_angle,132,131,1,native MLB field in complete sequences
+2025,W,PP02 complete official sequences,in_play_total_distance,132,131,1,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,pitch_type_code,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,start_speed,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,spin_rate,4629,4627,2,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,spin_direction,4629,4627,2,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,extension,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,plate_x,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,plate_z,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,strike_zone_top,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,strike_zone_bottom,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,release_position_x,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,release_position_y,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,release_position_z,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,acceleration_x,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,acceleration_y,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,acceleration_z,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,break_horizontal,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,break_vertical,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,break_vertical_induced,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,pitch_number,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,batter_mlb_id,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,balls_after_pitch,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,strikes_after_pitch,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,call_code,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,is_ball,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,is_strike,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,is_in_play,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,batted_ball_event_type,736,736,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,batted_ball_trajectory,736,736,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,batted_ball_hardness,736,736,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,zone,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,pfx_x,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,pfx_z,4629,4629,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,in_play_launch_speed,736,735,1,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,in_play_launch_angle,736,736,0,native MLB field in complete sequences
+2026,D,PP02 complete official sequences,in_play_total_distance,736,735,1,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,pitch_type_code,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,start_speed,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,spin_rate,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,spin_direction,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,extension,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,plate_x,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,plate_z,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,strike_zone_top,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,strike_zone_bottom,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,release_position_x,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,release_position_y,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,release_position_z,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,acceleration_x,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,acceleration_y,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,acceleration_z,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,break_horizontal,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,break_vertical,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,break_vertical_induced,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,pitch_number,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,batter_mlb_id,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,balls_after_pitch,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,strikes_after_pitch,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,call_code,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,is_ball,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,is_strike,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,is_in_play,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,batted_ball_event_type,442,442,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,batted_ball_trajectory,442,442,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,batted_ball_hardness,442,442,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,zone,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,pfx_x,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,pfx_z,2592,2592,0,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,in_play_launch_speed,442,441,1,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,in_play_launch_angle,442,441,1,native MLB field in complete sequences
+2026,F,PP02 complete official sequences,in_play_total_distance,442,441,1,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,pitch_type_code,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,start_speed,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,spin_rate,2772,2766,6,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,spin_direction,2772,2766,6,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,extension,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,plate_x,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,plate_z,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,strike_zone_top,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,strike_zone_bottom,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,release_position_x,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,release_position_y,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,release_position_z,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,acceleration_x,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,acceleration_y,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,acceleration_z,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,break_horizontal,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,break_vertical,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,break_vertical_induced,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,pitch_number,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,batter_mlb_id,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,balls_after_pitch,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,strikes_after_pitch,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,call_code,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,is_ball,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,is_strike,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,is_in_play,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,batted_ball_event_type,483,483,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,batted_ball_trajectory,483,483,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,batted_ball_hardness,483,483,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,zone,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,pfx_x,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,pfx_z,2772,2772,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,in_play_launch_speed,483,483,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,in_play_launch_angle,483,483,0,native MLB field in complete sequences
+2026,L,PP02 complete official sequences,in_play_total_distance,483,483,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,pitch_type_code,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,start_speed,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,spin_rate,687620,686143,1477,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,spin_direction,687620,686143,1477,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,extension,687620,687030,590,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,plate_x,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,plate_z,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,strike_zone_top,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,strike_zone_bottom,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,release_position_x,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,release_position_y,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,release_position_z,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,acceleration_x,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,acceleration_y,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,acceleration_z,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,break_horizontal,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,break_vertical,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,break_vertical_induced,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,pitch_number,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,batter_mlb_id,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,balls_after_pitch,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,strikes_after_pitch,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,call_code,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,is_ball,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,is_strike,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,is_in_play,687620,687620,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,batted_ball_event_type,119944,119944,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,batted_ball_trajectory,119944,119938,6,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,batted_ball_hardness,119944,119944,0,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,zone,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,pfx_x,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,pfx_z,687620,687253,367,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,in_play_launch_speed,119944,119387,557,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,in_play_launch_angle,119944,119454,490,native MLB field in complete sequences
+2026,R,PP02 complete official sequences,in_play_total_distance,119944,119383,561,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,pitch_type_code,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,start_speed,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,spin_rate,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,spin_direction,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,extension,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,plate_x,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,plate_z,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,strike_zone_top,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,strike_zone_bottom,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,release_position_x,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,release_position_y,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,release_position_z,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,acceleration_x,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,acceleration_y,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,acceleration_z,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,break_horizontal,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,break_vertical,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,break_vertical_induced,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,pitch_number,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,batter_mlb_id,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,balls_after_pitch,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,strikes_after_pitch,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,call_code,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,is_ball,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,is_strike,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,is_in_play,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,batted_ball_event_type,272,272,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,batted_ball_trajectory,272,272,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,batted_ball_hardness,272,272,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,zone,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,pfx_x,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,pfx_z,1520,1520,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,in_play_launch_speed,272,272,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,in_play_launch_angle,272,272,0,native MLB field in complete sequences
+2026,W,PP02 complete official sequences,in_play_total_distance,272,272,0,native MLB field in complete sequences
+2023,R,eligible relief,inning,2765,2738,27,qualified entry context
+2023,R,eligible relief,score_margin,2765,2738,27,qualified entry context
+2023,R,eligible relief,outs,2765,0,2765,qualified entry context
+2023,R,eligible relief,bases,2765,0,2765,qualified entry context
+2024,D,eligible relief,inning,93,93,0,qualified entry context
+2024,D,eligible relief,score_margin,93,93,0,qualified entry context
+2024,D,eligible relief,outs,93,0,93,qualified entry context
+2024,D,eligible relief,bases,93,0,93,qualified entry context
+2024,F,eligible relief,inning,18,18,0,qualified entry context
+2024,F,eligible relief,score_margin,18,18,0,qualified entry context
+2024,F,eligible relief,outs,18,0,18,qualified entry context
+2024,F,eligible relief,bases,18,0,18,qualified entry context
+2024,L,eligible relief,inning,63,63,0,qualified entry context
+2024,L,eligible relief,score_margin,63,63,0,qualified entry context
+2024,L,eligible relief,outs,63,0,63,qualified entry context
+2024,L,eligible relief,bases,63,0,63,qualified entry context
+2024,R,eligible relief,inning,13993,13905,88,qualified entry context
+2024,R,eligible relief,score_margin,13993,13905,88,qualified entry context
+2024,R,eligible relief,outs,13993,0,13993,qualified entry context
+2024,R,eligible relief,bases,13993,0,13993,qualified entry context
+2024,W,eligible relief,inning,48,48,0,qualified entry context
+2024,W,eligible relief,score_margin,48,48,0,qualified entry context
+2024,W,eligible relief,outs,48,0,48,qualified entry context
+2024,W,eligible relief,bases,48,0,48,qualified entry context
+2025,D,eligible relief,inning,46,46,0,qualified entry context
+2025,D,eligible relief,score_margin,46,46,0,qualified entry context
+2025,D,eligible relief,outs,46,0,46,qualified entry context
+2025,D,eligible relief,bases,46,0,46,qualified entry context
+2025,F,eligible relief,inning,42,42,0,qualified entry context
+2025,F,eligible relief,score_margin,42,42,0,qualified entry context
+2025,F,eligible relief,outs,42,0,42,qualified entry context
+2025,F,eligible relief,bases,42,0,42,qualified entry context
+2025,L,eligible relief,inning,22,22,0,qualified entry context
+2025,L,eligible relief,score_margin,22,22,0,qualified entry context
+2025,L,eligible relief,outs,22,0,22,qualified entry context
+2025,L,eligible relief,bases,22,0,22,qualified entry context
+2025,R,eligible relief,inning,15435,15352,83,qualified entry context
+2025,R,eligible relief,score_margin,15435,15352,83,qualified entry context
+2025,R,eligible relief,outs,15435,0,15435,qualified entry context
+2025,R,eligible relief,bases,15435,0,15435,qualified entry context
+2025,W,eligible relief,inning,23,23,0,qualified entry context
+2025,W,eligible relief,score_margin,23,23,0,qualified entry context
+2025,W,eligible relief,outs,23,0,23,qualified entry context
+2025,W,eligible relief,bases,23,0,23,qualified entry context
+2026,D,eligible relief,inning,130,130,0,qualified entry context
+2026,D,eligible relief,score_margin,130,130,0,qualified entry context
+2026,D,eligible relief,outs,130,0,130,qualified entry context
+2026,D,eligible relief,bases,130,0,130,qualified entry context
+2026,F,eligible relief,inning,66,66,0,qualified entry context
+2026,F,eligible relief,score_margin,66,66,0,qualified entry context
+2026,F,eligible relief,outs,66,0,66,qualified entry context
+2026,F,eligible relief,bases,66,0,66,qualified entry context
+2026,L,eligible relief,inning,84,84,0,qualified entry context
+2026,L,eligible relief,score_margin,84,84,0,qualified entry context
+2026,L,eligible relief,outs,84,0,84,qualified entry context
+2026,L,eligible relief,bases,84,0,84,qualified entry context
+2026,R,eligible relief,inning,15935,15630,305,qualified entry context
+2026,R,eligible relief,score_margin,15935,15630,305,qualified entry context
+2026,R,eligible relief,outs,15935,1396,14539,qualified entry context
+2026,R,eligible relief,bases,15935,0,15935,qualified entry context
+2026,W,eligible relief,inning,46,46,0,qualified entry context
+2026,W,eligible relief,score_margin,46,46,0,qualified entry context
+2026,W,eligible relief,outs,46,0,46,qualified entry context
+2026,W,eligible relief,bases,46,0,46,qualified entry context
+2024,D,Savant complete slate/production_receipt,api_break_x_arm,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,api_break_z_with_gravity,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,balls_before,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,bb_type,283,283,0,native provider presence
+2024,D,Savant complete slate/production_receipt,called,1651,260,,positive observations among eligible measured events
+2024,D,Savant complete slate/production_receipt,contact,817,598,,positive observations among eligible measured events
+2024,D,Savant complete slate/production_receipt,description,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,estimated_ba_using_speedangle,283,281,2,native provider presence
+2024,D,Savant complete slate/production_receipt,estimated_slg_using_speedangle,283,281,2,native provider presence
+2024,D,Savant complete slate/production_receipt,estimated_woba_using_speedangle,283,282,1,native provider presence
+2024,D,Savant complete slate/production_receipt,hard_hit,283,120,,positive observations among eligible measured events
+2024,D,Savant complete slate/production_receipt,launch_angle,283,283,0,native provider presence
+2024,D,Savant complete slate/production_receipt,launch_speed,283,283,0,native provider presence
+2024,D,Savant complete slate/production_receipt,launch_speed_angle,283,283,0,native provider presence
+2024,D,Savant complete slate/production_receipt,miss,817,219,,positive observations among eligible measured events
+2024,D,Savant complete slate/production_receipt,p_throws,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,pfx_x,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,pfx_z,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,pitch_type,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,plate_x,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,plate_z,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,release_extension,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,release_pos_x,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,release_pos_z,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,release_speed,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,release_spin_rate,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,spin_axis,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,stand,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,strikes_before,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,swing_known,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,swings,1651,817,,positive observations among eligible measured events
+2024,D,Savant complete slate/production_receipt,sz_bot,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,sz_top,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,type,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,zone_known,1651,1651,0,native provider presence
+2024,D,Savant complete slate/production_receipt,release_speed_agreement,1651,1651,0,0 conflicting pairs independently withheld
+2024,D,Savant complete slate/production_receipt,pitch_type_agreement,1651,1651,0,0 conflicting pairs independently withheld
+2024,L,Savant complete slate/production_receipt,api_break_x_arm,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,api_break_z_with_gravity,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,balls_before,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,bb_type,578,578,0,native provider presence
+2024,L,Savant complete slate/production_receipt,called,3540,564,,positive observations among eligible measured events
+2024,L,Savant complete slate/production_receipt,contact,1607,1214,,positive observations among eligible measured events
+2024,L,Savant complete slate/production_receipt,description,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,estimated_ba_using_speedangle,578,562,16,native provider presence
+2024,L,Savant complete slate/production_receipt,estimated_slg_using_speedangle,578,562,16,native provider presence
+2024,L,Savant complete slate/production_receipt,estimated_woba_using_speedangle,578,572,6,native provider presence
+2024,L,Savant complete slate/production_receipt,hard_hit,577,231,,positive observations among eligible measured events
+2024,L,Savant complete slate/production_receipt,launch_angle,578,578,0,native provider presence
+2024,L,Savant complete slate/production_receipt,launch_speed,578,577,1,native provider presence
+2024,L,Savant complete slate/production_receipt,launch_speed_angle,578,577,1,native provider presence
+2024,L,Savant complete slate/production_receipt,miss,1607,393,,positive observations among eligible measured events
+2024,L,Savant complete slate/production_receipt,p_throws,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,pfx_x,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,pfx_z,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,pitch_type,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,plate_x,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,plate_z,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,release_extension,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,release_pos_x,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,release_pos_z,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,release_speed,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,release_spin_rate,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,spin_axis,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,stand,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,strikes_before,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,swing_known,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,swings,3540,1607,,positive observations among eligible measured events
+2024,L,Savant complete slate/production_receipt,sz_bot,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,sz_top,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,type,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,zone_known,3540,3540,0,native provider presence
+2024,L,Savant complete slate/production_receipt,release_speed_agreement,3540,3540,0,0 conflicting pairs independently withheld
+2024,L,Savant complete slate/production_receipt,pitch_type_agreement,3540,3540,0,0 conflicting pairs independently withheld
+2024,R,Savant complete slate/partitioned_read_only,api_break_x_arm,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,api_break_z_with_gravity,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,balls_before,66186,66186,0,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,bb_type,11479,11479,0,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,called,66186,10954,,positive observations among eligible measured events
+2024,R,Savant complete slate/partitioned_read_only,contact,31702,24225,,positive observations among eligible measured events
+2024,R,Savant complete slate/partitioned_read_only,description,66186,66186,0,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,estimated_ba_using_speedangle,11479,11294,185,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,estimated_slg_using_speedangle,11479,11294,185,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,estimated_woba_using_speedangle,11479,11419,60,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,hard_hit,11455,4530,,positive observations among eligible measured events
+2024,R,Savant complete slate/partitioned_read_only,launch_angle,11479,11461,18,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,launch_speed,11479,11455,24,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,launch_speed_angle,11479,11455,24,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,miss,31702,7477,,positive observations among eligible measured events
+2024,R,Savant complete slate/partitioned_read_only,p_throws,66186,66186,0,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,pfx_x,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,pfx_z,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,pitch_type,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,plate_x,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,plate_z,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,release_extension,66186,66178,8,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,release_pos_x,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,release_pos_z,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,release_speed,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,release_spin_rate,66186,65824,362,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,spin_axis,66186,65824,362,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,stand,66186,66186,0,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,strikes_before,66186,66186,0,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,swing_known,66186,66186,0,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,swings,66186,31702,,positive observations among eligible measured events
+2024,R,Savant complete slate/partitioned_read_only,sz_bot,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,sz_top,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,type,66186,66186,0,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,zone_known,66186,66184,2,native provider presence
+2024,R,Savant complete slate/partitioned_read_only,release_speed_agreement,66186,66180,2,4 conflicting pairs independently withheld
+2024,R,Savant complete slate/partitioned_read_only,pitch_type_agreement,66186,66134,2,50 conflicting pairs independently withheld
+2024,R,Savant complete slate/production_receipt,api_break_x_arm,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,api_break_z_with_gravity,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,balls_before,394917,394917,0,native provider presence
+2024,R,Savant complete slate/production_receipt,bb_type,69063,69063,0,native provider presence
+2024,R,Savant complete slate/production_receipt,called,394917,64477,,positive observations among eligible measured events
+2024,R,Savant complete slate/production_receipt,contact,189761,145596,,positive observations among eligible measured events
+2024,R,Savant complete slate/production_receipt,description,394917,394917,0,native provider presence
+2024,R,Savant complete slate/production_receipt,estimated_ba_using_speedangle,69063,67869,1194,native provider presence
+2024,R,Savant complete slate/production_receipt,estimated_slg_using_speedangle,69063,67869,1194,native provider presence
+2024,R,Savant complete slate/production_receipt,estimated_woba_using_speedangle,69063,68567,496,native provider presence
+2024,R,Savant complete slate/production_receipt,hard_hit,68825,26789,,positive observations among eligible measured events
+2024,R,Savant complete slate/production_receipt,launch_angle,69063,68857,206,native provider presence
+2024,R,Savant complete slate/production_receipt,launch_speed,69063,68825,238,native provider presence
+2024,R,Savant complete slate/production_receipt,launch_speed_angle,69063,68825,238,native provider presence
+2024,R,Savant complete slate/production_receipt,miss,189761,44165,,positive observations among eligible measured events
+2024,R,Savant complete slate/production_receipt,p_throws,394917,394917,0,native provider presence
+2024,R,Savant complete slate/production_receipt,pfx_x,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,pfx_z,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,pitch_type,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,plate_x,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,plate_z,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,release_extension,394917,393976,941,native provider presence
+2024,R,Savant complete slate/production_receipt,release_pos_x,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,release_pos_z,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,release_speed,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,release_spin_rate,394917,392804,2113,native provider presence
+2024,R,Savant complete slate/production_receipt,spin_axis,394917,392804,2113,native provider presence
+2024,R,Savant complete slate/production_receipt,stand,394917,394917,0,native provider presence
+2024,R,Savant complete slate/production_receipt,strikes_before,394917,394917,0,native provider presence
+2024,R,Savant complete slate/production_receipt,swing_known,394917,394917,0,native provider presence
+2024,R,Savant complete slate/production_receipt,swings,394917,189761,,positive observations among eligible measured events
+2024,R,Savant complete slate/production_receipt,sz_bot,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,sz_top,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,type,394917,394917,0,native provider presence
+2024,R,Savant complete slate/production_receipt,zone_known,394917,394638,279,native provider presence
+2024,R,Savant complete slate/production_receipt,release_speed_agreement,394917,394607,279,31 conflicting pairs independently withheld
+2024,R,Savant complete slate/production_receipt,pitch_type_agreement,394917,394540,279,98 conflicting pairs independently withheld
+2024,R,Savant unqualified slate/withheld,api_break_x_arm,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,api_break_z_with_gravity,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,balls_before,88738,88738,0,native provider presence
+2024,R,Savant unqualified slate/withheld,bb_type,15628,15627,1,native provider presence
+2024,R,Savant unqualified slate/withheld,called,88738,14628,,positive observations among eligible measured events
+2024,R,Savant unqualified slate/withheld,contact,42598,32845,,positive observations among eligible measured events
+2024,R,Savant unqualified slate/withheld,description,88738,88738,0,native provider presence
+2024,R,Savant unqualified slate/withheld,estimated_ba_using_speedangle,15628,15380,248,native provider presence
+2024,R,Savant unqualified slate/withheld,estimated_slg_using_speedangle,15628,15380,248,native provider presence
+2024,R,Savant unqualified slate/withheld,estimated_woba_using_speedangle,15628,15528,100,native provider presence
+2024,R,Savant unqualified slate/withheld,hard_hit,15580,5986,,positive observations among eligible measured events
+2024,R,Savant unqualified slate/withheld,launch_angle,15628,15594,34,native provider presence
+2024,R,Savant unqualified slate/withheld,launch_speed,15628,15580,48,native provider presence
+2024,R,Savant unqualified slate/withheld,launch_speed_angle,15628,15580,48,native provider presence
+2024,R,Savant unqualified slate/withheld,miss,42598,9753,,positive observations among eligible measured events
+2024,R,Savant unqualified slate/withheld,p_throws,88738,88738,0,native provider presence
+2024,R,Savant unqualified slate/withheld,pfx_x,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,pfx_z,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,pitch_type,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,plate_x,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,plate_z,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,release_extension,88738,88530,208,native provider presence
+2024,R,Savant unqualified slate/withheld,release_pos_x,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,release_pos_z,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,release_speed,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,release_spin_rate,88738,88388,350,native provider presence
+2024,R,Savant unqualified slate/withheld,spin_axis,88738,88388,350,native provider presence
+2024,R,Savant unqualified slate/withheld,stand,88738,88738,0,native provider presence
+2024,R,Savant unqualified slate/withheld,strikes_before,88738,88738,0,native provider presence
+2024,R,Savant unqualified slate/withheld,swing_known,88738,88738,0,native provider presence
+2024,R,Savant unqualified slate/withheld,swings,88738,42598,,positive observations among eligible measured events
+2024,R,Savant unqualified slate/withheld,sz_bot,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,sz_top,88738,88735,3,native provider presence
+2024,R,Savant unqualified slate/withheld,type,88738,88738,0,native provider presence
+2024,R,Savant unqualified slate/withheld,zone_known,88738,88735,3,native provider presence
+2024,W,Savant complete slate/production_receipt,api_break_x_arm,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,api_break_z_with_gravity,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,balls_before,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,bb_type,258,258,0,native provider presence
+2024,W,Savant complete slate/production_receipt,called,1576,266,,positive observations among eligible measured events
+2024,W,Savant complete slate/production_receipt,contact,684,514,,positive observations among eligible measured events
+2024,W,Savant complete slate/production_receipt,description,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,estimated_ba_using_speedangle,258,252,6,native provider presence
+2024,W,Savant complete slate/production_receipt,estimated_slg_using_speedangle,258,252,6,native provider presence
+2024,W,Savant complete slate/production_receipt,estimated_woba_using_speedangle,258,257,1,native provider presence
+2024,W,Savant complete slate/production_receipt,hard_hit,258,115,,positive observations among eligible measured events
+2024,W,Savant complete slate/production_receipt,launch_angle,258,258,0,native provider presence
+2024,W,Savant complete slate/production_receipt,launch_speed,258,258,0,native provider presence
+2024,W,Savant complete slate/production_receipt,launch_speed_angle,258,258,0,native provider presence
+2024,W,Savant complete slate/production_receipt,miss,684,170,,positive observations among eligible measured events
+2024,W,Savant complete slate/production_receipt,p_throws,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,pfx_x,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,pfx_z,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,pitch_type,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,plate_x,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,plate_z,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,release_extension,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,release_pos_x,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,release_pos_z,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,release_speed,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,release_spin_rate,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,spin_axis,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,stand,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,strikes_before,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,swing_known,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,swings,1576,684,,positive observations among eligible measured events
+2024,W,Savant complete slate/production_receipt,sz_bot,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,sz_top,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,type,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,zone_known,1576,1576,0,native provider presence
+2024,W,Savant complete slate/production_receipt,release_speed_agreement,1576,1575,0,1 conflicting pairs independently withheld
+2024,W,Savant complete slate/production_receipt,pitch_type_agreement,1576,1576,0,0 conflicting pairs independently withheld
+2025,D,Savant complete slate/production_receipt,api_break_x_arm,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,api_break_z_with_gravity,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,balls_before,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,bb_type,246,246,0,native provider presence
+2025,D,Savant complete slate/production_receipt,called,1449,241,,positive observations among eligible measured events
+2025,D,Savant complete slate/production_receipt,contact,707,521,,positive observations among eligible measured events
+2025,D,Savant complete slate/production_receipt,description,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,estimated_ba_using_speedangle,246,244,2,native provider presence
+2025,D,Savant complete slate/production_receipt,estimated_slg_using_speedangle,246,244,2,native provider presence
+2025,D,Savant complete slate/production_receipt,estimated_woba_using_speedangle,246,244,2,native provider presence
+2025,D,Savant complete slate/production_receipt,hard_hit,246,101,,positive observations among eligible measured events
+2025,D,Savant complete slate/production_receipt,launch_angle,246,246,0,native provider presence
+2025,D,Savant complete slate/production_receipt,launch_speed,246,246,0,native provider presence
+2025,D,Savant complete slate/production_receipt,launch_speed_angle,246,246,0,native provider presence
+2025,D,Savant complete slate/production_receipt,miss,707,186,,positive observations among eligible measured events
+2025,D,Savant complete slate/production_receipt,p_throws,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,pfx_x,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,pfx_z,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,pitch_type,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,plate_x,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,plate_z,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,release_extension,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,release_pos_x,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,release_pos_z,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,release_speed,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,release_spin_rate,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,spin_axis,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,stand,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,strikes_before,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,swing_known,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,swings,1449,707,,positive observations among eligible measured events
+2025,D,Savant complete slate/production_receipt,sz_bot,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,sz_top,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,type,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,zone_known,1449,1449,0,native provider presence
+2025,D,Savant complete slate/production_receipt,release_speed_agreement,1449,1449,0,0 conflicting pairs independently withheld
+2025,D,Savant complete slate/production_receipt,pitch_type_agreement,1449,1449,0,0 conflicting pairs independently withheld
+2025,L,Savant complete slate/production_receipt,api_break_x_arm,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,api_break_z_with_gravity,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,balls_before,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,bb_type,333,333,0,native provider presence
+2025,L,Savant complete slate/production_receipt,called,1962,298,,positive observations among eligible measured events
+2025,L,Savant complete slate/production_receipt,contact,950,705,,positive observations among eligible measured events
+2025,L,Savant complete slate/production_receipt,description,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,estimated_ba_using_speedangle,333,327,6,native provider presence
+2025,L,Savant complete slate/production_receipt,estimated_slg_using_speedangle,333,327,6,native provider presence
+2025,L,Savant complete slate/production_receipt,estimated_woba_using_speedangle,333,329,4,native provider presence
+2025,L,Savant complete slate/production_receipt,hard_hit,332,139,,positive observations among eligible measured events
+2025,L,Savant complete slate/production_receipt,launch_angle,333,332,1,native provider presence
+2025,L,Savant complete slate/production_receipt,launch_speed,333,332,1,native provider presence
+2025,L,Savant complete slate/production_receipt,launch_speed_angle,333,332,1,native provider presence
+2025,L,Savant complete slate/production_receipt,miss,950,245,,positive observations among eligible measured events
+2025,L,Savant complete slate/production_receipt,p_throws,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,pfx_x,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,pfx_z,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,pitch_type,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,plate_x,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,plate_z,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,release_extension,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,release_pos_x,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,release_pos_z,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,release_speed,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,release_spin_rate,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,spin_axis,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,stand,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,strikes_before,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,swing_known,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,swings,1962,950,,positive observations among eligible measured events
+2025,L,Savant complete slate/production_receipt,sz_bot,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,sz_top,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,type,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,zone_known,1962,1962,0,native provider presence
+2025,L,Savant complete slate/production_receipt,release_speed_agreement,1962,1962,0,0 conflicting pairs independently withheld
+2025,L,Savant complete slate/production_receipt,pitch_type_agreement,1962,1962,0,0 conflicting pairs independently withheld
+2025,L,Savant unqualified slate/withheld,api_break_x_arm,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,api_break_z_with_gravity,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,balls_before,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,bb_type,85,85,0,native provider presence
+2025,L,Savant unqualified slate/withheld,called,559,107,,positive observations among eligible measured events
+2025,L,Savant unqualified slate/withheld,contact,246,173,,positive observations among eligible measured events
+2025,L,Savant unqualified slate/withheld,description,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,estimated_ba_using_speedangle,85,83,2,native provider presence
+2025,L,Savant unqualified slate/withheld,estimated_slg_using_speedangle,85,83,2,native provider presence
+2025,L,Savant unqualified slate/withheld,estimated_woba_using_speedangle,85,83,2,native provider presence
+2025,L,Savant unqualified slate/withheld,hard_hit,85,36,,positive observations among eligible measured events
+2025,L,Savant unqualified slate/withheld,launch_angle,85,85,0,native provider presence
+2025,L,Savant unqualified slate/withheld,launch_speed,85,85,0,native provider presence
+2025,L,Savant unqualified slate/withheld,launch_speed_angle,85,85,0,native provider presence
+2025,L,Savant unqualified slate/withheld,miss,246,73,,positive observations among eligible measured events
+2025,L,Savant unqualified slate/withheld,p_throws,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,pfx_x,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,pfx_z,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,pitch_type,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,plate_x,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,plate_z,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,release_extension,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,release_pos_x,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,release_pos_z,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,release_speed,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,release_spin_rate,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,spin_axis,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,stand,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,strikes_before,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,swing_known,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,swings,559,246,,positive observations among eligible measured events
+2025,L,Savant unqualified slate/withheld,sz_bot,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,sz_top,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,type,559,559,0,native provider presence
+2025,L,Savant unqualified slate/withheld,zone_known,559,559,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,api_break_x_arm,61699,61566,133,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,api_break_z_with_gravity,61699,61566,133,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,balls_before,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,bb_type,10908,10908,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,called,61699,10115,,positive observations among eligible measured events
+2025,R,Savant complete slate/partitioned_read_only,contact,29232,22560,,positive observations among eligible measured events
+2025,R,Savant complete slate/partitioned_read_only,description,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,estimated_ba_using_speedangle,10908,10689,219,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,estimated_slg_using_speedangle,10908,10689,219,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,estimated_woba_using_speedangle,10908,10806,102,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,hard_hit,10867,4477,,positive observations among eligible measured events
+2025,R,Savant complete slate/partitioned_read_only,launch_angle,10908,10871,37,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,launch_speed,10908,10867,41,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,launch_speed_angle,10908,10865,43,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,miss,29232,6672,,positive observations among eligible measured events
+2025,R,Savant complete slate/partitioned_read_only,p_throws,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,pfx_x,61699,61566,133,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,pfx_z,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,pitch_type,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,plate_x,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,plate_z,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,release_extension,61699,61695,4,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,release_pos_x,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,release_pos_z,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,release_speed,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,release_spin_rate,61699,61696,3,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,spin_axis,61699,61696,3,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,stand,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,strikes_before,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,swing_known,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,swings,61699,29232,,positive observations among eligible measured events
+2025,R,Savant complete slate/partitioned_read_only,sz_bot,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,sz_top,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,type,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,zone_known,61699,61699,0,native provider presence
+2025,R,Savant complete slate/partitioned_read_only,release_speed_agreement,61699,61695,0,4 conflicting pairs independently withheld
+2025,R,Savant complete slate/partitioned_read_only,pitch_type_agreement,61699,61694,0,5 conflicting pairs independently withheld
+2025,R,Savant complete slate/production_receipt,api_break_x_arm,425610,425486,124,native provider presence
+2025,R,Savant complete slate/production_receipt,api_break_z_with_gravity,425610,425486,124,native provider presence
+2025,R,Savant complete slate/production_receipt,balls_before,425610,425610,0,native provider presence
+2025,R,Savant complete slate/production_receipt,bb_type,74655,74655,0,native provider presence
+2025,R,Savant complete slate/production_receipt,called,425610,69032,,positive observations among eligible measured events
+2025,R,Savant complete slate/production_receipt,contact,203841,156395,,positive observations among eligible measured events
+2025,R,Savant complete slate/production_receipt,description,425610,425610,0,native provider presence
+2025,R,Savant complete slate/production_receipt,estimated_ba_using_speedangle,74655,73297,1358,native provider presence
+2025,R,Savant complete slate/production_receipt,estimated_slg_using_speedangle,74655,73297,1358,native provider presence
+2025,R,Savant complete slate/production_receipt,estimated_woba_using_speedangle,74655,74088,567,native provider presence
+2025,R,Savant complete slate/production_receipt,hard_hit,74397,30326,,positive observations among eligible measured events
+2025,R,Savant complete slate/production_receipt,launch_angle,74655,74448,207,native provider presence
+2025,R,Savant complete slate/production_receipt,launch_speed,74655,74397,258,native provider presence
+2025,R,Savant complete slate/production_receipt,launch_speed_angle,74655,74397,258,native provider presence
+2025,R,Savant complete slate/production_receipt,miss,203841,47446,,positive observations among eligible measured events
+2025,R,Savant complete slate/production_receipt,p_throws,425610,425610,0,native provider presence
+2025,R,Savant complete slate/production_receipt,pfx_x,425610,425486,124,native provider presence
+2025,R,Savant complete slate/production_receipt,pfx_z,425610,425486,124,native provider presence
+2025,R,Savant complete slate/production_receipt,pitch_type,425610,425489,121,native provider presence
+2025,R,Savant complete slate/production_receipt,plate_x,425610,425489,121,native provider presence
+2025,R,Savant complete slate/production_receipt,plate_z,425610,425489,121,native provider presence
+2025,R,Savant complete slate/production_receipt,release_extension,425610,425454,156,native provider presence
+2025,R,Savant complete slate/production_receipt,release_pos_x,425610,425487,123,native provider presence
+2025,R,Savant complete slate/production_receipt,release_pos_z,425610,425487,123,native provider presence
+2025,R,Savant complete slate/production_receipt,release_speed,425610,425487,123,native provider presence
+2025,R,Savant complete slate/production_receipt,release_spin_rate,425610,424632,978,native provider presence
+2025,R,Savant complete slate/production_receipt,spin_axis,425610,424630,980,native provider presence
+2025,R,Savant complete slate/production_receipt,stand,425610,425610,0,native provider presence
+2025,R,Savant complete slate/production_receipt,strikes_before,425610,425610,0,native provider presence
+2025,R,Savant complete slate/production_receipt,swing_known,425610,425610,0,native provider presence
+2025,R,Savant complete slate/production_receipt,swings,425610,203841,,positive observations among eligible measured events
+2025,R,Savant complete slate/production_receipt,sz_bot,425610,425489,121,native provider presence
+2025,R,Savant complete slate/production_receipt,sz_top,425610,425489,121,native provider presence
+2025,R,Savant complete slate/production_receipt,type,425610,425610,0,native provider presence
+2025,R,Savant complete slate/production_receipt,zone_known,425610,425489,121,native provider presence
+2025,R,Savant complete slate/production_receipt,release_speed_agreement,425610,425465,123,22 conflicting pairs independently withheld
+2025,R,Savant complete slate/production_receipt,pitch_type_agreement,425610,425424,121,65 conflicting pairs independently withheld
+2025,R,Savant unqualified slate/withheld,api_break_x_arm,98107,98105,2,native provider presence
+2025,R,Savant unqualified slate/withheld,api_break_z_with_gravity,98107,98105,2,native provider presence
+2025,R,Savant unqualified slate/withheld,balls_before,98107,98107,0,native provider presence
+2025,R,Savant unqualified slate/withheld,bb_type,17344,17343,1,native provider presence
+2025,R,Savant unqualified slate/withheld,called,98107,16148,,positive observations among eligible measured events
+2025,R,Savant unqualified slate/withheld,contact,46803,36047,,positive observations among eligible measured events
+2025,R,Savant unqualified slate/withheld,description,98107,98107,0,native provider presence
+2025,R,Savant unqualified slate/withheld,estimated_ba_using_speedangle,17344,17047,297,native provider presence
+2025,R,Savant unqualified slate/withheld,estimated_slg_using_speedangle,17344,17047,297,native provider presence
+2025,R,Savant unqualified slate/withheld,estimated_woba_using_speedangle,17344,17217,127,native provider presence
+2025,R,Savant unqualified slate/withheld,hard_hit,17294,7240,,positive observations among eligible measured events
+2025,R,Savant unqualified slate/withheld,launch_angle,17344,17305,39,native provider presence
+2025,R,Savant unqualified slate/withheld,launch_speed,17344,17294,50,native provider presence
+2025,R,Savant unqualified slate/withheld,launch_speed_angle,17344,17294,50,native provider presence
+2025,R,Savant unqualified slate/withheld,miss,46803,10756,,positive observations among eligible measured events
+2025,R,Savant unqualified slate/withheld,p_throws,98107,98107,0,native provider presence
+2025,R,Savant unqualified slate/withheld,pfx_x,98107,98105,2,native provider presence
+2025,R,Savant unqualified slate/withheld,pfx_z,98107,98105,2,native provider presence
+2025,R,Savant unqualified slate/withheld,pitch_type,98107,98106,1,native provider presence
+2025,R,Savant unqualified slate/withheld,plate_x,98107,98106,1,native provider presence
+2025,R,Savant unqualified slate/withheld,plate_z,98107,98106,1,native provider presence
+2025,R,Savant unqualified slate/withheld,release_extension,98107,98095,12,native provider presence
+2025,R,Savant unqualified slate/withheld,release_pos_x,98107,98105,2,native provider presence
+2025,R,Savant unqualified slate/withheld,release_pos_z,98107,98105,2,native provider presence
+2025,R,Savant unqualified slate/withheld,release_speed,98107,98105,2,native provider presence
+2025,R,Savant unqualified slate/withheld,release_spin_rate,98107,97545,562,native provider presence
+2025,R,Savant unqualified slate/withheld,spin_axis,98107,97544,563,native provider presence
+2025,R,Savant unqualified slate/withheld,stand,98107,98107,0,native provider presence
+2025,R,Savant unqualified slate/withheld,strikes_before,98107,98107,0,native provider presence
+2025,R,Savant unqualified slate/withheld,swing_known,98107,98107,0,native provider presence
+2025,R,Savant unqualified slate/withheld,swings,98107,46803,,positive observations among eligible measured events
+2025,R,Savant unqualified slate/withheld,sz_bot,98107,98106,1,native provider presence
+2025,R,Savant unqualified slate/withheld,sz_top,98107,98106,1,native provider presence
+2025,R,Savant unqualified slate/withheld,type,98107,98107,0,native provider presence
+2025,R,Savant unqualified slate/withheld,zone_known,98107,98106,1,native provider presence
+2025,W,Savant complete slate/production_receipt,api_break_x_arm,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,api_break_z_with_gravity,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,balls_before,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,bb_type,413,413,0,native provider presence
+2025,W,Savant complete slate/production_receipt,called,2384,373,,positive observations among eligible measured events
+2025,W,Savant complete slate/production_receipt,contact,1156,871,,positive observations among eligible measured events
+2025,W,Savant complete slate/production_receipt,description,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,estimated_ba_using_speedangle,413,400,13,native provider presence
+2025,W,Savant complete slate/production_receipt,estimated_slg_using_speedangle,413,400,13,native provider presence
+2025,W,Savant complete slate/production_receipt,estimated_woba_using_speedangle,413,406,7,native provider presence
+2025,W,Savant complete slate/production_receipt,hard_hit,409,161,,positive observations among eligible measured events
+2025,W,Savant complete slate/production_receipt,launch_angle,413,409,4,native provider presence
+2025,W,Savant complete slate/production_receipt,launch_speed,413,409,4,native provider presence
+2025,W,Savant complete slate/production_receipt,launch_speed_angle,413,409,4,native provider presence
+2025,W,Savant complete slate/production_receipt,miss,1156,285,,positive observations among eligible measured events
+2025,W,Savant complete slate/production_receipt,p_throws,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,pfx_x,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,pfx_z,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,pitch_type,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,plate_x,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,plate_z,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,release_extension,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,release_pos_x,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,release_pos_z,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,release_speed,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,release_spin_rate,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,spin_axis,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,stand,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,strikes_before,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,swing_known,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,swings,2384,1156,,positive observations among eligible measured events
+2025,W,Savant complete slate/production_receipt,sz_bot,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,sz_top,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,type,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,zone_known,2384,2384,0,native provider presence
+2025,W,Savant complete slate/production_receipt,release_speed_agreement,2384,2384,0,0 conflicting pairs independently withheld
+2025,W,Savant complete slate/production_receipt,pitch_type_agreement,2384,2384,0,0 conflicting pairs independently withheld
+2026,R,Savant complete slate/partitioned_read_only,api_break_x_arm,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,api_break_z_with_gravity,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,balls_before,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,bb_type,1628,1628,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,called,9620,1480,,positive observations among eligible measured events
+2026,R,Savant complete slate/partitioned_read_only,contact,4519,3448,,positive observations among eligible measured events
+2026,R,Savant complete slate/partitioned_read_only,description,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,estimated_ba_using_speedangle,1628,1591,37,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,estimated_slg_using_speedangle,1628,1591,37,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,estimated_woba_using_speedangle,1628,1606,22,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,hard_hit,1619,652,,positive observations among eligible measured events
+2026,R,Savant complete slate/partitioned_read_only,launch_angle,1628,1619,9,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,launch_speed,1628,1619,9,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,launch_speed_angle,1628,1619,9,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,miss,4519,1071,,positive observations among eligible measured events
+2026,R,Savant complete slate/partitioned_read_only,p_throws,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,pfx_x,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,pfx_z,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,pitch_type,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,plate_x,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,plate_z,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,release_extension,9620,9619,1,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,release_pos_x,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,release_pos_z,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,release_speed,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,release_spin_rate,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,spin_axis,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,stand,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,strikes_before,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,swing_known,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,swings,9620,4519,,positive observations among eligible measured events
+2026,R,Savant complete slate/partitioned_read_only,sz_bot,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,sz_top,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,type,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,zone_known,9620,9620,0,native provider presence
+2026,R,Savant complete slate/partitioned_read_only,release_speed_agreement,9620,9620,0,0 conflicting pairs independently withheld
+2026,R,Savant complete slate/partitioned_read_only,pitch_type_agreement,9620,9617,0,3 conflicting pairs independently withheld
+2026,R,Savant complete slate/production_receipt,api_break_x_arm,303125,302989,136,native provider presence
+2026,R,Savant complete slate/production_receipt,api_break_z_with_gravity,303125,302989,136,native provider presence
+2026,R,Savant complete slate/production_receipt,balls_before,303125,303125,0,native provider presence
+2026,R,Savant complete slate/production_receipt,bb_type,53017,53017,0,native provider presence
+2026,R,Savant complete slate/production_receipt,called,303125,49167,,positive observations among eligible measured events
+2026,R,Savant complete slate/production_receipt,contact,143915,111266,,positive observations among eligible measured events
+2026,R,Savant complete slate/production_receipt,description,303125,303125,0,native provider presence
+2026,R,Savant complete slate/production_receipt,estimated_ba_using_speedangle,53017,51954,1063,native provider presence
+2026,R,Savant complete slate/production_receipt,estimated_slg_using_speedangle,53017,51954,1063,native provider presence
+2026,R,Savant complete slate/production_receipt,estimated_woba_using_speedangle,53017,52504,513,native provider presence
+2026,R,Savant complete slate/production_receipt,hard_hit,52772,20606,,positive observations among eligible measured events
+2026,R,Savant complete slate/production_receipt,launch_angle,53017,52799,218,native provider presence
+2026,R,Savant complete slate/production_receipt,launch_speed,53017,52772,245,native provider presence
+2026,R,Savant complete slate/production_receipt,launch_speed_angle,53017,52772,245,native provider presence
+2026,R,Savant complete slate/production_receipt,miss,143915,32649,,positive observations among eligible measured events
+2026,R,Savant complete slate/production_receipt,p_throws,303125,303125,0,native provider presence
+2026,R,Savant complete slate/production_receipt,pfx_x,303125,302989,136,native provider presence
+2026,R,Savant complete slate/production_receipt,pfx_z,303125,302989,136,native provider presence
+2026,R,Savant complete slate/production_receipt,pitch_type,303125,302990,135,native provider presence
+2026,R,Savant complete slate/production_receipt,plate_x,303125,302990,135,native provider presence
+2026,R,Savant complete slate/production_receipt,plate_z,303125,302990,135,native provider presence
+2026,R,Savant complete slate/production_receipt,release_extension,303125,302728,397,native provider presence
+2026,R,Savant complete slate/production_receipt,release_pos_x,303125,302990,135,native provider presence
+2026,R,Savant complete slate/production_receipt,release_pos_z,303125,302990,135,native provider presence
+2026,R,Savant complete slate/production_receipt,release_speed,303125,302989,136,native provider presence
+2026,R,Savant complete slate/production_receipt,release_spin_rate,303125,302028,1097,native provider presence
+2026,R,Savant complete slate/production_receipt,spin_axis,303125,302029,1096,native provider presence
+2026,R,Savant complete slate/production_receipt,stand,303125,303125,0,native provider presence
+2026,R,Savant complete slate/production_receipt,strikes_before,303125,303125,0,native provider presence
+2026,R,Savant complete slate/production_receipt,swing_known,303125,303125,0,native provider presence
+2026,R,Savant complete slate/production_receipt,swings,303125,143915,,positive observations among eligible measured events
+2026,R,Savant complete slate/production_receipt,sz_bot,303125,302990,135,native provider presence
+2026,R,Savant complete slate/production_receipt,sz_top,303125,302990,135,native provider presence
+2026,R,Savant complete slate/production_receipt,type,303125,303125,0,native provider presence
+2026,R,Savant complete slate/production_receipt,zone_known,303125,302990,135,native provider presence
+2026,R,Savant complete slate/production_receipt,release_speed_agreement,303125,302972,136,17 conflicting pairs independently withheld
+2026,R,Savant complete slate/production_receipt,pitch_type_agreement,303125,302967,135,23 conflicting pairs independently withheld
+2026,R,Savant unqualified slate/withheld,api_break_x_arm,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,api_break_z_with_gravity,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,balls_before,149576,149576,0,native provider presence
+2026,R,Savant unqualified slate/withheld,bb_type,26002,26002,0,native provider presence
+2026,R,Savant unqualified slate/withheld,called,149576,24251,,positive observations among eligible measured events
+2026,R,Savant unqualified slate/withheld,contact,71463,54931,,positive observations among eligible measured events
+2026,R,Savant unqualified slate/withheld,description,149576,149576,0,native provider presence
+2026,R,Savant unqualified slate/withheld,estimated_ba_using_speedangle,26002,25479,523,native provider presence
+2026,R,Savant unqualified slate/withheld,estimated_slg_using_speedangle,26002,25479,523,native provider presence
+2026,R,Savant unqualified slate/withheld,estimated_woba_using_speedangle,26002,25741,261,native provider presence
+2026,R,Savant unqualified slate/withheld,hard_hit,25901,9938,,positive observations among eligible measured events
+2026,R,Savant unqualified slate/withheld,launch_angle,26002,25911,91,native provider presence
+2026,R,Savant unqualified slate/withheld,launch_speed,26002,25901,101,native provider presence
+2026,R,Savant unqualified slate/withheld,launch_speed_angle,26002,25901,101,native provider presence
+2026,R,Savant unqualified slate/withheld,miss,71463,16532,,positive observations among eligible measured events
+2026,R,Savant unqualified slate/withheld,p_throws,149576,149576,0,native provider presence
+2026,R,Savant unqualified slate/withheld,pfx_x,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,pfx_z,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,pitch_type,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,plate_x,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,plate_z,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,release_extension,149576,149379,197,native provider presence
+2026,R,Savant unqualified slate/withheld,release_pos_x,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,release_pos_z,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,release_speed,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,release_spin_rate,149576,149487,89,native provider presence
+2026,R,Savant unqualified slate/withheld,spin_axis,149576,149487,89,native provider presence
+2026,R,Savant unqualified slate/withheld,stand,149576,149576,0,native provider presence
+2026,R,Savant unqualified slate/withheld,strikes_before,149576,149576,0,native provider presence
+2026,R,Savant unqualified slate/withheld,swing_known,149576,149576,0,native provider presence
+2026,R,Savant unqualified slate/withheld,swings,149576,71463,,positive observations among eligible measured events
+2026,R,Savant unqualified slate/withheld,sz_bot,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,sz_top,149576,149544,32,native provider presence
+2026,R,Savant unqualified slate/withheld,type,149576,149576,0,native provider presence
+2026,R,Savant unqualified slate/withheld,zone_known,149576,149544,32,native provider presence
+2023,R,eligible relief,recorded_entry_leverage,2765,0,2765,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2024,D,eligible relief,recorded_entry_leverage,93,0,93,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2024,F,eligible relief,recorded_entry_leverage,18,0,18,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2024,L,eligible relief,recorded_entry_leverage,63,0,63,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2024,R,eligible relief,recorded_entry_leverage,13993,0,13993,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2024,W,eligible relief,recorded_entry_leverage,48,0,48,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2025,D,eligible relief,recorded_entry_leverage,46,0,46,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2025,F,eligible relief,recorded_entry_leverage,42,0,42,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2025,L,eligible relief,recorded_entry_leverage,22,0,22,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2025,R,eligible relief,recorded_entry_leverage,15435,0,15435,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2025,W,eligible relief,recorded_entry_leverage,23,0,23,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2026,D,eligible relief,recorded_entry_leverage,130,0,130,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2026,F,eligible relief,recorded_entry_leverage,66,0,66,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2026,L,eligible relief,recorded_entry_leverage,84,0,84,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2026,R,eligible relief,recorded_entry_leverage,15935,0,15935,no qualified recorded LI; game_logs.leverage_index has zero nonnull values
+2026,W,eligible relief,recorded_entry_leverage,46,0,46,no qualified recorded LI; game_logs.leverage_index has zero nonnull values

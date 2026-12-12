@@ -1,0 +1,570 @@
+[
+  {
+    "day": "2024-03-29",
+    "source": 67041,
+    "reason": "Pitch order or ownership disagrees"
+  },
+  {
+    "day": "2024-03-30",
+    "source": 69073,
+    "reason": "Missing qualified game projection",
+    "games": [
+      745599
+    ]
+  },
+  {
+    "day": "2024-04-06",
+    "source": 69499,
+    "reason": "Missing qualified game projection",
+    "games": [
+      746731
+    ]
+  },
+  {
+    "day": "2024-04-23",
+    "source": 70409,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-05-02",
+    "source": 67085,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-05-07",
+    "source": 70710,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-05-11",
+    "source": 70802,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-05-17",
+    "source": 70920,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-05-20",
+    "source": 71003,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-05-30",
+    "source": 67190,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-06-04",
+    "source": 52409,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-06-06",
+    "source": 67228,
+    "reason": "Ambiguous automatic-call participant"
+  },
+  {
+    "day": "2024-06-23",
+    "source": 52558,
+    "reason": "Missing qualified game projection",
+    "games": [
+      746862
+    ]
+  },
+  {
+    "day": "2024-07-04",
+    "source": 71754,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-07-12",
+    "source": 71898,
+    "reason": "Missing qualified game projection",
+    "games": [
+      745153
+    ]
+  },
+  {
+    "day": "2024-07-14",
+    "source": 71962,
+    "reason": "Missing qualified game projection",
+    "games": [
+      746769
+    ]
+  },
+  {
+    "day": "2024-07-28",
+    "source": 52791,
+    "reason": "Missing qualified game projection",
+    "games": [
+      744902
+    ]
+  },
+  {
+    "day": "2024-07-30",
+    "source": 72167,
+    "reason": "Missing qualified game projection",
+    "games": [
+      745060
+    ]
+  },
+  {
+    "day": "2024-08-01",
+    "source": 67324,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-08-17",
+    "source": 72437,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2024-08-24",
+    "source": 53049,
+    "reason": "Missing qualified game projection",
+    "games": [
+      745457
+    ]
+  },
+  {
+    "day": "2024-08-25",
+    "source": 53079,
+    "reason": "Missing qualified game projection",
+    "games": [
+      745212
+    ]
+  },
+  {
+    "day": "2024-09-24",
+    "source": 53598,
+    "reason": "Missing qualified game projection",
+    "games": [
+      746504
+    ]
+  },
+  {
+    "day": "2025-03-31",
+    "source": 73606,
+    "reason": "Missing qualified game projection",
+    "games": [
+      778507
+    ]
+  },
+  {
+    "day": "2025-04-12",
+    "source": 53833,
+    "reason": "Missing qualified game projection",
+    "games": [
+      778349
+    ]
+  },
+  {
+    "day": "2025-04-15",
+    "source": 74327,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-05-02",
+    "source": 54002,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-05-09",
+    "source": 54093,
+    "reason": "Ambiguous automatic-call participant"
+  },
+  {
+    "day": "2025-05-10",
+    "source": 54123,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-05-18",
+    "source": 54292,
+    "reason": "Missing qualified game projection",
+    "games": [
+      777869
+    ]
+  },
+  {
+    "day": "2025-05-30",
+    "source": 54663,
+    "reason": "Missing qualified game projection",
+    "games": [
+      777721
+    ]
+  },
+  {
+    "day": "2025-06-09",
+    "source": 51395,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-06-12",
+    "source": 67558,
+    "reason": "Missing qualified game projection",
+    "games": [
+      777532
+    ]
+  },
+  {
+    "day": "2025-06-14",
+    "source": 75105,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-06-23",
+    "source": 51427,
+    "reason": "Missing qualified game projection",
+    "games": [
+      777381
+    ]
+  },
+  {
+    "day": "2025-06-27",
+    "source": 55808,
+    "reason": "Missing qualified game projection",
+    "games": [
+      777342
+    ]
+  },
+  {
+    "day": "2025-07-03",
+    "source": 51736,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-07-08",
+    "source": 56241,
+    "reason": "Missing qualified game projection",
+    "games": [
+      777188
+    ]
+  },
+  {
+    "day": "2025-07-20",
+    "source": 56536,
+    "reason": "Missing qualified game projection",
+    "games": [
+      777076
+    ]
+  },
+  {
+    "day": "2025-07-23",
+    "source": 56596,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-07-30",
+    "source": 56717,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-08-08",
+    "source": 75604,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-08-14",
+    "source": 51769,
+    "reason": "Ambiguous automatic-call participant"
+  },
+  {
+    "day": "2025-08-20",
+    "source": 57097,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-08-25",
+    "source": 57207,
+    "reason": "Missing qualified game projection",
+    "games": [
+      776604
+    ]
+  },
+  {
+    "day": "2025-09-10",
+    "source": 57586,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-09-12",
+    "source": 57613,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2025-09-23",
+    "source": 57830,
+    "reason": "Pitch order or ownership disagrees"
+  },
+  {
+    "day": "2025-10-16",
+    "source": 75679,
+    "reason": "Pitch order or ownership disagrees"
+  },
+  {
+    "day": "2026-04-06",
+    "source": 58132,
+    "reason": "Ambiguous automatic-call participant"
+  },
+  {
+    "day": "2026-04-11",
+    "source": 58246,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-04-12",
+    "source": 58270,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823317
+    ]
+  },
+  {
+    "day": "2026-04-14",
+    "source": 58298,
+    "reason": "Missing qualified game projection",
+    "games": [
+      825022
+    ]
+  },
+  {
+    "day": "2026-04-18",
+    "source": 58381,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-04-19",
+    "source": 58406,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-05-02",
+    "source": 58620,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823388
+    ]
+  },
+  {
+    "day": "2026-05-03",
+    "source": 58646,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-05-08",
+    "source": 58702,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-05-19",
+    "source": 59195,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-05-20",
+    "source": 59221,
+    "reason": "Missing qualified game projection",
+    "games": [
+      824678
+    ]
+  },
+  {
+    "day": "2026-05-27",
+    "source": 59550,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-06-23",
+    "source": 61104,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823043,
+      823690
+    ]
+  },
+  {
+    "day": "2026-06-24",
+    "source": 60853,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-07-04",
+    "source": 61124,
+    "reason": "Missing qualified game projection",
+    "games": [
+      824903,
+      824983
+    ]
+  },
+  {
+    "day": "2026-07-05",
+    "source": 61146,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823525
+    ]
+  },
+  {
+    "day": "2026-07-08",
+    "source": 61190,
+    "reason": "Pitch call or outcome disagrees"
+  },
+  {
+    "day": "2026-07-12",
+    "source": 61254,
+    "reason": "Missing qualified game projection",
+    "games": [
+      824814
+    ]
+  },
+  {
+    "day": "2026-07-20",
+    "source": 61298,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823436,
+      824087,
+      824736,
+      825058
+    ]
+  },
+  {
+    "day": "2026-07-24",
+    "source": 61346,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823196,
+      823434,
+      823843
+    ]
+  },
+  {
+    "day": "2026-07-25",
+    "source": 61367,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823841
+    ]
+  },
+  {
+    "day": "2026-07-26",
+    "source": 61386,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823028,
+      823433,
+      824246
+    ]
+  },
+  {
+    "day": "2026-08-01",
+    "source": 61440,
+    "reason": "Missing qualified game projection",
+    "games": [
+      824485
+    ]
+  },
+  {
+    "day": "2026-08-04",
+    "source": 61472,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823517,
+      824805
+    ]
+  },
+  {
+    "day": "2026-08-05",
+    "source": 61488,
+    "reason": "Missing qualified game projection",
+    "games": [
+      824082
+    ]
+  },
+  {
+    "day": "2026-08-06",
+    "source": 61501,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823754
+    ]
+  },
+  {
+    "day": "2026-08-07",
+    "source": 61517,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823024
+    ]
+  },
+  {
+    "day": "2026-08-09",
+    "source": 61550,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823190
+    ]
+  },
+  {
+    "day": "2026-08-15",
+    "source": 61616,
+    "reason": "Missing qualified game projection",
+    "games": [
+      824239
+    ]
+  },
+  {
+    "day": "2026-08-18",
+    "source": 61660,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823586,
+      823749
+    ]
+  },
+  {
+    "day": "2026-08-19",
+    "source": 61676,
+    "reason": "Missing qualified game projection",
+    "games": [
+      822860
+    ]
+  },
+  {
+    "day": "2026-08-20",
+    "source": 61071,
+    "reason": "Missing qualified game projection",
+    "games": [
+      822934,
+      824074
+    ]
+  },
+  {
+    "day": "2026-08-21",
+    "source": 61692,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823420,
+      824072
+    ]
+  },
+  {
+    "day": "2026-08-24",
+    "source": 61082,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823992
+    ]
+  },
+  {
+    "day": "2026-08-25",
+    "source": 61997,
+    "reason": "Missing qualified game projection",
+    "games": [
+      823016
+    ]
+  }
+]

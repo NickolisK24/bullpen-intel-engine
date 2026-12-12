@@ -1,0 +1,46 @@
+[
+  {
+    "game": 823517,
+    "date": "2026-08-04",
+    "marker": 402,
+    "preimage": "d0134a50cb47513758d47a5e51bf9a63bf414f9106c7f98a0bb98566a4cf2ab6",
+    "old_events_seen": 66,
+    "target_events_seen": 65,
+    "source": 61459,
+    "pins": {
+      "box": "8e5aeb6728b6208e53c1a0ef54154d7219cbcc3926de20acf5ead6ae81c3ed4c",
+      "pbp": "84be4ded86d8a5ea6c9d27790495775cf3cbed0fb927d267b73d3779db7f142f",
+      "schedule": "a8b248f5567fdf75f9a3507ef1c6a2ef7c4a2b7ea2204555d7a6793610113d0a"
+    },
+    "pa_fingerprint": "b9f5310e72cb85b5387d9a6db91805a9258f28e5b0c5dfd5abd7f996cb76661c",
+    "pitch_fingerprint": "5f2f407f3c92713c314badb4a30f4422a6329b1a2fada91778f21cbfc0d66223",
+    "pitches": 248,
+    "pitchers": 6,
+    "isolated_compare_and_set": [
+      1,
+      0
+    ]
+  },
+  {
+    "game": 823519,
+    "date": "2026-07-22",
+    "marker": 204,
+    "preimage": "3ef9c89d5c742281b0fe2f2e3f9de77c351c0a85c121c6fe2db0c20d104514e3",
+    "old_events_seen": 62,
+    "target_events_seen": 61,
+    "source": 61308,
+    "pins": {
+      "box": "3d33c9ca7dca914e2e8e98f20f7afaaf2ce3236fec1738801f1c8a33337ac6c3",
+      "pbp": "26d3d033bf0f65ba051efc67b3b3cdae1f8432b40fcabb92fd5c58dcd8aa77b0",
+      "schedule": "a8ae531c22d8450b3e01b4c7697ab2987332035b40f594b7be7dd7c38f76e42d"
+    },
+    "pa_fingerprint": "2332ecc252c856eaa6a42853f2904ca595eb013740c1fab2ff8991e0d9e6f96f",
+    "pitch_fingerprint": "8833a5d132934df478c9319d4ec9b3e5a1a4760e599c3fe927772cf68cc47641",
+    "pitches": 233,
+    "pitchers": 8,
+    "isolated_compare_and_set": [
+      1,
+      0
+    ]
+  }
+]

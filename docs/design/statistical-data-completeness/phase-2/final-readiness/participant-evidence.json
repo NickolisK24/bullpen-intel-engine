@@ -1,0 +1,158 @@
+[
+  {
+    "game": 717579,
+    "source": 65024,
+    "box": 65023,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 605441,
+        "pitches": 3,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 745153,
+    "source": 71871,
+    "box": 71870,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 681432,
+        "pitches": 4,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 745457,
+    "source": 53027,
+    "box": 9044,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 676702,
+        "pitches": 4,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 746734,
+    "source": 69779,
+    "box": 69778,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 622088,
+        "pitches": 1,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 776904,
+    "source": 75509,
+    "box": 75508,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 678020,
+        "pitches": 5,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 777381,
+    "source": 51411,
+    "box": 51410,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 445276,
+        "pitches": 4,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 777721,
+    "source": 54406,
+    "box": 9151,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 596112,
+        "pitches": 3,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 777869,
+    "source": 54274,
+    "box": 54273,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 455119,
+        "pitches": 1,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 823717,
+    "source": 75775,
+    "box": 75774,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 666374,
+        "pitches": 2,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 824682,
+    "source": 75804,
+    "box": 9094,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 641941,
+        "pitches": 1,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 825022,
+    "source": 58297,
+    "box": 58296,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 681168,
+        "pitches": 2,
+        "credit": 1,
+        "uncredited": false
+      }
+    ]
+  },
+  {
+    "game": 717779,
+    "source": 64635,
+    "box": 64634,
+    "missing_from_PA_finish": [
+      {
+        "pitcher": 622098,
+        "pitches": 0,
+        "credit": 0,
+        "uncredited": true
+      }
+    ]
+  }
+]

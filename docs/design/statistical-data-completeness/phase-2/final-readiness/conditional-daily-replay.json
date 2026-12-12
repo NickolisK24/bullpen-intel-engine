@@ -1,0 +1,92 @@
+[
+  {
+    "day": "2024-06-23",
+    "source": 52558,
+    "pending": [
+      746862
+    ],
+    "matched": 3820,
+    "exception_pitches": 0
+  },
+  {
+    "day": "2024-07-12",
+    "source": 71898,
+    "pending": [
+      745153
+    ],
+    "matched": 4330,
+    "exception_pitches": 0
+  },
+  {
+    "day": "2024-07-28",
+    "source": 52791,
+    "pending": [
+      744902
+    ],
+    "matched": 4431,
+    "exception_pitches": 0
+  },
+  {
+    "day": "2024-08-24",
+    "source": 53049,
+    "pending": [
+      745457
+    ],
+    "matched": 4461,
+    "exception_pitches": 0
+  },
+  {
+    "day": "2025-05-18",
+    "source": 54292,
+    "pending": [
+      777869
+    ],
+    "matched": 4216,
+    "exception_pitches": 1
+  },
+  {
+    "day": "2025-05-30",
+    "source": 54663,
+    "pending": [
+      777721
+    ],
+    "matched": 4362,
+    "exception_pitches": 0
+  },
+  {
+    "day": "2025-06-23",
+    "source": 51427,
+    "pending": [
+      777381
+    ],
+    "matched": 2607,
+    "exception_pitches": 1
+  },
+  {
+    "day": "2025-06-27",
+    "source": 55808,
+    "pending": [
+      777342
+    ],
+    "matched": 4576,
+    "exception_pitches": 1
+  },
+  {
+    "day": "2025-07-20",
+    "source": 56536,
+    "pending": [
+      777076
+    ],
+    "matched": 4355,
+    "exception_pitches": 0
+  },
+  {
+    "day": "2026-04-14",
+    "source": 58298,
+    "pending": [
+      825022
+    ],
+    "matched": 4378,
+    "exception_pitches": 1
+  }
+]

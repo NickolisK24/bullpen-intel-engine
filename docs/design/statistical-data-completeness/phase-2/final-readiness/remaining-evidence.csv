@@ -1,0 +1,722 @@
+population,identity,date,classification,disposition
+excluded game,716721,2023-09-04,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,716883,2023-08-23,recoverable retained evidence,exclude explicitly uncredited listing from participant check
+excluded game,716929,2023-08-20,contradictory or unsupported,Official ID 656814 collides by name with production MLB ID 682847. Individual identity review.
+excluded game,716941,2023-08-19,contradictory or unsupported,Official ID 656814 collides by name with production MLB ID 682847. Individual identity review.
+excluded game,717057,2023-08-09,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,717397,2023-07-15,contradictory or unsupported,Official ID 656814 collides by name with production MLB ID 682847. Individual identity review.
+excluded game,717579,2023-06-28,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,717594,2023-06-27,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,717633,2023-06-24,contradictory or unsupported,Retained source refused
+excluded game,717779,2023-06-13,recoverable retained evidence,exclude explicitly uncredited listing from participant check
+excluded game,717907,2023-06-03,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,718343,2023-05-01,contradictory or unsupported,Official ID 656814 collides by name with production MLB ID 682847. Individual identity review.
+excluded game,718354,2023-04-30,contradictory or unsupported,Official ID 656814 collides by name with production MLB ID 682847. Individual identity review.
+excluded game,718458,2023-04-23,contradictory or unsupported,Official ID 656814 collides by name with production MLB ID 682847. Individual identity review.
+excluded game,744902,2024-07-28,recoverable retained evidence,exclude explicitly uncredited listing from participant check
+excluded game,745007,2024-06-05,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,745060,2024-07-30,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,745153,2024-07-12,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,745212,2024-08-25,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,745457,2024-08-24,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,745519,2024-04-22,contradictory or unsupported,Retained source refused
+excluded game,745599,2024-03-30,contradictory or unsupported,Official ID 656814 collides by name with production MLB ID 682847. Individual identity review.
+excluded game,746504,2024-09-24,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,746572,2024-04-21,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,746731,2024-04-06,contradictory or unsupported,Recorded pitching lines disagree with the confirmed box
+excluded game,746734,2024-04-07,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,746769,2024-07-14,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,746842,2024-08-07,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,746862,2024-06-23,recoverable retained evidence,exclude explicitly uncredited listing from participant check
+excluded game,776604,2025-08-25,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,776904,2025-08-02,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,777076,2025-07-20,recoverable retained evidence,exclude explicitly uncredited listing from participant check
+excluded game,777188,2025-07-08,contradictory or unsupported,counts or prior plays differ
+excluded game,777342,2025-06-27,recoverable retained evidence,exclude explicitly uncredited listing from participant check
+excluded game,777381,2025-06-23,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,777474,2025-06-18,contradictory or unsupported,counts or prior plays differ
+excluded game,777532,2025-06-12,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,777721,2025-05-30,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,777869,2025-05-18,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,778160,2025-04-26,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,778234,2025-04-20,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,778349,2025-04-12,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,778507,2025-03-31,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,822745,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,822758,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,822860,2026-08-19,contradictory or unsupported,Final 822860 requires replacement of normalized play events
+excluded game,822875,2026-07-11,contradictory or unsupported,Final 822875 requires replacement of normalized play events
+excluded game,822878,2026-07-10,contradictory or unsupported,Final 822878 requires replacement of normalized play events
+excluded game,822912,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,822919,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,822934,2026-08-20,contradictory or unsupported,Final 822934 requires replacement of normalized play events
+excluded game,822984,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823016,2026-08-25,contradictory or unsupported,Final 823016 requires replacement of normalized play events
+excluded game,823024,2026-08-07,contradictory or unsupported,Final 823024 requires replacement of normalized play events
+excluded game,823025,2026-07-27,contradictory or unsupported,Final 823025 requires replacement of normalized play events
+excluded game,823028,2026-07-26,contradictory or unsupported,Final 823028 requires replacement of normalized play events
+excluded game,823033,2026-07-10,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,823035,2026-07-07,contradictory or unsupported,Final 823035 requires replacement of normalized play events
+excluded game,823043,2026-06-23,contradictory or unsupported,Final 823043 requires replacement of normalized play events
+excluded game,823044,2026-06-17,contradictory or unsupported,Recorded pitching lines disagree with the confirmed box
+excluded game,823064,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823113,2026-07-19,contradictory or unsupported,Final 823113 requires replacement of normalized play events
+excluded game,823143,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823190,2026-08-09,contradictory or unsupported,Final 823190 requires replacement of normalized play events
+excluded game,823196,2026-07-24,contradictory or unsupported,Final 823196 requires replacement of normalized play events
+excluded game,823228,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823233,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823240,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823244,2026-03-25,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823317,2026-04-12,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,823350,2026-07-28,contradictory or unsupported,Final 823350 requires replacement of normalized play events
+excluded game,823388,2026-05-02,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,823406,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823420,2026-08-21,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,823433,2026-07-26,contradictory or unsupported,Final 823433 requires replacement of normalized play events
+excluded game,823434,2026-07-24,contradictory or unsupported,Final 823434 requires replacement of normalized play events
+excluded game,823436,2026-07-20,contradictory or unsupported,Final 823436 requires replacement of normalized play events
+excluded game,823517,2026-08-04,checkpoint correction,checkpoint events_seen
+excluded game,823519,2026-07-22,checkpoint correction,checkpoint events_seen
+excluded game,823525,2026-07-05,contradictory or unsupported,Final 823525 requires replacement of normalized play events
+excluded game,823552,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823568,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823586,2026-08-18,contradictory or unsupported,Final 823586 requires replacement of normalized play events
+excluded game,823639,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823690,2026-06-23,contradictory or unsupported,Final 823690 requires replacement of normalized play events
+excluded game,823717,2026-04-29,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,823732,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823749,2026-08-18,contradictory or unsupported,Final 823749 requires replacement of normalized play events
+excluded game,823754,2026-08-06,contradictory or unsupported,Final 823754 requires replacement of normalized play events
+excluded game,823838,2026-07-28,contradictory or unsupported,Final 823838 requires replacement of normalized play events
+excluded game,823841,2026-07-25,contradictory or unsupported,Final 823841 requires replacement of normalized play events
+excluded game,823843,2026-07-24,contradictory or unsupported,Final 823843 requires replacement of normalized play events
+excluded game,823874,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,823992,2026-08-24,contradictory or unsupported,Final 823992 requires replacement of normalized play events
+excluded game,824039,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824056,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824072,2026-08-21,contradictory or unsupported,Final 824072 requires replacement of normalized play events
+excluded game,824074,2026-08-20,contradictory or unsupported,Final 824074 requires replacement of normalized play events
+excluded game,824082,2026-08-05,contradictory or unsupported,Final 824082 requires replacement of normalized play events
+excluded game,824087,2026-07-20,contradictory or unsupported,Final 824087 requires replacement of normalized play events
+excluded game,824120,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824201,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824239,2026-08-15,contradictory or unsupported,Final 824239 requires replacement of normalized play events
+excluded game,824246,2026-07-26,contradictory or unsupported,Final 824246 requires replacement of normalized play events
+excluded game,824283,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824288,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824299,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824363,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824368,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824377,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824458,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824485,2026-08-01,contradictory or unsupported,Final 824485 requires replacement of normalized play events
+excluded game,824487,2026-07-29,contradictory or unsupported,Final 824487 requires replacement of normalized play events
+excluded game,824570,2026-07-27,contradictory or unsupported,Final 824570 requires replacement of normalized play events
+excluded game,824621,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824678,2026-05-20,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,824682,2026-05-05,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,824684,2026-05-04,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824689,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824736,2026-07-20,contradictory or unsupported,Final 824736 requires replacement of normalized play events
+excluded game,824770,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824786,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,824805,2026-08-04,contradictory or unsupported,Final 824805 requires replacement of normalized play events
+excluded game,824807,2026-08-02,contradictory or unsupported,Existing checkpoint requires individual failed-state review
+excluded game,824814,2026-07-12,contradictory or unsupported,Final 824814 requires replacement of normalized play events
+excluded game,824903,2026-07-04,contradictory or unsupported,Final 824903 requires replacement of normalized play events
+excluded game,824921,2026-05-24,contradictory or unsupported,prior_pitch_owner_unresolved
+excluded game,824983,2026-07-04,contradictory or unsupported,Final 824983 requires replacement of normalized play events
+excluded game,825022,2026-04-14,recoverable retained evidence,verify credited mid-PA pitches
+excluded game,825026,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,825058,2026-07-20,contradictory or unsupported,Final 825058 requires replacement of normalized play events
+excluded game,825060,2026-07-17,contradictory or unsupported,Final 825060 requires replacement of normalized play events
+excluded game,825096,2026-04-23,bounded source request,Missing qualified dated schedule or distinct completion session
+excluded game,825103,2026-04-03,bounded source request,Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/717633/playByPlay,2023-06-24,contradictory or unsupported,Retained source refused
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/745519/playByPlay,2024-04-22,contradictory or unsupported,Retained source refused
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/822745/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/822745/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/822758/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/822758/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/822912/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/822912/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/822919/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/822919/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/822984/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/822984/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823064/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823064/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823143/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823143/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823228/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823228/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823233/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823233/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823240/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823240/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823244/playByPlay,2026-03-25,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823244/boxscore,2026-03-25,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823406/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823406/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823552/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823552/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823568/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823568/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823639/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823639/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823732/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823732/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/823874/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/823874/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824039/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824039/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824056/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824056/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824120/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824120/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824201/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824201/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824283/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824283/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824288/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824288/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824299/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824299/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824363/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824363/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824368/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824368/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824377/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824377/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824458/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824458/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824621/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824621/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824684/playByPlay,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824684/boxscore,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824689/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824689/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824770/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824770/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824786/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/824786/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/824807/playByPlay,2026-08-02,contradictory or unsupported,Existing checkpoint requires individual failed-state review
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/825026/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/825026/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/825096/playByPlay,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/825096/boxscore,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested pbp,https://statsapi.mlb.com/api/v1/game/825103/playByPlay,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested box,https://statsapi.mlb.com/api/v1/game/825103/boxscore,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. Missing qualified dated schedule or distinct completion session
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-03-30&game_date_lt=2023-03-30&player_type=pitcher&type=details,2023-03-30,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-03-31&game_date_lt=2023-03-31&player_type=pitcher&type=details,2023-03-31,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-01&game_date_lt=2023-04-01&player_type=pitcher&type=details,2023-04-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-02&game_date_lt=2023-04-02&player_type=pitcher&type=details,2023-04-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-03&game_date_lt=2023-04-03&player_type=pitcher&type=details,2023-04-03,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-04&game_date_lt=2023-04-04&player_type=pitcher&type=details,2023-04-04,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-05&game_date_lt=2023-04-05&player_type=pitcher&type=details,2023-04-05,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-06&game_date_lt=2023-04-06&player_type=pitcher&type=details,2023-04-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-07&game_date_lt=2023-04-07&player_type=pitcher&type=details,2023-04-07,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-08&game_date_lt=2023-04-08&player_type=pitcher&type=details,2023-04-08,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-09&game_date_lt=2023-04-09&player_type=pitcher&type=details,2023-04-09,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-10&game_date_lt=2023-04-10&player_type=pitcher&type=details,2023-04-10,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-11&game_date_lt=2023-04-11&player_type=pitcher&type=details,2023-04-11,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-12&game_date_lt=2023-04-12&player_type=pitcher&type=details,2023-04-12,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-13&game_date_lt=2023-04-13&player_type=pitcher&type=details,2023-04-13,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-14&game_date_lt=2023-04-14&player_type=pitcher&type=details,2023-04-14,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-15&game_date_lt=2023-04-15&player_type=pitcher&type=details,2023-04-15,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-16&game_date_lt=2023-04-16&player_type=pitcher&type=details,2023-04-16,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-17&game_date_lt=2023-04-17&player_type=pitcher&type=details,2023-04-17,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-18&game_date_lt=2023-04-18&player_type=pitcher&type=details,2023-04-18,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-19&game_date_lt=2023-04-19&player_type=pitcher&type=details,2023-04-19,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-20&game_date_lt=2023-04-20&player_type=pitcher&type=details,2023-04-20,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-21&game_date_lt=2023-04-21&player_type=pitcher&type=details,2023-04-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-22&game_date_lt=2023-04-22&player_type=pitcher&type=details,2023-04-22,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-23&game_date_lt=2023-04-23&player_type=pitcher&type=details,2023-04-23,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-24&game_date_lt=2023-04-24&player_type=pitcher&type=details,2023-04-24,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-25&game_date_lt=2023-04-25&player_type=pitcher&type=details,2023-04-25,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-26&game_date_lt=2023-04-26&player_type=pitcher&type=details,2023-04-26,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-27&game_date_lt=2023-04-27&player_type=pitcher&type=details,2023-04-27,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-28&game_date_lt=2023-04-28&player_type=pitcher&type=details,2023-04-28,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-29&game_date_lt=2023-04-29&player_type=pitcher&type=details,2023-04-29,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-04-30&game_date_lt=2023-04-30&player_type=pitcher&type=details,2023-04-30,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-01&game_date_lt=2023-05-01&player_type=pitcher&type=details,2023-05-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-02&game_date_lt=2023-05-02&player_type=pitcher&type=details,2023-05-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-03&game_date_lt=2023-05-03&player_type=pitcher&type=details,2023-05-03,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-04&game_date_lt=2023-05-04&player_type=pitcher&type=details,2023-05-04,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-05&game_date_lt=2023-05-05&player_type=pitcher&type=details,2023-05-05,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-06&game_date_lt=2023-05-06&player_type=pitcher&type=details,2023-05-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-07&game_date_lt=2023-05-07&player_type=pitcher&type=details,2023-05-07,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-08&game_date_lt=2023-05-08&player_type=pitcher&type=details,2023-05-08,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-09&game_date_lt=2023-05-09&player_type=pitcher&type=details,2023-05-09,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-10&game_date_lt=2023-05-10&player_type=pitcher&type=details,2023-05-10,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-11&game_date_lt=2023-05-11&player_type=pitcher&type=details,2023-05-11,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-12&game_date_lt=2023-05-12&player_type=pitcher&type=details,2023-05-12,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-13&game_date_lt=2023-05-13&player_type=pitcher&type=details,2023-05-13,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-14&game_date_lt=2023-05-14&player_type=pitcher&type=details,2023-05-14,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-15&game_date_lt=2023-05-15&player_type=pitcher&type=details,2023-05-15,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-16&game_date_lt=2023-05-16&player_type=pitcher&type=details,2023-05-16,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-17&game_date_lt=2023-05-17&player_type=pitcher&type=details,2023-05-17,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-18&game_date_lt=2023-05-18&player_type=pitcher&type=details,2023-05-18,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-19&game_date_lt=2023-05-19&player_type=pitcher&type=details,2023-05-19,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-20&game_date_lt=2023-05-20&player_type=pitcher&type=details,2023-05-20,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-21&game_date_lt=2023-05-21&player_type=pitcher&type=details,2023-05-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-22&game_date_lt=2023-05-22&player_type=pitcher&type=details,2023-05-22,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-23&game_date_lt=2023-05-23&player_type=pitcher&type=details,2023-05-23,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-24&game_date_lt=2023-05-24&player_type=pitcher&type=details,2023-05-24,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-25&game_date_lt=2023-05-25&player_type=pitcher&type=details,2023-05-25,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-26&game_date_lt=2023-05-26&player_type=pitcher&type=details,2023-05-26,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-27&game_date_lt=2023-05-27&player_type=pitcher&type=details,2023-05-27,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-28&game_date_lt=2023-05-28&player_type=pitcher&type=details,2023-05-28,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-29&game_date_lt=2023-05-29&player_type=pitcher&type=details,2023-05-29,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-30&game_date_lt=2023-05-30&player_type=pitcher&type=details,2023-05-30,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-05-31&game_date_lt=2023-05-31&player_type=pitcher&type=details,2023-05-31,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-01&game_date_lt=2023-06-01&player_type=pitcher&type=details,2023-06-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-02&game_date_lt=2023-06-02&player_type=pitcher&type=details,2023-06-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-03&game_date_lt=2023-06-03&player_type=pitcher&type=details,2023-06-03,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-04&game_date_lt=2023-06-04&player_type=pitcher&type=details,2023-06-04,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-05&game_date_lt=2023-06-05&player_type=pitcher&type=details,2023-06-05,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-06&game_date_lt=2023-06-06&player_type=pitcher&type=details,2023-06-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-07&game_date_lt=2023-06-07&player_type=pitcher&type=details,2023-06-07,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-08&game_date_lt=2023-06-08&player_type=pitcher&type=details,2023-06-08,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-09&game_date_lt=2023-06-09&player_type=pitcher&type=details,2023-06-09,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-10&game_date_lt=2023-06-10&player_type=pitcher&type=details,2023-06-10,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-11&game_date_lt=2023-06-11&player_type=pitcher&type=details,2023-06-11,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-12&game_date_lt=2023-06-12&player_type=pitcher&type=details,2023-06-12,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-13&game_date_lt=2023-06-13&player_type=pitcher&type=details,2023-06-13,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-14&game_date_lt=2023-06-14&player_type=pitcher&type=details,2023-06-14,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-15&game_date_lt=2023-06-15&player_type=pitcher&type=details,2023-06-15,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-16&game_date_lt=2023-06-16&player_type=pitcher&type=details,2023-06-16,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-17&game_date_lt=2023-06-17&player_type=pitcher&type=details,2023-06-17,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-18&game_date_lt=2023-06-18&player_type=pitcher&type=details,2023-06-18,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-19&game_date_lt=2023-06-19&player_type=pitcher&type=details,2023-06-19,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-20&game_date_lt=2023-06-20&player_type=pitcher&type=details,2023-06-20,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-21&game_date_lt=2023-06-21&player_type=pitcher&type=details,2023-06-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-22&game_date_lt=2023-06-22&player_type=pitcher&type=details,2023-06-22,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-23&game_date_lt=2023-06-23&player_type=pitcher&type=details,2023-06-23,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-24&game_date_lt=2023-06-24&player_type=pitcher&type=details,2023-06-24,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-25&game_date_lt=2023-06-25&player_type=pitcher&type=details,2023-06-25,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-26&game_date_lt=2023-06-26&player_type=pitcher&type=details,2023-06-26,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-27&game_date_lt=2023-06-27&player_type=pitcher&type=details,2023-06-27,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-28&game_date_lt=2023-06-28&player_type=pitcher&type=details,2023-06-28,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-29&game_date_lt=2023-06-29&player_type=pitcher&type=details,2023-06-29,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-06-30&game_date_lt=2023-06-30&player_type=pitcher&type=details,2023-06-30,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-01&game_date_lt=2023-07-01&player_type=pitcher&type=details,2023-07-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-02&game_date_lt=2023-07-02&player_type=pitcher&type=details,2023-07-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-03&game_date_lt=2023-07-03&player_type=pitcher&type=details,2023-07-03,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-04&game_date_lt=2023-07-04&player_type=pitcher&type=details,2023-07-04,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-05&game_date_lt=2023-07-05&player_type=pitcher&type=details,2023-07-05,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-06&game_date_lt=2023-07-06&player_type=pitcher&type=details,2023-07-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-07&game_date_lt=2023-07-07&player_type=pitcher&type=details,2023-07-07,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-08&game_date_lt=2023-07-08&player_type=pitcher&type=details,2023-07-08,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-09&game_date_lt=2023-07-09&player_type=pitcher&type=details,2023-07-09,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-14&game_date_lt=2023-07-14&player_type=pitcher&type=details,2023-07-14,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-15&game_date_lt=2023-07-15&player_type=pitcher&type=details,2023-07-15,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-16&game_date_lt=2023-07-16&player_type=pitcher&type=details,2023-07-16,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-17&game_date_lt=2023-07-17&player_type=pitcher&type=details,2023-07-17,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-18&game_date_lt=2023-07-18&player_type=pitcher&type=details,2023-07-18,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-19&game_date_lt=2023-07-19&player_type=pitcher&type=details,2023-07-19,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-20&game_date_lt=2023-07-20&player_type=pitcher&type=details,2023-07-20,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-21&game_date_lt=2023-07-21&player_type=pitcher&type=details,2023-07-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-22&game_date_lt=2023-07-22&player_type=pitcher&type=details,2023-07-22,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-23&game_date_lt=2023-07-23&player_type=pitcher&type=details,2023-07-23,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-24&game_date_lt=2023-07-24&player_type=pitcher&type=details,2023-07-24,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-25&game_date_lt=2023-07-25&player_type=pitcher&type=details,2023-07-25,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-26&game_date_lt=2023-07-26&player_type=pitcher&type=details,2023-07-26,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-27&game_date_lt=2023-07-27&player_type=pitcher&type=details,2023-07-27,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-28&game_date_lt=2023-07-28&player_type=pitcher&type=details,2023-07-28,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-29&game_date_lt=2023-07-29&player_type=pitcher&type=details,2023-07-29,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-30&game_date_lt=2023-07-30&player_type=pitcher&type=details,2023-07-30,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-07-31&game_date_lt=2023-07-31&player_type=pitcher&type=details,2023-07-31,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-01&game_date_lt=2023-08-01&player_type=pitcher&type=details,2023-08-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-02&game_date_lt=2023-08-02&player_type=pitcher&type=details,2023-08-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-03&game_date_lt=2023-08-03&player_type=pitcher&type=details,2023-08-03,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-04&game_date_lt=2023-08-04&player_type=pitcher&type=details,2023-08-04,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-05&game_date_lt=2023-08-05&player_type=pitcher&type=details,2023-08-05,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-06&game_date_lt=2023-08-06&player_type=pitcher&type=details,2023-08-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-07&game_date_lt=2023-08-07&player_type=pitcher&type=details,2023-08-07,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-08&game_date_lt=2023-08-08&player_type=pitcher&type=details,2023-08-08,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-09&game_date_lt=2023-08-09&player_type=pitcher&type=details,2023-08-09,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-10&game_date_lt=2023-08-10&player_type=pitcher&type=details,2023-08-10,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-11&game_date_lt=2023-08-11&player_type=pitcher&type=details,2023-08-11,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-12&game_date_lt=2023-08-12&player_type=pitcher&type=details,2023-08-12,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-13&game_date_lt=2023-08-13&player_type=pitcher&type=details,2023-08-13,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-14&game_date_lt=2023-08-14&player_type=pitcher&type=details,2023-08-14,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-15&game_date_lt=2023-08-15&player_type=pitcher&type=details,2023-08-15,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-16&game_date_lt=2023-08-16&player_type=pitcher&type=details,2023-08-16,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-17&game_date_lt=2023-08-17&player_type=pitcher&type=details,2023-08-17,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-18&game_date_lt=2023-08-18&player_type=pitcher&type=details,2023-08-18,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-19&game_date_lt=2023-08-19&player_type=pitcher&type=details,2023-08-19,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-20&game_date_lt=2023-08-20&player_type=pitcher&type=details,2023-08-20,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-21&game_date_lt=2023-08-21&player_type=pitcher&type=details,2023-08-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-22&game_date_lt=2023-08-22&player_type=pitcher&type=details,2023-08-22,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-23&game_date_lt=2023-08-23&player_type=pitcher&type=details,2023-08-23,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-24&game_date_lt=2023-08-24&player_type=pitcher&type=details,2023-08-24,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-25&game_date_lt=2023-08-25&player_type=pitcher&type=details,2023-08-25,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-26&game_date_lt=2023-08-26&player_type=pitcher&type=details,2023-08-26,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-27&game_date_lt=2023-08-27&player_type=pitcher&type=details,2023-08-27,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-28&game_date_lt=2023-08-28&player_type=pitcher&type=details,2023-08-28,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-29&game_date_lt=2023-08-29&player_type=pitcher&type=details,2023-08-29,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-30&game_date_lt=2023-08-30&player_type=pitcher&type=details,2023-08-30,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-08-31&game_date_lt=2023-08-31&player_type=pitcher&type=details,2023-08-31,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-01&game_date_lt=2023-09-01&player_type=pitcher&type=details,2023-09-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-02&game_date_lt=2023-09-02&player_type=pitcher&type=details,2023-09-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-03&game_date_lt=2023-09-03&player_type=pitcher&type=details,2023-09-03,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-04&game_date_lt=2023-09-04&player_type=pitcher&type=details,2023-09-04,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-05&game_date_lt=2023-09-05&player_type=pitcher&type=details,2023-09-05,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-06&game_date_lt=2023-09-06&player_type=pitcher&type=details,2023-09-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-07&game_date_lt=2023-09-07&player_type=pitcher&type=details,2023-09-07,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-08&game_date_lt=2023-09-08&player_type=pitcher&type=details,2023-09-08,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-09&game_date_lt=2023-09-09&player_type=pitcher&type=details,2023-09-09,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-10&game_date_lt=2023-09-10&player_type=pitcher&type=details,2023-09-10,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-11&game_date_lt=2023-09-11&player_type=pitcher&type=details,2023-09-11,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-12&game_date_lt=2023-09-12&player_type=pitcher&type=details,2023-09-12,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-13&game_date_lt=2023-09-13&player_type=pitcher&type=details,2023-09-13,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-14&game_date_lt=2023-09-14&player_type=pitcher&type=details,2023-09-14,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-15&game_date_lt=2023-09-15&player_type=pitcher&type=details,2023-09-15,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-16&game_date_lt=2023-09-16&player_type=pitcher&type=details,2023-09-16,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-17&game_date_lt=2023-09-17&player_type=pitcher&type=details,2023-09-17,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-18&game_date_lt=2023-09-18&player_type=pitcher&type=details,2023-09-18,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-19&game_date_lt=2023-09-19&player_type=pitcher&type=details,2023-09-19,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-20&game_date_lt=2023-09-20&player_type=pitcher&type=details,2023-09-20,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-21&game_date_lt=2023-09-21&player_type=pitcher&type=details,2023-09-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-22&game_date_lt=2023-09-22&player_type=pitcher&type=details,2023-09-22,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-23&game_date_lt=2023-09-23&player_type=pitcher&type=details,2023-09-23,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-24&game_date_lt=2023-09-24&player_type=pitcher&type=details,2023-09-24,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-25&game_date_lt=2023-09-25&player_type=pitcher&type=details,2023-09-25,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-26&game_date_lt=2023-09-26&player_type=pitcher&type=details,2023-09-26,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-27&game_date_lt=2023-09-27&player_type=pitcher&type=details,2023-09-27,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-28&game_date_lt=2023-09-28&player_type=pitcher&type=details,2023-09-28,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-29&game_date_lt=2023-09-29&player_type=pitcher&type=details,2023-09-29,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-09-30&game_date_lt=2023-09-30&player_type=pitcher&type=details,2023-09-30,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2023-10-01&game_date_lt=2023-10-01&player_type=pitcher&type=details,2023-10-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-03-20&game_date_lt=2024-03-20&player_type=pitcher&type=details,2024-03-20,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-03-21&game_date_lt=2024-03-21&player_type=pitcher&type=details,2024-03-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-03-28&game_date_lt=2024-03-28&player_type=pitcher&type=details,2024-03-28,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-02&game_date_lt=2024-04-02&player_type=pitcher&type=details,2024-04-02,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-03&game_date_lt=2024-04-03&player_type=pitcher&type=details,2024-04-03,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-07&game_date_lt=2024-04-07&player_type=pitcher&type=details,2024-04-07,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-10&game_date_lt=2024-04-10&player_type=pitcher&type=details,2024-04-10,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-11&game_date_lt=2024-04-11&player_type=pitcher&type=details,2024-04-11,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-12&game_date_lt=2024-04-12&player_type=pitcher&type=details,2024-04-12,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-16&game_date_lt=2024-04-16&player_type=pitcher&type=details,2024-04-16,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-18&game_date_lt=2024-04-18&player_type=pitcher&type=details,2024-04-18,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-19&game_date_lt=2024-04-19&player_type=pitcher&type=details,2024-04-19,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-21&game_date_lt=2024-04-21&player_type=pitcher&type=details,2024-04-21,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-22&game_date_lt=2024-04-22&player_type=pitcher&type=details,2024-04-22,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-04-29&game_date_lt=2024-04-29&player_type=pitcher&type=details,2024-04-29,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-08&game_date_lt=2024-05-08&player_type=pitcher&type=details,2024-05-08,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-13&game_date_lt=2024-05-13&player_type=pitcher&type=details,2024-05-13,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-14&game_date_lt=2024-05-14&player_type=pitcher&type=details,2024-05-14,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-18&game_date_lt=2024-05-18&player_type=pitcher&type=details,2024-05-18,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-21&game_date_lt=2024-05-21&player_type=pitcher&type=details,2024-05-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-22&game_date_lt=2024-05-22&player_type=pitcher&type=details,2024-05-22,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-24&game_date_lt=2024-05-24&player_type=pitcher&type=details,2024-05-24,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-27&game_date_lt=2024-05-27&player_type=pitcher&type=details,2024-05-27,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-05-28&game_date_lt=2024-05-28&player_type=pitcher&type=details,2024-05-28,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-06-05&game_date_lt=2024-06-05&player_type=pitcher&type=details,2024-06-05,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-06-15&game_date_lt=2024-06-15&player_type=pitcher&type=details,2024-06-15,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-06-25&game_date_lt=2024-06-25&player_type=pitcher&type=details,2024-06-25,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-06-26&game_date_lt=2024-06-26&player_type=pitcher&type=details,2024-06-26,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-07-09&game_date_lt=2024-07-09&player_type=pitcher&type=details,2024-07-09,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-07-19&game_date_lt=2024-07-19&player_type=pitcher&type=details,2024-07-19,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-07-23&game_date_lt=2024-07-23&player_type=pitcher&type=details,2024-07-23,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-07-24&game_date_lt=2024-07-24&player_type=pitcher&type=details,2024-07-24,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-08-06&game_date_lt=2024-08-06&player_type=pitcher&type=details,2024-08-06,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-08-07&game_date_lt=2024-08-07&player_type=pitcher&type=details,2024-08-07,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-08-09&game_date_lt=2024-08-09&player_type=pitcher&type=details,2024-08-09,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-08-26&game_date_lt=2024-08-26&player_type=pitcher&type=details,2024-08-26,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-08-27&game_date_lt=2024-08-27&player_type=pitcher&type=details,2024-08-27,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-08-28&game_date_lt=2024-08-28&player_type=pitcher&type=details,2024-08-28,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-09-06&game_date_lt=2024-09-06&player_type=pitcher&type=details,2024-09-06,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-09-21&game_date_lt=2024-09-21&player_type=pitcher&type=details,2024-09-21,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-09-25&game_date_lt=2024-09-25&player_type=pitcher&type=details,2024-09-25,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-09-26&game_date_lt=2024-09-26&player_type=pitcher&type=details,2024-09-26,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-09-29&game_date_lt=2024-09-29&player_type=pitcher&type=details,2024-09-29,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-10-01&game_date_lt=2024-10-01&player_type=pitcher&type=details,2024-10-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-10-02&game_date_lt=2024-10-02&player_type=pitcher&type=details,2024-10-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-10-05&game_date_lt=2024-10-05&player_type=pitcher&type=details,2024-10-05,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-10-06&game_date_lt=2024-10-06&player_type=pitcher&type=details,2024-10-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-10-08&game_date_lt=2024-10-08&player_type=pitcher&type=details,2024-10-08,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2024-10-09&game_date_lt=2024-10-09&player_type=pitcher&type=details,2024-10-09,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-03-18&game_date_lt=2025-03-18&player_type=pitcher&type=details,2025-03-18,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-03-19&game_date_lt=2025-03-19&player_type=pitcher&type=details,2025-03-19,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-05&game_date_lt=2025-04-05&player_type=pitcher&type=details,2025-04-05,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-06&game_date_lt=2025-04-06&player_type=pitcher&type=details,2025-04-06,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-11&game_date_lt=2025-04-11&player_type=pitcher&type=details,2025-04-11,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-18&game_date_lt=2025-04-18&player_type=pitcher&type=details,2025-04-18,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-20&game_date_lt=2025-04-20&player_type=pitcher&type=details,2025-04-20,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-23&game_date_lt=2025-04-23&player_type=pitcher&type=details,2025-04-23,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-25&game_date_lt=2025-04-25&player_type=pitcher&type=details,2025-04-25,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-26&game_date_lt=2025-04-26&player_type=pitcher&type=details,2025-04-26,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-04-29&game_date_lt=2025-04-29&player_type=pitcher&type=details,2025-04-29,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-03&game_date_lt=2025-05-03&player_type=pitcher&type=details,2025-05-03,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-05&game_date_lt=2025-05-05&player_type=pitcher&type=details,2025-05-05,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-06&game_date_lt=2025-05-06&player_type=pitcher&type=details,2025-05-06,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-13&game_date_lt=2025-05-13&player_type=pitcher&type=details,2025-05-13,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-19&game_date_lt=2025-05-19&player_type=pitcher&type=details,2025-05-19,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-20&game_date_lt=2025-05-20&player_type=pitcher&type=details,2025-05-20,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-21&game_date_lt=2025-05-21&player_type=pitcher&type=details,2025-05-21,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-22&game_date_lt=2025-05-22&player_type=pitcher&type=details,2025-05-22,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-23&game_date_lt=2025-05-23&player_type=pitcher&type=details,2025-05-23,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-05-28&game_date_lt=2025-05-28&player_type=pitcher&type=details,2025-05-28,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-06-04&game_date_lt=2025-06-04&player_type=pitcher&type=details,2025-06-04,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-06-06&game_date_lt=2025-06-06&player_type=pitcher&type=details,2025-06-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-06-07&game_date_lt=2025-06-07&player_type=pitcher&type=details,2025-06-07,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-06-18&game_date_lt=2025-06-18&player_type=pitcher&type=details,2025-06-18,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-07-01&game_date_lt=2025-07-01&player_type=pitcher&type=details,2025-07-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-07-02&game_date_lt=2025-07-02&player_type=pitcher&type=details,2025-07-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-07-09&game_date_lt=2025-07-09&player_type=pitcher&type=details,2025-07-09,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-07-10&game_date_lt=2025-07-10&player_type=pitcher&type=details,2025-07-10,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-07-25&game_date_lt=2025-07-25&player_type=pitcher&type=details,2025-07-25,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-08-02&game_date_lt=2025-08-02&player_type=pitcher&type=details,2025-08-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-08-03&game_date_lt=2025-08-03&player_type=pitcher&type=details,2025-08-03,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-08-18&game_date_lt=2025-08-18&player_type=pitcher&type=details,2025-08-18,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-09-30&game_date_lt=2025-09-30&player_type=pitcher&type=details,2025-09-30,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-01&game_date_lt=2025-10-01&player_type=pitcher&type=details,2025-10-01,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-02&game_date_lt=2025-10-02&player_type=pitcher&type=details,2025-10-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-04&game_date_lt=2025-10-04&player_type=pitcher&type=details,2025-10-04,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-05&game_date_lt=2025-10-05&player_type=pitcher&type=details,2025-10-05,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-07&game_date_lt=2025-10-07&player_type=pitcher&type=details,2025-10-07,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2025-10-08&game_date_lt=2025-10-08&player_type=pitcher&type=details,2025-10-08,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-03-25&game_date_lt=2026-03-25&player_type=pitcher&type=details,2026-03-25,bounded source request,Conditional upon four independently accepted schedules. no qualified official schedule
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-04-02&game_date_lt=2026-04-02&player_type=pitcher&type=details,2026-04-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-04-03&game_date_lt=2026-04-03&player_type=pitcher&type=details,2026-04-03,bounded source request,Conditional upon four independently accepted schedules. no qualified official schedule
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-04-04&game_date_lt=2026-04-04&player_type=pitcher&type=details,2026-04-04,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-04-23&game_date_lt=2026-04-23&player_type=pitcher&type=details,2026-04-23,bounded source request,Conditional upon four independently accepted schedules. no qualified official schedule
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-04-25&game_date_lt=2026-04-25&player_type=pitcher&type=details,2026-04-25,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-04-29&game_date_lt=2026-04-29&player_type=pitcher&type=details,2026-04-29,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-05-04&game_date_lt=2026-05-04&player_type=pitcher&type=details,2026-05-04,bounded source request,Conditional upon four independently accepted schedules. no qualified official schedule
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-05-05&game_date_lt=2026-05-05&player_type=pitcher&type=details,2026-05-05,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-05-09&game_date_lt=2026-05-09&player_type=pitcher&type=details,2026-05-09,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-05-22&game_date_lt=2026-05-22&player_type=pitcher&type=details,2026-05-22,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-05-23&game_date_lt=2026-05-23&player_type=pitcher&type=details,2026-05-23,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-05-24&game_date_lt=2026-05-24&player_type=pitcher&type=details,2026-05-24,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-06&game_date_lt=2026-06-06&player_type=pitcher&type=details,2026-06-06,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-11&game_date_lt=2026-06-11&player_type=pitcher&type=details,2026-06-11,defer further acquisition,retained game binding unavailable
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-14&game_date_lt=2026-06-14&player_type=pitcher&type=details,2026-06-14,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-16&game_date_lt=2026-06-16&player_type=pitcher&type=details,2026-06-16,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-17&game_date_lt=2026-06-17&player_type=pitcher&type=details,2026-06-17,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-18&game_date_lt=2026-06-18&player_type=pitcher&type=details,2026-06-18,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-21&game_date_lt=2026-06-21&player_type=pitcher&type=details,2026-06-21,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-22&game_date_lt=2026-06-22&player_type=pitcher&type=details,2026-06-22,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-06-25&game_date_lt=2026-06-25&player_type=pitcher&type=details,2026-06-25,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-07&game_date_lt=2026-07-07&player_type=pitcher&type=details,2026-07-07,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-10&game_date_lt=2026-07-10&player_type=pitcher&type=details,2026-07-10,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-11&game_date_lt=2026-07-11&player_type=pitcher&type=details,2026-07-11,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-17&game_date_lt=2026-07-17&player_type=pitcher&type=details,2026-07-17,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-18&game_date_lt=2026-07-18&player_type=pitcher&type=details,2026-07-18,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-19&game_date_lt=2026-07-19&player_type=pitcher&type=details,2026-07-19,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-21&game_date_lt=2026-07-21&player_type=pitcher&type=details,2026-07-21,defer further acquisition,withheld_dated_schedule_postponement
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-22&game_date_lt=2026-07-22&player_type=pitcher&type=details,2026-07-22,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-27&game_date_lt=2026-07-27&player_type=pitcher&type=details,2026-07-27,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-28&game_date_lt=2026-07-28&player_type=pitcher&type=details,2026-07-28,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-07-29&game_date_lt=2026-07-29&player_type=pitcher&type=details,2026-07-29,defer further acquisition,game projection withheld in complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-08-02&game_date_lt=2026-08-02&player_type=pitcher&type=details,2026-08-02,defer further acquisition,official sources missing from complete date
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-08-27&game_date_lt=2026-08-27&player_type=pitcher&type=details,2026-08-27,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-08-28&game_date_lt=2026-08-28&player_type=pitcher&type=details,2026-08-28,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-08-29&game_date_lt=2026-08-29&player_type=pitcher&type=details,2026-08-29,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-08-30&game_date_lt=2026-08-30&player_type=pitcher&type=details,2026-08-30,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-08-31&game_date_lt=2026-08-31&player_type=pitcher&type=details,2026-08-31,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-01&game_date_lt=2026-09-01&player_type=pitcher&type=details,2026-09-01,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-02&game_date_lt=2026-09-02&player_type=pitcher&type=details,2026-09-02,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-03&game_date_lt=2026-09-03&player_type=pitcher&type=details,2026-09-03,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-04&game_date_lt=2026-09-04&player_type=pitcher&type=details,2026-09-04,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-05&game_date_lt=2026-09-05&player_type=pitcher&type=details,2026-09-05,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-06&game_date_lt=2026-09-06&player_type=pitcher&type=details,2026-09-06,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-07&game_date_lt=2026-09-07&player_type=pitcher&type=details,2026-09-07,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-08&game_date_lt=2026-09-08&player_type=pitcher&type=details,2026-09-08,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-09&game_date_lt=2026-09-09&player_type=pitcher&type=details,2026-09-09,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-10&game_date_lt=2026-09-10&player_type=pitcher&type=details,2026-09-10,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-11&game_date_lt=2026-09-11&player_type=pitcher&type=details,2026-09-11,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-12&game_date_lt=2026-09-12&player_type=pitcher&type=details,2026-09-12,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-13&game_date_lt=2026-09-13&player_type=pitcher&type=details,2026-09-13,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-14&game_date_lt=2026-09-14&player_type=pitcher&type=details,2026-09-14,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-15&game_date_lt=2026-09-15&player_type=pitcher&type=details,2026-09-15,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-16&game_date_lt=2026-09-16&player_type=pitcher&type=details,2026-09-16,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-17&game_date_lt=2026-09-17&player_type=pitcher&type=details,2026-09-17,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-18&game_date_lt=2026-09-18&player_type=pitcher&type=details,2026-09-18,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-19&game_date_lt=2026-09-19&player_type=pitcher&type=details,2026-09-19,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-20&game_date_lt=2026-09-20&player_type=pitcher&type=details,2026-09-20,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-21&game_date_lt=2026-09-21&player_type=pitcher&type=details,2026-09-21,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-22&game_date_lt=2026-09-22&player_type=pitcher&type=details,2026-09-22,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-23&game_date_lt=2026-09-23&player_type=pitcher&type=details,2026-09-23,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-24&game_date_lt=2026-09-24&player_type=pitcher&type=details,2026-09-24,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-25&game_date_lt=2026-09-25&player_type=pitcher&type=details,2026-09-25,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-26&game_date_lt=2026-09-26&player_type=pitcher&type=details,2026-09-26,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-27&game_date_lt=2026-09-27&player_type=pitcher&type=details,2026-09-27,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-29&game_date_lt=2026-09-29&player_type=pitcher&type=details,2026-09-29,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-09-30&game_date_lt=2026-09-30&player_type=pitcher&type=details,2026-09-30,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-01&game_date_lt=2026-10-01&player_type=pitcher&type=details,2026-10-01,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-03&game_date_lt=2026-10-03&player_type=pitcher&type=details,2026-10-03,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-04&game_date_lt=2026-10-04&player_type=pitcher&type=details,2026-10-04,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-05&game_date_lt=2026-10-05&player_type=pitcher&type=details,2026-10-05,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-06&game_date_lt=2026-10-06&player_type=pitcher&type=details,2026-10-06,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-07&game_date_lt=2026-10-07&player_type=pitcher&type=details,2026-10-07,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-08&game_date_lt=2026-10-08&player_type=pitcher&type=details,2026-10-08,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-10&game_date_lt=2026-10-10&player_type=pitcher&type=details,2026-10-10,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-11&game_date_lt=2026-10-11&player_type=pitcher&type=details,2026-10-11,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-12&game_date_lt=2026-10-12&player_type=pitcher&type=details,2026-10-12,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-13&game_date_lt=2026-10-13&player_type=pitcher&type=details,2026-10-13,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-14&game_date_lt=2026-10-14&player_type=pitcher&type=details,2026-10-14,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-15&game_date_lt=2026-10-15&player_type=pitcher&type=details,2026-10-15,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-17&game_date_lt=2026-10-17&player_type=pitcher&type=details,2026-10-17,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-18&game_date_lt=2026-10-18&player_type=pitcher&type=details,2026-10-18,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-19&game_date_lt=2026-10-19&player_type=pitcher&type=details,2026-10-19,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-23&game_date_lt=2026-10-23&player_type=pitcher&type=details,2026-10-23,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-24&game_date_lt=2026-10-24&player_type=pitcher&type=details,2026-10-24,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-26&game_date_lt=2026-10-26&player_type=pitcher&type=details,2026-10-26,defer further acquisition,daily-only official game source prerequisite
+unrequested savant,https://baseballsavant.mlb.com/statcast_search/csv?all=true&game_date_gt=2026-10-27&game_date_lt=2026-10-27&player_type=pitcher&type=details,2026-10-27,defer further acquisition,daily-only official game source prerequisite
+withheld capture,67041,2024-03-29,contradictory or unsupported,Pitch order or ownership disagrees
+withheld capture,69073,2024-03-30,contradictory or unsupported,Missing qualified game projection 745599
+withheld capture,69499,2024-04-06,contradictory or unsupported,Missing qualified game projection 746731
+withheld capture,70409,2024-04-23,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,67085,2024-05-02,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,70710,2024-05-07,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,70802,2024-05-11,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,70920,2024-05-17,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,71003,2024-05-20,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,67190,2024-05-30,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,52409,2024-06-04,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,67228,2024-06-06,contradictory or unsupported,Ambiguous automatic-call participant
+withheld capture,52558,2024-06-23,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,71754,2024-07-04,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,71898,2024-07-12,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,71962,2024-07-14,contradictory or unsupported,Missing qualified game projection 746769
+withheld capture,52791,2024-07-28,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,72167,2024-07-30,contradictory or unsupported,Missing qualified game projection 745060
+withheld capture,67324,2024-08-01,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,72437,2024-08-17,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,53049,2024-08-24,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,53079,2024-08-25,contradictory or unsupported,Missing qualified game projection 745212
+withheld capture,53598,2024-09-24,contradictory or unsupported,Missing qualified game projection 746504
+withheld capture,73606,2025-03-31,contradictory or unsupported,Missing qualified game projection 778507
+withheld capture,53833,2025-04-12,contradictory or unsupported,Missing qualified game projection 778349
+withheld capture,74327,2025-04-15,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,54002,2025-05-02,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,54093,2025-05-09,contradictory or unsupported,Ambiguous automatic-call participant
+withheld capture,54123,2025-05-10,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,54292,2025-05-18,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,54663,2025-05-30,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,51395,2025-06-09,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,67558,2025-06-12,contradictory or unsupported,Missing qualified game projection 777532
+withheld capture,75105,2025-06-14,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,51427,2025-06-23,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,55808,2025-06-27,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,51736,2025-07-03,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,56241,2025-07-08,contradictory or unsupported,Missing qualified game projection 777188
+withheld capture,56536,2025-07-20,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,56596,2025-07-23,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,56717,2025-07-30,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,75604,2025-08-08,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,51769,2025-08-14,contradictory or unsupported,Ambiguous automatic-call participant
+withheld capture,57097,2025-08-20,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,57207,2025-08-25,contradictory or unsupported,Missing qualified game projection 776604
+withheld capture,57586,2025-09-10,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,57613,2025-09-12,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,57830,2025-09-23,contradictory or unsupported,Pitch order or ownership disagrees
+withheld capture,75679,2025-10-16,contradictory or unsupported,Pitch order or ownership disagrees
+withheld capture,58132,2026-04-06,contradictory or unsupported,Ambiguous automatic-call participant
+withheld capture,58246,2026-04-11,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,58270,2026-04-12,contradictory or unsupported,Missing qualified game projection 823317
+withheld capture,58298,2026-04-14,recoverable retained evidence,Dependent on isolated game correction; full-slate identity replay passed. Recheck prior listings and complete-date receipt before projection.
+withheld capture,58381,2026-04-18,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,58406,2026-04-19,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,58620,2026-05-02,contradictory or unsupported,Missing qualified game projection 823388
+withheld capture,58646,2026-05-03,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,58702,2026-05-08,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,59195,2026-05-19,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,59221,2026-05-20,contradictory or unsupported,Missing qualified game projection 824678
+withheld capture,59550,2026-05-27,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,61104,2026-06-23,contradictory or unsupported,"Missing qualified game projection 823043,823690"
+withheld capture,60853,2026-06-24,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,61124,2026-07-04,contradictory or unsupported,"Missing qualified game projection 824903,824983"
+withheld capture,61146,2026-07-05,contradictory or unsupported,Missing qualified game projection 823525
+withheld capture,61190,2026-07-08,contradictory or unsupported,Pitch call or outcome disagrees
+withheld capture,61254,2026-07-12,contradictory or unsupported,Missing qualified game projection 824814
+withheld capture,61298,2026-07-20,contradictory or unsupported,"Missing qualified game projection 823436,824087,824736,825058"
+withheld capture,61346,2026-07-24,contradictory or unsupported,"Missing qualified game projection 823196,823434,823843"
+withheld capture,61367,2026-07-25,contradictory or unsupported,Missing qualified game projection 823841
+withheld capture,61386,2026-07-26,contradictory or unsupported,"Missing qualified game projection 823028,823433,824246"
+withheld capture,61440,2026-08-01,contradictory or unsupported,Missing qualified game projection 824485
+withheld capture,61472,2026-08-04,contradictory or unsupported,"Missing qualified game projection 823517,824805"
+withheld capture,61488,2026-08-05,contradictory or unsupported,Missing qualified game projection 824082
+withheld capture,61501,2026-08-06,contradictory or unsupported,Missing qualified game projection 823754
+withheld capture,61517,2026-08-07,contradictory or unsupported,Missing qualified game projection 823024
+withheld capture,61550,2026-08-09,contradictory or unsupported,Missing qualified game projection 823190
+withheld capture,61616,2026-08-15,contradictory or unsupported,Missing qualified game projection 824239
+withheld capture,61660,2026-08-18,contradictory or unsupported,"Missing qualified game projection 823586,823749"
+withheld capture,61676,2026-08-19,contradictory or unsupported,Missing qualified game projection 822860
+withheld capture,61071,2026-08-20,contradictory or unsupported,"Missing qualified game projection 822934,824074"
+withheld capture,61692,2026-08-21,contradictory or unsupported,"Missing qualified game projection 823420,824072"
+withheld capture,61082,2026-08-24,contradictory or unsupported,Missing qualified game projection 823992
+withheld capture,61997,2026-08-25,contradictory or unsupported,Missing qualified game projection 823016
+read-only verified capture,70133,2024-04-13,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,70256,2024-04-17,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,70325,2024-04-20,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,70586,2024-04-30,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,52379,2024-05-29,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,52501,2024-06-16,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,52676,2024-07-10,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,71931,2024-07-13,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,72021,2024-07-20,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,72111,2024-07-27,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,52880,2024-08-10,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,53132,2024-08-30,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,53296,2024-09-07,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,53570,2024-09-22,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,74704,2025-04-27,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,53951,2025-04-30,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,54034,2025-05-04,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,54205,2025-05-14,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,54322,2025-05-24,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,75162,2025-06-19,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,56476,2025-07-11,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,56627,2025-07-26,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,56687,2025-07-29,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,56840,2025-08-09,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,57070,2025-08-19,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,57696,2025-09-16,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,57780,2025-09-20,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,58106,2026-04-05,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+read-only verified capture,58517,2026-04-26,existing qualification; needs durable receipt,Verified partition union; retain existing official receipts and pin complete-date review
+held outcome,822860/42,,contradictory or unsupported,Retain evidence review 28012; mask only unsupported outcome
+held outcome,822875/58,,contradictory or unsupported,Retain evidence review 27932; mask only unsupported outcome
+held outcome,822878/64,,contradictory or unsupported,Retain evidence review 34703; mask only unsupported outcome
+held outcome,822934/26,,contradictory or unsupported,Retain evidence review 27917; mask only unsupported outcome
+held outcome,823016/0,,contradictory or unsupported,Retain evidence review 28066; mask only unsupported outcome
+held outcome,823024/17,,contradictory or unsupported,Retain evidence review 28005; mask only unsupported outcome
+held outcome,823025/47,,contradictory or unsupported,Retain evidence review 34722; mask only unsupported outcome
+held outcome,823028/61,,contradictory or unsupported,Retain evidence review 27988; mask only unsupported outcome
+held outcome,823035/65,,contradictory or unsupported,Retain evidence review 27923; mask only unsupported outcome
+held outcome,823113/8,,contradictory or unsupported,Retain evidence review 27947; mask only unsupported outcome
+held outcome,823190/47,,contradictory or unsupported,Retain evidence review 28007; mask only unsupported outcome
+held outcome,823196/81,,contradictory or unsupported,Retain evidence review 27976; mask only unsupported outcome
+held outcome,823350/13,,contradictory or unsupported,Retain evidence review 34726; mask only unsupported outcome
+held outcome,823433/53,,contradictory or unsupported,Retain evidence review 27989; mask only unsupported outcome
+held outcome,823434/28,,contradictory or unsupported,Retain evidence review 27977; mask only unsupported outcome
+held outcome,823436/50,,contradictory or unsupported,Retain evidence review 27957; mask only unsupported outcome
+held outcome,823525/42,,contradictory or unsupported,Retain evidence review 27922; mask only unsupported outcome
+held outcome,823586/36,,contradictory or unsupported,Retain evidence review 28010; mask only unsupported outcome
+held outcome,823749/34,,contradictory or unsupported,Retain evidence review 28011; mask only unsupported outcome
+held outcome,823754/37,,contradictory or unsupported,Retain evidence review 28004; mask only unsupported outcome
+held outcome,823838/27,,contradictory or unsupported,Retain evidence review 34727; mask only unsupported outcome
+held outcome,823841/22,,contradictory or unsupported,Retain evidence review 27984; mask only unsupported outcome
+held outcome,823843/29,,contradictory or unsupported,Retain evidence review 27978; mask only unsupported outcome
+held outcome,823992/19,,contradictory or unsupported,Retain evidence review 27919; mask only unsupported outcome
+held outcome,824072/32,,contradictory or unsupported,Retain evidence review 28065; mask only unsupported outcome
+held outcome,824074/74,,contradictory or unsupported,Retain evidence review 27918; mask only unsupported outcome
+held outcome,824082/21,,contradictory or unsupported,Retain evidence review 28002; mask only unsupported outcome
+held outcome,824087/72,,contradictory or unsupported,Retain evidence review 27958; mask only unsupported outcome
+held outcome,824239/21,,contradictory or unsupported,Retain evidence review 28009; mask only unsupported outcome
+held outcome,824246/45,,contradictory or unsupported,Retain evidence review 27990; mask only unsupported outcome
+held outcome,824485/19,,contradictory or unsupported,Retain evidence review 27998; mask only unsupported outcome
+held outcome,824487/35,,contradictory or unsupported,Retain evidence review 27993; mask only unsupported outcome
+held outcome,824570/76,,contradictory or unsupported,Retain evidence review 34723; mask only unsupported outcome
+held outcome,824736/48,,contradictory or unsupported,Retain evidence review 27959; mask only unsupported outcome
+held outcome,824805/57,,contradictory or unsupported,Retain evidence review 28001; mask only unsupported outcome
+held outcome,824814/12,,contradictory or unsupported,Retain evidence review 27943; mask only unsupported outcome
+held outcome,824903/24,,contradictory or unsupported,Retain evidence review 27920; mask only unsupported outcome
+held outcome,824983/76,,contradictory or unsupported,Retain evidence review 27921; mask only unsupported outcome
+held outcome,825058/71,,contradictory or unsupported,Retain evidence review 27960; mask only unsupported outcome
+held outcome,825060/67,,contradictory or unsupported,Retain evidence review 34711; mask only unsupported outcome

@@ -1,0 +1,59 @@
+{
+  "pinned_writer_sha": "300e846642b5644a133bfd904ce3caf7d74247fc",
+  "render_writer_deploy": "dep-dcbkdiuk1f9s738nib5g",
+  "render_status": "live",
+  "writer_control": {
+    "batters": [
+      42,
+      42
+    ],
+    "baseline": {
+      "count_only": "pitch_counts_match"
+    },
+    "altered": {
+      "count_only": "pitch_counts_match"
+    }
+  },
+  "api_control": {
+    "batters": [
+      41,
+      42
+    ],
+    "baseline": {
+      "count_only": "pitch_counts_match",
+      "matched": 2,
+      "withheld": []
+    },
+    "altered": {
+      "count_only": "pitch_counts_match",
+      "matched": 2,
+      "withheld": [
+        [
+          "release_speed"
+        ]
+      ]
+    }
+  },
+  "pinned_writer_tests_first": "91 passed, 1 failed. Equivalent absolute timestamps were formatted in the system time zone.",
+  "utc_rerun": "1 passed in 2.70s",
+  "api_tests": "38 passed in 4.64s",
+  "account_publication": "Verified original receipt 35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191 chain length 38 tip 5890 root 5849 edition ('success', 'published', 5890, datetime.date(2026, 10, 28)) account and immutable-publication checksums all match",
+  "phase1": "Matched live PP-02 inputs and checkpoint revisions 1101 pitchers 63511 rows",
+  "recovery": "5890 proof_valid {'through': '2026-10-28', 'schedule_source': 180, 'source_ids': [206, 207], 'games': [849799], 'appearances': 11, 'digest': '701918bdc5b38af0fc6bc99b482990a10102e7821bbca126ebf57cd5e3e9b073'}",
+  "production_security": {
+    "acl": {
+      "count": 205,
+      "sha256": "a28d87aeedf5679322a34a95a9d3cf32ceb03d7f6fb46972b5ddcb3301c8f08f"
+    },
+    "columns": {
+      "count": 16100,
+      "sha256": "589370cbe4fda7ffd06e98c14437c9305755146bcd1a96732fe84abc67ef5b6e"
+    },
+    "policies": {
+      "count": 608,
+      "sha256": "ac501423bb9a0ee66f600b07fabf58cbbd0a0df605b1b904c350e744abba7b67"
+    }
+  },
+  "scheduled_command": "cd backend && python -m sync_v3.production cycle",
+  "schedule": "*/15 * * * *"
+}

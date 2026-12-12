@@ -1,0 +1,442 @@
+[
+  {
+    "game": 716721,
+    "day": "2023-09-04",
+    "skipped_zero_credit": [],
+    "box": 66653,
+    "pbp": 66654,
+    "pitches": 249,
+    "pa": 63,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 716883,
+    "day": "2023-08-23",
+    "skipped_zero_credit": [
+      663158
+    ],
+    "box": 66493,
+    "pbp": 66494,
+    "pitches": 260,
+    "pa": 68,
+    "missing_local_ids": [],
+    "prior_marker": false,
+    "status": "qualified input replay"
+  },
+  {
+    "game": 716929,
+    "day": "2023-08-20",
+    "skipped_zero_credit": [],
+    "box": 66463,
+    "pbp": 66464,
+    "pitches": 253,
+    "pa": 68,
+    "status": "unresolved participant",
+    "reason": "unmapped pitching identity"
+  },
+  {
+    "game": 716941,
+    "day": "2023-08-19",
+    "skipped_zero_credit": [],
+    "box": 66451,
+    "pbp": 66452,
+    "pitches": 287,
+    "pa": 86,
+    "status": "unresolved participant",
+    "reason": "unmapped pitching identity"
+  },
+  {
+    "game": 717057,
+    "day": "2023-08-09",
+    "skipped_zero_credit": [],
+    "box": 66309,
+    "pbp": 66310,
+    "pitches": 255,
+    "pa": 71,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 717397,
+    "day": "2023-07-15",
+    "skipped_zero_credit": [],
+    "box": 68414,
+    "pbp": 68415,
+    "pitches": 323,
+    "pa": 79,
+    "status": "unresolved participant",
+    "reason": "unmapped pitching identity"
+  },
+  {
+    "game": 717594,
+    "day": "2023-06-27",
+    "skipped_zero_credit": [],
+    "box": 65009,
+    "pbp": 65010,
+    "pitches": 273,
+    "pa": 69,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 717779,
+    "day": "2023-06-13",
+    "skipped_zero_credit": [
+      622098
+    ],
+    "box": 64634,
+    "pbp": 64635,
+    "pitches": 329,
+    "pa": 84,
+    "missing_local_ids": [],
+    "prior_marker": false,
+    "status": "qualified input replay"
+  },
+  {
+    "game": 717907,
+    "day": "2023-06-03",
+    "skipped_zero_credit": [],
+    "box": 64230,
+    "pbp": 64231,
+    "pitches": 285,
+    "pa": 69,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 718343,
+    "day": "2023-05-01",
+    "skipped_zero_credit": [],
+    "box": 67886,
+    "pbp": 67887,
+    "pitches": 327,
+    "pa": 85,
+    "status": "unresolved participant",
+    "reason": "unmapped pitching identity"
+  },
+  {
+    "game": 718354,
+    "day": "2023-04-30",
+    "skipped_zero_credit": [],
+    "box": 67864,
+    "pbp": 67865,
+    "pitches": 287,
+    "pa": 71,
+    "status": "unresolved participant",
+    "reason": "unmapped pitching identity"
+  },
+  {
+    "game": 718458,
+    "day": "2023-04-23",
+    "skipped_zero_credit": [],
+    "box": 67794,
+    "pbp": 67795,
+    "pitches": 314,
+    "pa": 74,
+    "status": "unresolved participant",
+    "reason": "unmapped pitching identity"
+  },
+  {
+    "game": 744902,
+    "day": "2024-07-28",
+    "skipped_zero_credit": [
+      592351
+    ],
+    "box": 52763,
+    "pbp": 52764,
+    "pitches": 260,
+    "pa": 73,
+    "missing_local_ids": [],
+    "prior_marker": false,
+    "status": "qualified input replay"
+  },
+  {
+    "game": 745007,
+    "day": "2024-06-05",
+    "skipped_zero_credit": [],
+    "box": 71249,
+    "pbp": 71250,
+    "pitches": 308,
+    "pa": 74,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 745060,
+    "day": "2024-07-30",
+    "skipped_zero_credit": [],
+    "box": 72137,
+    "pbp": 72138,
+    "pitches": 329,
+    "pa": 81,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 745212,
+    "day": "2024-08-25",
+    "skipped_zero_credit": [],
+    "box": 53052,
+    "pbp": 53053,
+    "pitches": 282,
+    "pa": 71,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 745599,
+    "day": "2024-03-30",
+    "skipped_zero_credit": [],
+    "box": 69051,
+    "pbp": 69052,
+    "pitches": 307,
+    "pa": 82,
+    "status": "unresolved participant",
+    "reason": "unmapped pitching identity"
+  },
+  {
+    "game": 746504,
+    "day": "2024-09-24",
+    "skipped_zero_credit": [],
+    "box": 53591,
+    "pbp": 53592,
+    "pitches": 289,
+    "pa": 76,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 746572,
+    "day": "2024-04-21",
+    "skipped_zero_credit": [],
+    "box": 70348,
+    "pbp": 70349,
+    "pitches": 290,
+    "pa": 78,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 746769,
+    "day": "2024-07-14",
+    "skipped_zero_credit": [],
+    "box": 71954,
+    "pbp": 71955,
+    "pitches": 304,
+    "pa": 83,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 746842,
+    "day": "2024-08-07",
+    "skipped_zero_credit": [],
+    "box": 72286,
+    "pbp": 72287,
+    "pitches": 306,
+    "pa": 74,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 746862,
+    "day": "2024-06-23",
+    "skipped_zero_credit": [
+      621242
+    ],
+    "box": 52556,
+    "pbp": 52557,
+    "pitches": 324,
+    "pa": 74,
+    "missing_local_ids": [],
+    "prior_marker": false,
+    "status": "qualified input replay"
+  },
+  {
+    "game": 776604,
+    "day": "2025-08-25",
+    "skipped_zero_credit": [],
+    "box": 10003,
+    "pbp": 57206,
+    "pitches": 258,
+    "pa": 72,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 777076,
+    "day": "2025-07-20",
+    "skipped_zero_credit": [
+      669438
+    ],
+    "box": 8874,
+    "pbp": 56521,
+    "pitches": 303,
+    "pa": 77,
+    "missing_local_ids": [],
+    "prior_marker": false,
+    "status": "qualified input replay"
+  },
+  {
+    "game": 777188,
+    "day": "2025-07-08",
+    "skipped_zero_credit": [],
+    "box": 56220,
+    "pbp": 56221,
+    "pitches": 208,
+    "pa": 58,
+    "missing_local_ids": [],
+    "prior_marker": false,
+    "status": "counts or prior plays differ"
+  },
+  {
+    "game": 777342,
+    "day": "2025-06-27",
+    "skipped_zero_credit": [
+      690953
+    ],
+    "box": 55799,
+    "pbp": 55800,
+    "pitches": 334,
+    "pa": 89,
+    "missing_local_ids": [],
+    "prior_marker": false,
+    "status": "qualified input replay"
+  },
+  {
+    "game": 777474,
+    "day": "2025-06-18",
+    "skipped_zero_credit": [],
+    "box": 75128,
+    "pbp": 75129,
+    "pitches": 175,
+    "pa": 51,
+    "missing_local_ids": [],
+    "prior_marker": false,
+    "status": "counts or prior plays differ"
+  },
+  {
+    "game": 777532,
+    "day": "2025-06-12",
+    "skipped_zero_credit": [],
+    "box": 67542,
+    "pbp": 67543,
+    "pitches": 264,
+    "pa": 66,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 778160,
+    "day": "2025-04-26",
+    "skipped_zero_credit": [],
+    "box": 74646,
+    "pbp": 74647,
+    "pitches": 296,
+    "pa": 75,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 778234,
+    "day": "2025-04-20",
+    "skipped_zero_credit": [],
+    "box": 53894,
+    "pbp": 53895,
+    "pitches": 241,
+    "pa": 69,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 778349,
+    "day": "2025-04-12",
+    "skipped_zero_credit": [],
+    "box": 10011,
+    "pbp": 53814,
+    "pitches": 289,
+    "pa": 70,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 778507,
+    "day": "2025-03-31",
+    "skipped_zero_credit": [],
+    "box": 73596,
+    "pbp": 73597,
+    "pitches": 285,
+    "pa": 71,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 823033,
+    "day": "2026-07-10",
+    "skipped_zero_credit": [],
+    "box": 76044,
+    "pbp": 76045,
+    "pitches": 264,
+    "pa": 62,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 823317,
+    "day": "2026-04-12",
+    "skipped_zero_credit": [
+      607536
+    ],
+    "box": 9201,
+    "pbp": 58254,
+    "pitches": 285,
+    "pa": 70,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 823388,
+    "day": "2026-05-02",
+    "skipped_zero_credit": [],
+    "box": 9096,
+    "pbp": 58604,
+    "pitches": 340,
+    "pa": 94,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 823420,
+    "day": "2026-08-21",
+    "skipped_zero_credit": [],
+    "box": 10017,
+    "pbp": 61680,
+    "pitches": 333,
+    "pa": 84,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 824678,
+    "day": "2026-05-20",
+    "skipped_zero_credit": [],
+    "box": 8980,
+    "pbp": 59218,
+    "pitches": 276,
+    "pa": 69,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  },
+  {
+    "game": 824921,
+    "day": "2026-05-24",
+    "skipped_zero_credit": [],
+    "box": 75902,
+    "pbp": 75903,
+    "pitches": 283,
+    "pa": 73,
+    "status": "unresolved participant",
+    "reason": "prior_pitch_owner_unresolved"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "game": 775326,
+  "source": 45568,
+  "pbp": 45567,
+  "arms": 12,
+  "pitch_type_groups": 42,
+  "independent_rate_components": {
+    "chase": [
+      64,
+      166,
+      0
+    ],
+    "whiff": [
+      61,
+      164,
+      0
+    ],
+    "strike": [
+      209,
+      313,
+      0
+    ],
+    "zone": [
+      147,
+      313,
+      0
+    ]
+  },
+  "excluded_automatic": 4
+}

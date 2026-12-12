@@ -1,0 +1,350 @@
+[
+  {
+    "day": "2024-04-13",
+    "games": 17,
+    "source": 70133,
+    "receipts": [
+      106163,
+      106165
+    ],
+    "throws": 5031,
+    "exceptions": 2,
+    "automatic": 23
+  },
+  {
+    "day": "2024-04-17",
+    "games": 16,
+    "source": 70256,
+    "receipts": [
+      106174,
+      106176
+    ],
+    "throws": 4554,
+    "exceptions": 1,
+    "automatic": 16
+  },
+  {
+    "day": "2024-04-20",
+    "games": 16,
+    "source": 70325,
+    "receipts": [
+      106182,
+      106184
+    ],
+    "throws": 4854,
+    "exceptions": 2,
+    "automatic": 4
+  },
+  {
+    "day": "2024-04-30",
+    "games": 16,
+    "source": 70586,
+    "receipts": [
+      106245,
+      106247
+    ],
+    "throws": 4648,
+    "exceptions": 0,
+    "automatic": 21
+  },
+  {
+    "day": "2024-05-29",
+    "games": 16,
+    "source": 52379,
+    "receipts": [
+      102725,
+      102727
+    ],
+    "throws": 4733,
+    "exceptions": 1,
+    "automatic": 10
+  },
+  {
+    "day": "2024-06-16",
+    "games": 16,
+    "source": 52501,
+    "receipts": [
+      102764,
+      102766
+    ],
+    "throws": 4589,
+    "exceptions": 2,
+    "automatic": 5
+  },
+  {
+    "day": "2024-07-10",
+    "games": 17,
+    "source": 52676,
+    "receipts": [
+      102802,
+      102804
+    ],
+    "throws": 4733,
+    "exceptions": 15,
+    "automatic": 9
+  },
+  {
+    "day": "2024-07-13",
+    "games": 16,
+    "source": 71931,
+    "receipts": [
+      106564,
+      106566
+    ],
+    "throws": 4732,
+    "exceptions": 0,
+    "automatic": 13
+  },
+  {
+    "day": "2024-07-20",
+    "games": 16,
+    "source": 72021,
+    "receipts": [
+      106598,
+      106600
+    ],
+    "throws": 4871,
+    "exceptions": 1,
+    "automatic": 30
+  },
+  {
+    "day": "2024-07-27",
+    "games": 16,
+    "source": 72111,
+    "receipts": [
+      106606,
+      106608
+    ],
+    "throws": 4764,
+    "exceptions": 0,
+    "automatic": 7
+  },
+  {
+    "day": "2024-08-10",
+    "games": 16,
+    "source": 52880,
+    "receipts": [
+      102844,
+      102846
+    ],
+    "throws": 4736,
+    "exceptions": 2,
+    "automatic": 7
+  },
+  {
+    "day": "2024-08-30",
+    "games": 16,
+    "source": 53132,
+    "receipts": [
+      102920,
+      102922
+    ],
+    "throws": 4744,
+    "exceptions": 30,
+    "automatic": 9
+  },
+  {
+    "day": "2024-09-07",
+    "games": 16,
+    "source": 53296,
+    "receipts": [
+      102934,
+      102936
+    ],
+    "throws": 4577,
+    "exceptions": 0,
+    "automatic": 10
+  },
+  {
+    "day": "2024-09-22",
+    "games": 16,
+    "source": 53570,
+    "receipts": [
+      102956,
+      102958
+    ],
+    "throws": 4620,
+    "exceptions": 0,
+    "automatic": 26
+  },
+  {
+    "day": "2025-04-27",
+    "games": 16,
+    "source": 74704,
+    "receipts": [
+      106933,
+      106935
+    ],
+    "throws": 4687,
+    "exceptions": 2,
+    "automatic": 3
+  },
+  {
+    "day": "2025-04-30",
+    "games": 16,
+    "source": 53951,
+    "receipts": [
+      103058,
+      103060
+    ],
+    "throws": 4572,
+    "exceptions": 1,
+    "automatic": 9
+  },
+  {
+    "day": "2025-05-04",
+    "games": 16,
+    "source": 54034,
+    "receipts": [
+      103095,
+      103097
+    ],
+    "throws": 4794,
+    "exceptions": 2,
+    "automatic": 2
+  },
+  {
+    "day": "2025-05-14",
+    "games": 17,
+    "source": 54205,
+    "receipts": [
+      103167,
+      103169
+    ],
+    "throws": 5055,
+    "exceptions": 0,
+    "automatic": 11
+  },
+  {
+    "day": "2025-05-24",
+    "games": 16,
+    "source": 54322,
+    "receipts": [
+      103205,
+      103207
+    ],
+    "throws": 4650,
+    "exceptions": 0,
+    "automatic": 21
+  },
+  {
+    "day": "2025-06-19",
+    "games": 16,
+    "source": 75162,
+    "receipts": [
+      107022,
+      107024
+    ],
+    "throws": 4787,
+    "exceptions": 0,
+    "automatic": 22
+  },
+  {
+    "day": "2025-07-11",
+    "games": 16,
+    "source": 56476,
+    "receipts": [
+      103421,
+      103423
+    ],
+    "throws": 4797,
+    "exceptions": 1,
+    "automatic": 31
+  },
+  {
+    "day": "2025-07-26",
+    "games": 16,
+    "source": 56627,
+    "receipts": [
+      103489,
+      103491
+    ],
+    "throws": 4740,
+    "exceptions": 0,
+    "automatic": 17
+  },
+  {
+    "day": "2025-07-29",
+    "games": 16,
+    "source": 56687,
+    "receipts": [
+      103495,
+      103497
+    ],
+    "throws": 4780,
+    "exceptions": 0,
+    "automatic": 3
+  },
+  {
+    "day": "2025-08-09",
+    "games": 16,
+    "source": 56840,
+    "receipts": [
+      103538,
+      103540
+    ],
+    "throws": 4810,
+    "exceptions": 0,
+    "automatic": 20
+  },
+  {
+    "day": "2025-08-19",
+    "games": 16,
+    "source": 57070,
+    "receipts": [
+      103556,
+      103558
+    ],
+    "throws": 4693,
+    "exceptions": 1,
+    "automatic": 26
+  },
+  {
+    "day": "2025-09-16",
+    "games": 16,
+    "source": 57696,
+    "receipts": [
+      103711,
+      103713
+    ],
+    "throws": 4764,
+    "exceptions": 1,
+    "automatic": 8
+  },
+  {
+    "day": "2025-09-20",
+    "games": 16,
+    "source": 57780,
+    "receipts": [
+      103719,
+      103721
+    ],
+    "throws": 4570,
+    "exceptions": 1,
+    "automatic": 8
+  },
+  {
+    "day": "2026-04-05",
+    "games": 16,
+    "source": 58106,
+    "receipts": [
+      103776,
+      103778
+    ],
+    "throws": 5028,
+    "exceptions": 1,
+    "automatic": 24
+  },
+  {
+    "day": "2026-04-26",
+    "games": 16,
+    "source": 58517,
+    "receipts": [
+      103977,
+      103979
+    ],
+    "throws": 4592,
+    "exceptions": 2,
+    "automatic": 14
+  }
+]
