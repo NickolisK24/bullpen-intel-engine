@@ -1,0 +1,64 @@
+{
+ "markers": [
+  [
+   716436,
+   "fully_processed",
+   258,
+   258,
+   69,
+   69,
+   68735,
+   "f03ef500d6c47a13bdfeb8bd73d550ab264dd5f51f39f6250bb96345138722e4"
+  ]
+ ],
+ "scope": [
+  [
+   650556,
+   232,
+   716436,
+   "R",
+   "2023-09-25",
+   117,
+   11,
+   11,
+   "fully_processed",
+   "R",
+   "2023-09-25",
+   true
+  ]
+ ],
+ "measurements": [
+  {
+   "game": 716436,
+   "pitches": 258,
+   "pitchers": 6,
+   "fair_balls": 44,
+   "pitch_type_code": 258,
+   "start_speed": 258,
+   "spin_rate": 258,
+   "spin_direction": 258,
+   "extension": 258,
+   "plate_x": 258,
+   "plate_z": 258,
+   "strike_zone_top": 258,
+   "strike_zone_bottom": 258,
+   "release_position_x": 258,
+   "release_position_y": 258,
+   "release_position_z": 258,
+   "break_vertical_induced": 258,
+   "break_vertical": 258,
+   "break_horizontal": 258,
+   "acceleration_x": 258,
+   "acceleration_y": 258,
+   "acceleration_z": 258,
+   "pitch_number": 258,
+   "batter_mlb_id": 258,
+   "is_in_play": 258,
+   "launch_speed": 44,
+   "launch_angle": 44,
+   "total_distance": 44,
+   "fair_launch_speed": 44,
+   "fair_launch_angle": 44
+  }
+ ]
+}

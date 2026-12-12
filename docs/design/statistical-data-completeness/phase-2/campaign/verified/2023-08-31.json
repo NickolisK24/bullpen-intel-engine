@@ -1,0 +1,26 @@
+{
+  "716768": {
+    "receipt": 105987,
+    "official_arms": 10,
+    "official_throws": 312,
+    "official_pa": 81,
+    "qualified_arms": 3,
+    "qualified_throws": 45
+  },
+  "716775": {
+    "receipt": 105987,
+    "official_arms": 11,
+    "official_throws": 308,
+    "official_pa": 79,
+    "qualified_arms": 4,
+    "qualified_throws": 53
+  },
+  "716776": {
+    "receipt": 105987,
+    "official_arms": 8,
+    "official_throws": 259,
+    "official_pa": 74,
+    "qualified_arms": 3,
+    "qualified_throws": 56
+  }
+}

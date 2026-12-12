@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-12T12:19:10.991566+00:00",
+  "service": "Supabase organization dashboard",
+  "verified_billing_end": "2026-12-15",
+  "spend_cap_enabled": false,
+  "uncached_egress_gb": 244.367,
+  "included_egress_gb": 250,
+  "billing_changes": 0
+}
