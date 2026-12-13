@@ -1,6 +1,6 @@
-import { useId } from 'react'
+import { useId, useState } from 'react'
 import AppearanceFilters, { Select } from './AppearanceFilters'
-import { getPitcherPerformance } from '../../utils/api'
+import { getPitcherArsenal, getPitcherPerformance } from '../../utils/api'
 import { useFetch } from '../../hooks/useFetch'
 import { ErrorState, LoadingPane } from '../UI'
 
@@ -14,6 +14,11 @@ const rates = {
   bb9: 'BB/9',
   hr9: 'HR/9',
 }
+const advancedRates = { avg: 'Opponent AVG', obp: 'Opponent OBP', slg: 'Opponent SLG', ops: 'Opponent OPS',
+  babip: 'BABIP allowed', hr_per_bf: 'HR / BF (%)', estimated_lob: 'Estimated strand rate (%)' }
+const advancedLabels = { ...advancedRates, singles: 'Singles', doubles: 'Doubles', triples: 'Triples',
+  extraBaseHits: 'Extra-base hits', totalBases: 'Total bases' }
+const trendRates = { ...rates, ...advancedRates }
 const fields = {
   outs: 'Recorded outs',
   pitches: 'Pitches',
@@ -62,7 +67,7 @@ const title = 'font-display text-xl text-chalk100'
 const note = 'text-xs leading-relaxed text-chalk300'
 const show = (v) => v ?? '—'
 const unit = (m) =>
-  m.endsWith('percent') ? '%' : m === 'whip' ? 'H + BB / IP' : m === 'era' ? 'ER / 9 IP' : rates[m]
+  m.endsWith('percent') ? '%' : m === 'whip' ? 'H + BB / IP' : m === 'era' ? 'ER / 9 IP' : trendRates[m]
 const delta = (v, suffix = '') => (v == null ? '—' : (Number(v) > 0 ? '+' : '') + v + suffix)
 
 function Table({ name, headers, rows }) {
@@ -108,14 +113,14 @@ function Trend({ data }) {
     y = (v) => 126 - (107 * (Number(v) - lo)) / (hi - lo)
   return (
     <section className={card}>
-      <h3 className={title}>Rolling {rates[metric]}</h3>
+      <h3 className={title}>Rolling {trendRates[metric]}</h3>
       <p className={note}>
         {rolling} qualifying outings per point · {unit(metric)} · official appearance order
       </p>
       {valid.length ? (
         <svg viewBox="0 0 590 153" className="mt-2 w-full [&_text]:text-[18px] sm:[&_text]:text-[12px]" role="img" aria-labelledby={id}>
           <title id={id}>
-            {rates[metric]} by ending appearance, {valid.length} qualified windows of {trend.length}
+            {trendRates[metric]} by ending appearance, {valid.length} qualified windows of {trend.length}
           </title>
           {[hi, (hi + lo) / 2, lo].map((v) => (
             <g key={v}>
@@ -181,14 +186,35 @@ function Trend({ data }) {
   )
 }
 
+function ContactProfile({ pitcherId, query }) {
+  const read = useFetch(opts => getPitcherArsenal(pitcherId, { ...query, section: 'contact_profile' }, opts),
+    [pitcherId, JSON.stringify(query)])
+  if (read.error) return <ErrorState message={read.error} onRetry={read.refetch} />
+  if (read.loading || !read.data) return <LoadingPane message="Loading contact measurements…" />
+  const { batted, trajectory, hard_hit: hard, coverage } = read.data
+  const pct = value => value == null ? '—' : value.toFixed(1)+'%'
+  return <>
+    <p className={note}>{coverage.complete_sequences}/{coverage.appearances} complete pitch sequences · {batted.in_play} balls in play · {trajectory.unknown} unclassified trajectories</p>
+    <Table name="Contact measurements" headers={['Observation', 'Value', 'Sample']} rows={[
+      ...Object.entries({ground_ball:'Ground balls',fly_ball:'Fly balls',line_drive:'Line drives',popup:'Popups'}).map(([k,label]) =>
+        [label, pct(trajectory.percentages[k]), trajectory.counts[k]+' / '+trajectory.known+' classified']),
+      ['Ground balls / fly balls', trajectory.ground_to_fly?.toFixed(2) ?? '—', trajectory.known+' classified'],
+      ['Mean exit velocity', batted.exit_mph == null ? '—' : Number(batted.exit_mph).toFixed(1)+' mph', batted.exit_n+' / '+batted.in_play],
+      ['Mean launch angle', batted.launch_degrees == null ? '—' : Number(batted.launch_degrees).toFixed(1)+'°', batted.angle_n+' / '+batted.in_play],
+      ['Hard hit (95+ mph)', hard.percent == null ? '—' : Number(hard.percent).toFixed(1)+'%', hard.numerator+' / '+hard.denominator+' eligible · '+hard.unresolved+' unresolved'],
+    ]}/>
+  </>
+}
+
 function Analysis({ pitcherId, query, view, change, reset, clubs }) {
+  const [contactOpen, setContactOpen] = useState(false)
   const comparison = view.Comparison || 'last5',
     metric = view.Metric || 'whip',
     rolling = view.Rolling || '5',
     split = view.Split || 'venue'
   const valid =
     Object.hasOwn(windows, comparison) &&
-    Object.hasOwn(rates, metric) &&
+    Object.hasOwn(trendRates, metric) &&
     ['3', '5', '10'].includes(rolling) &&
     Object.hasOwn(splits, split) &&
     query.from.slice(0, 4) === query.through.slice(0, 4)
@@ -221,7 +247,7 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
     <div className="grid grid-cols-2 gap-2 text-xs text-chalk300 sm:grid-cols-4">
       {[
         [windows, 'Comparison', comparison],
-        [rates, 'Metric', metric],
+        [trendRates, 'Metric', metric],
         [{ 3: '3 outings', 5: '5 outings', 10: '10 outings' }, 'Rolling', rolling],
         [splits, 'Split', split],
       ].map(([opts, k, v]) => (
@@ -343,7 +369,26 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
         <p className={card}>No qualified appearances in the selected range.</p>
       ) : (
         <>
-          <div className="grid items-start gap-3 lg:grid-cols-2">
+          {b.advanced && <section className={card}>
+            <h3 className={title}>Opponent performance</h3>
+            <Table name="Opponent performance" headers={['Measure','Selected','Recent','Covered outings']} rows={
+              Object.entries(advancedRates).map(([k,label]) => [label,b.advanced[k].value,r.advanced[k].value,
+                b.advanced[k].covered+' / '+b.appearances])
+            }/>
+            <details className="mt-2">
+              <summary className="cursor-pointer text-sm">Hits and total bases</summary>
+              <Table name="Hits allowed by type" headers={['Measure','Selected','Recent','Covered outings']} rows={
+                Object.entries(advancedLabels).filter(([k]) => !(k in advancedRates)).map(([k,label]) =>
+                  [label,b.advanced[k].value,r.advanced[k].value,b.advanced[k].covered+' / '+b.appearances])
+              }/>
+            </details>
+            <p className={note}>AVG and SLG use official opponent at-bats. OPS pools both components before rounding. Estimated strand rate models runners left on base.</p>
+          </section>}
+          <details className={card} onToggle={e => setContactOpen(e.currentTarget.open)}>
+            <summary className="cursor-pointer text-sm">Batted-ball profile</summary>
+            {contactOpen && <ContactProfile pitcherId={pitcherId} query={{season:query.season,from:query.from,through:query.through,competition:query.competition,scope:query.scope,team_id:query.team_id}}/>}
+          </details>
+          <div className="grid grid-cols-1 items-start gap-3 lg:grid-cols-2">
             <Trend data={d} />
             <section className={card}>
               <h3 className={title}>Recent versus baseline</h3>
@@ -371,7 +416,7 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
               )}
             </section>
           </div>
-          <div className="grid items-start gap-3 lg:grid-cols-2">
+          <div className="grid grid-cols-1 items-start gap-3 lg:grid-cols-2">
             <section className={card}>
               <h3 className={title}>Pitching line</h3>
               <p className={note}>
@@ -384,18 +429,18 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
               />
               <p className={note}>¹ Baseline outings with a qualified count.</p>
             </section>
-            <div className="space-y-3">
+            <div className="min-w-0 space-y-3">
               <section className={card}>
                 <h3 className={title}>{splits[split]} splits</h3>
                 <Table
                   name="Situational splits"
-                  headers={['Population', 'Outings', 'IP', rates[metric], 'Covered']}
+                  headers={['Population', 'Outings', 'IP', trendRates[metric], 'Covered']}
                   rows={Object.entries(d.splits).map(([k, s]) => [
                     scopeLabel(k),
                     s.appearances,
                     s.innings,
-                    s.rates[metric].value,
-                    s.rates[metric].covered + '/' + s.appearances,
+                    (s.rates[metric] ?? s.advanced[metric]).value,
+                    (s.rates[metric] ?? s.advanced[metric]).covered + '/' + s.appearances,
                   ])}
                 />
               </section>
@@ -430,6 +475,11 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
           positive denominator. A dash indicates insufficient evidence. Differences describe the two
           overlapping samples.
         </p>
+        {b.advanced && <Table name="Opponent rate coverage" headers={['Measure','Selected numerator','Selected denominator','Recent numerator','Recent denominator','Recent covered']} rows={
+          Object.entries(advancedRates).filter(([k])=>k!=='ops').map(([k,label])=>[label,b.advanced[k].numerator,b.advanced[k].denominator,
+            r.advanced[k].numerator,r.advanced[k].denominator,r.advanced[k].covered+' / '+r.appearances])
+        }/>}
+        {b.advanced && <p className={note}>Estimated strand components use a common factor of five to represent the 1.4 home-run adjustment exactly. OPS uses the OBP and SLG denominators.</p>}
         <Table
           name="Rate coverage"
           headers={['Metric', 'Covered (baseline)', 'Denominator', 'Covered (recent)', 'Denominator¹']}
@@ -442,7 +492,7 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
           ])}
         />
         <p className={note}>
-          Percentages use batters faced. ERA, WHIP and per-nine rates use recorded outs. ¹ Recent denominator.
+          K%, BB% and K−BB% use batters faced. ERA, WHIP and per-nine rates use recorded outs. ¹ Recent denominator.
         </p>
       </details>
     </>
