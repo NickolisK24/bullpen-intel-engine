@@ -1,5 +1,22 @@
 # Production release plan
 
+## Proposed writer transition for founder review
+
+The isolated writer candidate is `aa825646130c97968c37dd92319d2961ac57ae84`. The matching recovery candidate is `ac473ad2b1305aef923fcba4efebaa8327bd87f4`, based on the existing offseason recovery package. The API candidate remains `54ef005cea4c6e6b06562f9479089a4247335578` and the frontend implementation remains `386716b76d1b8873f63064956b39c3213c7a0857`. These steps supersede the earlier operator-only continuity plan below. The production writer is still `fe668c66a91c0fe292c9dec91a71f020a04dbd89`.
+
+1. On approval, verify both candidate hashes and CI receipts, the live authority revision, scheduled service identity and schedule, signed recovery receipt, current API/frontend, existing role grants, source eligibility and live physical disk headroom. Budget projection and index growth, WAL, temporary space and ordinary writes above the 6 GB floor. Capture current checksums for the 63,511 Phase 1 signatures, accounts and immutable publications.
+2. Install and independently checksum the reviewed recovery package and the transition script before changing the public table inventory. Keep backups of the prior operator and recovery package. The transition script installed as `dec7_writer_release.py` must match SHA-256 `0a6547380bb9e78ec99cb522be39ec4bfa7a223f87f12b36739246d2776529be`. Keep the original signed predecessor. The updated inventory accepts the named projection as a relation to lock; legacy fallback gets no access to it.
+3. Install the three reviewed SQL files, in order, in one administrator transaction. Stage the scheduled function **with execution revoked from the projector before this transaction commits**. This is necessary because the old writer's role check rejects any callable definer function. Verify the product API can select eligible rows and cannot execute the function, write projection rows or access the source registry. Recheck direct table and function privileges for the worker, legacy and publisher roles.
+4. Use the existing revision-fenced V3-to-V3 deployment procedure. Once the approved Render release revision is verified, obtain the existing production writer lock and run the reviewed switch from the Phase 2 revision to the PP-06 revision. The switch checks the signed predecessor, grants only the projector's execution permission and changes database authority in the same transaction. Release the lock and verify the committed revision and effective ACL from a separate session. Preserve the schedule and one active writer.
+5. Populate historical dates with the existing reviewed operator under its original per-date lock, source checks and repeatable-read transaction. Ordinary competitive dates populate inside the writer's own receipt transaction. Verify the first eligible natural execution and its replay, including source pins, row digest, row count, official sequence and selection identity. Label an offseason invocation as an offseason check. Refresh disk measurements between historical batches.
+6. Release the private API first. Verify live historical and competitive selections, HTTP 409 on stale detail, sample denominators, latency and response sizes. Then release the frontend and verify lazy loading, navigation, mobile containment and prior tabs. Recheck integrity, signed recovery and authority before production closeout.
+
+**Rollback.** Stop historical population and drain affected Arsenal requests. Use the inverse revision-fenced switch under the existing writer lock. It revokes the projector's function execution and restores the Phase 2 writer authority atomically. Confirm the deployed service revision and database authority agree before admitting ordinary work. Restore frontend and API releases in reverse order if they have been activated. Retain source bytes, receipts and projection rows. Keep the compatible recovery inventory while the projection table exists. For full recovery, follow the established drain, signed predecessor, publication restoration and legacy-release procedure using the reviewed recovery package.
+
+[Writer candidate and isolated evidence](SCHEDULED_WRITER_REVIEW.md)
+
+## Original historical release plan
+
 Review branch in both repositories: `codex/pp06-arsenal`. Backend candidate `42e9993491b21f2b05d88360ba27a8f1290c5bb1`; frontend code `e7e0b74b431db7883c3a1dc1551dd3e05d98b8ef`. Production remains on the baseline in VERIFICATION.md.
 
 ## Decision requested

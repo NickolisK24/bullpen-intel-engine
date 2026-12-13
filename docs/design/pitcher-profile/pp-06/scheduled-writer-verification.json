@@ -1,0 +1,239 @@
+{
+  "scope": "isolated PostgreSQL, ordinary acquisition and projection, retained transport fixtures",
+  "writer": "aa825646130c97968c37dd92319d2961ac57ae84",
+  "recovery": "ac473ad2b1305aef923fcba4efebaa8327bd87f4",
+  "release_operator_sha256": "0a6547380bb9e78ec99cb522be39ec4bfa7a223f87f12b36739246d2776529be",
+  "source_bundle_sha256": {
+    "2024-04-13.json": "6446a0a47336b4e103bea67251b4041b9898a6c24e9a737cc5fcfe1d00a347ab",
+    "775326.json": "1c3ed9ba3bce928ecf9e3e2c363529fd5e06a99ff1822ee34b53aa739edd8f37",
+    "823440.json": "a8e44dfba32e88628862ceab3b28381015260c33e52cc5dd84a4dfdc13400260"
+  },
+  "single_date_replays": {
+    "replays": [
+      {
+        "game": 823440,
+        "verified": 8,
+        "qualified": 258,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2026-07-16",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 157
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 2.9773207399994135,
+        "contradiction_held": true,
+        "repeat_refusal_idempotent": true,
+        "superseding_source_cleared_hold": true,
+        "retained_original_code": "strikeout",
+        "unaffected_thrown_count": 258
+      },
+      {
+        "game": 775326,
+        "verified": 12,
+        "qualified": 313,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2024-10-12",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 157
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 5.1159580970415846
+      }
+    ],
+    "cpu_seconds": 14.767951,
+    "max_rss_bytes_macos": 208097280
+  },
+  "complete_slate_replay": {
+    "replays": [
+      {
+        "day": "2024-04-13",
+        "games": 17,
+        "exceptions": [
+          {
+            "game_pk": 746490,
+            "pa": 14,
+            "savant_ordinal": 3,
+            "official_ordinal": 3,
+            "official_source": 187,
+            "fields": {
+              "release_speed": {
+                "status": "disagreement",
+                "official": 82.2,
+                "savant": "82.3"
+              }
+            }
+          },
+          {
+            "game_pk": 747054,
+            "pa": 1,
+            "savant_ordinal": 2,
+            "official_ordinal": 2,
+            "official_source": 199,
+            "fields": {
+              "release_speed": {
+                "status": "disagreement",
+                "official": 93.9,
+                "savant": "93.8"
+              }
+            }
+          }
+        ],
+        "verified": 141,
+        "qualified": 5031,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2024-04-13",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 205
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 37.690933597041294
+      }
+    ],
+    "cpu_seconds": 35.137813,
+    "max_rss_bytes_macos": 350965760
+  },
+  "cross_game_correction": {
+    "selected_game": 744953,
+    "corrected_game": 747215,
+    "before": {
+      "status": 200,
+      "projected": 102,
+      "qualified": 102,
+      "identity": "4a6d54af62e38e0720f1bf6b1317c4b25042e03cb054fd8e43f2b85a5069a36d",
+      "error": null,
+      "official_arm": 102
+    },
+    "held": {
+      "status": 200,
+      "projected": 0,
+      "qualified": 102,
+      "identity": "79976bff2dda642f77e7cadbcaf7a3a40eb217d47387f593c865e077b5e1f310",
+      "error": null,
+      "official_arm": 102
+    },
+    "stale": {
+      "status": 409,
+      "projected": null,
+      "qualified": null,
+      "identity": null,
+      "error": "selection_changed",
+      "official_arm": 102
+    },
+    "restored": {
+      "status": 200,
+      "projected": 102,
+      "qualified": 102,
+      "identity": "6c02d5904991e9e50b3c4806fd76d6681e6fe4854c506a42540f54dd30ec4a8a",
+      "error": null,
+      "official_arm": 102
+    }
+  },
+  "independent_statistical_controls": {
+    "game": 775326,
+    "pitch_types_across_arms": 42,
+    "automatic_excluded": 4,
+    "csw_num": 106,
+    "csw_den": 313,
+    "strike_num": 209,
+    "strike_den": 313,
+    "swing_num": 164,
+    "swing_den": 313,
+    "whiff_num": 61,
+    "whiff_den": 164,
+    "contact_num": 103,
+    "contact_den": 164,
+    "called_strike_num": 45,
+    "called_strike_den": 313,
+    "chase_num": 64,
+    "chase_den": 166,
+    "zone_contact_num": 75,
+    "zone_contact_den": 100,
+    "outside_contact_num": 28,
+    "outside_contact_den": 64,
+    "hard_hit_num": 15,
+    "hard_hit_den": 43,
+    "spin_n": 313,
+    "pitches": 313,
+    "arms": 12
+  },
+  "measured_slate_projection_seconds": 8.915035043028183,
+  "measured_slate_repeat_seconds": 2.686978303012438,
+  "table_and_indexes_bytes_after_two_date_versions": 2031616,
+  "provider_requests": 0,
+  "production_writes": 0,
+  "competitive_resume_replay": {
+    "replays": [
+      {
+        "day": "2024-04-13",
+        "late_capture_pitches": 5031,
+        "games": 17,
+        "generation_unchanged": true,
+        "operations": [
+          "project-schedules",
+          "project-before-publish",
+          "project-schedules",
+          "project-before-publish",
+          "project"
+        ]
+      }
+    ],
+    "cpu_seconds": 20.568874,
+    "max_rss_bytes_macos": 321601536
+  },
+  "hosted_ci": {
+    "writer": {
+      "revision": "aa825646130c97968c37dd92319d2961ac57ae84",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49062731249",
+      "passed_jobs": [
+        "postgres-migrations",
+        "backend-postgres-tests (shard 2/4)",
+        "dependency-audit",
+        "browser-quality",
+        "frontend-tests",
+        "backend-postgres-tests (shard 4/4)",
+        "backend-postgres-tests (shard 1/4)",
+        "backend-collection-accounting",
+        "backend-postgres-tests (shard 3/4)"
+      ]
+    },
+    "recovery": {
+      "revision": "ac473ad2b1305aef923fcba4efebaa8327bd87f4",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49062749221",
+      "passed_jobs": [
+        "dependency-audit",
+        "backend-postgres-tests (shard 3/4)",
+        "backend-postgres-tests (shard 4/4)",
+        "browser-quality",
+        "backend-postgres-tests (shard 1/4)",
+        "postgres-migrations",
+        "backend-postgres-tests (shard 2/4)",
+        "frontend-tests",
+        "backend-collection-accounting"
+      ]
+    }
+  }
+}
