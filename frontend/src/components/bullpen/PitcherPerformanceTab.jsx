@@ -18,7 +18,8 @@ const advancedRates = { avg: 'Opponent AVG', obp: 'Opponent OBP', slg: 'Opponent
   babip: 'BABIP allowed', hr_per_bf: 'HR / BF (%)', estimated_lob: 'Estimated strand rate (%)' }
 const advancedLabels = { ...advancedRates, singles: 'Singles', doubles: 'Doubles', triples: 'Triples',
   extraBaseHits: 'Extra-base hits', totalBases: 'Total bases' }
-const trendRates = { ...rates, ...advancedRates }
+const fipLabels = { fip: 'FIP', era_minus_fip: 'ERA minus FIP' }
+const trendRates = { ...rates, ...advancedRates, ...fipLabels }
 const fields = {
   outs: 'Recorded outs',
   pitches: 'Pitches',
@@ -259,7 +260,7 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
     <div className="grid grid-cols-2 gap-2 text-xs text-chalk300 sm:grid-cols-4">
       {[
         [windows, 'Comparison', comparison],
-        [trendRates, 'Metric', metric],
+        [read.data?.fip_reference || metric in fipLabels ? trendRates : { ...rates, ...advancedRates }, 'Metric', metric],
         [{ 3: '3 outings', 5: '5 outings', 10: '10 outings' }, 'Rolling', rolling],
         [splits, 'Split', split],
       ].map(([opts, k, v]) => (
@@ -381,6 +382,14 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
         <p className={card}>No qualified appearances in the selected range.</p>
       ) : (
         <>
+          {d.fip_reference && <section className={card}>
+            <h3 className={title}>Fielding independent pitching</h3>
+            <p className={note}>BaseballOS FIP independently calibrated from {d.fip_reference.season} Retrosheet league statistics.</p>
+            <Table name="Fielding independent pitching" headers={['Measure','Selected','Recent','Selected coverage','Recent coverage']}
+              rows={Object.entries(fipLabels).map(([key,label]) => [label,b.advanced[key].value,r.advanced[key].value,
+                b.advanced[key].covered+' / '+b.appearances,r.advanced[key].covered+' / '+r.appearances])}/>
+            <p className={note}>{d.fip_reference.attribution}</p>
+          </section>}
           {b.advanced && <section className={card}>
             <h3 className={title}>Opponent performance</h3>
             <Table name="Opponent performance" headers={['Measure','Selected','Recent','Covered outings']} rows={
