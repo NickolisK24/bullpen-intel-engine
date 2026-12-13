@@ -1,0 +1,1986 @@
+[
+  {
+    "appearance_batters_faced": 9,
+    "batted": {
+      "angle_n": 2,
+      "barrel_percent": 0.0,
+      "barrels": 0,
+      "classified_balls": 2,
+      "exit_mph": 89.65,
+      "exit_n": 2,
+      "in_play": 2,
+      "launch_degrees": 39
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 33,
+      "qualified_pitches": 33
+    },
+    "credited_pa": 9,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 2,
+      "numerator": 0,
+      "percent": 0.0,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 124,
+      "mlb_id": 571510
+    },
+    "selection_id": "0fba3a01069130ccc505d15a293299e2c508fb7c5a674fd2752f2b59c21f48f4",
+    "terminal_splits": [
+      {
+        "bucket": "0-0",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "0-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 3,
+        "walks": 0
+      },
+      {
+        "bucket": "1-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "2-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "3-1",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 5,
+        "strikeouts": 3,
+        "walks": 1
+      },
+      {
+        "bucket": "2",
+        "dimension": "inning",
+        "hits": 1,
+        "pa": 4,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "Tied",
+        "dimension": "score",
+        "hits": 1,
+        "pa": 9,
+        "strikeouts": 5,
+        "walks": 1
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 6,
+        "strikeouts": 4,
+        "walks": 0
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 4,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "SI",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "SL",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 4,
+        "strikeouts": 3,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 1,
+        "ground_ball": 0,
+        "line_drive": 1,
+        "popup": 0
+      },
+      "ground_to_fly": 0.0,
+      "known": 2,
+      "percentages": {
+        "fly_ball": 50.0,
+        "ground_ball": 0.0,
+        "line_drive": 50.0,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 6,
+    "batted": {
+      "angle_n": 4,
+      "barrel_percent": 0.0,
+      "barrels": 0,
+      "classified_balls": 4,
+      "exit_mph": 86.225,
+      "exit_n": 4,
+      "in_play": 4,
+      "launch_degrees": 2
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 24,
+      "qualified_pitches": 24
+    },
+    "credited_pa": 6,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 4,
+      "numerator": 0,
+      "percent": 0.0,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 1372,
+      "mlb_id": 661403
+    },
+    "selection_id": "7c704b55e100c9b3539112f7ce0a10d521de384b3fd495e80d6ab053093c4d6c",
+    "terminal_splits": [
+      {
+        "bucket": "0-0",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "0-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "1-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "2-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "8",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "9",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "Ahead",
+        "dimension": "score",
+        "hits": 0,
+        "pa": 6,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 4,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "FC",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "SL",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 1,
+        "ground_ball": 2,
+        "line_drive": 1,
+        "popup": 0
+      },
+      "ground_to_fly": 2.0,
+      "known": 4,
+      "percentages": {
+        "fly_ball": 25.0,
+        "ground_ball": 50.0,
+        "line_drive": 25.0,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 3,
+    "batted": {
+      "angle_n": 1,
+      "barrel_percent": 100.0,
+      "barrels": 1,
+      "classified_balls": 1,
+      "exit_mph": 101.7,
+      "exit_n": 1,
+      "in_play": 1,
+      "launch_degrees": 23
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 16,
+      "qualified_pitches": 16
+    },
+    "credited_pa": 3,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 1,
+      "numerator": 1,
+      "percent": 100.0,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 157,
+      "mlb_id": 689958
+    },
+    "selection_id": "99566b45aff15529da384ae3870a906c2e6aab1f47d6b53f00877534ce4c33ed",
+    "terminal_splits": [
+      {
+        "bucket": "3-1",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "5",
+        "dimension": "inning",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "Behind",
+        "dimension": "score",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "Tied",
+        "dimension": "score",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 1
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 0,
+        "ground_ball": 0,
+        "line_drive": 1,
+        "popup": 0
+      },
+      "ground_to_fly": null,
+      "known": 1,
+      "percentages": {
+        "fly_ball": 0.0,
+        "ground_ball": 0.0,
+        "line_drive": 100.0,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 6,
+    "batted": {
+      "angle_n": 3,
+      "barrel_percent": 33.333333333333336,
+      "barrels": 1,
+      "classified_balls": 3,
+      "exit_mph": 95.03333333333335,
+      "exit_n": 3,
+      "in_play": 3,
+      "launch_degrees": 25.333333333333332
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 31,
+      "qualified_pitches": 31
+    },
+    "credited_pa": 6,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 3,
+      "numerator": 2,
+      "percent": 66.66666666666667,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 159,
+      "mlb_id": 671922
+    },
+    "selection_id": "fc0ff2f6dea022bf8cfa6f0a5da1ae950366c5b740ab2ce1129d083572435f37",
+    "terminal_splits": [
+      {
+        "bucket": "1-0",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 3,
+        "walks": 0
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "3",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "4",
+        "dimension": "inning",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "Tied",
+        "dimension": "score",
+        "hits": 1,
+        "pa": 6,
+        "strikeouts": 3,
+        "walks": 0
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 3,
+        "walks": 0
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 6,
+        "strikeouts": 3,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 1,
+        "ground_ball": 1,
+        "line_drive": 1,
+        "popup": 0
+      },
+      "ground_to_fly": 1.0,
+      "known": 3,
+      "percentages": {
+        "fly_ball": 33.333333333333336,
+        "ground_ball": 33.333333333333336,
+        "line_drive": 33.333333333333336,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 2,
+    "batted": {
+      "angle_n": 1,
+      "barrel_percent": 0.0,
+      "barrels": 0,
+      "classified_balls": 1,
+      "exit_mph": 73.6,
+      "exit_n": 1,
+      "in_play": 1,
+      "launch_degrees": 8
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 13,
+      "qualified_pitches": 13
+    },
+    "credited_pa": 2,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 1,
+      "numerator": 0,
+      "percent": 0.0,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 163,
+      "mlb_id": 681870
+    },
+    "selection_id": "bbe3f19895766e00dd6a46cc867b52f4a5773f831cada9b77795d26a84de4958",
+    "terminal_splits": [
+      {
+        "bucket": "2-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "4",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "Tied",
+        "dimension": "score",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "SL",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 0,
+        "ground_ball": 1,
+        "line_drive": 0,
+        "popup": 0
+      },
+      "ground_to_fly": null,
+      "known": 1,
+      "percentages": {
+        "fly_ball": 0.0,
+        "ground_ball": 100.0,
+        "line_drive": 0.0,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 6,
+    "batted": {
+      "angle_n": 3,
+      "barrel_percent": 33.333333333333336,
+      "barrels": 1,
+      "classified_balls": 3,
+      "exit_mph": 99.3,
+      "exit_n": 3,
+      "in_play": 3,
+      "launch_degrees": 20
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 31,
+      "qualified_pitches": 31
+    },
+    "credited_pa": 6,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 3,
+      "numerator": 2,
+      "percent": 66.66666666666667,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 166,
+      "mlb_id": 683769
+    },
+    "selection_id": "3b183f4a9c9141113d24b2c9cb1220ef561dbe30374b005a66e1222bab20474a",
+    "terminal_splits": [
+      {
+        "bucket": "1-1",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "2-1",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "2-2",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "6",
+        "dimension": "inning",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "7",
+        "dimension": "inning",
+        "hits": 2,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "Ahead",
+        "dimension": "score",
+        "hits": 3,
+        "pa": 6,
+        "strikeouts": 2,
+        "walks": 1
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 2,
+        "pa": 4,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "CH",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 2,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "SL",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 1,
+        "ground_ball": 0,
+        "line_drive": 2,
+        "popup": 0
+      },
+      "ground_to_fly": 0.0,
+      "known": 3,
+      "percentages": {
+        "fly_ball": 33.333333333333336,
+        "ground_ball": 0.0,
+        "line_drive": 66.66666666666667,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 5,
+    "batted": {
+      "angle_n": 3,
+      "barrel_percent": 0.0,
+      "barrels": 0,
+      "classified_balls": 3,
+      "exit_mph": 85.33333333333333,
+      "exit_n": 3,
+      "in_play": 3,
+      "launch_degrees": 2.3333333333333335
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 18,
+      "qualified_pitches": 18
+    },
+    "credited_pa": 5,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 3,
+      "numerator": 0,
+      "percent": 0.0,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 174,
+      "mlb_id": 682120
+    },
+    "selection_id": "9a4430f53c3fd618ae4728c6afd9249dbb8f6ff004e27bb5c3aed53b0dc88556",
+    "terminal_splits": [
+      {
+        "bucket": "0-0",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "0-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1-1",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "3-1",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "5",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "6",
+        "dimension": "inning",
+        "hits": 1,
+        "pa": 4,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "Ahead",
+        "dimension": "score",
+        "hits": 1,
+        "pa": 4,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "Behind",
+        "dimension": "score",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "SI",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "SL",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 0,
+        "ground_ball": 1,
+        "line_drive": 2,
+        "popup": 0
+      },
+      "ground_to_fly": null,
+      "known": 3,
+      "percentages": {
+        "fly_ball": 0.0,
+        "ground_ball": 33.333333333333336,
+        "line_drive": 66.66666666666667,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 1,
+    "batted": {
+      "angle_n": 1,
+      "barrel_percent": 0.0,
+      "barrels": 0,
+      "classified_balls": 1,
+      "exit_mph": 100.8,
+      "exit_n": 1,
+      "in_play": 1,
+      "launch_degrees": -10
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 5,
+      "qualified_pitches": 5
+    },
+    "credited_pa": 1,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 1,
+      "numerator": 1,
+      "percent": 100.0,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 203,
+      "mlb_id": 689225
+    },
+    "selection_id": "d84f74299d836d64e619c5a8b9eeb6c64974e1cd8a54a059ad0dceeb63d0c5b0",
+    "terminal_splits": [
+      {
+        "bucket": "3-1",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "8",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "Behind",
+        "dimension": "score",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "SI",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 0,
+        "ground_ball": 1,
+        "line_drive": 0,
+        "popup": 0
+      },
+      "ground_to_fly": null,
+      "known": 1,
+      "percentages": {
+        "fly_ball": 0.0,
+        "ground_ball": 100.0,
+        "line_drive": 0.0,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 27,
+    "batted": {
+      "angle_n": 19,
+      "barrel_percent": 5.2631578947368425,
+      "barrels": 1,
+      "classified_balls": 19,
+      "exit_mph": 81.67894736842106,
+      "exit_n": 19,
+      "in_play": 19,
+      "launch_degrees": 14.157894736842104
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 84,
+      "qualified_pitches": 84
+    },
+    "credited_pa": 26,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 19,
+      "numerator": 7,
+      "percent": 36.8421052631579,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 223,
+      "mlb_id": 669373
+    },
+    "selection_id": "c3713a17ca05da89eed71e7abdf0297dcdde897fd1e7fd0600e46209cc4ecf74",
+    "terminal_splits": [
+      {
+        "bucket": "0-0",
+        "dimension": "count",
+        "hits": 2,
+        "pa": 5,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "0-1",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 5,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "0-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "1-0",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1-1",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1-2",
+        "dimension": "count",
+        "hits": 2,
+        "pa": 7,
+        "strikeouts": 3,
+        "walks": 0
+      },
+      {
+        "bucket": "2-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1",
+        "dimension": "inning",
+        "hits": 1,
+        "pa": 4,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "2",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "3",
+        "dimension": "inning",
+        "hits": 1,
+        "pa": 5,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "4",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "5",
+        "dimension": "inning",
+        "hits": 4,
+        "pa": 8,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "6",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "Ahead",
+        "dimension": "score",
+        "hits": 3,
+        "pa": 5,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "Behind",
+        "dimension": "score",
+        "hits": 0,
+        "pa": 5,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "Tied",
+        "dimension": "score",
+        "hits": 3,
+        "pa": 16,
+        "strikeouts": 4,
+        "walks": 0
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 3,
+        "pa": 12,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 3,
+        "pa": 14,
+        "strikeouts": 4,
+        "walks": 0
+      },
+      {
+        "bucket": "CH",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 2,
+        "pa": 10,
+        "strikeouts": 3,
+        "walks": 0
+      },
+      {
+        "bucket": "SI",
+        "dimension": "type",
+        "hits": 2,
+        "pa": 8,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "SL",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 5,
+        "strikeouts": 1,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 5,
+        "ground_ball": 7,
+        "line_drive": 4,
+        "popup": 2
+      },
+      "ground_to_fly": 1.4,
+      "known": 18,
+      "percentages": {
+        "fly_ball": 27.77777777777778,
+        "ground_ball": 38.888888888888886,
+        "line_drive": 22.22222222222222,
+        "popup": 11.11111111111111
+      },
+      "unknown": 1
+    }
+  },
+  {
+    "appearance_batters_faced": 6,
+    "batted": {
+      "angle_n": 3,
+      "barrel_percent": 0.0,
+      "barrels": 0,
+      "classified_balls": 3,
+      "exit_mph": 97.03333333333335,
+      "exit_n": 3,
+      "in_play": 3,
+      "launch_degrees": -10
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 29,
+      "qualified_pitches": 29
+    },
+    "credited_pa": 6,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 3,
+      "numerator": 1,
+      "percent": 33.333333333333336,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 226,
+      "mlb_id": 663947
+    },
+    "selection_id": "97f908b17e058d444dd2eab259ae3a6d5e57fd76c46c120a6377d575717292dc",
+    "terminal_splits": [
+      {
+        "bucket": "0-0",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1-2",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "2-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "7",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "8",
+        "dimension": "inning",
+        "hits": 2,
+        "pa": 4,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "Behind",
+        "dimension": "score",
+        "hits": 2,
+        "pa": 6,
+        "strikeouts": 3,
+        "walks": 0
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "CU",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 3,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "FC",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "SI",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "ST",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 0,
+        "ground_ball": 2,
+        "line_drive": 1,
+        "popup": 0
+      },
+      "ground_to_fly": null,
+      "known": 3,
+      "percentages": {
+        "fly_ball": 0.0,
+        "ground_ball": 66.66666666666667,
+        "line_drive": 33.333333333333336,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 4,
+    "batted": {
+      "angle_n": 3,
+      "barrel_percent": 0.0,
+      "barrels": 0,
+      "classified_balls": 3,
+      "exit_mph": 80.66666666666667,
+      "exit_n": 3,
+      "in_play": 3,
+      "launch_degrees": 5
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 15,
+      "qualified_pitches": 15
+    },
+    "credited_pa": 4,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 3,
+      "numerator": 1,
+      "percent": 33.333333333333336,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 227,
+      "mlb_id": 676684
+    },
+    "selection_id": "e1de221f5e91b0d30a3ddf452e447dae55557cf4e7afe1aa9ae01800ad0a4202",
+    "terminal_splits": [
+      {
+        "bucket": "0-1",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "1-1",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "2-0",
+        "dimension": "count",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "2-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "7",
+        "dimension": "inning",
+        "hits": 3,
+        "pa": 4,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "Behind",
+        "dimension": "score",
+        "hits": 3,
+        "pa": 4,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 2,
+        "pa": 2,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 1,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "CH",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "SI",
+        "dimension": "type",
+        "hits": 1,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 0
+      },
+      {
+        "bucket": "SL",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 0,
+        "ground_ball": 2,
+        "line_drive": 1,
+        "popup": 0
+      },
+      "ground_to_fly": null,
+      "known": 3,
+      "percentages": {
+        "fly_ball": 0.0,
+        "ground_ball": 66.66666666666667,
+        "line_drive": 33.333333333333336,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  {
+    "appearance_batters_faced": 3,
+    "batted": {
+      "angle_n": 0,
+      "barrel_percent": null,
+      "barrels": 0,
+      "classified_balls": 0,
+      "exit_mph": null,
+      "exit_n": 0,
+      "in_play": 0,
+      "launch_degrees": null
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 14,
+      "qualified_pitches": 14
+    },
+    "credited_pa": 3,
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 0,
+      "numerator": 0,
+      "percent": null,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 261,
+      "mlb_id": 669212
+    },
+    "selection_id": "91c58047b1fd60cabb1d67cfbae2dd5cde363e41ab2be2684eb2e7be134dd840",
+    "terminal_splits": [
+      {
+        "bucket": "0-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "3-1",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "3-2",
+        "dimension": "count",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "7",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 2,
+        "walks": 0
+      },
+      {
+        "bucket": "8",
+        "dimension": "inning",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 0,
+        "walks": 1
+      },
+      {
+        "bucket": "Ahead",
+        "dimension": "score",
+        "hits": 0,
+        "pa": 3,
+        "strikeouts": 2,
+        "walks": 1
+      },
+      {
+        "bucket": "L",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 1
+      },
+      {
+        "bucket": "R",
+        "dimension": "stance",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "CH",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 1,
+        "strikeouts": 1,
+        "walks": 0
+      },
+      {
+        "bucket": "FF",
+        "dimension": "type",
+        "hits": 0,
+        "pa": 2,
+        "strikeouts": 1,
+        "walks": 1
+      }
+    ],
+    "trajectory": {
+      "counts": {
+        "fly_ball": 0,
+        "ground_ball": 0,
+        "line_drive": 0,
+        "popup": 0
+      },
+      "ground_to_fly": null,
+      "known": 0,
+      "percentages": {
+        "fly_ball": null,
+        "ground_ball": null,
+        "line_drive": null,
+        "popup": null
+      },
+      "unknown": 0
+    }
+  }
+]

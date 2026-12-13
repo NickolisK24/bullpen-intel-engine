@@ -1,0 +1,128 @@
+{
+  "ordinary": {
+    "replays": [
+      {
+        "game": 823440,
+        "verified": 8,
+        "qualified": 258,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2026-07-16",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 157
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 3.3939202439505607,
+        "contradiction_held": true,
+        "repeat_refusal_idempotent": true,
+        "superseding_source_cleared_hold": true,
+        "retained_original_code": "strikeout",
+        "unaffected_thrown_count": 258
+      },
+      {
+        "game": 775326,
+        "verified": 12,
+        "qualified": 313,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2024-10-12",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 157
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 6.414021073956974
+      }
+    ],
+    "cpu_seconds": 19.082453,
+    "max_rss_bytes_macos": 208179200
+  },
+  "regular_slate": {
+    "replays": [
+      {
+        "day": "2024-04-13",
+        "games": 17,
+        "exceptions": [
+          {
+            "game_pk": 746490,
+            "pa": 14,
+            "savant_ordinal": 3,
+            "official_ordinal": 3,
+            "official_source": 187,
+            "fields": {
+              "release_speed": {
+                "status": "disagreement",
+                "official": 82.2,
+                "savant": "82.3"
+              }
+            }
+          },
+          {
+            "game_pk": 747054,
+            "pa": 1,
+            "savant_ordinal": 2,
+            "official_ordinal": 2,
+            "official_source": 199,
+            "fields": {
+              "release_speed": {
+                "status": "disagreement",
+                "official": 93.9,
+                "savant": "93.8"
+              }
+            }
+          }
+        ],
+        "verified": 141,
+        "qualified": 5031,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2024-04-13",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 205
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 23.274411996942945
+      }
+    ],
+    "cpu_seconds": 29.347124,
+    "max_rss_bytes_macos": 364535808
+  },
+  "new_fields": {
+    "823440": {
+      "classified": 46,
+      "barrels": 3,
+      "credited": 69
+    },
+    "775326": {
+      "classified": 43,
+      "barrels": 4,
+      "credited": 77
+    },
+    "2024-04-13": {
+      "classified": 856,
+      "barrels": 61,
+      "credited": 1290,
+      "pre_throw_score": 1290
+    }
+  }
+}

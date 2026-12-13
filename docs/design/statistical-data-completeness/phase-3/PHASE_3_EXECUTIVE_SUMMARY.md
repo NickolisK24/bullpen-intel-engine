@@ -1,5 +1,9 @@
 # Phase 3 founder review
 
+The opponent-statistics and batted-ball release is in production. The subsequent isolated review covers barrel classification, credited terminating-pitch splits, writer compatibility and the seasonal reference decision. [Production release](release/PRODUCTION_RELEASE.md) · [Barrel and situational review](contact-attribution/FOUNDER_REVIEW.md)
+
+## Original opponent-statistics review
+
 **Decision requested:** approve the isolated opponent-statistics and contact-profile candidate, including the two-function witness upgrade and the staged retained-source refresh. The release requires zero provider acquisitions. Defer new reference feeds and official expected statistics to a separate decision.
 
 | Review item | Result |

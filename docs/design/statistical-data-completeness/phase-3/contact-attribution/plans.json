@@ -1,0 +1,54 @@
+[
+  {
+    "ms": 797.83,
+    "planning_ms": 13.214,
+    "indexes": [
+      "arsenal_pitch_tracking_pkey",
+      "authority_pkey",
+      "fetches_by_subject",
+      "fetches_pkey",
+      "ix_game_log_pitcher_date",
+      "ix_game_pitch_events_game_order",
+      "ix_game_pitch_events_pitcher_date",
+      "ix_game_play_by_play_events_game_order",
+      "ix_game_play_by_play_events_pitcher",
+      "ix_source_observations_subject_latest",
+      "ix_sync_runs_status_completed",
+      "pitchers_pkey",
+      "revisions_domain_identity_revision_key",
+      "source_payload_artifacts_pkey",
+      "sync_runs_pkey",
+      "uq_game_ingestion_work_items_game_pk",
+      "uq_play_by_play_processed_games_game_pk",
+      "uq_scheduled_games_team_game",
+      "uq_source_subjects_identity_key"
+    ],
+    "selection": 1434
+  },
+  {
+    "ms": 532.456,
+    "planning_ms": 12.577,
+    "indexes": [
+      "arsenal_pitch_tracking_pkey",
+      "authority_pkey",
+      "fetches_by_subject",
+      "fetches_pkey",
+      "ix_game_log_pitcher_date",
+      "ix_game_pitch_events_game_order",
+      "ix_game_pitch_events_pitcher_date",
+      "ix_game_play_by_play_events_game_order",
+      "ix_game_play_by_play_events_pitcher",
+      "ix_source_observations_subject_latest",
+      "ix_sync_runs_status_completed",
+      "pitchers_pkey",
+      "revisions_domain_identity_revision_key",
+      "source_payload_artifacts_pkey",
+      "sync_runs_pkey",
+      "uq_game_ingestion_work_items_game_pk",
+      "uq_play_by_play_processed_games_game_pk",
+      "uq_scheduled_games_team_game",
+      "uq_source_subjects_identity_key"
+    ],
+    "selection": 124
+  }
+]
