@@ -86,6 +86,9 @@ function LocationDetail({ pitcherId, params, data, restart }) {
   const points = req.data?.points || []
   const point = points[selected]
   const bounds = Number.isFinite(point?.zone_top) && Number.isFinite(point?.zone_bottom)
+  const floor = Math.min(0, point?.zone_bottom ?? 0)
+  const ceiling = Math.max(5, point?.zone_top ?? 5)
+  const heightY = (ft) => 110 - 100 * (ft-floor)/(ceiling-floor)
   return (
     <div className="arsenal-enlarged">
       <Locations
@@ -104,11 +107,13 @@ function LocationDetail({ pitcherId, params, data, restart }) {
           options={points.map((p,i) => [String(i), (i+1) + ' · ' + (p.kind || 'Unclassified')])}
           onChange={(v) => setSelected(Number(v))} />
         {bounds ? <figure className="my-2">
-          <svg width="190" height="74" viewBox="0 0 190 74" role="img"
+          <svg width="230" height="124" viewBox="0 0 230 124" role="img"
               aria-label={`Batter zone from ${point.zone_bottom} to ${point.zone_top} feet`}>
-            <path d="M24 12 H40 M32 12 V58 M24 58 H40" fill="none" stroke="currentColor"/>
-            <text x="52" y="16" fill="currentColor">{number(point.zone_top,2)} ft · upper</text>
-            <text x="52" y="62" fill="currentColor">{number(point.zone_bottom,2)} ft · lower</text>
+            <line x1="42" x2="42" y1="10" y2="110" stroke="#526276"/>
+            {[floor,ceiling].map(ft => <text key={ft} x="3" y={heightY(ft)+4} fill="currentColor" fontSize="11">{number(ft)} ft</text>)}
+            <path d={`M38 ${heightY(point.zone_top)} h12 M44 ${heightY(point.zone_top)} V${heightY(point.zone_bottom)} M38 ${heightY(point.zone_bottom)} h12`} fill="none" stroke="currentColor"/>
+            <text x="60" y={heightY(point.zone_top)+4} fill="currentColor">{number(point.zone_top,2)} ft · upper</text>
+            <text x="60" y={heightY(point.zone_bottom)+4} fill="currentColor">{number(point.zone_bottom,2)} ft · lower</text>
           </svg>
           <figcaption className={note}>Savant batter limits · {Number(point.game_date.slice(0,4)) >= 2026 ? 'ABS-defined' : 'operator-set'}</figcaption>
         </figure> : <p className={note}>Paired batter limits unavailable for this throw.</p>}
