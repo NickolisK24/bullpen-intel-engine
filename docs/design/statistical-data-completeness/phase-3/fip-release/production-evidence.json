@@ -1,0 +1,478 @@
+{
+  "deployments": {
+    "api": "dep-dcfdnd6tlv9c73d83bj0",
+    "vercel": "dpl_GnrhTbvLvKEPvXG3tH9yyPGwSU34"
+  },
+  "checks": {
+    "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49140892740": {
+      "commit": "1d289df6329269bed172148cee07c9a6217ddd85",
+      "jobs": {
+        "frontend-tests": "success",
+        "backend-collection-accounting": "success",
+        "browser-quality": "success",
+        "backend-postgres-tests (shard 3/4)": "success",
+        "backend-postgres-tests (shard 4/4)": "success",
+        "backend-postgres-tests (shard 1/4)": "success",
+        "backend-postgres-tests (shard 2/4)": "success",
+        "dependency-audit": "success",
+        "postgres-migrations": "success"
+      }
+    },
+    "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/49140901036": {
+      "commit": "60f4d6a631b4c91e0ffa2558d6beb710c40c258c",
+      "jobs": {
+        "dependency-audit": "success",
+        "backend-postgres-tests (shard 3/4)": "success",
+        "backend-postgres-tests (shard 1/4)": "success",
+        "browser-quality": "success",
+        "backend-collection-accounting": "success",
+        "frontend-tests": "success",
+        "postgres-migrations": "success",
+        "backend-postgres-tests (shard 4/4)": "success",
+        "backend-postgres-tests (shard 2/4)": "success"
+      }
+    },
+    "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/49141060789": {
+      "commit": "2a34009257faedcff3808b16fdc3f45373b5bed5",
+      "jobs": {
+        "backend-collection-accounting": "success",
+        "backend-postgres-tests (shard 3/4)": "success",
+        "backend-postgres-tests (shard 4/4)": "success",
+        "frontend-tests": "success",
+        "postgres-migrations": "success",
+        "backend-postgres-tests (shard 2/4)": "success",
+        "browser-quality": "success",
+        "dependency-audit": "success",
+        "backend-postgres-tests (shard 1/4)": "success"
+      }
+    },
+    "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/49143509353": {
+      "commit": "60f4d6a631b4c91e0ffa2558d6beb710c40c258c",
+      "jobs": {
+        "frontend-tests": "success",
+        "browser-quality": "success",
+        "backend-postgres-tests (shard 4/4)": "success",
+        "backend-postgres-tests (shard 1/4)": "success",
+        "backend-postgres-tests (shard 3/4)": "success",
+        "dependency-audit": "success",
+        "backend-postgres-tests (shard 2/4)": "success",
+        "backend-collection-accounting": "success",
+        "postgres-migrations": "success"
+      }
+    }
+  },
+  "archive_references_served": {
+    "2024": {
+      "attribution": "The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at \"www.retrosheet.org\".",
+      "denominator": 129349,
+      "method": "retrosheet_individual_er_v1",
+      "numerator": 409581,
+      "season": 2024,
+      "sha256": "fd0a2b6bc16a2b8e54d45e854420467702bdefde92ef75a316be9364e2c2e832"
+    },
+    "2025": {
+      "attribution": "The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at \"www.retrosheet.org\".",
+      "denominator": 129225,
+      "method": "retrosheet_individual_er_v1",
+      "numerator": 405138,
+      "season": 2025,
+      "sha256": "8db919905fc3ac8b5c602547107e250b0d593be6d8a2dc6c4a17e62bdb0fad92"
+    },
+    "2023": {
+      "attribution": "The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at \"www.retrosheet.org\".",
+      "denominator": 129262,
+      "method": "retrosheet_individual_er_v1",
+      "numerator": 420753,
+      "season": 2023,
+      "sha256": "d343e44aedd1c95688af7d9fe038bd0d445d6569f3e7efc092062fd1d40d3e5c"
+    },
+    "2026": {
+      "attribution": "The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at \"www.retrosheet.org\".",
+      "denominator": 129239,
+      "method": "retrosheet_individual_er_v1",
+      "numerator": 400599,
+      "season": 2026,
+      "sha256": "6d63c69145d9bb09c61299c18c2db3b14d8bb9cf8ff57350c81729ff24d68ed5"
+    }
+  },
+  "public_measurements": [
+    {
+      "p": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "status": 200,
+      "ms": 1100,
+      "bytes": 10841
+    },
+    {
+      "p": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition",
+        "selection_id": "3ea290e0c18a11304bf2cea8957fd019a067e3bfacdfc3f83ab4fa33a0af2cfb"
+      },
+      "status": 200,
+      "ms": 130,
+      "bytes": 10841
+    },
+    {
+      "p": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition",
+        "selection_id": "9be924414f33c18e2a6636fc5e19ce1eeb34e27e9bf29c298f37f5a8d17d5555"
+      },
+      "status": 409,
+      "ms": 1010,
+      "bytes": 30
+    },
+    {
+      "p": 722,
+      "params": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition",
+        "team_id": 121
+      },
+      "status": 200,
+      "ms": 109,
+      "bytes": 7050
+    },
+    {
+      "p": 722,
+      "params": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition",
+        "team_id": 147
+      },
+      "status": 200,
+      "ms": 170,
+      "bytes": 7126
+    },
+    {
+      "p": 124,
+      "params": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "status": 200,
+      "ms": 92,
+      "bytes": 6410
+    },
+    {
+      "p": 722,
+      "params": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "status": 200,
+      "ms": 161,
+      "bytes": 14193
+    },
+    {
+      "p": 1434,
+      "params": {
+        "season": 2022,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "status": 200,
+      "ms": 86,
+      "bytes": 4637
+    },
+    {
+      "p": 1434,
+      "params": {
+        "season": 2027,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "status": 200,
+      "ms": 81,
+      "bytes": 4637
+    },
+    {
+      "p": 78,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition",
+        "from": "2024-04-22",
+        "through": "2024-04-22"
+      },
+      "status": 200,
+      "ms": 85,
+      "bytes": 6819
+    },
+    {
+      "p": 1,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition",
+        "from": "2024-08-09",
+        "through": "2024-08-09"
+      },
+      "status": 200,
+      "ms": 89,
+      "bytes": 6606
+    },
+    {
+      "p": 722,
+      "params": {
+        "season": 2023,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "status": 200,
+      "ms": 86,
+      "bytes": 4980
+    },
+    {
+      "p": 722,
+      "params": {
+        "season": 2026,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "status": 200,
+      "ms": 151,
+      "bytes": 12333
+    }
+  ],
+  "production_role_reader_measurements": [
+    {
+      "pitcher": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "bytes": 10841,
+      "request_ms": 760.2,
+      "sql_ms": 163.36,
+      "statements": 3
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 121,
+        "metric": "fip",
+        "split": "competition"
+      },
+      "bytes": 7050,
+      "request_ms": 167.86,
+      "sql_ms": 141.66,
+      "statements": 3
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 147,
+        "metric": "fip",
+        "split": "competition"
+      },
+      "bytes": 7126,
+      "request_ms": 156.18,
+      "sql_ms": 126.67,
+      "statements": 3
+    },
+    {
+      "pitcher": 124,
+      "params": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "bytes": 6410,
+      "request_ms": 128.12,
+      "sql_ms": 102.8,
+      "statements": 3
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all",
+        "metric": "fip",
+        "split": "competition"
+      },
+      "bytes": 14193,
+      "request_ms": 212.96,
+      "sql_ms": 178.06,
+      "statements": 3
+    }
+  ],
+  "explained_query_ms": [
+    30.497,
+    82.258
+  ],
+  "independent_archive_controls": [
+    {
+      "year": 2024,
+      "team": "ATL",
+      "pitcher": "chavj001",
+      "outings": 46,
+      "baseline": [
+        "4.43",
+        "-1.30"
+      ],
+      "last_five": [
+        "1.60",
+        "-0.43"
+      ],
+      "rolling_checks": 42
+    },
+    {
+      "year": 2025,
+      "team": "NYN",
+      "pitcher": "blacp001",
+      "outings": 7,
+      "baseline": [
+        "4.40",
+        "2.44"
+      ],
+      "last_five": [
+        "5.59",
+        "3.61"
+      ],
+      "rolling_checks": 3
+    },
+    {
+      "year": 2025,
+      "team": "NYA",
+      "pitcher": "blacp001",
+      "outings": 8,
+      "baseline": [
+        "4.37",
+        "0.91"
+      ],
+      "last_five": [
+        "3.01",
+        "-1.89"
+      ],
+      "rolling_checks": 4
+    }
+  ],
+  "security_and_integrity": {
+    "appearance_signatures": "Matched live PP-02 inputs and checkpoint revisions 1101 pitchers 63511 rows",
+    "phase_2": "Accepted Phase 2 official coverage including all season/competition and field populations reconciled",
+    "held_outcomes": 40,
+    "immutable_and_account": "Verified original receipt 35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191 chain length 41 tip 5893 root 5849 edition ('success', 'published', 5893, datetime.date(2026, 10, 28)) account and immutable-publication checksums all match",
+    "signed_recovery": {
+      "chain": [
+        5893,
+        5892,
+        5891,
+        5890,
+        5889,
+        5888,
+        5887,
+        5886,
+        5885,
+        5884,
+        5883,
+        5882,
+        5881,
+        5880,
+        5879,
+        5878,
+        5877,
+        5876,
+        5875,
+        5874,
+        5873,
+        5872,
+        5871,
+        5870,
+        5869,
+        5868,
+        5867,
+        5866,
+        5865,
+        5864,
+        5863,
+        5862,
+        5861,
+        5860,
+        5859,
+        5858,
+        5857,
+        5856,
+        5855,
+        5854,
+        5849
+      ],
+      "writer": "a5a6c60e7c1f19e0decad60f1e482f2ec100a923",
+      "refresh_by": "2026-12-13T23:15:55.089973+00:00",
+      "calendar_observed_at": "2026-12-13T17:15:55.581819+00:00",
+      "workload_through": "2026-10-28",
+      "clubs": 30
+    },
+    "authority": [
+      "v3",
+      "a5a6c60e7c1f19e0decad60f1e482f2ec100a923"
+    ],
+    "projection_total_bytes_index_bytes_rows_receipts": [
+      316235776,
+      45285376,
+      1321088,
+      372
+    ],
+    "pre_post_security_comparison": "equal",
+    "ordinary_offseason_run_id": "crn-daaer0e7bikc7388ghag-29953065",
+    "ordinary_run_status": "successful"
+  },
+  "chromium_and_webkit": "passed",
+  "independent_full_precision_weight_checks": [
+    "2023 24 179213",
+    "2024 24 177298",
+    "2025 24 177759",
+    "2026 24 178532"
+  ]
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "season": 2023,
+    "events": {
+      "walk": 15819,
+      "iw": 474,
+      "hbp": 2112,
+      "single": 26031,
+      "double": 8228,
+      "triple": 712,
+      "hr": 5868,
+      "ab": 164418,
+      "sf": 1230,
+      "sh": 429,
+      "xi": 96
+    },
+    "woba_denominator": 183105,
+    "halves": {
+      "complete": 43013,
+      "starts_runner_second": 554,
+      "training_halves": 42555,
+      "unfinished": 192
+    },
+    "observed_training_states": 24,
+    "min_state_sample": 434,
+    "x_candidate": {
+      "opportunities": 41425,
+      "hr": 5868,
+      "non_hr_fly": 27154,
+      "non_hr_popup": 8403,
+      "unknown_non_hr_contact": 0,
+      "excluded_bunts": 1103,
+      "classified_f_or_p_without_bip_nonhr": 101
+    },
+    "hr_trajectories": {
+      "F": 5334,
+      "L": 534
+    },
+    "unknown_examples": [],
+    "non_bip_aerial_pa": {
+      "ab,k": 101
+    },
+    "special_hr": [],
+    "pitcher_game_hr_disagreements": 0
+  },
+  {
+    "season": 2024,
+    "events": {
+      "walk": 14929,
+      "iw": 509,
+      "hbp": 2020,
+      "single": 25902,
+      "double": 7771,
+      "triple": 697,
+      "hr": 5453,
+      "ab": 163687,
+      "sf": 1261,
+      "sh": 452,
+      "xi": 100
+    },
+    "woba_denominator": 181388,
+    "halves": {
+      "complete": 43044,
+      "starts_runner_second": 604,
+      "training_halves": 42547,
+      "unfinished": 209
+    },
+    "observed_training_states": 24,
+    "min_state_sample": 407,
+    "x_candidate": {
+      "opportunities": 41994,
+      "hr": 5453,
+      "non_hr_fly": 27843,
+      "non_hr_popup": 8698,
+      "unknown_non_hr_contact": 0,
+      "excluded_bunts": 1191,
+      "classified_f_or_p_without_bip_nonhr": 111
+    },
+    "hr_trajectories": {
+      "F": 4989,
+      "L": 464
+    },
+    "unknown_examples": [],
+    "non_bip_aerial_pa": {
+      "ab,k": 111
+    },
+    "special_hr": [],
+    "pitcher_game_hr_disagreements": 0
+  },
+  {
+    "season": 2025,
+    "events": {
+      "walk": 15379,
+      "iw": 556,
+      "hbp": 1928,
+      "single": 26115,
+      "double": 7745,
+      "triple": 628,
+      "hr": 5650,
+      "ab": 163664,
+      "sf": 1307,
+      "sh": 560,
+      "xi": 88
+    },
+    "woba_denominator": 181722,
+    "halves": {
+      "complete": 42995,
+      "starts_runner_second": 602,
+      "training_halves": 42503,
+      "unfinished": 225
+    },
+    "observed_training_states": 24,
+    "min_state_sample": 381,
+    "x_candidate": {
+      "opportunities": 42438,
+      "hr": 5650,
+      "non_hr_fly": 28098,
+      "non_hr_popup": 8690,
+      "unknown_non_hr_contact": 0,
+      "excluded_bunts": 1268,
+      "classified_f_or_p_without_bip_nonhr": 127
+    },
+    "hr_trajectories": {
+      "F": 5177,
+      "L": 473
+    },
+    "unknown_examples": [],
+    "non_bip_aerial_pa": {
+      "ab,k": 127
+    },
+    "special_hr": [],
+    "pitcher_game_hr_disagreements": 0
+  },
+  {
+    "season": 2026,
+    "events": {
+      "walk": 16337,
+      "iw": 545,
+      "hbp": 2118,
+      "single": 26110,
+      "double": 7493,
+      "triple": 671,
+      "hr": 5575,
+      "ab": 163329,
+      "sf": 1298,
+      "sh": 682,
+      "xi": 85
+    },
+    "woba_denominator": 182537,
+    "halves": {
+      "complete": 43000,
+      "starts_runner_second": 570,
+      "training_halves": 42532,
+      "unfinished": 203
+    },
+    "observed_training_states": 24,
+    "min_state_sample": 360,
+    "x_candidate": {
+      "opportunities": 42721,
+      "hr": 5575,
+      "non_hr_fly": 28168,
+      "non_hr_popup": 8978,
+      "unknown_non_hr_contact": 0,
+      "excluded_bunts": 1643,
+      "classified_f_or_p_without_bip_nonhr": 101
+    },
+    "hr_trajectories": {
+      "F": 5125,
+      "L": 449,
+      "G": 1
+    },
+    "unknown_examples": [],
+    "non_bip_aerial_pa": {
+      "ab,k": 101
+    },
+    "special_hr": [
+      [
+        "ARI202604210",
+        "thomr007",
+        "antos001",
+        "HR7/IPHR/G5.1-H",
+        "G"
+      ]
+    ],
+    "pitcher_game_hr_disagreements": 0
+  }
+]

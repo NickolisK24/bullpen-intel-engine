@@ -1,0 +1,31 @@
+[
+  {
+    "season": 2023,
+    "original_flag": 40992,
+    "opportunities": 41425,
+    "removed_non_PA_or_non_batted_ball": 101,
+    "added_HR_L": 534
+  },
+  {
+    "season": 2024,
+    "original_flag": 41641,
+    "opportunities": 41994,
+    "added_HR_L": 464,
+    "removed_non_PA_or_non_batted_ball": 111
+  },
+  {
+    "season": 2025,
+    "original_flag": 42093,
+    "opportunities": 42438,
+    "added_HR_L": 473,
+    "removed_non_PA_or_non_batted_ball": 128
+  },
+  {
+    "season": 2026,
+    "original_flag": 42372,
+    "opportunities": 42721,
+    "added_HR_L": 449,
+    "removed_non_PA_or_non_batted_ball": 101,
+    "added_HR_G": 1
+  }
+]
