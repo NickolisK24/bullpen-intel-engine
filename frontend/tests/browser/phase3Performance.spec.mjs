@@ -1,0 +1,40 @@
+import { test, expect } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+
+const fixture = path => JSON.parse(readFileSync(new URL(path, import.meta.url)))
+const performance = fixture('./phase3-fixtures/isolated-1434-2024-regular-performance.json')
+const contact = fixture('./phase3-fixtures/isolated-1434-2024-regular-contact_profile.json')
+const { shell } = fixture('./pp04-fixtures/example-1434.json')
+const { catalog } = fixture('./pp05-fixtures/chavez-2024.json')
+
+for (const width of [1440,390]) {
+  test('historical opponent performance and on-demand contact profile at '+width, async ({ page }) => {
+    await page.setViewportSize({width,height:width===390?844:980})
+    const calls = []
+    await page.route('**/api/**', route => {
+      const url = new URL(route.request().url())
+      const name = url.pathname.split('/').at(-1)
+      calls.push(name)
+      if (name === 'arsenal') expect(url.searchParams.get('section')).toBe('contact_profile')
+      return route.fulfill({json:({performance,arsenal:contact,'appearance-filters':catalog})[name] ?? shell})
+    })
+    await page.goto('/pitcher/1434?perfSeason=2024&perfCompetition=regular&perfMetric=avg&perfSplit=competition')
+    await page.getByRole('tab',{name:'Performance'}).click()
+    const table = page.getByRole('table',{name:'Opponent performance',exact:true})
+    await expect(table.getByRole('row',{name:/Opponent OPS/})).toContainText('0.732')
+    expect(calls.filter(k=>k==='arsenal')).toHaveLength(0)
+    await page.getByText('Hits and total bases',{exact:true}).click()
+    await expect(page.getByRole('table',{name:'Hits allowed by type'})).toContainText('103')
+    await page.getByText('Hits and total bases',{exact:true}).click()
+    await page.getByText('Batted-ball profile',{exact:true}).click()
+    await expect(page.getByRole('table',{name:'Contact measurements'})).toContainText('Ground balls')
+    expect(calls.filter(k=>k==='arsenal')).toHaveLength(1)
+    const outside = await page.evaluate(() => [...document.querySelectorAll('main *')].filter(e=>e.getBoundingClientRect().right>innerWidth && !e.closest('.overflow-x-auto')).map(e=>[e.tagName,e.className,e.getBoundingClientRect().width]).slice(0,20))
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth),JSON.stringify(outside)).toBe(true)
+    if(process.env.PHASE3_SHOTS){
+      await page.getByRole('heading',{name:'Opponent performance'}).evaluate(e=>e.scrollIntoView({block:'start'}))
+      await page.screenshot({path:join(process.env.PHASE3_SHOTS,width===390?'mobile.png':'desktop.png')})
+    }
+  })
+}
