@@ -89,3 +89,10 @@
 .gl-pitch-grid .gl-table {
   min-width: 27rem;
 }
+
+.arsenal-enlarged .gl-chart {
+  max-width: 38rem;
+}
+.arsenal-enlarged .gl-plot {
+  height: clamp(16rem, 52vw, 27rem);
+}

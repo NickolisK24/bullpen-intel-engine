@@ -543,6 +543,10 @@ export const getPitcherAppearanceFilters = (id, params, options = {}) => request
   `/bullpen/pitchers/${encodeURIComponent(id)}/appearance-filters${buildQuery(params)}`,
   { timeoutMs: DEFERRED_DETAIL_TIMEOUT_MS, ...options },
 )
+export const getPitcherArsenal = (id, params, options = {}) => request(
+  `/bullpen/pitchers/${encodeURIComponent(id)}/arsenal${buildQuery(params)}`,
+  { timeoutMs: DEFERRED_DETAIL_TIMEOUT_MS, ...options },
+)
 export const getPitcherPerformance = (id, params, options = {}) => request(
   `/bullpen/pitchers/${encodeURIComponent(id)}/performance${buildQuery(params)}`,
   { timeoutMs: DEFERRED_DETAIL_TIMEOUT_MS, ...options },

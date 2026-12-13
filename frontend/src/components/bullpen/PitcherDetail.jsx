@@ -11,7 +11,7 @@ const modules = [
   { id: 'overview', label: 'Overview', Component: PitcherOverview },
   { id: 'workload', label: 'Workload & Deployment', Component: lazy(() => import('./PitcherWorkload')) },
   { id: 'performance', label: 'Performance', Component: lazy(() => import('./PitcherPerformanceTab')) },
-  { id: 'arsenal', label: 'Arsenal' },
+  { id: 'arsenal', label: 'Arsenal', Component: lazy(() => import('./PitcherArsenal')) },
   { id: 'game-log', label: 'Game Log', Component: lazy(() => import('./PitcherGameLog')) },
   { id: 'history', label: 'History & Evidence' },
 ]
