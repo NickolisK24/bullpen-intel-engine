@@ -1,0 +1,5 @@
+{"target": "ortiz.py", "scope": null, "rx": 5141023, "tx": 2691131, "sockets": 20, "unmeasured": 0}
+{"target": "batch.py", "scope": "2026-03-25", "rx": 0, "tx": 0, "sockets": 0, "unmeasured": 0}
+{"target": "batch.py", "scope": "2026-04-03", "rx": 25992413, "tx": 33008522, "sockets": 174, "unmeasured": 0}
+{"target": "batch.py", "scope": "2026-04-23", "rx": 35437741, "tx": 21509283, "sockets": 119, "unmeasured": 0}
+{"target": "batch.py", "scope": "2026-05-04", "rx": 45217296, "tx": 27254689, "sockets": 155, "unmeasured": 0}

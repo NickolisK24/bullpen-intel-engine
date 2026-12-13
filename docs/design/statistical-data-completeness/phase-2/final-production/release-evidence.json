@@ -1,0 +1,189 @@
+{
+  "approved_revision": "e700f45adb31b8b6d4257efa040d3de606472645",
+  "replacement": "fe668c66a91c0fe292c9dec91a71f020a04dbd89",
+  "truncated_approved": {
+    "replays": [
+      {
+        "game": 823440,
+        "official": 258,
+        "persisted": 257,
+        "marker": [
+          "fully_processed",
+          257
+        ],
+        "daily": {
+          "status": "withheld",
+          "source": {
+            "id": 166,
+            "sha256": "37d8cacc80b7853b586aebd3a1d3f15e7626dbc0c717ee78acc226bca6a0f754",
+            "acquired": "2026-07-17T01:00:00-04:00"
+          },
+          "method": "historical-pitch-agreement-v2",
+          "reason": "Incomplete event sequence"
+        },
+        "publication_bound": true
+      }
+    ],
+    "cpu_seconds": 11.226248,
+    "max_rss_bytes_macos": 206630912
+  },
+  "truncated_fixed": {
+    "replays": [
+      {
+        "game": 823440,
+        "official": 258,
+        "persisted": 0,
+        "marker": null,
+        "daily": null,
+        "pitch_binding": null,
+        "verified_appearances": 8,
+        "publication_bound": true
+      }
+    ],
+    "cpu_seconds": 10.864304,
+    "max_rss_bytes_macos": 206098432
+  },
+  "unmodified": {
+    "replays": [
+      {
+        "game": 823440,
+        "verified": 8,
+        "qualified": 258,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2026-07-16",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 157
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 2.4078008350916207,
+        "contradiction_held": true,
+        "repeat_refusal_idempotent": true,
+        "superseding_source_cleared_hold": true,
+        "retained_original_code": "strikeout",
+        "unaffected_thrown_count": 258
+      },
+      {
+        "game": 775326,
+        "verified": 12,
+        "qualified": 313,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2024-10-12",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 157
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 1.5297781599219888
+      }
+    ],
+    "cpu_seconds": 15.17108,
+    "max_rss_bytes_macos": 208080896
+  },
+  "busy": {
+    "replays": [
+      {
+        "day": "2024-04-13",
+        "games": 17,
+        "exceptions": [
+          {
+            "game_pk": 746490,
+            "pa": 14,
+            "savant_ordinal": 3,
+            "official_ordinal": 3,
+            "official_source": 187,
+            "fields": {
+              "release_speed": {
+                "status": "disagreement",
+                "official": 82.2,
+                "savant": "82.3"
+              }
+            }
+          },
+          {
+            "game_pk": 747054,
+            "pa": 1,
+            "savant_ordinal": 2,
+            "official_ordinal": 2,
+            "official_source": 199,
+            "fields": {
+              "release_speed": {
+                "status": "disagreement",
+                "official": 93.9,
+                "savant": "93.8"
+              }
+            }
+          }
+        ],
+        "verified": 141,
+        "qualified": 5031,
+        "worker": {
+          "database": "postgres",
+          "baseball_date": "2024-04-13",
+          "receipts": {
+            "received": 1
+          },
+          "jobs_for_date": {
+            "done": 205
+          },
+          "prior_dead_job": null,
+          "publication_attempted": false
+        },
+        "projector_repeat": true,
+        "publisher_selection": true,
+        "seconds": 13.546520709991455
+      }
+    ],
+    "cpu_seconds": 21.238579,
+    "max_rss_bytes_macos": 332922880
+  },
+  "local_regressions": "26 passed in 25.76s",
+  "redistributed_same_game_total": {
+    "replays": [
+      {
+        "game": 823440,
+        "official": 258,
+        "persisted": 0,
+        "marker": null,
+        "daily": null,
+        "pitch_binding": null,
+        "verified_appearances": 8,
+        "publication_bound": true
+      }
+    ],
+    "cpu_seconds": 11.301877,
+    "max_rss_bytes_macos": 205877248
+  },
+  "hosted_ci": {
+    "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49047930387",
+    "branch": "codex/phase2-writer-official-count-gate",
+    "event": "push",
+    "rev": "fe668c66a91c0fe292c9dec91a71f020a04dbd89",
+    "attempt": 1,
+    "jobs": [
+      "backend-collection-accounting",
+      "browser-quality",
+      "postgres-migrations",
+      "dependency-audit",
+      "backend-postgres-tests (shard 4/4)",
+      "backend-postgres-tests (shard 2/4)",
+      "backend-postgres-tests (shard 1/4)",
+      "backend-postgres-tests (shard 3/4)",
+      "frontend-tests"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "writer": "300e846642b5644a133bfd904ce3caf7d74247fc",
+  "render_deployment": "dep-dcbkdiuk1f9s738nib5g",
+  "cron": "*/15 * * * *",
+  "source_signatures": "Matched live PP-02 inputs and checkpoint revisions 1101 pitchers 63511 rows",
+  "held_outcomes": {
+    "expected": 40,
+    "matched_latest_holds": 40,
+    "games": 40,
+    "distinct_reviews": 40
+  },
+  "checks": [
+    "leases []",
+    "policies []",
+    "protected [('accepted_pitch_source_authority', False), ('current_pitch_count', False), ('pitches_seen', False), ('pitches_stored', False)]",
+    "locks []",
+    "checkpoint_orphans [(0,)]",
+    "queue_counts [('historical', 'pending', 8), ('historical', 'dead', 3), ('historical', 'done', 28378)]"
+  ],
+  "signed_root_id": 5849,
+  "selected_snapshot_id": 5890,
+  "recovery_chain_length": 38,
+  "receipt_sha256": "35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191",
+  "verified_workload_through": "2026-10-28",
+  "account_follow_subscriber_immutable_artifact_checksums": "matched",
+  "disk_used_gb": 21.05,
+  "disk_allocated_gb": 32,
+  "org_uncached_egress_gb": 260.339,
+  "org_overage_usd": 0.93,
+  "org_renewal": "2026-12-15",
+  "campaign_charge": "unattributed",
+  "production_provider_requests": 0
+}

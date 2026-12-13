@@ -1,0 +1,9 @@
+{
+  "status": "qualified",
+  "source": 77707,
+  "receipt": 107678,
+  "identities": [],
+  "cpu_seconds": 3.923698,
+  "wall_seconds": 18.110835019033402,
+  "peak_rss": 171692032
+}

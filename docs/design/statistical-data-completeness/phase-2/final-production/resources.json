@@ -1,0 +1,95 @@
+{
+  "start": {
+    "db": 21293323955,
+    "wal": "16/35005EF8",
+    "temp": 270935214846,
+    "at": "2026-12-13 01:20:35.264870+00:00",
+    "relations": [
+      [
+        "payloads",
+        2933096448,
+        2752512
+      ],
+      [
+        "fetches",
+        22249472,
+        26279936
+      ],
+      [
+        "game_pitch_events",
+        1751719936,
+        318234624
+      ],
+      [
+        "game_play_by_play_events",
+        159023104,
+        75038720
+      ],
+      [
+        "play_by_play_processed_games",
+        3932160,
+        999424
+      ],
+      [
+        "sync_runs",
+        79560704,
+        21118976
+      ]
+    ]
+  },
+  "end": {
+    "db": 21318244019,
+    "wal": "16/3D01B998",
+    "temp": 271789492709,
+    "at": "2026-12-13 01:42:41.170752+00:00",
+    "relations": [
+      [
+        "payloads",
+        2946277376,
+        2760704
+      ],
+      [
+        "fetches",
+        22257664,
+        26296320
+      ],
+      [
+        "game_pitch_events",
+        1759920128,
+        319610880
+      ],
+      [
+        "game_play_by_play_events",
+        159776768,
+        75317248
+      ],
+      [
+        "play_by_play_processed_games",
+        3956736,
+        1015808
+      ],
+      [
+        "sync_runs",
+        79642624,
+        21118976
+      ]
+    ]
+  },
+  "delta": {
+    "database_bytes": 24920064,
+    "shared_wal_bytes": 134306464,
+    "shared_temp_bytes": 854277863,
+    "operator_db_received": 111788473,
+    "operator_db_sent": 84463625
+  },
+  "physical_disk_gb": {
+    "before_used": 21.05,
+    "after_used": 21.07,
+    "allocated": 32,
+    "free": 10.93
+  },
+  "org_egress_gb": 260.339,
+  "org_posted_overage_usd": 0.93,
+  "conservative_forecast_usd": 14.1,
+  "attributable_billed_cost": null
+}

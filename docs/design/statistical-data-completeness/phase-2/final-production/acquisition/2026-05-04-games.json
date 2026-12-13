@@ -1,0 +1,98 @@
+[
+  {
+    "game": 824363,
+    "receipt": 107654,
+    "identities": [],
+    "cpu_seconds": 0.5518480000000001,
+    "wall_seconds": 3.3331960779614747,
+    "peak_rss": 108843008
+  },
+  {
+    "game": 824283,
+    "receipt": 107656,
+    "identities": [],
+    "cpu_seconds": 0.430758,
+    "wall_seconds": 3.0829445070121437,
+    "peak_rss": 110583808
+  },
+  {
+    "game": 822984,
+    "receipt": 107658,
+    "identities": [],
+    "cpu_seconds": 0.430917,
+    "wall_seconds": 3.419540373957716,
+    "peak_rss": 113393664
+  },
+  {
+    "game": 823874,
+    "receipt": 107660,
+    "identities": [],
+    "cpu_seconds": 0.44767899999999994,
+    "wall_seconds": 3.0840881540207192,
+    "peak_rss": 114176000
+  },
+  {
+    "game": 823552,
+    "receipt": 107662,
+    "identities": [],
+    "cpu_seconds": 0.40990199999999977,
+    "wall_seconds": 3.170570319984108,
+    "peak_rss": 116105216
+  },
+  {
+    "game": 824684,
+    "receipt": 107664,
+    "identities": [],
+    "cpu_seconds": 0.4348080000000003,
+    "wall_seconds": 3.266732948948629,
+    "peak_rss": 116686848
+  },
+  {
+    "game": 824120,
+    "receipt": 107666,
+    "identities": [],
+    "cpu_seconds": 0.4457350000000009,
+    "wall_seconds": 3.1113941109506413,
+    "peak_rss": 117030912
+  },
+  {
+    "game": 823064,
+    "receipt": 107668,
+    "identities": [],
+    "cpu_seconds": 0.45287200000000105,
+    "wall_seconds": 3.240394670981914,
+    "peak_rss": 118403072
+  },
+  {
+    "game": 824201,
+    "receipt": 107670,
+    "identities": [],
+    "cpu_seconds": 0.4451450000000001,
+    "wall_seconds": 3.1109937019646168,
+    "peak_rss": 121147392
+  },
+  {
+    "game": 824039,
+    "receipt": 107672,
+    "identities": [],
+    "cpu_seconds": 0.45112600000000036,
+    "wall_seconds": 3.102885965956375,
+    "peak_rss": 121421824
+  },
+  {
+    "game": 823143,
+    "receipt": 107674,
+    "identities": [],
+    "cpu_seconds": 0.40984599999999993,
+    "wall_seconds": 3.0074000019812956,
+    "peak_rss": 121421824
+  },
+  {
+    "game": 823228,
+    "receipt": 107676,
+    "identities": [],
+    "cpu_seconds": 0.33450999999999986,
+    "wall_seconds": 2.984176393947564,
+    "peak_rss": 121421824
+  }
+]

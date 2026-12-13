@@ -1,0 +1,18 @@
+{
+  "review": "99643affc126959dc7c1de2dc07e66ad715586fa",
+  "path": "docs/design/statistical-data-completeness/phase-2/final-repairs/proposed-additional-scopes.json",
+  "sha256": "a7996a311d7e382d02e6bbae73c206c4f3f89af6f01030c5ef1fbbf07f5c9bcf",
+  "scopes": {
+    "box": 36,
+    "pbp": 36,
+    "savant": 4
+  },
+  "unique_games": 36,
+  "schedule_receipts": [
+    76146,
+    76147,
+    76148,
+    76149
+  ],
+  "dispatched": 0
+}

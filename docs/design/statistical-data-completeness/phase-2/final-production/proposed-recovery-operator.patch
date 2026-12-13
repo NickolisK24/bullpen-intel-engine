@@ -1,0 +1,33 @@
+--- a/dec7_writer_release.py
++++ b/dec7_writer_release.py
+@@ -7,17 +7,18 @@
+ OPTIMIZED = 'e4687872ca33f078312ff96910638cdd31bad08f'
+ VERIFICATION = 'd9445ea111e78dfe9eee054cfaeb8e95b3eb12f8'
+ MARGIN = '300e846642b5644a133bfd904ce3caf7d74247fc'
++PHASE2 = 'fe668c66a91c0fe292c9dec91a71f020a04dbd89'
+ CUTOFF = '35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191'
+ 
+ def validate_state(mode, revision, root, pin):
+     validate_pin(pin)
+     if (pin.get('receipt_sha256') != CUTOFF or pin.get('tool_revision') != ORIGINAL
+             or pin.get('source_cluster') != binding.ORIGINAL_CLUSTER or root != pin
+-            or revision not in ((ORIGINAL, OPTIMIZED, VERIFICATION, MARGIN) if mode == 'v3' else (ORIGINAL,))):
++            or revision not in ((ORIGINAL, OPTIMIZED, VERIFICATION, MARGIN, PHASE2) if mode == 'v3' else (ORIGINAL,))):
+         raise ValueError('Unexpected production revision or original recovery receipt')
+ 
+ def switch(cur, previous, following, pin):
+-    if {previous, following} not in ({ORIGINAL, OPTIMIZED}, {OPTIMIZED, VERIFICATION}, {VERIFICATION, MARGIN}):
++    if {previous, following} not in ({ORIGINAL, OPTIMIZED}, {OPTIMIZED, VERIFICATION}, {VERIFICATION, MARGIN}, {MARGIN, PHASE2}):
+         raise ValueError('Unapproved release pair')
+     cur.execute('SELECT current_database(),system_identifier::text FROM pg_control_system()')
+     if cur.fetchone() != (binding.DATABASE, binding.REPLACEMENT_CLUSTER):
+@@ -37,6 +38,9 @@
+ def begin_recovery(cur, revision, pin):
+     # The existing recovery has already fenced workers. Restore its tested
+     # revision in the SAME transaction that enters rollback, under its lock.
++    if revision == PHASE2:
++        switch(cur, PHASE2, MARGIN, pin)
++        revision = MARGIN
+     if revision == MARGIN:
+         switch(cur, MARGIN, VERIFICATION, pin)
+         revision = VERIFICATION

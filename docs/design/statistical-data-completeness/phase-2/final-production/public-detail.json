@@ -1,0 +1,118 @@
+{
+  "groups": {
+    "Ortiz": {
+      "appearances": 23,
+      "pitches": 547
+    },
+    "2026-04-03": {
+      "appearances": 122,
+      "pitches": 4142
+    },
+    "2026-04-23": {
+      "appearances": 77,
+      "pitches": 2583
+    },
+    "2026-05-04": {
+      "appearances": 102,
+      "pitches": 3250
+    }
+  },
+  "requests": [
+    {
+      "group": "Ortiz",
+      "pid": 2,
+      "game": 718458,
+      "section": "summary",
+      "bytes": 1855,
+      "ms": 257
+    },
+    {
+      "group": "Ortiz",
+      "pid": 2,
+      "game": 718458,
+      "section": "summary",
+      "bytes": 1328,
+      "ms": 100
+    },
+    {
+      "group": "Ortiz",
+      "pid": 2,
+      "game": 718458,
+      "section": "pitches",
+      "bytes": 4301,
+      "ms": 95
+    },
+    {
+      "group": "2026-04-03",
+      "pid": 327,
+      "game": 822758,
+      "section": "summary",
+      "bytes": 1794,
+      "ms": 85
+    },
+    {
+      "group": "2026-04-03",
+      "pid": 327,
+      "game": 822758,
+      "section": "summary",
+      "bytes": 1431,
+      "ms": 105
+    },
+    {
+      "group": "2026-04-03",
+      "pid": 327,
+      "game": 822758,
+      "section": "pitches",
+      "bytes": 20372,
+      "ms": 94
+    },
+    {
+      "group": "2026-04-23",
+      "pid": 759,
+      "game": 822745,
+      "section": "summary",
+      "bytes": 1797,
+      "ms": 95
+    },
+    {
+      "group": "2026-04-23",
+      "pid": 759,
+      "game": 822745,
+      "section": "summary",
+      "bytes": 1339,
+      "ms": 105
+    },
+    {
+      "group": "2026-04-23",
+      "pid": 759,
+      "game": 822745,
+      "section": "pitches",
+      "bytes": 3120,
+      "ms": 91
+    },
+    {
+      "group": "2026-05-04",
+      "pid": 565,
+      "game": 822984,
+      "section": "summary",
+      "bytes": 1799,
+      "ms": 84
+    },
+    {
+      "group": "2026-05-04",
+      "pid": 565,
+      "game": 822984,
+      "section": "summary",
+      "bytes": 1209,
+      "ms": 103
+    },
+    {
+      "group": "2026-05-04",
+      "pid": 565,
+      "game": 822984,
+      "section": "pitches",
+      "bytes": 4695,
+      "ms": 89
+    }
+  ]
+}

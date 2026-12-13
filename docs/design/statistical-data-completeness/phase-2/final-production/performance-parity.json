@@ -1,0 +1,175 @@
+[
+  {
+    "pitcher": 722,
+    "query": {
+      "season": 2026,
+      "competition": "regular",
+      "scope": "all"
+    },
+    "qualified": 62,
+    "rates": {
+      "bb9": "3.49",
+      "bb_percent": "9.82",
+      "era": "1.59",
+      "hr9": "0.74",
+      "k9": "7.31",
+      "k_bb_percent": "10.71",
+      "k_percent": "20.54",
+      "whip": "1.08"
+    },
+    "ms": 375,
+    "bytes": 12007
+  },
+  {
+    "pitcher": 722,
+    "query": {
+      "season": 2026,
+      "competition": "postseason",
+      "scope": "all"
+    },
+    "qualified": 4,
+    "rates": {
+      "bb9": "1.50",
+      "bb_percent": "5.26",
+      "era": "0.00",
+      "hr9": "0.00",
+      "k9": "0.00",
+      "k_bb_percent": "-5.26",
+      "k_percent": "0.00",
+      "whip": "0.33"
+    },
+    "ms": 105,
+    "bytes": 5175
+  },
+  {
+    "pitcher": 722,
+    "query": {
+      "season": 2026,
+      "competition": "competitive",
+      "scope": "all"
+    },
+    "qualified": 66,
+    "rates": {
+      "bb9": "3.36",
+      "bb_percent": "9.58",
+      "era": "1.48",
+      "hr9": "0.69",
+      "k9": "6.82",
+      "k_bb_percent": "9.86",
+      "k_percent": "19.44",
+      "whip": "1.03"
+    },
+    "ms": 173,
+    "bytes": 12472
+  },
+  {
+    "pitcher": 1443,
+    "query": {
+      "season": 2024,
+      "competition": "postseason",
+      "scope": "all"
+    },
+    "qualified": 8,
+    "rates": {
+      "bb9": "3.00",
+      "bb_percent": "8.33",
+      "era": "5.00",
+      "hr9": "4.00",
+      "k9": "7.00",
+      "k_bb_percent": "11.11",
+      "k_percent": "19.44",
+      "whip": "1.22"
+    },
+    "ms": 128,
+    "bytes": 5649
+  },
+  {
+    "pitcher": 83,
+    "query": {
+      "season": 2026,
+      "competition": "postseason",
+      "scope": "all"
+    },
+    "qualified": 1,
+    "rates": {
+      "bb9": null,
+      "bb_percent": "0.00",
+      "era": null,
+      "hr9": null,
+      "k9": null,
+      "k_bb_percent": "25.00",
+      "k_percent": "25.00",
+      "whip": null
+    },
+    "ms": 109,
+    "bytes": 4018
+  },
+  {
+    "pitcher": 1434,
+    "query": {
+      "season": 2024,
+      "competition": "regular",
+      "scope": "all",
+      "team_id": 144
+    },
+    "qualified": 46,
+    "rates": {
+      "bb9": "2.70",
+      "bb_percent": "7.20",
+      "era": "3.13",
+      "hr9": "1.42",
+      "k9": "7.82",
+      "k_bb_percent": "13.64",
+      "k_percent": "20.83",
+      "whip": "1.25"
+    },
+    "ms": 230,
+    "bytes": 10162
+  },
+  {
+    "pitcher": 407,
+    "query": {
+      "season": 2024,
+      "competition": "regular",
+      "scope": "all",
+      "from": "2024-04-06",
+      "through": "2024-04-06"
+    },
+    "qualified": 1,
+    "rates": {
+      "bb9": null,
+      "bb_percent": null,
+      "era": null,
+      "hr9": null,
+      "k9": null,
+      "k_bb_percent": null,
+      "k_percent": null,
+      "whip": "3.00"
+    },
+    "ms": 93,
+    "bytes": 4149
+  },
+  {
+    "pitcher": 417,
+    "query": {
+      "season": 2026,
+      "competition": "regular",
+      "scope": "all",
+      "from": "2026-06-17",
+      "through": "2026-06-17"
+    },
+    "qualified": 1,
+    "rates": {
+      "bb9": null,
+      "bb_percent": null,
+      "era": null,
+      "hr9": null,
+      "k9": null,
+      "k_bb_percent": null,
+      "k_percent": null,
+      "whip": "0.00"
+    },
+    "ms": 103,
+    "bytes": 4185
+  }
+]
