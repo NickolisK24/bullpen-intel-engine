@@ -563,10 +563,11 @@ function Read({ pitcherId, params, view, change }) {
                     <p className={note}>Official in-play throws · {number(d.batted.in_play)} eligible</p>
                     <Table
                       label="Batted-ball measurements"
-                      headers={['Measure', 'Measured mean', 'Sample']}
+                      headers={['Measure', 'Value', 'Sample']}
                       rows={[
                         [1, 'Exit velocity (mph)', number(d.batted.exit_mph), d.batted.exit_n],
                         [2, 'Launch angle (°)', number(d.batted.launch_degrees), d.batted.angle_n],
+                        ...(d.batted.classified_balls != null ? [[3, 'Barrels (%)', number(d.batted.barrel_percent), d.batted.barrels+' / '+d.batted.classified_balls+' classified']] : []),
                       ]}
                     />
                     <details>

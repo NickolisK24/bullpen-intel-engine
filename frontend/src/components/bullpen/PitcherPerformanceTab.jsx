@@ -187,6 +187,7 @@ function Trend({ data }) {
 }
 
 function ContactProfile({ pitcherId, query }) {
+  const [dimension, setDimension] = useState('stance')
   const read = useFetch(opts => getPitcherArsenal(pitcherId, { ...query, section: 'contact_profile' }, opts),
     [pitcherId, JSON.stringify(query)])
   if (read.error) return <ErrorState message={read.error} onRetry={read.refetch} />
@@ -202,7 +203,18 @@ function ContactProfile({ pitcherId, query }) {
       ['Mean exit velocity', batted.exit_mph == null ? '—' : Number(batted.exit_mph).toFixed(1)+' mph', batted.exit_n+' / '+batted.in_play],
       ['Mean launch angle', batted.launch_degrees == null ? '—' : Number(batted.launch_degrees).toFixed(1)+'°', batted.angle_n+' / '+batted.in_play],
       ['Hard hit (95+ mph)', hard.percent == null ? '—' : Number(hard.percent).toFixed(1)+'%', hard.numerator+' / '+hard.denominator+' eligible · '+hard.unresolved+' unresolved'],
+      ...(batted.classified_balls != null ? [['Barrels', pct(batted.barrel_percent), batted.barrels+' / '+batted.classified_balls+' classified']] : []),
     ]}/>
+    {read.data.credited_pa != null && <details className="mt-3">
+      <summary className="cursor-pointer text-sm">Terminating-pitch situations</summary>
+      <p className={note}>{read.data.credited_pa} plate appearances with a credited outcome and a verified final throw. Each counts once. {read.data.appearance_batters_faced != null && <>The selected appearances recorded {read.data.appearance_batters_faced} batters faced. </>}Non-thrown endings and unresolved scoring responsibility are excluded. Samples vary by field.</p>
+      <Select label="Group outcomes by" value={dimension} onChange={setDimension}
+        options={[['stance','Batter side'],['type','Final pitch type'],['count','Count before final pitch'],['inning','Inning'],['score','Fielding team before final pitch']]} />
+      <Table name="Terminating-pitch outcomes" headers={['Situation','PA','Hits','Walks','Strikeouts']}
+        rows={read.data.terminal_splits.filter(r => r.dimension === dimension)
+          .sort((a,b) => a.bucket.localeCompare(b.bucket, undefined, {numeric:true}))
+          .map(r => [r.bucket, r.pa, r.hits, r.walks, r.strikeouts])} />
+    </details>}
   </>
 }
 
