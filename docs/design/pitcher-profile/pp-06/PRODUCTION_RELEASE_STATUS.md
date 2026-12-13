@@ -1,6 +1,10 @@
 # PP-06 production release decision
 
-Production release is on hold. The historical source-refusal correction passed isolated verification. The ordinary scheduled writer can qualify competitive dates whose receipts the reviewed Arsenal operator cannot consume. Production DDL, population, API deployment and frontend deployment are pending.
+For the active production transition, see the [writer, projection and API release report](PRODUCTION_TRANSITION_REPORT.md).
+
+## Earlier release decision
+
+Production release was on hold at the time of this review. The historical source-refusal correction passed isolated verification. The ordinary scheduled writer can qualify competitive dates whose receipts the reviewed Arsenal operator cannot consume. Production DDL, population, API deployment and frontend deployment are pending.
 
 ## Release revisions
 
