@@ -1,0 +1,378 @@
+{
+  "coverage": {
+    "dates": 372,
+    "slate": {
+      "rows": 1321088,
+      "in_play": 231296,
+      "barrels": 18969,
+      "stance": 1321088,
+      "before_count": 1321088,
+      "zone": 1320551,
+      "bottom": 1320551,
+      "top_height": 1320551,
+      "release_x": 1320549,
+      "release_z": 1320549,
+      "spin_axis": 1316239,
+      "in_play_ev": 230451,
+      "is_barrel": 230449,
+      "terminal_outcome": 338605,
+      "terminal_fielding_margin": 338019
+    },
+    "selected": {
+      "rows": 1260857,
+      "in_play": 220363,
+      "barrels": 18011,
+      "stance": 1260857,
+      "before_count": 1260857,
+      "zone": 1260330,
+      "bottom": 1260330,
+      "top_height": 1260330,
+      "release_x": 1260328,
+      "release_z": 1260328,
+      "spin_axis": 1256146,
+      "in_play_ev": 219550,
+      "is_barrel": 219548,
+      "terminal_outcome": 323035,
+      "terminal_fielding_margin": 322480
+    },
+    "selected_games": 4508,
+    "selected_appearances": 36551
+  },
+  "projection": {
+    "before": [
+      259448832,
+      38584320,
+      1321088,
+      372
+    ],
+    "after": [
+      316235776,
+      45285376,
+      1321088,
+      372
+    ],
+    "rows_enriched": 338684,
+    "date_transaction_seconds": 914.14
+  },
+  "statistics_control": {
+    "qualified_pitches": 313,
+    "batters_faced": 78,
+    "credited_terminating_pitches": 77,
+    "barrels": 4,
+    "classified": 43
+  },
+  "pilot_https": {
+    "summary": {
+      "requests": 12,
+      "ms": [
+        614,
+        718
+      ],
+      "bytes": [
+        3923,
+        8828
+      ]
+    },
+    "contact_profile": {
+      "requests": 12,
+      "ms": [
+        605,
+        1984
+      ],
+      "bytes": [
+        1477,
+        2990
+      ]
+    }
+  },
+  "production_reader_measurements": [
+    {
+      "pitcher": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "metric": "avg",
+        "split": "competition"
+      },
+      "bytes": 11093,
+      "request_ms": 1081.66,
+      "sql_ms": 509.81,
+      "statements": 3
+    },
+    {
+      "pitcher": 1434,
+      "params": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "section": "contact_profile"
+      },
+      "bytes": 3652,
+      "request_ms": 1623.89,
+      "sql_ms": 1500.6,
+      "statements": 2
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 121,
+        "metric": "avg",
+        "split": "competition"
+      },
+      "bytes": 6454,
+      "request_ms": 169.66,
+      "sql_ms": 145.07,
+      "statements": 3
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 121,
+        "section": "contact_profile"
+      },
+      "bytes": 3632,
+      "request_ms": 855.65,
+      "sql_ms": 830.81,
+      "statements": 2
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 147,
+        "metric": "avg",
+        "split": "competition"
+      },
+      "bytes": 6549,
+      "request_ms": 154.26,
+      "sql_ms": 118.53,
+      "statements": 3
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 147,
+        "section": "contact_profile"
+      },
+      "bytes": 3154,
+      "request_ms": 834.12,
+      "sql_ms": 807.76,
+      "statements": 2
+    },
+    {
+      "pitcher": 124,
+      "params": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "metric": "avg",
+        "split": "competition"
+      },
+      "bytes": 6089,
+      "request_ms": 129.97,
+      "sql_ms": 101.81,
+      "statements": 3
+    },
+    {
+      "pitcher": 124,
+      "params": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "section": "contact_profile"
+      },
+      "bytes": 3219,
+      "request_ms": 666.15,
+      "sql_ms": 640.56,
+      "statements": 2
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all",
+        "metric": "avg",
+        "split": "competition"
+      },
+      "bytes": 15137,
+      "request_ms": 374.65,
+      "sql_ms": 284.45,
+      "statements": 3
+    },
+    {
+      "pitcher": 722,
+      "params": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all",
+        "section": "contact_profile"
+      },
+      "bytes": 3739,
+      "request_ms": 1241.57,
+      "sql_ms": 1218.7,
+      "statements": 2
+    }
+  ],
+  "ci": {
+    "writer": {
+      "sha": "a5a6c60e7c1f19e0decad60f1e482f2ec100a923",
+      "passed": 9,
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49094018046"
+    },
+    "operator": {
+      "sha": "560f9608913059e689456fd2fdb761a6e84388e5",
+      "passed": 9,
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49094017981"
+    },
+    "api": {
+      "sha": "6b8714bfca1cc018136afc1c24a2e5e005aa9f7f",
+      "passed": 9,
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49093613183"
+    },
+    "frontend": {
+      "sha": "22fd6b7b167ea318b4fa71bdfbde1b4cdee8f256",
+      "passed": 9,
+      "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/49093614302"
+    },
+    "production-frontend": {
+      "sha": "a9aa7d33d6385f459ab25b9aa4be8421e7a7bd18",
+      "passed": 9,
+      "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/49120286507"
+    },
+    "api-release": {
+      "sha": "6b8714bfca1cc018136afc1c24a2e5e005aa9f7f",
+      "passed": 9,
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49122858724"
+    },
+    "frontend-release": {
+      "sha": "a9aa7d33d6385f459ab25b9aa4be8421e7a7bd18",
+      "passed": 9,
+      "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/49123075600"
+    }
+  },
+  "security": {
+    "relation": [
+      "postgres",
+      "{postgres=arwdDxtm/postgres,baseballos_product_api=r/postgres}",
+      true
+    ],
+    "function": [
+      "postgres",
+      "{postgres=X/postgres,baseballos_v3_projector=X/postgres}",
+      "70456aa7f603dbfe19b0ea078ae14018"
+    ],
+    "effective_roles": [
+      [
+        "anon",
+        false,
+        false,
+        false
+      ],
+      [
+        "authenticated",
+        false,
+        false,
+        false
+      ],
+      [
+        "baseballos_product_api",
+        false,
+        false,
+        false
+      ],
+      [
+        "baseballos_v3_projector",
+        false,
+        false,
+        true
+      ],
+      [
+        "baseballos_v3_publisher",
+        false,
+        false,
+        false
+      ],
+      [
+        "service_role",
+        false,
+        false,
+        false
+      ],
+      [
+        "sync_v3_worker",
+        false,
+        false,
+        false
+      ]
+    ]
+  },
+  "integrity": {
+    "appearances": "Matched live PP-02 inputs and checkpoint revisions 1101 pitchers 63511 rows",
+    "pitches": "Accepted Phase 2 official coverage including all season/competition and field populations reconciled",
+    "held": 40,
+    "publication_chain": "Verified original receipt 35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191 chain length 41 tip 5893 root 5849 edition ('success', 'published', 5893, datetime.date(2026, 10, 28)) account and immutable-publication checksums all match"
+  },
+  "recovery": {
+    "chain": [
+      5893,
+      5892,
+      5891,
+      5890,
+      5889,
+      5888,
+      5887,
+      5886,
+      5885,
+      5884,
+      5883,
+      5882,
+      5881,
+      5880,
+      5879,
+      5878,
+      5877,
+      5876,
+      5875,
+      5874,
+      5873,
+      5872,
+      5871,
+      5870,
+      5869,
+      5868,
+      5867,
+      5866,
+      5865,
+      5864,
+      5863,
+      5862,
+      5861,
+      5860,
+      5859,
+      5858,
+      5857,
+      5856,
+      5855,
+      5854,
+      5849
+    ],
+    "writer": "a5a6c60e7c1f19e0decad60f1e482f2ec100a923",
+    "refresh_by": "2026-12-13T18:02:18.857263+00:00",
+    "calendar_observed_at": "2026-12-13T12:02:19.609077+00:00",
+    "workload_through": "2026-10-28",
+    "clubs": 30
+  }
+}

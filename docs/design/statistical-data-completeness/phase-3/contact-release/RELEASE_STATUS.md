@@ -1,5 +1,7 @@
 # Barrel and situational Performance release
 
+The replacement revisions were subsequently approved and deployed. See the [production closeout](PRODUCTION_CLOSEOUT.md) for final measurements and checks.
+
 ## Production release gate
 
 Production remains on the accepted opponent-statistics release. Hosted test collection rejected the two approved writer-side commits. The new terminal attribution test and the new recovery-pair test each lacked a shard assignment. A rerun of either original commit would reproduce the missing assignment. The new commits register those tests and pin the resulting writer revision in the operator. Neither the writer runtime nor the approved SQL changed. The replacements require founder approval before activation. [Original writer failure](https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49093613028/job/151015467118) · [Original recovery failure](https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/49093613559/job/151015469039)
