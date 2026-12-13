@@ -1277,3 +1277,20 @@ export const getTeamHistoryPitcher = (team, season, pitcherId, options = {}) => 
     ...options,
   })
 )
+
+export const getPitcherHistory = (id, params, options) => request(
+  `/bullpen/pitchers/${encodeURIComponent(id)}/history${buildQuery(params)}`, options,
+)
+export async function downloadPitcherHistory(id, params, signal) {
+  const url = `${BASE}/bullpen/pitchers/${encodeURIComponent(id)}/history.csv`
+  const query = buildQuery(params)
+  const response = params.mode === 'selected'
+    ? await fetch(url, { method: 'POST', body: new URLSearchParams(query), signal })
+    : await fetch(url + query, { signal })
+  if (!response.ok) {
+    throw new Error(response.status === 409
+      ? 'Evidence changed. Refresh the selection before downloading.'
+      : 'CSV download failed.')
+  }
+  return response.blob()
+}

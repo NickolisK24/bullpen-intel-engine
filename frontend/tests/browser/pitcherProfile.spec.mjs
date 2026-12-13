@@ -54,7 +54,7 @@ test('Overview loads once, keeps identity across tab URLs and retrieves archived
   await expect(title).toBeVisible()
   const header = await title.elementHandle()
   const tab = page.getByRole('tab', { name: 'Overview' })
-  await expect(page.getByRole('tab')).toHaveCount(5)
+  await expect(page.getByRole('tab')).toHaveCount(6)
   await expect(page.getByRole('tabpanel')).toContainText('3.00')
   await tab.focus()
   await page.keyboard.press('Enter')
@@ -128,7 +128,7 @@ test('historical context withholds current workload even when a raw availability
   await fixture(page, { ...active, arm_context: { mode: 'historical', data_through: '2026-10-28', days_rest: null },
     freshness: { data_through: '2026-10-28', product_current_date: '2026-12-09', availability_reference_date: '2026-10-29', is_current: false, is_stale: true },
     current_fatigue: null, recent_work: null, public_role_read: null, season_pitch_characteristics: null, performance: null })
-  await page.goto('/pitcher/101?tab=history')
+  await page.goto('/pitcher/101?tab=unknown')
   await expect(page.getByRole('tab', { name: 'Overview' })).toHaveAttribute('aria-selected', 'true')
   await expect(page.getByRole('heading', { name: 'Recorded Bullpen Workload' })).toBeVisible()
   await expect(page.locator('header').filter({ hasText: 'Fixture Reliever' })).toContainText('Withheld')

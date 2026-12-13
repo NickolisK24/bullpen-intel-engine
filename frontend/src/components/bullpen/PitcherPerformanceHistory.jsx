@@ -61,8 +61,8 @@ export function PublicationDays({ days }) {
     </li>)}</ol>
 }
 
-export function PitcherPublicationHistory({ pitcherId, latest }) {
-  const [end, setEnd] = useState(latest || '')
+export function PitcherPublicationHistory({ pitcherId, latest, initialDate = latest }) {
+  const [end, setEnd] = useState(initialDate || '')
   const { data, loading, error, refetch } = useFetch(
     options => end ? getPitcherPublicationHistory(pitcherId, end, options) : null, [pitcherId, end],
   )

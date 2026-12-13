@@ -12,6 +12,7 @@ async function replay(page, id) {
     const u = new URL(route.request().url())
     let key
     if (u.pathname.includes('/fatigue/')) key = 'shell'
+    else if (u.pathname.endsWith('/history')) return route.fulfill({json:{pitcher_id:id,view:'timeline',records:[],n:0}})
     else if (u.pathname.endsWith('appearance-filters')) key = 'filters'
     else if (u.pathname.endsWith('/appearances')) key = 'ledger'
     else key = u.searchParams.get('section') || 'detail'
@@ -33,6 +34,8 @@ test('lazy game log and selected-game evidence, keyboard, and history', async ({
   expect(calls).toEqual(['shell'])
   await page.getByRole('tab', { name: 'Overview' }).focus()
   await page.keyboard.press('End')
+  await expect(page.getByRole('tab', { name: 'History & Evidence' })).toBeFocused()
+  await page.keyboard.press('ArrowLeft')
   await expect(page.getByRole('tab', { name: 'Game Log' })).toBeFocused()
   const row = page.getByRole('button', { name: /2026-10-07/ })
   await expect(row).toBeVisible()
@@ -51,8 +54,12 @@ test('lazy game log and selected-game evidence, keyboard, and history', async ({
   await page.getByRole('heading', { name: 'Plate location', exact: true }).scrollIntoViewIfNeeded()
 
   await page.goBack()
+  await expect(page.getByRole('tab', { name: 'History & Evidence' })).toHaveAttribute('aria-selected', 'true')
+  await page.goBack()
   await expect(page.getByRole('tab', { name: 'Overview' })).toHaveAttribute('aria-selected', 'true')
   expect(await header.evaluate((node) => node.isConnected)).toBe(true)
+  await page.goForward()
+  await expect(page.getByRole('tab', { name: 'History & Evidence' })).toHaveAttribute('aria-selected', 'true')
   await page.goForward()
   await expect(row).toBeVisible()
   expect(calls.filter((k) => k === 'shell')).toHaveLength(1)

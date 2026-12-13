@@ -13,7 +13,7 @@ const modules = [
   { id: 'performance', label: 'Performance', Component: lazy(() => import('./PitcherPerformanceTab')) },
   { id: 'arsenal', label: 'Arsenal', Component: lazy(() => import('./PitcherArsenal')) },
   { id: 'game-log', label: 'Game Log', Component: lazy(() => import('./PitcherGameLog')) },
-  { id: 'history', label: 'History & Evidence' },
+  { id: 'history', label: 'History & Evidence', Component: lazy(() => import('./PitcherHistory')) },
 ]
 const published = modules.filter(module => module.Component)
 
