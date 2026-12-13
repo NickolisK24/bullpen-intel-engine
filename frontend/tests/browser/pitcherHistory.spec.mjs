@@ -33,28 +33,57 @@ const edition = {
     },
   ],
 }
-for (const width of [390, 1440]) {
-  test(`historical selection, deep link and CSV download at ${width}px`, async ({ page }) => {
-    await page.setViewportSize({ width, height: 900 })
-    const requests = []
-    await page.route('**/api/**', async (route) => {
-      const url = new URL(route.request().url())
-      if (url.pathname.endsWith('/fatigue/477')) {
+async function setup(page, width, enabled) {
+  await page.setViewportSize({ width, height: 900 })
+  const requests = []
+  await page.route('**/api/**', async (route) => {
+    const url = new URL(route.request().url())
+    if (url.pathname.endsWith('/fatigue/477')) {
+      return route.fulfill({
+        json: { ...pitcherPayload, pitcher: { id: 477, full_name: 'Spencer Bivens' } },
+      })
+    }
+    if (url.pathname.includes('/477/history')) {
+      requests.push(route.request())
+      if (url.pathname.endsWith('.csv'))
         return route.fulfill({
-          json: { ...pitcherPayload, pitcher: { id: 477, full_name: 'Spencer Bivens' } },
+          contentType: 'text/csv',
+          body: 'record_id\r\n' + edition.records[0].id + '\r\n',
         })
-      }
-      if (url.pathname.includes('/477/history')) {
-        requests.push(route.request())
-        if (url.pathname.endsWith('.csv'))
-          return route.fulfill({
-            contentType: 'text/csv',
-            body: 'record_id\r\n' + edition.records[0].id + '\r\n',
-          })
-        return route.fulfill({ json: url.searchParams.get('view') === 'publications' ? edition : retained })
-      }
-      return route.fulfill({ json: {} })
-    })
+      const view = url.searchParams.get('view') || 'timeline'
+      const data = ['publications', 'timeline', 'evidence'].includes(view) ? edition : retained
+      return route.fulfill({ json: { ...data, exports_enabled: enabled } })
+    }
+    return route.fulfill({ json: {} })
+  })
+  return requests
+}
+
+for (const width of [390, 1440]) {
+  test(`display-only History at ${width}px`, async ({ page }) => {
+    // Even an older API reporting eligible editions must fail closed.
+    const requests = await setup(page, width, width === 390 ? false : undefined)
+    await page.goto('/pitcher/477?tab=history&history_exports_enabled=true')
+    for (const name of [
+      'Timeline',
+      'Career Membership',
+      'Transactions',
+      'Published Intelligence',
+      'Evidence',
+    ]) {
+      if (name !== 'Timeline') await page.getByRole('button', { name, exact: true }).click()
+      await expect(page.getByText('1 matching')).toBeVisible()
+      await expect(page.getByText(/CSV|exportable/i)).toHaveCount(0)
+      await expect(page.locator('input[aria-label^="Select "], a[download]')).toHaveCount(0)
+      await expect(page.getByRole('columnheader', { name: 'Select' })).toHaveCount(0)
+      await expect(page.getByLabel('Search records')).toBeVisible()
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    }
+    expect(requests.some((r) => r.url().includes('.csv'))).toBe(false)
+  })
+
+  test(`historical selection, deep link and CSV download at ${width}px`, async ({ page }) => {
+    const requests = await setup(page, width, true)
     await page.goto('/pitcher/477')
     await expect(page.getByRole('tab', { name: 'History & Evidence' })).toBeVisible()
     expect(requests).toHaveLength(0)

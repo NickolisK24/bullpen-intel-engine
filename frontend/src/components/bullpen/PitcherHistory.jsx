@@ -209,6 +209,7 @@ export default function PitcherHistory({ pitcherId }) {
     setSelected({ token: data.selection, ids: ids.includes(id) ? ids.filter((v) => v !== id) : [...ids, id] })
   }
   async function download() {
+    if (!exportView || !downloadable) return
     const ctl = new AbortController()
     controller.current = ctl
     setBusy(true)
@@ -249,11 +250,11 @@ export default function PitcherHistory({ pitcherId }) {
   const page = Number(query.page || 1)
   const [membershipTable, setMembershipTable] = useState(false)
   const chronology = view === 'timeline' || (view === 'membership' && !membershipTable)
-  const exportView = ['timeline', 'evidence', 'publications'].includes(view)
+  const exportView = data?.exports_enabled === true && ['timeline', 'evidence', 'publications'].includes(view)
   const eligibleOnPage = (data?.records || []).filter((row) => row.family === 'Publication').length
   const downloadable = mode === 'selected' ? ids.length : mode === 'page' ? eligibleOnPage : data?.exportable
   function choice(row) {
-    if (row.family !== 'Publication') return null
+    if (!exportView || row.family !== 'Publication') return null
     return (
       <input
         type="checkbox"
@@ -469,11 +470,12 @@ export default function PitcherHistory({ pitcherId }) {
       ) : (
         data && (
           <div className={panel}>
-            <p className="mb-2 text-xs text-chalk300">
-              {exportView
-                ? 'CSV includes BaseballOS editions and published reads only. Club IDs and provider facts are excluded.'
-                : 'CSV unavailable for roster and transaction evidence while redistribution rights are under review.'}
-            </p>
+            {exportView && (
+              <p className="mb-2 text-xs text-chalk300">
+                CSV includes BaseballOS editions and published reads only. Club IDs and provider facts are
+                excluded.
+              </p>
+            )}
             <div className="flex flex-wrap items-end justify-between gap-2">
               <p className="text-sm">
                 {data.n} matching
@@ -503,10 +505,11 @@ export default function PitcherHistory({ pitcherId }) {
               )}
             </div>
             <p aria-live="polite" className="text-xs">
-              {message ||
-                (ids.length === 200
-                  ? '200 records selected. Use all matching editions for a larger export.'
-                  : '')}
+              {exportView &&
+                (message ||
+                  (ids.length === 200
+                    ? '200 records selected. Use all matching editions for a larger export.'
+                    : ''))}
             </p>
             {view === 'membership' && (
               <div className="my-2 flex gap-1">
