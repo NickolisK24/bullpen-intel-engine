@@ -1,0 +1,685 @@
+[
+  {
+    "pitcher": 445926,
+    "params": {
+      "scope": "all",
+      "competition": "regular",
+      "season": 2024,
+      "metric": "babip",
+      "split": "competition",
+      "team_id": 144
+    },
+    "appearances": 46,
+    "baseline": {
+      "avg": {
+        "covered": 46,
+        "denominator": 241,
+        "numerator": 60,
+        "value": "0.249"
+      },
+      "babip": {
+        "covered": 46,
+        "denominator": 178,
+        "numerator": 50,
+        "value": "0.281"
+      },
+      "doubles": {
+        "covered": 46,
+        "value": 11
+      },
+      "estimated_lob": {
+        "covered": 46,
+        "denominator": 330,
+        "numerator": 265,
+        "value": "80.3"
+      },
+      "extraBaseHits": {
+        "covered": 46,
+        "value": 22
+      },
+      "hr_per_bf": {
+        "covered": 46,
+        "denominator": 264,
+        "numerator": 10,
+        "value": "3.8"
+      },
+      "obp": {
+        "covered": 46,
+        "denominator": 263,
+        "numerator": 80,
+        "value": "0.304"
+      },
+      "ops": {
+        "covered": 46,
+        "value": "0.732"
+      },
+      "singles": {
+        "covered": 46,
+        "value": 38
+      },
+      "slg": {
+        "covered": 46,
+        "denominator": 241,
+        "numerator": 103,
+        "value": "0.427"
+      },
+      "totalBases": {
+        "covered": 46,
+        "value": 103
+      },
+      "triples": {
+        "covered": 46,
+        "value": 1
+      }
+    },
+    "recent": {
+      "avg": {
+        "covered": 5,
+        "denominator": 28,
+        "numerator": 6,
+        "value": "0.214"
+      },
+      "babip": {
+        "covered": 5,
+        "denominator": 22,
+        "numerator": 6,
+        "value": "0.273"
+      },
+      "doubles": {
+        "covered": 5,
+        "value": 3
+      },
+      "estimated_lob": {
+        "covered": 5,
+        "denominator": 30,
+        "numerator": 20,
+        "value": "66.7"
+      },
+      "extraBaseHits": {
+        "covered": 5,
+        "value": 3
+      },
+      "hr_per_bf": {
+        "covered": 5,
+        "denominator": 28,
+        "numerator": 0,
+        "value": "0.0"
+      },
+      "obp": {
+        "covered": 5,
+        "denominator": 28,
+        "numerator": 6,
+        "value": "0.214"
+      },
+      "ops": {
+        "covered": 5,
+        "value": "0.536"
+      },
+      "singles": {
+        "covered": 5,
+        "value": 3
+      },
+      "slg": {
+        "covered": 5,
+        "denominator": 28,
+        "numerator": 9,
+        "value": "0.321"
+      },
+      "totalBases": {
+        "covered": 5,
+        "value": 9
+      },
+      "triples": {
+        "covered": 5,
+        "value": 0
+      }
+    },
+    "rolling_points": 42
+  },
+  {
+    "pitcher": 621112,
+    "params": {
+      "scope": "all",
+      "competition": "regular",
+      "season": 2025,
+      "metric": "babip",
+      "split": "competition",
+      "team_id": 121
+    },
+    "appearances": 7,
+    "baseline": {
+      "avg": {
+        "covered": 7,
+        "denominator": 98,
+        "numerator": 31,
+        "value": "0.316"
+      },
+      "babip": {
+        "covered": 7,
+        "denominator": 80,
+        "numerator": 28,
+        "value": "0.350"
+      },
+      "doubles": {
+        "covered": 7,
+        "value": 5
+      },
+      "estimated_lob": {
+        "covered": 7,
+        "denominator": 179,
+        "numerator": 105,
+        "value": "58.7"
+      },
+      "extraBaseHits": {
+        "covered": 7,
+        "value": 11
+      },
+      "hr_per_bf": {
+        "covered": 7,
+        "denominator": 110,
+        "numerator": 3,
+        "value": "2.7"
+      },
+      "obp": {
+        "covered": 7,
+        "denominator": 110,
+        "numerator": 40,
+        "value": "0.364"
+      },
+      "ops": {
+        "covered": 7,
+        "value": "0.884"
+      },
+      "singles": {
+        "covered": 7,
+        "value": 20
+      },
+      "slg": {
+        "covered": 7,
+        "denominator": 98,
+        "numerator": 51,
+        "value": "0.520"
+      },
+      "totalBases": {
+        "covered": 7,
+        "value": 51
+      },
+      "triples": {
+        "covered": 7,
+        "value": 3
+      }
+    },
+    "recent": {
+      "avg": {
+        "covered": 5,
+        "denominator": 62,
+        "numerator": 21,
+        "value": "0.339"
+      },
+      "babip": {
+        "covered": 5,
+        "denominator": 50,
+        "numerator": 18,
+        "value": "0.360"
+      },
+      "doubles": {
+        "covered": 5,
+        "value": 2
+      },
+      "estimated_lob": {
+        "covered": 5,
+        "denominator": 119,
+        "numerator": 60,
+        "value": "50.4"
+      },
+      "extraBaseHits": {
+        "covered": 5,
+        "value": 7
+      },
+      "hr_per_bf": {
+        "covered": 5,
+        "denominator": 72,
+        "numerator": 3,
+        "value": "4.2"
+      },
+      "obp": {
+        "covered": 5,
+        "denominator": 72,
+        "numerator": 28,
+        "value": "0.389"
+      },
+      "ops": {
+        "covered": 5,
+        "value": "0.970"
+      },
+      "singles": {
+        "covered": 5,
+        "value": 14
+      },
+      "slg": {
+        "covered": 5,
+        "denominator": 62,
+        "numerator": 36,
+        "value": "0.581"
+      },
+      "totalBases": {
+        "covered": 5,
+        "value": 36
+      },
+      "triples": {
+        "covered": 5,
+        "value": 2
+      }
+    },
+    "rolling_points": 3
+  },
+  {
+    "pitcher": 621112,
+    "params": {
+      "scope": "all",
+      "competition": "regular",
+      "season": 2025,
+      "metric": "babip",
+      "split": "competition",
+      "team_id": 147
+    },
+    "appearances": 8,
+    "baseline": {
+      "avg": {
+        "covered": 8,
+        "denominator": 61,
+        "numerator": 16,
+        "value": "0.262"
+      },
+      "babip": {
+        "covered": 8,
+        "denominator": 42,
+        "numerator": 13,
+        "value": "0.310"
+      },
+      "doubles": {
+        "covered": 8,
+        "value": 2
+      },
+      "estimated_lob": {
+        "covered": 8,
+        "denominator": 79,
+        "numerator": 50,
+        "value": "63.3"
+      },
+      "extraBaseHits": {
+        "covered": 8,
+        "value": 6
+      },
+      "hr_per_bf": {
+        "covered": 8,
+        "denominator": 65,
+        "numerator": 3,
+        "value": "4.6"
+      },
+      "obp": {
+        "covered": 8,
+        "denominator": 65,
+        "numerator": 20,
+        "value": "0.308"
+      },
+      "ops": {
+        "covered": 8,
+        "value": "0.783"
+      },
+      "singles": {
+        "covered": 8,
+        "value": 10
+      },
+      "slg": {
+        "covered": 8,
+        "denominator": 61,
+        "numerator": 29,
+        "value": "0.475"
+      },
+      "totalBases": {
+        "covered": 8,
+        "value": 29
+      },
+      "triples": {
+        "covered": 8,
+        "value": 1
+      }
+    },
+    "recent": {
+      "avg": {
+        "covered": 5,
+        "denominator": 30,
+        "numerator": 5,
+        "value": "0.167"
+      },
+      "babip": {
+        "covered": 5,
+        "denominator": 19,
+        "numerator": 4,
+        "value": "0.211"
+      },
+      "doubles": {
+        "covered": 5,
+        "value": 0
+      },
+      "estimated_lob": {
+        "covered": 5,
+        "denominator": 28,
+        "numerator": 25,
+        "value": "89.3"
+      },
+      "extraBaseHits": {
+        "covered": 5,
+        "value": 1
+      },
+      "hr_per_bf": {
+        "covered": 5,
+        "denominator": 32,
+        "numerator": 1,
+        "value": "3.1"
+      },
+      "obp": {
+        "covered": 5,
+        "denominator": 32,
+        "numerator": 7,
+        "value": "0.219"
+      },
+      "ops": {
+        "covered": 5,
+        "value": "0.485"
+      },
+      "singles": {
+        "covered": 5,
+        "value": 4
+      },
+      "slg": {
+        "covered": 5,
+        "denominator": 30,
+        "numerator": 8,
+        "value": "0.267"
+      },
+      "totalBases": {
+        "covered": 5,
+        "value": 8
+      },
+      "triples": {
+        "covered": 5,
+        "value": 0
+      }
+    },
+    "rolling_points": 4
+  },
+  {
+    "pitcher": 571510,
+    "params": {
+      "scope": "all",
+      "competition": "postseason",
+      "season": 2024,
+      "metric": "babip",
+      "split": "competition"
+    },
+    "appearances": 3,
+    "baseline": {
+      "avg": {
+        "covered": 3,
+        "denominator": 40,
+        "numerator": 7,
+        "value": "0.175"
+      },
+      "babip": {
+        "covered": 3,
+        "denominator": 26,
+        "numerator": 7,
+        "value": "0.269"
+      },
+      "doubles": {
+        "covered": 3,
+        "value": 3
+      },
+      "estimated_lob": {
+        "covered": 3,
+        "denominator": 70,
+        "numerator": 65,
+        "value": "92.9"
+      },
+      "extraBaseHits": {
+        "covered": 3,
+        "value": 3
+      },
+      "hr_per_bf": {
+        "covered": 3,
+        "denominator": 47,
+        "numerator": 0,
+        "value": "0.0"
+      },
+      "obp": {
+        "covered": 3,
+        "denominator": 47,
+        "numerator": 14,
+        "value": "0.298"
+      },
+      "ops": {
+        "covered": 3,
+        "value": "0.548"
+      },
+      "singles": {
+        "covered": 3,
+        "value": 4
+      },
+      "slg": {
+        "covered": 3,
+        "denominator": 40,
+        "numerator": 10,
+        "value": "0.250"
+      },
+      "totalBases": {
+        "covered": 3,
+        "value": 10
+      },
+      "triples": {
+        "covered": 3,
+        "value": 0
+      }
+    },
+    "recent": {
+      "avg": {
+        "covered": 3,
+        "denominator": 40,
+        "numerator": 7,
+        "value": "0.175"
+      },
+      "babip": {
+        "covered": 3,
+        "denominator": 26,
+        "numerator": 7,
+        "value": "0.269"
+      },
+      "doubles": {
+        "covered": 3,
+        "value": 3
+      },
+      "estimated_lob": {
+        "covered": 3,
+        "denominator": 70,
+        "numerator": 65,
+        "value": "92.9"
+      },
+      "extraBaseHits": {
+        "covered": 3,
+        "value": 3
+      },
+      "hr_per_bf": {
+        "covered": 3,
+        "denominator": 47,
+        "numerator": 0,
+        "value": "0.0"
+      },
+      "obp": {
+        "covered": 3,
+        "denominator": 47,
+        "numerator": 14,
+        "value": "0.298"
+      },
+      "ops": {
+        "covered": 3,
+        "value": "0.548"
+      },
+      "singles": {
+        "covered": 3,
+        "value": 4
+      },
+      "slg": {
+        "covered": 3,
+        "denominator": 40,
+        "numerator": 10,
+        "value": "0.250"
+      },
+      "totalBases": {
+        "covered": 3,
+        "value": 10
+      },
+      "triples": {
+        "covered": 3,
+        "value": 0
+      }
+    },
+    "rolling_points": 0
+  },
+  {
+    "pitcher": 621112,
+    "params": {
+      "scope": "all",
+      "competition": "competitive",
+      "season": 2026,
+      "metric": "babip",
+      "split": "competition"
+    },
+    "appearances": 66,
+    "baseline": {
+      "avg": {
+        "covered": 66,
+        "denominator": 320,
+        "numerator": 60,
+        "value": "0.188"
+      },
+      "babip": {
+        "covered": 66,
+        "denominator": 244,
+        "numerator": 53,
+        "value": "0.217"
+      },
+      "doubles": {
+        "covered": 66,
+        "value": 9
+      },
+      "estimated_lob": {
+        "covered": 66,
+        "denominator": 426,
+        "numerator": 380,
+        "value": "89.2"
+      },
+      "extraBaseHits": {
+        "covered": 66,
+        "value": 16
+      },
+      "hr_per_bf": {
+        "covered": 66,
+        "denominator": 355,
+        "numerator": 7,
+        "value": "2.0"
+      },
+      "obp": {
+        "covered": 66,
+        "denominator": 355,
+        "numerator": 95,
+        "value": "0.268"
+      },
+      "ops": {
+        "covered": 66,
+        "value": "0.549"
+      },
+      "singles": {
+        "covered": 66,
+        "value": 44
+      },
+      "slg": {
+        "covered": 66,
+        "denominator": 320,
+        "numerator": 90,
+        "value": "0.281"
+      },
+      "totalBases": {
+        "covered": 66,
+        "value": 90
+      },
+      "triples": {
+        "covered": 66,
+        "value": 0
+      }
+    },
+    "recent": {
+      "avg": {
+        "covered": 5,
+        "denominator": 23,
+        "numerator": 2,
+        "value": "0.087"
+      },
+      "babip": {
+        "covered": 5,
+        "denominator": 22,
+        "numerator": 2,
+        "value": "0.091"
+      },
+      "doubles": {
+        "covered": 5,
+        "value": 1
+      },
+      "estimated_lob": {
+        "covered": 5,
+        "denominator": 20,
+        "numerator": 15,
+        "value": "75.0"
+      },
+      "extraBaseHits": {
+        "covered": 5,
+        "value": 1
+      },
+      "hr_per_bf": {
+        "covered": 5,
+        "denominator": 25,
+        "numerator": 0,
+        "value": "0.0"
+      },
+      "obp": {
+        "covered": 5,
+        "denominator": 25,
+        "numerator": 4,
+        "value": "0.160"
+      },
+      "ops": {
+        "covered": 5,
+        "value": "0.290"
+      },
+      "singles": {
+        "covered": 5,
+        "value": 1
+      },
+      "slg": {
+        "covered": 5,
+        "denominator": 23,
+        "numerator": 3,
+        "value": "0.130"
+      },
+      "totalBases": {
+        "covered": 5,
+        "value": 3
+      },
+      "triples": {
+        "covered": 5,
+        "value": 0
+      }
+    },
+    "rolling_points": 62
+  }
+]

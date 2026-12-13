@@ -1,0 +1,292 @@
+{
+  "before": {
+    "acl": [
+      [
+        "sync_v3_control.individual_stat_counts(jsonb)",
+        16384,
+        "{postgres=X/postgres}"
+      ],
+      [
+        "sync_v3_control.refresh_individual_stat_scope(text,jsonb)",
+        16384,
+        "{postgres=X/postgres}"
+      ]
+    ],
+    "usage": [
+      "218480640",
+      "21586482867",
+      "16/EB006638"
+    ],
+    "scopes": 11575,
+    "v2": 0
+  },
+  "after": {
+    "usage": [
+      "247422976",
+      "21615425203",
+      "16/EF7AEE00"
+    ],
+    "scopes": 11575,
+    "acl": [
+      [
+        "sync_v3_control.individual_stat_counts(jsonb)",
+        16384,
+        "{postgres=X/postgres}"
+      ],
+      [
+        "sync_v3_control.refresh_individual_stat_scope(text,jsonb)",
+        16384,
+        "{postgres=X/postgres}"
+      ]
+    ]
+  },
+  "tracking": {
+    "dates": 372,
+    "slate": {
+      "rows": 1321088,
+      "in_play": 231296,
+      "stance": 1321088,
+      "before_count": 1321088,
+      "zone": 1320551,
+      "bottom": 1320551,
+      "top_height": 1320551,
+      "release_x": 1320549,
+      "release_z": 1320549,
+      "spin_axis": 1316239,
+      "in_play_ev": 230451
+    },
+    "selected": {
+      "rows": 1260857,
+      "in_play": 220363,
+      "stance": 1260857,
+      "before_count": 1260857,
+      "zone": 1260330,
+      "bottom": 1260330,
+      "top_height": 1260330,
+      "release_x": 1260328,
+      "release_z": 1260328,
+      "spin_axis": 1256146,
+      "in_play_ev": 219550
+    },
+    "selected_games": 4508,
+    "selected_appearances": 36551
+  },
+  "physical_disk_gb": {
+    "provisioned": 32,
+    "before_used": 21.35,
+    "after_used": 21.37
+  },
+  "proofs": {
+    "signatures.log": "Matched live PP-02 inputs and checkpoint revisions 1101 pitchers 63511 rows",
+    "source-parity.log": "Compared 11577 reviewed payload hashes; differences 0 []",
+    "pitch-coverage.log": "Accepted Phase 2 official coverage including all season/competition and field populations reconciled",
+    "holds.log": "40",
+    "health-after.txt": "Verified original receipt 35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191 chain length 40 tip 5892 root 5849 edition ('success', 'published', 5892, datetime.date(2026, 10, 28)) account and immutable-publication checksums all match",
+    "security.txt": "('v3', 'aa825646130c97968c37dd92319d2961ac57ae84')\nRLS (True, False)\nFunction ACL [('baseballos_v3_projector', 'EXECUTE'), ('postgres', 'EXECUTE')]\nEffective execute [('baseballos_v3_projector',), ('postgres',), ('supabase_admin',)]\nAPI private schema/table and projection writes (False, False, False, False)\nRows, heap and supporting storage, indexes, total bytes (1321088, 220864512, 38584320, 259448832)",
+    "live-http.log": "1434 regular 200 11089 1.239\n722 regular 200 6456 1.315\n722 regular 200 6551 0.212\n124 postseason 200 6091 0.185\n722 competitive 200 15138 0.515",
+    "browser-live.log": "1440 [\n  'page-view',\n  '1434',\n  'page-view',\n  'appearance-filters',\n  'performance',\n  'arsenal'\n]\n390 [\n  'page-view',\n  '1434',\n  'page-view',\n  'appearance-filters',\n  'performance',\n  'arsenal'\n]"
+  },
+  "signed_recovery": {
+    "chain": [
+      5892,
+      5891,
+      5890,
+      5889,
+      5888,
+      5887,
+      5886,
+      5885,
+      5884,
+      5883,
+      5882,
+      5881,
+      5880,
+      5879,
+      5878,
+      5877,
+      5876,
+      5875,
+      5874,
+      5873,
+      5872,
+      5871,
+      5870,
+      5869,
+      5868,
+      5867,
+      5866,
+      5865,
+      5864,
+      5863,
+      5862,
+      5861,
+      5860,
+      5859,
+      5858,
+      5857,
+      5856,
+      5855,
+      5854,
+      5849
+    ],
+    "writer": "aa825646130c97968c37dd92319d2961ac57ae84",
+    "refresh_by": "2026-12-13T12:46:13.540980+00:00",
+    "calendar_observed_at": "2026-12-13T06:46:14.034755+00:00",
+    "workload_through": "2026-10-28",
+    "clubs": 30
+  },
+  "plans": [
+    {
+      "ms": 35.803,
+      "planning_ms": 5.781
+    },
+    {
+      "ms": 5.102,
+      "planning_ms": 0.608
+    },
+    {
+      "ms": 754.825,
+      "planning_ms": 9.151
+    }
+  ],
+  "profile_compatibility": [
+    {
+      "width": 1440,
+      "engine": "chromium",
+      "overview": [
+        [
+          "/api/traffic/page-view",
+          null
+        ],
+        [
+          "/api/bullpen/fatigue/1434",
+          null
+        ]
+      ],
+      "initial": [
+        [
+          "/api/bullpen/pitchers/1434/arsenal",
+          null
+        ]
+      ],
+      "expanded": 1
+    },
+    {
+      "width": 390,
+      "engine": "webkit",
+      "overview": [
+        [
+          "/api/traffic/page-view",
+          null
+        ],
+        [
+          "/api/bullpen/fatigue/1434",
+          null
+        ]
+      ],
+      "initial": [
+        [
+          "/api/bullpen/pitchers/1434/arsenal",
+          null
+        ]
+      ],
+      "expanded": 1
+    }
+  ],
+  "live_exclusions": [
+    {
+      "mlb": 547973,
+      "day": "2024-04-22",
+      "reason": "refused box",
+      "appearances": 1,
+      "avg": {
+        "covered": 0,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "hr_per_bf": {
+        "covered": 0,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      }
+    },
+    {
+      "mlb": 694346,
+      "day": "2026-09-23",
+      "reason": "AB accounting difference",
+      "appearances": 1,
+      "avg": {
+        "covered": 0,
+        "denominator": null,
+        "numerator": null,
+        "value": null
+      },
+      "hr_per_bf": {
+        "covered": 1,
+        "denominator": 24,
+        "numerator": 0,
+        "value": "0.0"
+      }
+    }
+  ],
+  "hosted_ci": {
+    "49086574187": {
+      "commit": "8ccd1a9c69f176b4d2a0f9cacfd2d1679e156d5a",
+      "passed_jobs": [
+        "dependency-audit",
+        "backend-postgres-tests (shard 3/4)",
+        "backend-collection-accounting",
+        "backend-postgres-tests (shard 1/4)",
+        "browser-quality",
+        "backend-postgres-tests (shard 2/4)",
+        "postgres-migrations",
+        "backend-postgres-tests (shard 4/4)",
+        "frontend-tests"
+      ]
+    },
+    "49086582710": {
+      "commit": "583518d5b7962acf81d37a1a69bb6c61fe421f3c",
+      "passed_jobs": [
+        "postgres-migrations",
+        "backend-postgres-tests (shard 1/4)",
+        "frontend-tests",
+        "browser-quality",
+        "backend-collection-accounting",
+        "backend-postgres-tests (shard 3/4)",
+        "backend-postgres-tests (shard 2/4)",
+        "backend-postgres-tests (shard 4/4)",
+        "dependency-audit"
+      ]
+    },
+    "49089237004": {
+      "commit": "8ccd1a9c69f176b4d2a0f9cacfd2d1679e156d5a",
+      "passed_jobs": [
+        "backend-collection-accounting",
+        "dependency-audit",
+        "frontend-tests",
+        "backend-postgres-tests (shard 2/4)",
+        "browser-quality",
+        "backend-postgres-tests (shard 1/4)",
+        "backend-postgres-tests (shard 4/4)",
+        "backend-postgres-tests (shard 3/4)",
+        "postgres-migrations"
+      ]
+    },
+    "49089444146": {
+      "commit": "583518d5b7962acf81d37a1a69bb6c61fe421f3c",
+      "passed_jobs": [
+        "frontend-tests",
+        "backend-postgres-tests (shard 4/4)",
+        "backend-postgres-tests (shard 3/4)",
+        "postgres-migrations",
+        "browser-quality",
+        "backend-postgres-tests (shard 2/4)",
+        "dependency-audit",
+        "backend-postgres-tests (shard 1/4)",
+        "backend-collection-accounting"
+      ]
+    }
+  }
+}

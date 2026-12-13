@@ -1,0 +1,204 @@
+[
+  {
+    "pid": 1434,
+    "params": {
+      "scope": "all",
+      "season": 2024,
+      "competition": "regular",
+      "section": "contact_profile",
+      "team_id": 144
+    },
+    "coverage": {
+      "appearances": 46,
+      "complete_sequences": 46,
+      "first": "2024-03-30",
+      "last": "2024-09-17",
+      "official_known": 46,
+      "official_pitches": 1044,
+      "qualified_pitches": 1044
+    },
+    "trajectory": {
+      "counts": {
+        "fly_ball": 52,
+        "ground_ball": 81,
+        "line_drive": 49,
+        "popup": 6
+      },
+      "ground_to_fly": 1.5576923076923077,
+      "known": 188,
+      "percentages": {
+        "fly_ball": 27.659574468085108,
+        "ground_ball": 43.08510638297872,
+        "line_drive": 26.06382978723404,
+        "popup": 3.1914893617021276
+      },
+      "unknown": 1
+    },
+    "batted": {
+      "angle_n": 188,
+      "exit_mph": 87.0904255319149,
+      "exit_n": 188,
+      "in_play": 189,
+      "launch_degrees": 10.7393617021277
+    },
+    "hard_hit": {
+      "denominator": 125,
+      "numerator": 45,
+      "percent": 36.0,
+      "unresolved": 0
+    },
+    "bytes": 1082,
+    "milliseconds": 1762.26
+  },
+  {
+    "pid": 124,
+    "params": {
+      "scope": "all",
+      "season": 2024,
+      "competition": "postseason",
+      "section": "contact_profile"
+    },
+    "coverage": {
+      "appearances": 3,
+      "complete_sequences": 3,
+      "first": "2024-10-07",
+      "last": "2024-10-17",
+      "official_known": 3,
+      "official_pitches": 180,
+      "qualified_pitches": 180
+    },
+    "trajectory": {
+      "counts": {
+        "fly_ball": 8,
+        "ground_ball": 12,
+        "line_drive": 6,
+        "popup": 0
+      },
+      "ground_to_fly": 1.5,
+      "known": 26,
+      "percentages": {
+        "fly_ball": 30.76923076923077,
+        "ground_ball": 46.15384615384615,
+        "line_drive": 23.076923076923077,
+        "popup": 0.0
+      },
+      "unknown": 0
+    },
+    "batted": {
+      "angle_n": 26,
+      "exit_mph": 86.9961538461539,
+      "exit_n": 26,
+      "in_play": 26,
+      "launch_degrees": 13.4230769230769
+    },
+    "hard_hit": {
+      "denominator": 26,
+      "numerator": 8,
+      "percent": 30.76923076923077,
+      "unresolved": 0
+    },
+    "bytes": 1055,
+    "milliseconds": 907.34
+  },
+  {
+    "pid": 722,
+    "params": {
+      "scope": "all",
+      "season": 2025,
+      "competition": "regular",
+      "section": "contact_profile",
+      "team_id": 147
+    },
+    "coverage": {
+      "appearances": 8,
+      "complete_sequences": 8,
+      "first": "2025-08-23",
+      "last": "2025-09-27",
+      "official_known": 8,
+      "official_pitches": 242,
+      "qualified_pitches": 242
+    },
+    "trajectory": {
+      "counts": {
+        "fly_ball": 8,
+        "ground_ball": 22,
+        "line_drive": 10,
+        "popup": 5
+      },
+      "ground_to_fly": 2.75,
+      "known": 45,
+      "percentages": {
+        "fly_ball": 17.77777777777778,
+        "ground_ball": 48.888888888888886,
+        "line_drive": 22.22222222222222,
+        "popup": 11.11111111111111
+      },
+      "unknown": 0
+    },
+    "batted": {
+      "angle_n": 45,
+      "exit_mph": 86.2355555555555,
+      "exit_n": 45,
+      "in_play": 45,
+      "launch_degrees": 12.5777777777778
+    },
+    "hard_hit": {
+      "denominator": 45,
+      "numerator": 16,
+      "percent": 35.55555555555556,
+      "unresolved": 0
+    },
+    "bytes": 1068,
+    "milliseconds": 978.52
+  },
+  {
+    "pid": 722,
+    "params": {
+      "scope": "all",
+      "season": 2026,
+      "competition": "competitive",
+      "section": "contact_profile"
+    },
+    "coverage": {
+      "appearances": 66,
+      "complete_sequences": 64,
+      "first": "2026-03-30",
+      "last": "2026-10-07",
+      "official_known": 66,
+      "official_pitches": 1300,
+      "qualified_pitches": 1267
+    },
+    "trajectory": {
+      "counts": {
+        "fly_ball": 50,
+        "ground_ball": 133,
+        "line_drive": 47,
+        "popup": 15
+      },
+      "ground_to_fly": 2.66,
+      "known": 245,
+      "percentages": {
+        "fly_ball": 20.408163265306122,
+        "ground_ball": 54.285714285714285,
+        "line_drive": 19.183673469387756,
+        "popup": 6.122448979591836
+      },
+      "unknown": 1
+    },
+    "batted": {
+      "angle_n": 245,
+      "exit_mph": 86.4036734693877,
+      "exit_n": 245,
+      "in_play": 246,
+      "launch_degrees": 6.71836734693878
+    },
+    "hard_hit": {
+      "denominator": 115,
+      "numerator": 37,
+      "percent": 32.17391304347826,
+      "unresolved": 0
+    },
+    "bytes": 1088,
+    "milliseconds": 1676.87
+  }
+]

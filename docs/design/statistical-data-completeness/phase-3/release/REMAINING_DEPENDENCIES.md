@@ -1,0 +1,29 @@
+# Remaining Phase 3 decisions
+
+## Seasonal references
+
+The four rows below are reference observations for founder review. All apply to MLB regular seasons. FanGraphs publishes HR/FB to one decimal percentage point in the league table. Obtain the underlying league HR and compatible FB counts for reproducible xFIP. Reference provenance and revision must participate in selection identity before any metric using these values is released. [FanGraphs Guts](https://www.fangraphs.com/tools/guts?type=cn) · [League batted-ball table](https://www.fangraphs.com/leaders/major-league?pos=all&stats=pit&lg=all&qual=0&type=2&season=2026&month=0&season1=2023&ind=1&team=0%2Css)
+
+| Season | cFIP | HR/FB | uBB | HBP | 1B | 2B | 3B | HR |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2023 | 3.255 | 12.7% | .696 | .726 | .883 | 1.244 | 1.569 | 2.004 |
+| 2024 | 3.166 | 11.6% | .689 | .720 | .882 | 1.254 | 1.590 | 2.050 |
+| 2025 | 3.135 | 11.9% | .691 | .722 | .882 | 1.252 | 1.584 | 2.037 |
+| 2026 | 3.100 | 11.6% | .698 | .729 | .890 | 1.261 | 1.596 | 2.049 |
+
+| Metric | Smallest actionable dependency | Supported scope after qualification |
+|---|---|---|
+| FIP | One versioned four-season reference with authorized product use. Check pooled 13 HR + 3 (BB + HBP) − 2 K over outs/3 plus cFIP against an identical publisher sample with an intentional walk. Use the same walk convention for the calibration and pitcher. | Same-season regular appearances with complete inputs. Postseason and mixed competition need a separately approved reference policy. |
+| wOBA allowed | Same four rows. Pool weighted uBB, HBP, singles, doubles, triples and HR over AB + BB − IBB + SF + HBP. Audit explicit IBB, SF, interference and hits by type. Retained Savant event weights require separate PA-level binding and provider-specific denominator verification. | Same-season regular appearances with qualified components. |
+| xFIP | Four additional league HR/FB reference rows, preferably integer components, plus compatible pitcher fly-ball counts for the selected sample. FanGraphs includes HR in batted-ball classifications and infield flies within fly balls. MLB air outs or trajectory labels alone do not reproduce its population. | Withhold filtered xFIP until compatible fly-ball counts exist at the requested scope. |
+| xBA allowed | Official pitcher-season expected-statistic row with documented PA eligibility, revision and product use. Retained expected contact values cover 227,050 of 231,296 in-play observations across 372 reviewed daily captures. | Published player and season only unless all eligible outcomes and the exact method qualify at finer grain. |
+| xwOBA allowed | Same official seasonal resource. Retained expected contact values cover 229,451 of those in-play observations. A PA-level reconstruction also requires compatible non-contact outcomes, denominators and weights. | Published scope only. |
+| Official xERA | Include the official xERA column in the same pitcher-season retrieval, with provider model version or observation revision. | Published scope only. No conversion from filtered xwOBA. |
+| Barrel rate | Retained official Savant class 6. Validate each eligible in-play pitch, field receipt, revision and missing class. Extend the existing bounded product projection for this single field under separate review. | Eligible classified batted balls. Source class present for 230,449 of 231,296 retained in-play observations. Selection-specific counts require receipt and identity qualification. |
+| PA situational splits | Join one credited official outcome per PA to the terminal event, participant, stance and receipt. Existing data supports unambiguous subsets. Review inherited counts, participant changes, non-pitch endings, ambiguous official credit, and the 40 held outcomes before public delivery. | Eligible PA subset with represented and withheld counts. Pitch-type attribution must use the terminal pitch. |
+
+FanGraphs terms §11 restrict commercial exploitation of its service. Secure written confirmation covering the intended reference ingestion, storage and display of derived metrics. MLB/Savant permissions and product scope need confirmation for a new leaderboard integration. No third-party license price or incremental billing was established. Four normalized seasonal reference rows with provenance should require under 10 KB. Expected-statistic retrieval, if approved, should use the four pitcher-season leaderboards and deduplicate xBA, xwOBA and xERA within each. No new historical game or pitch requests are proposed. [FanGraphs terms](https://www.fangraphs.com/about/terms-of-service) · [MLB terms](https://www.mlb.com/official-information/terms-of-use) · [Expected statistics](https://baseballsavant.mlb.com/leaderboard/expected_statistics)
+
+## Isolated retained evidence
+
+The isolated October 12 postseason control used a qualified receipt, its exact daily source digest, its official pitch fingerprint and its projected event revisions. Game 775326 had 313 official throws and 43 classified batted balls, including four provider-classified barrels (9.30%). The terminal-event control agreed on 77 of 78 PA outcomes across both sources, the stored official play and the terminal participant and pitch classification. Each accepted outcome counted once. At-bat index 23 ended in an automatic intentional walk and supplied no thrown terminal pitch. A control withholding at-bat index 0 reduced credited outcomes to 76 while preserving the four barrels. The refused-source clone withdrew the daily classification sample. The machine-readable result includes every credited stance, pitch type and outcome cell. This isolated game establishes feasibility. General release requires the field binding and attribution checks above. [Savant field definitions](https://baseballsavant.mlb.com/csv-docs)
