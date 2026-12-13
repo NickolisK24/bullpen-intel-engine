@@ -2,6 +2,7 @@ import { useCallback, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { useFetch } from '../../hooks/useFetch'
 import { getTonightV1 } from '../../utils/api'
+import OffseasonHome from './OffseasonHome'
 import FeaturedGames from './FeaturedGames'
 import LeadDevelopment from './LeadDevelopment'
 import LeagueChanges from './LeagueChanges'
@@ -35,7 +36,14 @@ function TonightBody({ payload, loading, error, onRetry, completedInitiallyExpan
   if (error && !payload) return <TonightEmptyState variant="error" onRetry={onRetry} />
   const kind = classifyTonightResponse(payload)
   if (kind === 'unavailable') {
-    return <TonightEmptyState variant="unavailable" unavailableHeading={unavailableTitle(payload)} detail={unavailableDetail(payload)} />
+    return (
+      <>
+        <TonightEmptyState variant="unavailable" unavailableHeading={unavailableTitle(payload)} detail={unavailableDetail(payload)} />
+        {payload?.season_state === 'unknown' && (
+          <p className="mt-2 text-sm text-chalk300">The current season status could not be confirmed.</p>
+        )}
+      </>
+    )
   }
   if (kind === 'quiet') {
     return (
@@ -60,23 +68,30 @@ function TonightBody({ payload, loading, error, onRetry, completedInitiallyExpan
 // completedInitiallyExpanded exists for server-rendered inspection only; the
 // routed page never sets it, so Completed Games is collapsed on every load.
 export function TonightPageView({ payload, loading = false, error = null, onRetry = null, headingRef = null, completedInitiallyExpanded = false }) {
+  const offseason = !error && payload?.contract === 'tonight_v1' &&
+    payload.status === 'unavailable' && payload.edition === null &&
+    Array.isArray(payload.games) && payload.games.length === 0 &&
+    payload.season_state === 'offseason'
   const available = classifyTonightResponse(payload) !== 'unavailable'
   return (
     <div className="mx-auto min-w-0 max-w-6xl px-4 py-5 sm:px-6 lg:px-8" data-testid="tonight-page">
       <TonightHeader
         ref={headingRef}
+        offseason={offseason}
         edition={available ? payload.edition : null}
         summary={available ? payload.summary : null}
         loading={loading && !payload}
       />
-      <TonightBody payload={payload} loading={loading} error={error} onRetry={onRetry} completedInitiallyExpanded={completedInitiallyExpanded} />
+      {offseason ? <OffseasonHome /> : <TonightBody payload={payload} loading={loading} error={error} onRetry={onRetry} completedInitiallyExpanded={completedInitiallyExpanded} />}
     </div>
   )
 }
 
 export default function TonightPage() {
   const headingRef = useRef(null)
-  const fetchTonight = useCallback(options => getTonightV1(options), [])
+  const fetchTonight = useCallback(options => getTonightV1({
+    ...options, headers: { Accept: 'application/json;profile=seasonal-home' },
+  }), [])
   const { data, loading, error, refetch } = useFetch(fetchTonight, [fetchTonight])
   // Retry keeps keyboard focus on the stable page heading rather than on a
   // button that unmounts once the request starts.

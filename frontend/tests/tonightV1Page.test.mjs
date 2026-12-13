@@ -545,3 +545,16 @@ test('missing trusted publication has a research path without an inferred season
     }
   }
 })
+
+test('only explicit reviewed offseason on an unavailable v1 response enables discovery', () => {
+  const missing = unavailablePayload({ withPublication: false })
+  const offseason = { ...missing, season_state: 'offseason' }
+  assert.match(renderPage({ payload: offseason }), /Team Board archive/)
+  for (const payload of [
+    missing, { ...missing, season_state: 'unknown' }, { ...missing, season_state: 'competitive' },
+    { ...offseason, contract: 'legacy' }, { ...offseason, games: [{}] },
+    { ...quietPayload(), season_state: 'offseason' },
+  ]) {
+    assert.doesNotMatch(renderPage({ payload }), /MLB Offseason/)
+  }
+})

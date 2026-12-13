@@ -209,7 +209,7 @@ export function SearchPageView({
   )
 }
 
-export default function SearchPage({ searchFn = searchDiscovery }) {
+export function useDiscoverySearch(searchFn = searchDiscovery) {
   const [query, setQuery] = useState('')
   const [result, setResult] = useState(null)
   const [loading, setLoading] = useState(false)
@@ -255,14 +255,17 @@ export default function SearchPage({ searchFn = searchDiscovery }) {
     }
   }, [normalizedQuery, retryVersion, searchFn])
 
-  return (
-    <SearchPageView
-      query={query}
-      payload={result?.query === normalizedQuery ? result.payload : null}
-      loading={loading || (normalizedQuery.length >= MIN_QUERY_LENGTH && result?.query !== normalizedQuery && !error)}
-      error={error}
-      onQueryChange={setQuery}
-      onRetry={() => setRetryVersion(value => value + 1)}
-    />
-  )
+  return {
+    query,
+    payload: result?.query === normalizedQuery ? result.payload : null,
+    loading: loading || (normalizedQuery.length >= MIN_QUERY_LENGTH && result?.query !== normalizedQuery && !error),
+    error,
+    onQueryChange: setQuery,
+    onRetry: () => setRetryVersion(value => value + 1),
+  }
+}
+
+export default function SearchPage({ searchFn = searchDiscovery }) {
+  const search = useDiscoverySearch(searchFn)
+  return <SearchPageView {...search} />
 }

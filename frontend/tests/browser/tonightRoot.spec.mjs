@@ -183,3 +183,55 @@ test('TN-10 root unavailable, quiet day and error/retry states', async ({ page }
   await expect(page.getByRole('heading', { level: 1 })).toBeFocused()
   expect(requests).toEqual([TONIGHT_REQUEST, TONIGHT_REQUEST])
 })
+
+for (const width of [390, 1440]) {
+  test(`Offseason discovery at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 844 })
+    const body = { ...unavailablePayload({ withPublication: false }), season_state: 'offseason' }
+    const requests = await installTonightFixture(page, { body })
+    const search = []
+    await page.route('**/api/search?*', async route => {
+      search.push(new URL(route.request().url()).searchParams.get('q'))
+      if (search.length === 1) return route.fulfill({ json: { status: 'unavailable' } })
+      const results = [
+        { entity_type: 'pitcher', primary_label: 'Jesse Chavez', id: 1434 },
+        { entity_type: 'team', primary_label: 'Boston Red Sox', metadata: { team_abbreviation: 'BOS' } },
+      ]
+      return route.fulfill({ json: { status: 'available', groups: results.map(r => ({
+        entity_type: r.entity_type, status: 'available', results: [r],
+      })) } })
+    })
+    const response = page.waitForResponse(r => r.url().includes(TONIGHT_REQUEST))
+    await page.goto('/')
+    expect((await response).request().headers().accept).toBe('application/json;profile=seasonal-home')
+    const home = page.getByTestId('tonight-page')
+    await expect(home.getByRole('heading', { level: 1 })).toContainText('MLB Offseason')
+    await expect(home.getByTestId('tonight-summary')).toHaveCount(0)
+    await expect(home.getByText(/transactions|History & Evidence/i)).toHaveCount(0)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    const paths = new Set()
+    for (const button of await home.getByRole('group', {name: 'Division'}).getByRole('button').all()) {
+      await button.click()
+      const links = home.locator('a[href^="/history/team/"]')
+      await expect(links).toHaveCount(5)
+      for (const path of await links.evaluateAll(nodes => nodes.map(n => n.pathname))) paths.add(path)
+    }
+    expect(paths.size).toBe(30)
+    expect(requests).toEqual([TONIGHT_REQUEST])
+    expect(search).toHaveLength(0)
+    await home.getByRole('button', { name: 'Find a pitcher' }).click()
+    const input = home.getByRole('searchbox')
+    await expect(input).toBeFocused()
+    await input.fill('Chavez')
+    await home.getByRole('button', { name: 'Retry search' }).click()
+    await expect(home.getByRole('link', { name: /Boston Red Sox/ })).toHaveAttribute('href', '/history/team/BOS')
+    expect(search).toEqual(['Chavez','Chavez'])
+    const scan = await new AxeBuilder({ page }).include('[data-testid="tonight-page"]').analyze()
+    expect(scan.violations.map(v => v.id)).toEqual([])
+    await home.getByRole('link', { name: /Jesse Chavez/ }).click()
+    await expect(page).toHaveURL(/\/pitcher\/1434$/)
+    await page.goBack()
+    await home.getByRole('link', { name: /Boston Red Sox/ }).click()
+    await expect(page).toHaveURL(/\/history\/team\/BOS$/)
+  })
+}

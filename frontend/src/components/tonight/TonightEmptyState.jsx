@@ -88,6 +88,11 @@ export default function TonightEmptyState({ variant, unavailableHeading = TONIGH
           Choose a team to explore its retained history
         </Link>
       )}
+      {variant === 'unavailable' && (
+        <Link to="/search" className="mt-2 flex min-h-11 w-fit items-center font-semibold text-brand-blue underline">
+          Find a pitcher
+        </Link>
+      )}
       {detail && <p className="mt-2 font-mono text-xs uppercase tracking-wider text-chalk300">{detail}</p>}
     </section>
   )
