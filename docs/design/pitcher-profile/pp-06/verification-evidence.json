@@ -1,0 +1,586 @@
+{
+  "independent": {
+    "game": 775326,
+    "pitch_types_across_arms": 42,
+    "automatic_excluded": 4,
+    "csw_num": 106,
+    "csw_den": 313,
+    "strike_num": 209,
+    "strike_den": 313,
+    "swing_num": 164,
+    "swing_den": 313,
+    "whiff_num": 61,
+    "whiff_den": 164,
+    "contact_num": 103,
+    "contact_den": 164,
+    "called_strike_num": 45,
+    "called_strike_den": 313,
+    "spin_n": 313,
+    "pitches": 313,
+    "arms": 12
+  },
+  "prod-measurements": [
+    {
+      "pitcher": 1434,
+      "query": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 16021,
+      "request_ms": 998.58,
+      "sql_ms": 369.42,
+      "statements": 2,
+      "coverage": {
+        "appearances": 46,
+        "complete_sequences": 46,
+        "first": "2024-03-30",
+        "last": "2024-09-17",
+        "official_known": 46,
+        "official_pitches": 1044,
+        "qualified_pitches": 1044
+      }
+    },
+    {
+      "pitcher": 1434,
+      "query": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "section": "locations",
+        "selection_id": "2c7d48b5cc25aa6aa38662502bd8e967f06f1656ff6a2acd27e08650f481721a"
+      },
+      "status": 200,
+      "bytes": 14246,
+      "request_ms": 459.71,
+      "sql_ms": 436.05,
+      "statements": 2,
+      "coverage": {
+        "appearances": 46,
+        "complete_sequences": 46,
+        "first": "2024-03-30",
+        "last": "2024-09-17",
+        "official_known": 46,
+        "official_pitches": 1044,
+        "qualified_pitches": 1044
+      }
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 121
+      },
+      "status": 200,
+      "bytes": 11909,
+      "request_ms": 200.94,
+      "sql_ms": 177.41,
+      "statements": 2,
+      "coverage": {
+        "appearances": 7,
+        "complete_sequences": 7,
+        "first": "2025-06-02",
+        "last": "2025-08-13",
+        "official_known": 7,
+        "official_pitches": 424,
+        "qualified_pitches": 424
+      }
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 147
+      },
+      "status": 200,
+      "bytes": 10292,
+      "request_ms": 185.76,
+      "sql_ms": 164.3,
+      "statements": 2,
+      "coverage": {
+        "appearances": 8,
+        "complete_sequences": 8,
+        "first": "2025-08-23",
+        "last": "2025-09-27",
+        "official_known": 8,
+        "official_pitches": 242,
+        "qualified_pitches": 242
+      }
+    },
+    {
+      "pitcher": 78,
+      "query": {
+        "season": 2026,
+        "competition": "regular",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 13905,
+      "request_ms": 413.38,
+      "sql_ms": 390.52,
+      "statements": 2,
+      "coverage": {
+        "appearances": 53,
+        "complete_sequences": 52,
+        "first": "2026-03-26",
+        "last": "2026-09-23",
+        "official_known": 53,
+        "official_pitches": 841,
+        "qualified_pitches": 819
+      }
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 7987,
+      "request_ms": 181.14,
+      "sql_ms": 159.75,
+      "statements": 2,
+      "coverage": {
+        "appearances": 4,
+        "complete_sequences": 4,
+        "first": "2026-09-29",
+        "last": "2026-10-07",
+        "official_known": 4,
+        "official_pitches": 62,
+        "qualified_pitches": 62
+      }
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 22004,
+      "request_ms": 447.97,
+      "sql_ms": 422.55,
+      "statements": 2,
+      "coverage": {
+        "appearances": 66,
+        "complete_sequences": 64,
+        "first": "2026-03-30",
+        "last": "2026-10-07",
+        "official_known": 66,
+        "official_pitches": 1300,
+        "qualified_pitches": 1267
+      }
+    },
+    {
+      "pitcher": 124,
+      "query": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "from": "2024-10-12",
+        "through": "2024-10-12"
+      },
+      "status": 200,
+      "bytes": 6177,
+      "request_ms": 190.82,
+      "sql_ms": 169.15,
+      "statements": 2,
+      "coverage": {
+        "appearances": 1,
+        "complete_sequences": 1,
+        "first": "2024-10-12",
+        "last": "2024-10-12",
+        "official_known": 1,
+        "official_pitches": 33,
+        "qualified_pitches": 33
+      }
+    }
+  ],
+  "lab-measurements": [
+    {
+      "pitcher": 1434,
+      "query": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 5047,
+      "request_ms": 253.36,
+      "sql_ms": 54.82,
+      "statements": 2,
+      "coverage": {
+        "appearances": 46,
+        "complete_sequences": 1,
+        "first": "2024-03-30",
+        "last": "2024-09-17",
+        "official_known": 46,
+        "official_pitches": 1044,
+        "qualified_pitches": 22
+      }
+    },
+    {
+      "pitcher": 1434,
+      "query": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "section": "locations",
+        "selection_id": "9724121711014e901b43b1359a2ebbd1de9955405bbd47baef42878196a09209"
+      },
+      "status": 200,
+      "bytes": 1919,
+      "request_ms": 27.71,
+      "sql_ms": 22.67,
+      "statements": 2,
+      "coverage": {
+        "appearances": 46,
+        "complete_sequences": 1,
+        "first": "2024-03-30",
+        "last": "2024-09-17",
+        "official_known": 46,
+        "official_pitches": 1044,
+        "qualified_pitches": 22
+      }
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 121
+      },
+      "status": 200,
+      "bytes": 1611,
+      "request_ms": 24.81,
+      "sql_ms": 21.8,
+      "statements": 2,
+      "coverage": {
+        "appearances": 7,
+        "complete_sequences": 0,
+        "first": "2025-06-02",
+        "last": "2025-08-13",
+        "official_known": 7,
+        "official_pitches": 424,
+        "qualified_pitches": 0
+      }
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 147
+      },
+      "status": 200,
+      "bytes": 1611,
+      "request_ms": 25.02,
+      "sql_ms": 21.94,
+      "statements": 2,
+      "coverage": {
+        "appearances": 8,
+        "complete_sequences": 0,
+        "first": "2025-08-23",
+        "last": "2025-09-27",
+        "official_known": 8,
+        "official_pitches": 242,
+        "qualified_pitches": 0
+      }
+    },
+    {
+      "pitcher": 78,
+      "query": {
+        "season": 2026,
+        "competition": "regular",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 1613,
+      "request_ms": 29.71,
+      "sql_ms": 27.45,
+      "statements": 2,
+      "coverage": {
+        "appearances": 53,
+        "complete_sequences": 0,
+        "first": "2026-03-26",
+        "last": "2026-09-23",
+        "official_known": 53,
+        "official_pitches": 841,
+        "qualified_pitches": 0
+      }
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 1614,
+      "request_ms": 20.1,
+      "sql_ms": 16.98,
+      "statements": 2,
+      "coverage": {
+        "appearances": 4,
+        "complete_sequences": 0,
+        "first": "2026-09-29",
+        "last": "2026-10-07",
+        "official_known": 4,
+        "official_pitches": 62,
+        "qualified_pitches": 0
+      }
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 6074,
+      "request_ms": 39.61,
+      "sql_ms": 35.94,
+      "statements": 2,
+      "coverage": {
+        "appearances": 66,
+        "complete_sequences": 1,
+        "first": "2026-03-30",
+        "last": "2026-10-07",
+        "official_known": 66,
+        "official_pitches": 1300,
+        "qualified_pitches": 34
+      }
+    },
+    {
+      "pitcher": 124,
+      "query": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "from": "2024-10-12",
+        "through": "2024-10-12"
+      },
+      "status": 200,
+      "bytes": 6237,
+      "request_ms": 21.93,
+      "sql_ms": 18.67,
+      "statements": 2,
+      "coverage": {
+        "appearances": 1,
+        "complete_sequences": 1,
+        "first": "2024-10-12",
+        "last": "2024-10-12",
+        "official_known": 1,
+        "official_pitches": 33,
+        "qualified_pitches": 33
+      }
+    }
+  ],
+  "plans": [
+    {
+      "pitcher": 1434,
+      "year": 2024,
+      "competition": "regular",
+      "section": "summary",
+      "execution_ms": 31.496,
+      "planning_ms": 46.859,
+      "shared_buffers_hit": 1084,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 1434,
+      "year": 2024,
+      "competition": "regular",
+      "section": "locations",
+      "execution_ms": 28.971,
+      "planning_ms": 8.548,
+      "shared_buffers_hit": 1045,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 124,
+      "year": 2024,
+      "competition": "postseason",
+      "section": "summary",
+      "execution_ms": 10.354,
+      "planning_ms": 15.515,
+      "shared_buffers_hit": 446,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 124,
+      "year": 2024,
+      "competition": "postseason",
+      "section": "locations",
+      "execution_ms": 10.698,
+      "planning_ms": 8.608,
+      "shared_buffers_hit": 446,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 722,
+      "year": 2026,
+      "competition": "competitive",
+      "section": "summary",
+      "execution_ms": 42.283,
+      "planning_ms": 12.471,
+      "shared_buffers_hit": 1213,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 722,
+      "year": 2026,
+      "competition": "competitive",
+      "section": "locations",
+      "execution_ms": 46.532,
+      "planning_ms": 19.622,
+      "shared_buffers_hit": 1213,
+      "shared_buffers_read": 0
+    }
+  ],
+  "ledger-parity": [
+    {
+      "pitcher": 1434,
+      "filters": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all"
+      },
+      "appearances": 46,
+      "official_pitches": 1044,
+      "pp02_ledger_matches": true
+    },
+    {
+      "pitcher": 722,
+      "filters": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 121
+      },
+      "appearances": 7,
+      "official_pitches": 424,
+      "pp02_ledger_matches": true
+    },
+    {
+      "pitcher": 722,
+      "filters": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 147
+      },
+      "appearances": 8,
+      "official_pitches": 242,
+      "pp02_ledger_matches": true
+    },
+    {
+      "pitcher": 78,
+      "filters": {
+        "season": 2026,
+        "competition": "regular",
+        "scope": "all"
+      },
+      "appearances": 53,
+      "official_pitches": 841,
+      "pp02_ledger_matches": true
+    },
+    {
+      "pitcher": 722,
+      "filters": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all"
+      },
+      "appearances": 4,
+      "official_pitches": 62,
+      "pp02_ledger_matches": true
+    },
+    {
+      "pitcher": 722,
+      "filters": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all"
+      },
+      "appearances": 66,
+      "official_pitches": 1300,
+      "pp02_ledger_matches": true
+    },
+    {
+      "pitcher": 124,
+      "filters": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "from": "2024-10-12",
+        "through": "2024-10-12"
+      },
+      "appearances": 1,
+      "official_pitches": 33,
+      "pp02_ledger_matches": true
+    }
+  ],
+  "conflict-check": [
+    {
+      "game": 747062,
+      "pitcher": 117,
+      "pa_index": 56,
+      "selection": {
+        "competition": "regular",
+        "season": 2024,
+        "from": "2024-03-31",
+        "through": "2024-03-31",
+        "type": "FF"
+      },
+      "coverage": {
+        "appearances": 1,
+        "complete_sequences": 1,
+        "first": "2024-03-31",
+        "last": "2024-03-31",
+        "official_known": 1,
+        "official_pitches": 12,
+        "qualified_pitches": 12
+      },
+      "measured": 7,
+      "matched": 6,
+      "classification_exceptions": 1
+    },
+    {
+      "game": 822934,
+      "pitcher": 574,
+      "pa_index": 26,
+      "selection": {
+        "competition": "regular",
+        "season": 2026,
+        "from": "2026-08-20",
+        "through": "2026-08-20"
+      },
+      "coverage": {
+        "appearances": 1,
+        "complete_sequences": 0,
+        "first": "2026-08-20",
+        "last": "2026-08-20",
+        "official_known": 1,
+        "official_pitches": 101,
+        "qualified_pitches": 0
+      },
+      "measured": 0,
+      "matched": 0,
+      "classification_exceptions": 0,
+      "batter_outcome": "withheld",
+      "arsenal_uses_terminal_outcome": false
+    }
+  ]
+}
