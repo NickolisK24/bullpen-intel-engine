@@ -1,0 +1,47 @@
+[
+  {
+    "year": 2024,
+    "team": "ATL",
+    "pitcher": "chavj001",
+    "outings": 46,
+    "baseline": [
+      "4.43",
+      "-1.30"
+    ],
+    "last_five": [
+      "1.60",
+      "-0.43"
+    ],
+    "rolling_checks": 42
+  },
+  {
+    "year": 2025,
+    "team": "NYN",
+    "pitcher": "blacp001",
+    "outings": 7,
+    "baseline": [
+      "4.40",
+      "2.44"
+    ],
+    "last_five": [
+      "5.59",
+      "3.61"
+    ],
+    "rolling_checks": 3
+  },
+  {
+    "year": 2025,
+    "team": "NYA",
+    "pitcher": "blacp001",
+    "outings": 8,
+    "baseline": [
+      "4.37",
+      "0.91"
+    ],
+    "last_five": [
+      "3.01",
+      "-1.89"
+    ],
+    "rolling_checks": 4
+  }
+]

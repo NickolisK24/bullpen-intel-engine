@@ -70,3 +70,21 @@ for (const width of [1440,390]) {
     expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true)
   })
 }
+
+for (const width of [1440, 390]) {
+  test('independently calibrated regular-season FIP at '+width, async ({ page }) => {
+    const fip = fixture('./phase3-fixtures/chavez-fip.json')
+    await page.setViewportSize({width,height:900})
+    await page.route('**/api/**', route => {
+      const key = new URL(route.request().url()).pathname.split('/').at(-1)
+      return route.fulfill({json:({performance:fip,'appearance-filters':catalog})[key] ?? shell})
+    })
+    await page.goto('/pitcher/1434?tab=performance&perfSeason=2024&perfCompetition=regular&perfMetric=fip&perfSplit=competition')
+    const table = page.getByRole('table',{name:'Fielding independent pitching'})
+    await expect(table.getByRole('row',{name:/^FIP /})).toContainText('4.43')
+    await expect(table.getByRole('row',{name:/ERA minus FIP/})).toContainText('-1.30')
+    await expect(page.getByText(fip.fip_reference.attribution,{exact:true})).toBeVisible()
+    await expect(page.getByRole('heading',{name:'Rolling FIP'})).toBeVisible()
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+  })
+}

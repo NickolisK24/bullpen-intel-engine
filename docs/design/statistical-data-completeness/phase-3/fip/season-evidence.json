@@ -1,0 +1,889 @@
+[
+  {
+    "acquired": "2026-12-13T16:46:16Z",
+    "bytes": 9994459,
+    "club_games": {
+      "ANA": 162,
+      "ARI": 162,
+      "ATL": 162,
+      "BAL": 162,
+      "BOS": 162,
+      "CHA": 162,
+      "CHN": 162,
+      "CIN": 162,
+      "CLE": 162,
+      "COL": 162,
+      "DET": 162,
+      "HOU": 162,
+      "KCA": 162,
+      "LAN": 162,
+      "MIA": 162,
+      "MIL": 162,
+      "MIN": 162,
+      "NYA": 162,
+      "NYN": 162,
+      "OAK": 162,
+      "PHI": 162,
+      "PIT": 162,
+      "SDN": 162,
+      "SEA": 162,
+      "SFN": 162,
+      "SLN": 162,
+      "TBA": 162,
+      "TEX": 162,
+      "TOR": 162,
+      "WAS": 162
+    },
+    "decimal": 3.2550401510111246,
+    "differences": [
+      [
+        "COL202304110",
+        "COL",
+        "p_er",
+        5,
+        6
+      ],
+      [
+        "SDN202304150",
+        "MIL",
+        "p_er",
+        8,
+        9
+      ],
+      [
+        "HOU202304160",
+        "HOU",
+        "p_er",
+        1,
+        2
+      ],
+      [
+        "SFN202304240",
+        "SLN",
+        "p_er",
+        0,
+        3
+      ],
+      [
+        "CHA202305040",
+        "CHA",
+        "p_er",
+        3,
+        5
+      ],
+      [
+        "SLN202305070",
+        "SLN",
+        "p_er",
+        1,
+        3
+      ],
+      [
+        "OAK202305160",
+        "ARI",
+        "p_er",
+        4,
+        5
+      ],
+      [
+        "SLN202305180",
+        "SLN",
+        "p_er",
+        3,
+        5
+      ],
+      [
+        "TEX202305190",
+        "COL",
+        "p_er",
+        5,
+        6
+      ],
+      [
+        "BAL202305260",
+        "BAL",
+        "p_er",
+        10,
+        11
+      ],
+      [
+        "ANA202306060",
+        "CHN",
+        "p_er",
+        3,
+        5
+      ],
+      [
+        "PIT202306090",
+        "PIT",
+        "p_er",
+        2,
+        4
+      ],
+      [
+        "LAN202308150",
+        "MIL",
+        "p_er",
+        3,
+        5
+      ],
+      [
+        "COL202309010",
+        "TOR",
+        "p_er",
+        3,
+        4
+      ],
+      [
+        "CIN202309030",
+        "CIN",
+        "p_er",
+        12,
+        13
+      ],
+      [
+        "HOU202309190",
+        "BAL",
+        "p_er",
+        3,
+        4
+      ],
+      [
+        "TBA202309230",
+        "TBA",
+        "p_er",
+        2,
+        4
+      ],
+      [
+        "CLE202309260",
+        "CLE",
+        "p_er",
+        8,
+        9
+      ],
+      [
+        "DET202309300",
+        "CLE",
+        "p_er",
+        3,
+        4
+      ]
+    ],
+    "games": 2430,
+    "headers": [
+      "HTTP/1.1 200 OK",
+      "Date: Sun, 13 Dec 2026 16:46:16 GMT",
+      "Server: Apache/2.4.6 (CentOS) mod_fcgid/2.3.9",
+      "Last-Modified: Fri, 11 Dec 2026 17:28:40 GMT",
+      "ETag: \"9880db-6625f05dd7ec4\"",
+      "Accept-Ranges: bytes",
+      "Content-Length: 9994459",
+      "Content-Type: application/zip"
+    ],
+    "pitching_lines": 20630,
+    "player": {
+      "p_er": 20738,
+      "p_hbp": 2112,
+      "p_hr": 5868,
+      "p_ipouts": 129262,
+      "p_iw": 474,
+      "p_k": 41843,
+      "p_w": 15819
+    },
+    "rational": "420753/129262",
+    "season": 2023,
+    "sha256": "d343e44aedd1c95688af7d9fe038bd0d445d6569f3e7efc092062fd1d40d3e5c",
+    "team": {
+      "p_er": 20710,
+      "p_hbp": 2112,
+      "p_hr": 5868,
+      "p_ipouts": 129262,
+      "p_iw": 474,
+      "p_k": 41843,
+      "p_w": 15819
+    },
+    "url": "https://www.retrosheet.org/downloads/2023/2023csvs.zip"
+  },
+  {
+    "acquired": "2026-12-13T16:46:45Z",
+    "bytes": 9934847,
+    "club_games": {
+      "ANA": 162,
+      "ARI": 162,
+      "ATL": 162,
+      "BAL": 162,
+      "BOS": 162,
+      "CHA": 162,
+      "CHN": 162,
+      "CIN": 162,
+      "CLE": 161,
+      "COL": 162,
+      "DET": 162,
+      "HOU": 161,
+      "KCA": 162,
+      "LAN": 162,
+      "MIA": 162,
+      "MIL": 162,
+      "MIN": 162,
+      "NYA": 162,
+      "NYN": 162,
+      "OAK": 162,
+      "PHI": 162,
+      "PIT": 162,
+      "SDN": 162,
+      "SEA": 162,
+      "SFN": 162,
+      "SLN": 162,
+      "TBA": 162,
+      "TEX": 162,
+      "TOR": 162,
+      "WAS": 162
+    },
+    "decimal": 3.166479833628401,
+    "differences": [
+      [
+        "TBA202404020",
+        "TEX",
+        "p_er",
+        1,
+        3
+      ],
+      [
+        "SLN202404040",
+        "MIA",
+        "p_er",
+        3,
+        5
+      ],
+      [
+        "BOS202404110",
+        "BOS",
+        "p_er",
+        6,
+        7
+      ],
+      [
+        "ARI202404120",
+        "SLN",
+        "p_er",
+        1,
+        3
+      ],
+      [
+        "DET202404131",
+        "DET",
+        "p_er",
+        2,
+        4
+      ],
+      [
+        "PHI202404140",
+        "PHI",
+        "p_er",
+        7,
+        8
+      ],
+      [
+        "SFN202404180",
+        "ARI",
+        "p_er",
+        2,
+        3
+      ],
+      [
+        "PIT202404240",
+        "PIT",
+        "p_er",
+        0,
+        1
+      ],
+      [
+        "MIA202404290",
+        "MIA",
+        "p_er",
+        3,
+        4
+      ],
+      [
+        "PHI202405220",
+        "TEX",
+        "p_er",
+        5,
+        7
+      ],
+      [
+        "SDN202405260",
+        "NYA",
+        "p_er",
+        2,
+        4
+      ],
+      [
+        "MIL202405270",
+        "CHN",
+        "p_er",
+        3,
+        4
+      ],
+      [
+        "HOU202406260",
+        "COL",
+        "p_er",
+        3,
+        5
+      ],
+      [
+        "SLN202406290",
+        "SLN",
+        "p_er",
+        4,
+        6
+      ],
+      [
+        "KCA202407040",
+        "TBA",
+        "p_er",
+        6,
+        7
+      ],
+      [
+        "BOS202407300",
+        "BOS",
+        "p_er",
+        5,
+        6
+      ],
+      [
+        "LAN202408070",
+        "LAN",
+        "p_er",
+        4,
+        7
+      ],
+      [
+        "HOU202408190",
+        "HOU",
+        "p_er",
+        1,
+        2
+      ],
+      [
+        "PIT202408270",
+        "PIT",
+        "p_er",
+        5,
+        7
+      ],
+      [
+        "HOU202408290",
+        "HOU",
+        "p_er",
+        0,
+        1
+      ],
+      [
+        "TEX202409030",
+        "NYA",
+        "p_er",
+        5,
+        6
+      ],
+      [
+        "CHA202409260",
+        "ANA",
+        "p_er",
+        5,
+        6
+      ]
+    ],
+    "games": 2429,
+    "headers": [
+      "HTTP/1.1 200 OK",
+      "Date: Sun, 13 Dec 2026 16:46:45 GMT",
+      "Server: Apache/2.4.6 (CentOS) mod_fcgid/2.3.9",
+      "Last-Modified: Fri, 11 Dec 2026 17:28:41 GMT",
+      "ETag: \"9797ff-6625f05ef18fc\"",
+      "Accept-Ranges: bytes",
+      "Content-Length: 9934847",
+      "Content-Type: application/zip"
+    ],
+    "pitching_lines": 20693,
+    "player": {
+      "p_er": 19541,
+      "p_hbp": 2020,
+      "p_hr": 5453,
+      "p_ipouts": 129349,
+      "p_iw": 509,
+      "p_k": 41197,
+      "p_w": 14929
+    },
+    "rational": "409581/129349",
+    "season": 2024,
+    "sha256": "fd0a2b6bc16a2b8e54d45e854420467702bdefde92ef75a316be9364e2c2e832",
+    "team": {
+      "p_er": 19508,
+      "p_hbp": 2020,
+      "p_hr": 5453,
+      "p_ipouts": 129349,
+      "p_iw": 509,
+      "p_k": 41197,
+      "p_w": 14929
+    },
+    "url": "https://www.retrosheet.org/downloads/2024/2024csvs.zip"
+  },
+  {
+    "acquired": "2026-12-13T16:47:11Z",
+    "bytes": 9998791,
+    "club_games": {
+      "ANA": 162,
+      "ARI": 162,
+      "ATH": 162,
+      "ATL": 162,
+      "BAL": 162,
+      "BOS": 162,
+      "CHA": 162,
+      "CHN": 162,
+      "CIN": 162,
+      "CLE": 162,
+      "COL": 162,
+      "DET": 162,
+      "HOU": 162,
+      "KCA": 162,
+      "LAN": 162,
+      "MIA": 162,
+      "MIL": 162,
+      "MIN": 162,
+      "NYA": 162,
+      "NYN": 162,
+      "PHI": 162,
+      "PIT": 162,
+      "SDN": 162,
+      "SEA": 162,
+      "SFN": 162,
+      "SLN": 162,
+      "TBA": 162,
+      "TEX": 162,
+      "TOR": 162,
+      "WAS": 162
+    },
+    "decimal": 3.1351363900174114,
+    "differences": [
+      [
+        "SFN202504220",
+        "SFN",
+        "p_er",
+        8,
+        10
+      ],
+      [
+        "PIT202504300",
+        "CHN",
+        "p_er",
+        2,
+        3
+      ],
+      [
+        "MIN202505060",
+        "BAL",
+        "p_er",
+        7,
+        8
+      ],
+      [
+        "NYA202505180",
+        "NYN",
+        "p_er",
+        2,
+        4
+      ],
+      [
+        "TOR202505210",
+        "SDN",
+        "p_er",
+        8,
+        9
+      ],
+      [
+        "DET202505220",
+        "DET",
+        "p_er",
+        5,
+        6
+      ],
+      [
+        "CHA202505240",
+        "TEX",
+        "p_er",
+        4,
+        7
+      ],
+      [
+        "COL202505240",
+        "COL",
+        "p_er",
+        6,
+        9
+      ],
+      [
+        "SDN202505280",
+        "SDN",
+        "p_er",
+        7,
+        8
+      ],
+      [
+        "TEX202506010",
+        "SLN",
+        "p_er",
+        4,
+        6
+      ],
+      [
+        "DET202506150",
+        "DET",
+        "p_er",
+        3,
+        6
+      ],
+      [
+        "CHA202506240",
+        "CHA",
+        "p_er",
+        2,
+        3
+      ],
+      [
+        "BOS202507080",
+        "COL",
+        "p_er",
+        8,
+        9
+      ],
+      [
+        "ATH202507110",
+        "ATH",
+        "p_er",
+        1,
+        3
+      ],
+      [
+        "BAL202508090",
+        "BAL",
+        "p_er",
+        7,
+        8
+      ],
+      [
+        "ATL202508180",
+        "CHA",
+        "p_er",
+        7,
+        8
+      ],
+      [
+        "ATL202508190",
+        "CHA",
+        "p_er",
+        9,
+        10
+      ],
+      [
+        "SDN202508210",
+        "SFN",
+        "p_er",
+        6,
+        7
+      ],
+      [
+        "ATL202509070",
+        "ATL",
+        "p_er",
+        15,
+        16
+      ],
+      [
+        "CHN202509230",
+        "CHN",
+        "p_er",
+        4,
+        5
+      ],
+      [
+        "TOR202509250",
+        "BOS",
+        "p_er",
+        3,
+        5
+      ],
+      [
+        "MIL202509270",
+        "MIL",
+        "p_er",
+        1,
+        2
+      ],
+      [
+        "ATH202509280",
+        "ATH",
+        "p_er",
+        7,
+        8
+      ]
+    ],
+    "games": 2430,
+    "headers": [
+      "HTTP/1.1 200 OK",
+      "Date: Sun, 13 Dec 2026 16:47:11 GMT",
+      "Server: Apache/2.4.6 (CentOS) mod_fcgid/2.3.9",
+      "Last-Modified: Fri, 11 Dec 2026 17:28:42 GMT",
+      "ETag: \"9891c7-6625f05fb4bb6\"",
+      "Accept-Ranges: bytes",
+      "Content-Length: 9998791",
+      "Content-Type: application/zip"
+    ],
+    "pitching_lines": 20868,
+    "player": {
+      "p_er": 19903,
+      "p_hbp": 1928,
+      "p_hr": 5650,
+      "p_ipouts": 129225,
+      "p_iw": 556,
+      "p_k": 40645,
+      "p_w": 15379
+    },
+    "rational": "135046/43075",
+    "season": 2025,
+    "sha256": "8db919905fc3ac8b5c602547107e250b0d593be6d8a2dc6c4a17e62bdb0fad92",
+    "team": {
+      "p_er": 19869,
+      "p_hbp": 1928,
+      "p_hr": 5650,
+      "p_ipouts": 129225,
+      "p_iw": 556,
+      "p_k": 40645,
+      "p_w": 15379
+    },
+    "url": "https://www.retrosheet.org/downloads/2025/2025csvs.zip"
+  },
+  {
+    "acquired": "2026-12-13T16:47:39Z",
+    "bytes": 10022115,
+    "club_games": {
+      "ANA": 162,
+      "ARI": 162,
+      "ATH": 162,
+      "ATL": 162,
+      "BAL": 161,
+      "BOS": 162,
+      "CHA": 162,
+      "CHN": 162,
+      "CIN": 162,
+      "CLE": 162,
+      "COL": 162,
+      "DET": 162,
+      "HOU": 162,
+      "KCA": 162,
+      "LAN": 162,
+      "MIA": 162,
+      "MIL": 162,
+      "MIN": 162,
+      "NYA": 161,
+      "NYN": 162,
+      "PHI": 162,
+      "PIT": 162,
+      "SDN": 162,
+      "SEA": 162,
+      "SFN": 162,
+      "SLN": 162,
+      "TBA": 162,
+      "TEX": 162,
+      "TOR": 162,
+      "WAS": 162
+    },
+    "decimal": 3.0996757944583293,
+    "differences": [
+      [
+        "HOU202603280",
+        "ANA",
+        "p_er",
+        3,
+        5
+      ],
+      [
+        "MIL202604010",
+        "TBA",
+        "p_er",
+        4,
+        5
+      ],
+      [
+        "ARI202604020",
+        "ARI",
+        "p_er",
+        9,
+        12
+      ],
+      [
+        "CLE202604170",
+        "BAL",
+        "p_er",
+        0,
+        1
+      ],
+      [
+        "WAS202604200",
+        "WAS",
+        "p_er",
+        5,
+        6
+      ],
+      [
+        "CIN202604260",
+        "CIN",
+        "p_er",
+        6,
+        7
+      ],
+      [
+        "SFN202605060",
+        "SFN",
+        "p_er",
+        3,
+        4
+      ],
+      [
+        "ATH202605170",
+        "ATH",
+        "p_er",
+        3,
+        6
+      ],
+      [
+        "HOU202606160",
+        "DET",
+        "p_er",
+        1,
+        2
+      ],
+      [
+        "TEX202606160",
+        "TEX",
+        "p_er",
+        9,
+        11
+      ],
+      [
+        "SDN202606270",
+        "SDN",
+        "p_er",
+        10,
+        12
+      ],
+      [
+        "ATL202607010",
+        "SLN",
+        "p_er",
+        3,
+        4
+      ],
+      [
+        "SFN202607060",
+        "TOR",
+        "p_er",
+        6,
+        7
+      ],
+      [
+        "WAS202607060",
+        "HOU",
+        "p_er",
+        7,
+        9
+      ],
+      [
+        "TOR202607170",
+        "TOR",
+        "p_er",
+        10,
+        11
+      ],
+      [
+        "BOS202607180",
+        "TBA",
+        "p_er",
+        4,
+        5
+      ],
+      [
+        "KCA202607190",
+        "KCA",
+        "p_er",
+        15,
+        16
+      ],
+      [
+        "HOU202607210",
+        "MIA",
+        "p_er",
+        2,
+        4
+      ],
+      [
+        "WAS202608120",
+        "WAS",
+        "p_er",
+        8,
+        10
+      ],
+      [
+        "CLE202609140",
+        "CLE",
+        "p_er",
+        4,
+        5
+      ],
+      [
+        "ATH202609250",
+        "HOU",
+        "p_er",
+        4,
+        5
+      ]
+    ],
+    "games": 2429,
+    "headers": [
+      "HTTP/1.1 200 OK",
+      "Date: Sun, 13 Dec 2026 16:47:39 GMT",
+      "Server: Apache/2.4.6 (CentOS) mod_fcgid/2.3.9",
+      "Last-Modified: Fri, 11 Dec 2026 17:28:45 GMT",
+      "ETag: \"98ece3-6625f0634e441\"",
+      "Accept-Ranges: bytes",
+      "Content-Length: 10022115",
+      "Content-Type: application/zip"
+    ],
+    "pitching_lines": 20800,
+    "player": {
+      "p_er": 19997,
+      "p_hbp": 2118,
+      "p_hr": 5575,
+      "p_ipouts": 129239,
+      "p_iw": 545,
+      "p_k": 40700,
+      "p_w": 16337
+    },
+    "rational": "400599/129239",
+    "season": 2026,
+    "sha256": "6d63c69145d9bb09c61299c18c2db3b14d8bb9cf8ff57350c81729ff24d68ed5",
+    "team": {
+      "p_er": 19966,
+      "p_hbp": 2118,
+      "p_hr": 5575,
+      "p_ipouts": 129239,
+      "p_iw": 545,
+      "p_k": 40700,
+      "p_w": 16337
+    },
+    "url": "https://www.retrosheet.org/downloads/2026/2026csvs.zip"
+  }
+]

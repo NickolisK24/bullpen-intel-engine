@@ -1,0 +1,86 @@
+[
+  {
+    "season": 2023,
+    "counts": {
+      "hr": 5868,
+      "walk": 15819,
+      "iw": 474,
+      "hbp": 2112,
+      "k": 41843,
+      "er": 20710,
+      "tur": 28,
+      "fly": 40992,
+      "pa": 184104,
+      "bip": 118373,
+      "outs": 129262,
+      "popup": 8403,
+      "homers_coded_fly": 5334,
+      "pa_without_pitcher": 0
+    },
+    "individual_earned_runs": 20738,
+    "constant": "420753/129262"
+  },
+  {
+    "season": 2024,
+    "counts": {
+      "hr": 5453,
+      "walk": 14929,
+      "iw": 509,
+      "hbp": 2020,
+      "k": 41197,
+      "er": 19508,
+      "tur": 33,
+      "fly": 41641,
+      "pa": 182449,
+      "bip": 118758,
+      "outs": 129349,
+      "popup": 8698,
+      "homers_coded_fly": 4989,
+      "pa_without_pitcher": 0
+    },
+    "individual_earned_runs": 19541,
+    "constant": "409581/129349"
+  },
+  {
+    "season": 2025,
+    "counts": {
+      "hr": 5650,
+      "walk": 15379,
+      "iw": 556,
+      "hbp": 1928,
+      "k": 40645,
+      "er": 19869,
+      "tur": 34,
+      "fly": 42093,
+      "pa": 182926,
+      "bip": 119245,
+      "outs": 129225,
+      "popup": 8690,
+      "homers_coded_fly": 5177,
+      "pa_without_pitcher": 0
+    },
+    "individual_earned_runs": 19903,
+    "constant": "135046/43075"
+  },
+  {
+    "season": 2026,
+    "counts": {
+      "hr": 5575,
+      "walk": 16337,
+      "iw": 545,
+      "hbp": 2118,
+      "k": 40700,
+      "er": 19966,
+      "tur": 31,
+      "fly": 42372,
+      "pa": 183849,
+      "bip": 119049,
+      "outs": 129239,
+      "popup": 8978,
+      "homers_coded_fly": 5125,
+      "pa_without_pitcher": 0
+    },
+    "individual_earned_runs": 19997,
+    "constant": "400599/129239"
+  }
+]
