@@ -1,5 +1,7 @@
 # PP-06 production transition
 
+**Final disposition.** Arsenal has shipped. See the [production closeout](PRODUCTION_CLOSEOUT.md) for deployed revisions and live verification. The following record describes the earlier transition.
+
 The scheduled writer and its recovery operator are active. The Arsenal API and frontend releases are on hold. A full-season Arsenal request on the approved API exceeded PostgreSQL's production statement timeout. GitHub Actions declined to start the required checks for the proposed query correction.
 
 ## Release revisions

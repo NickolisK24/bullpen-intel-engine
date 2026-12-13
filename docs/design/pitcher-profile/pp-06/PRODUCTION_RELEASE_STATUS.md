@@ -1,5 +1,7 @@
 # PP-06 production release decision
 
+**Final disposition.** Arsenal has shipped. See the [production closeout](PRODUCTION_CLOSEOUT.md) for deployed revisions and live verification. The following record describes the earlier transition.
+
 For the active production transition, see the [writer, projection and API release report](PRODUCTION_TRANSITION_REPORT.md).
 
 ## Earlier release decision

@@ -1,0 +1,851 @@
+{
+  "public_requests": {
+    "samples": [
+      {
+        "player": 1434,
+        "query": {
+          "season": 2024,
+          "competition": "regular",
+          "scope": "all"
+        },
+        "status": 200,
+        "ms": 2780.7,
+        "bytes": 20015,
+        "qualified": 1044,
+        "projected": 732
+      },
+      {
+        "player": 722,
+        "query": {
+          "season": 2025,
+          "competition": "regular",
+          "scope": "all",
+          "team_id": 121
+        },
+        "status": 200,
+        "ms": 1024.9,
+        "bytes": 14551,
+        "qualified": 424,
+        "projected": 351
+      },
+      {
+        "player": 722,
+        "query": {
+          "season": 2025,
+          "competition": "regular",
+          "scope": "all",
+          "team_id": 147
+        },
+        "status": 200,
+        "ms": 756.5,
+        "bytes": 12797,
+        "qualified": 242,
+        "projected": 242
+      },
+      {
+        "player": 78,
+        "query": {
+          "season": 2026,
+          "competition": "regular",
+          "scope": "all"
+        },
+        "status": 200,
+        "ms": 1751.4,
+        "bytes": 17439,
+        "qualified": 819,
+        "projected": 314
+      },
+      {
+        "player": 722,
+        "query": {
+          "season": 2026,
+          "competition": "postseason",
+          "scope": "all"
+        },
+        "status": 200,
+        "ms": 179.1,
+        "bytes": 9497,
+        "qualified": 62,
+        "projected": 0
+      },
+      {
+        "player": 722,
+        "query": {
+          "season": 2026,
+          "competition": "competitive",
+          "scope": "all"
+        },
+        "status": 200,
+        "ms": 1404.0,
+        "bytes": 27168,
+        "qualified": 1267,
+        "projected": 574
+      },
+      {
+        "player": 124,
+        "query": {
+          "season": 2024,
+          "competition": "postseason",
+          "scope": "all",
+          "from": "2024-10-12",
+          "through": "2024-10-12"
+        },
+        "status": 200,
+        "ms": 616.8,
+        "bytes": 7865,
+        "qualified": 33,
+        "projected": 33
+      },
+      {
+        "player": 1434,
+        "query": {
+          "season": 2024,
+          "competition": "regular",
+          "scope": "all",
+          "recent": 5,
+          "compare": "days14",
+          "type": "FC"
+        },
+        "status": 200,
+        "ms": 917.6,
+        "bytes": 5327,
+        "qualified": 104,
+        "projected": 49
+      },
+      {
+        "player": 124,
+        "query": {
+          "season": 2024,
+          "competition": "postseason",
+          "scope": "all",
+          "from": "2024-10-12",
+          "through": "2024-10-12",
+          "stance": "L",
+          "count_before": "0-0"
+        },
+        "status": 200,
+        "ms": 714.5,
+        "bytes": 4015,
+        "qualified": 33,
+        "projected": 3
+      },
+      {
+        "player": 124,
+        "query": {
+          "season": 2024,
+          "competition": "postseason",
+          "scope": "all",
+          "from": "2024-10-12",
+          "through": "2024-10-12",
+          "count_after": "1-1"
+        },
+        "status": 200,
+        "ms": 714.4,
+        "bytes": 4086,
+        "qualified": 33,
+        "projected": 3
+      },
+      {
+        "player": 124,
+        "query": {
+          "season": 2024,
+          "competition": "postseason",
+          "scope": "all",
+          "from": "2024-10-12",
+          "through": "2024-10-12",
+          "count_after": "1-1",
+          "section": "locations",
+          "selection_id": "2bf0a24fbb6569cf893e41dcb59cf3759fdafe3b25e73ac789aabfb1c23ae46f"
+        },
+        "status": 200,
+        "ms": 662.7,
+        "bytes": 1096,
+        "qualified": 33,
+        "projected": null
+      }
+    ],
+    "stale_detail_status": 409
+  },
+  "repeat_latency": {
+    "chavez": {
+      "ms": [
+        1037.0,
+        1050.4,
+        888.3
+      ],
+      "median_ms": 1037.0,
+      "json_bytes": 20015
+    },
+    "boyd": {
+      "ms": [
+        714.8,
+        715.6,
+        613.4
+      ],
+      "median_ms": 714.8,
+      "json_bytes": 7865
+    }
+  },
+  "retained_source_control": {
+    "game": 775326,
+    "pitch_types_across_arms": 42,
+    "automatic_excluded": 4,
+    "csw_num": 106,
+    "csw_den": 313,
+    "strike_num": 209,
+    "strike_den": 313,
+    "swing_num": 164,
+    "swing_den": 313,
+    "whiff_num": 61,
+    "whiff_den": 164,
+    "contact_num": 103,
+    "contact_den": 164,
+    "called_strike_num": 45,
+    "called_strike_den": 313,
+    "chase_num": 64,
+    "chase_den": 166,
+    "zone_contact_num": 75,
+    "zone_contact_den": 100,
+    "outside_contact_num": 28,
+    "outside_contact_den": 64,
+    "hard_hit_num": 15,
+    "hard_hit_den": 43,
+    "spin_n": 313,
+    "pitches": 313,
+    "arms": 12
+  },
+  "browser": [
+    {
+      "width": 1440,
+      "engine": "chromium",
+      "overview": [
+        [
+          "/api/traffic/page-view",
+          null
+        ],
+        [
+          "/api/bullpen/fatigue/1434",
+          null
+        ]
+      ],
+      "initial": [
+        [
+          "/api/bullpen/pitchers/1434/arsenal",
+          null
+        ]
+      ],
+      "expanded": 1
+    },
+    {
+      "width": 390,
+      "engine": "webkit",
+      "overview": [
+        [
+          "/api/traffic/page-view",
+          null
+        ],
+        [
+          "/api/bullpen/fatigue/1434",
+          null
+        ]
+      ],
+      "initial": [
+        [
+          "/api/bullpen/pitchers/1434/arsenal",
+          null
+        ]
+      ],
+      "expanded": 1
+    }
+  ],
+  "existing_routes": [
+    {
+      "path": "pitchers/1434/appearance-filters",
+      "status": 200,
+      "bytes": 442,
+      "seconds": 0.186
+    },
+    {
+      "path": "pitchers/1434/appearances?season=2024&competition=regular&limit=1",
+      "status": 200,
+      "bytes": 2212,
+      "seconds": 0.201
+    },
+    {
+      "path": "pitchers/1434/workload?season=2024&through=2024-09-17",
+      "status": 200,
+      "bytes": 2792,
+      "seconds": 0.253
+    },
+    {
+      "path": "pitchers/1434/performance?season=2024&competition=regular",
+      "status": 200,
+      "bytes": 10163,
+      "seconds": 0.484
+    },
+    {
+      "path": "teams/144/board-v2/core",
+      "status": 503,
+      "bytes": 396,
+      "seconds": 1.024
+    },
+    {
+      "path": "pitchers/1434/arsenal?season=2024",
+      "status": 200,
+      "bytes": 20019,
+      "seconds": 1.025
+    }
+  ],
+  "signed_recovery": {
+    "chain": [
+      5891,
+      5890,
+      5889,
+      5888,
+      5887,
+      5886,
+      5885,
+      5884,
+      5883,
+      5882,
+      5881,
+      5880,
+      5879,
+      5878,
+      5877,
+      5876,
+      5875,
+      5874,
+      5873,
+      5872,
+      5871,
+      5870,
+      5869,
+      5868,
+      5867,
+      5866,
+      5865,
+      5864,
+      5863,
+      5862,
+      5861,
+      5860,
+      5859,
+      5858,
+      5857,
+      5856,
+      5855,
+      5854,
+      5849
+    ],
+    "writer": "aa825646130c97968c37dd92319d2961ac57ae84",
+    "refresh_by": "2026-12-13T11:00:56.827573+00:00",
+    "calendar_observed_at": "2026-12-13T05:00:56.900951+00:00",
+    "workload_through": "2026-10-28",
+    "clubs": 30
+  },
+  "product_role_statement_timings": [
+    {
+      "pitcher": 1434,
+      "query": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 20015,
+      "request_ms": 1596.65,
+      "sql_ms": 970.31,
+      "statements": 2,
+      "coverage": {
+        "appearances": 46,
+        "complete_sequences": 46,
+        "first": "2024-03-30",
+        "last": "2024-09-17",
+        "official_known": 46,
+        "official_pitches": 1044,
+        "qualified_pitches": 1044
+      },
+      "projected": 732,
+      "identity": "c7f39cc51bcc5b336208aa94d721960712a5c98f33c538933aafe006326fc160"
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 121
+      },
+      "status": 200,
+      "bytes": 14551,
+      "request_ms": 815.08,
+      "sql_ms": 786.51,
+      "statements": 2,
+      "coverage": {
+        "appearances": 7,
+        "complete_sequences": 7,
+        "first": "2025-06-02",
+        "last": "2025-08-13",
+        "official_known": 7,
+        "official_pitches": 424,
+        "qualified_pitches": 424
+      },
+      "projected": 351,
+      "identity": "029c2b0aee79dedbb1729b2b4f2910b0781cc3180149fbb6a23a9ac9aea371eb"
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2025,
+        "competition": "regular",
+        "scope": "all",
+        "team_id": 147
+      },
+      "status": 200,
+      "bytes": 12797,
+      "request_ms": 746.57,
+      "sql_ms": 717.86,
+      "statements": 2,
+      "coverage": {
+        "appearances": 8,
+        "complete_sequences": 8,
+        "first": "2025-08-23",
+        "last": "2025-09-27",
+        "official_known": 8,
+        "official_pitches": 242,
+        "qualified_pitches": 242
+      },
+      "projected": 242,
+      "identity": "24913a0d1398d92705112603023b345448abece1e2d5c86e72ea98cfd02b3e4c"
+    },
+    {
+      "pitcher": 78,
+      "query": {
+        "season": 2026,
+        "competition": "regular",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 17439,
+      "request_ms": 962.99,
+      "sql_ms": 933.87,
+      "statements": 2,
+      "coverage": {
+        "appearances": 53,
+        "complete_sequences": 52,
+        "first": "2026-03-26",
+        "last": "2026-09-23",
+        "official_known": 53,
+        "official_pitches": 841,
+        "qualified_pitches": 819
+      },
+      "projected": 314,
+      "identity": "c7031bd734983819ae39fa7623fa88e5b0deed7d4afd9c8482a443f21a19087d"
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2026,
+        "competition": "postseason",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 9497,
+      "request_ms": 170.06,
+      "sql_ms": 144.04,
+      "statements": 2,
+      "coverage": {
+        "appearances": 4,
+        "complete_sequences": 4,
+        "first": "2026-09-29",
+        "last": "2026-10-07",
+        "official_known": 4,
+        "official_pitches": 62,
+        "qualified_pitches": 62
+      },
+      "projected": 0,
+      "identity": "388ce4cf3a2f1c47354f80a43a4295d72da9ad015b364c958e67c200a105be20"
+    },
+    {
+      "pitcher": 722,
+      "query": {
+        "season": 2026,
+        "competition": "competitive",
+        "scope": "all"
+      },
+      "status": 200,
+      "bytes": 27168,
+      "request_ms": 996.87,
+      "sql_ms": 966.46,
+      "statements": 2,
+      "coverage": {
+        "appearances": 66,
+        "complete_sequences": 64,
+        "first": "2026-03-30",
+        "last": "2026-10-07",
+        "official_known": 66,
+        "official_pitches": 1300,
+        "qualified_pitches": 1267
+      },
+      "projected": 574,
+      "identity": "a1c7998763373224edf39e096dec2a1144456b425e76fc615eee8572b2fc25ce"
+    },
+    {
+      "pitcher": 124,
+      "query": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "from": "2024-10-12",
+        "through": "2024-10-12"
+      },
+      "status": 200,
+      "bytes": 7865,
+      "request_ms": 678.84,
+      "sql_ms": 653.8,
+      "statements": 2,
+      "coverage": {
+        "appearances": 1,
+        "complete_sequences": 1,
+        "first": "2024-10-12",
+        "last": "2024-10-12",
+        "official_known": 1,
+        "official_pitches": 33,
+        "qualified_pitches": 33
+      },
+      "projected": 33,
+      "identity": "720219130424fef6e736fe1bf14c3139ad4476c48dc41b57ef4e9899be906633"
+    },
+    {
+      "pitcher": 1434,
+      "query": {
+        "season": 2024,
+        "competition": "regular",
+        "scope": "all",
+        "recent": 5,
+        "compare": "days14",
+        "type": "FC"
+      },
+      "status": 200,
+      "bytes": 5327,
+      "request_ms": 674.82,
+      "sql_ms": 648.94,
+      "statements": 2,
+      "coverage": {
+        "appearances": 5,
+        "complete_sequences": 5,
+        "first": "2024-08-31",
+        "last": "2024-09-17",
+        "official_known": 5,
+        "official_pitches": 104,
+        "qualified_pitches": 104
+      },
+      "projected": 49,
+      "identity": "ed38614830acbc4bfacbcfac51c0446b97a99c2b0081dd18712a181aec8cf489"
+    },
+    {
+      "pitcher": 124,
+      "query": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "from": "2024-10-12",
+        "through": "2024-10-12",
+        "stance": "L",
+        "count_before": "0-0"
+      },
+      "status": 200,
+      "bytes": 4015,
+      "request_ms": 626.34,
+      "sql_ms": 593.69,
+      "statements": 2,
+      "coverage": {
+        "appearances": 1,
+        "complete_sequences": 1,
+        "first": "2024-10-12",
+        "last": "2024-10-12",
+        "official_known": 1,
+        "official_pitches": 33,
+        "qualified_pitches": 33
+      },
+      "projected": 3,
+      "identity": "f1c1ba82354c72e06a080a8bb825235ecf0332e147f605accd4b6431ed5bb06a"
+    },
+    {
+      "pitcher": 124,
+      "query": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "from": "2024-10-12",
+        "through": "2024-10-12",
+        "count_after": "1-1"
+      },
+      "status": 200,
+      "bytes": 4086,
+      "request_ms": 613.75,
+      "sql_ms": 585.9,
+      "statements": 2,
+      "coverage": {
+        "appearances": 1,
+        "complete_sequences": 1,
+        "first": "2024-10-12",
+        "last": "2024-10-12",
+        "official_known": 1,
+        "official_pitches": 33,
+        "qualified_pitches": 33
+      },
+      "projected": 3,
+      "identity": "2bf0a24fbb6569cf893e41dcb59cf3759fdafe3b25e73ac789aabfb1c23ae46f"
+    },
+    {
+      "pitcher": 124,
+      "query": {
+        "season": 2024,
+        "competition": "postseason",
+        "scope": "all",
+        "from": "2024-10-12",
+        "through": "2024-10-12",
+        "count_after": "1-1",
+        "section": "locations",
+        "selection_id": "2bf0a24fbb6569cf893e41dcb59cf3759fdafe3b25e73ac789aabfb1c23ae46f"
+      },
+      "status": 200,
+      "bytes": 1096,
+      "request_ms": 611.95,
+      "sql_ms": 583.4,
+      "statements": 2,
+      "coverage": {
+        "appearances": 1,
+        "complete_sequences": 1,
+        "first": "2024-10-12",
+        "last": "2024-10-12",
+        "official_known": 1,
+        "official_pitches": 33,
+        "qualified_pitches": 33
+      }
+    }
+  ],
+  "explain_analyze": {
+    "before": {
+      "execution_ms": 2629.874,
+      "planning_ms": 11.882,
+      "nodes": [
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE logs",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 0.283
+        },
+        {
+          "Node Type": "Result",
+          "Subplan Name": "CTE selected",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 25.577
+        },
+        {
+          "Node Type": "CTE Scan",
+          "Subplan Name": "CTE lines",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 26.79
+        },
+        {
+          "Node Type": "WindowAgg",
+          "Subplan Name": "CTE appearances",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 27.17
+        },
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE markers",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 43.169
+        },
+        {
+          "Node Type": "Unique",
+          "Subplan Name": "CTE reviews",
+          "Actual Loops": 1,
+          "Actual Rows": 32,
+          "Actual Total Time": 155.144
+        },
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE bound_games",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 2068.224
+        },
+        {
+          "Node Type": "Index Scan",
+          "Index Name": "sync_runs_pkey",
+          "Subplan Name": "SubPlan 22",
+          "Actual Loops": 1472,
+          "Actual Rows": 1,
+          "Actual Total Time": 1.219
+        },
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE disagreements",
+          "Actual Loops": 1,
+          "Actual Rows": 0,
+          "Actual Total Time": 0.076
+        },
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE pitches",
+          "Actual Loops": 1,
+          "Actual Rows": 1044,
+          "Actual Total Time": 494.825
+        },
+        {
+          "Node Type": "Index Scan",
+          "Index Name": "arsenal_pitch_tracking_pkey",
+          "Actual Loops": 1044,
+          "Actual Rows": 1,
+          "Actual Total Time": 0.465
+        },
+        {
+          "Node Type": "Index Scan",
+          "Index Name": "ix_sync_runs_status_completed",
+          "Subplan Name": "SubPlan 30",
+          "Actual Loops": 1,
+          "Actual Rows": 372,
+          "Actual Total Time": 481.24
+        },
+        {
+          "Node Type": "CTE Scan",
+          "Subplan Name": "CTE contextual",
+          "Actual Loops": 1,
+          "Actual Rows": 1044,
+          "Actual Total Time": 0.235
+        },
+        {
+          "Node Type": "CTE Scan",
+          "Subplan Name": "CTE sample",
+          "Actual Loops": 1,
+          "Actual Rows": 1044,
+          "Actual Total Time": 0.58
+        }
+      ]
+    },
+    "after": {
+      "execution_ms": 792.443,
+      "planning_ms": 42.72,
+      "nodes": [
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE logs",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 0.434
+        },
+        {
+          "Node Type": "Result",
+          "Subplan Name": "CTE selected",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 25.797
+        },
+        {
+          "Node Type": "CTE Scan",
+          "Subplan Name": "CTE lines",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 27.103
+        },
+        {
+          "Node Type": "WindowAgg",
+          "Subplan Name": "CTE appearances",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 27.447
+        },
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE markers",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 39.668
+        },
+        {
+          "Node Type": "Unique",
+          "Subplan Name": "CTE reviews",
+          "Actual Loops": 1,
+          "Actual Rows": 32,
+          "Actual Total Time": 105.297
+        },
+        {
+          "Node Type": "CTE Scan",
+          "Subplan Name": "CTE eligible_reviews",
+          "Actual Loops": 1,
+          "Actual Rows": 32,
+          "Actual Total Time": 146.078
+        },
+        {
+          "Node Type": "Index Scan",
+          "Index Name": "sync_runs_pkey",
+          "Subplan Name": "SubPlan 22",
+          "Actual Loops": 32,
+          "Actual Rows": 1,
+          "Actual Total Time": 1.272
+        },
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE bound_games",
+          "Actual Loops": 1,
+          "Actual Rows": 46,
+          "Actual Total Time": 228.894
+        },
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE disagreements",
+          "Actual Loops": 1,
+          "Actual Rows": 0,
+          "Actual Total Time": 0.091
+        },
+        {
+          "Node Type": "Nested Loop",
+          "Subplan Name": "CTE pitches",
+          "Actual Loops": 1,
+          "Actual Rows": 1044,
+          "Actual Total Time": 496.127
+        },
+        {
+          "Node Type": "Index Scan",
+          "Index Name": "arsenal_pitch_tracking_pkey",
+          "Actual Loops": 1044,
+          "Actual Rows": 1,
+          "Actual Total Time": 0.467
+        },
+        {
+          "Node Type": "Index Scan",
+          "Index Name": "ix_sync_runs_status_completed",
+          "Subplan Name": "SubPlan 31",
+          "Actual Loops": 1,
+          "Actual Rows": 372,
+          "Actual Total Time": 482.656
+        },
+        {
+          "Node Type": "CTE Scan",
+          "Subplan Name": "CTE contextual",
+          "Actual Loops": 1,
+          "Actual Rows": 1044,
+          "Actual Total Time": 0.227
+        },
+        {
+          "Node Type": "CTE Scan",
+          "Subplan Name": "CTE sample",
+          "Actual Loops": 1,
+          "Actual Rows": 1044,
+          "Actual Total Time": 0.921
+        }
+      ]
+    }
+  }
+}
