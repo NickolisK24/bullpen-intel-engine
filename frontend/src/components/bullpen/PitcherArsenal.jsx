@@ -17,6 +17,8 @@ const keys = [
   'Compare',
   'Type',
   'Count',
+  'Before',
+  'Stance',
 ]
 const panel = 'card min-w-0 p-3 sm:p-4'
 const title = 'font-display text-xl text-chalk100'
@@ -63,6 +65,7 @@ function Stat({ label, value, detail }) {
   )
 }
 function LocationDetail({ pitcherId, params, data, restart }) {
+  const [selected, setSelected] = useState(0)
   const req = useFetch(
     (opts) =>
       getPitcherArsenal(
@@ -81,6 +84,8 @@ function LocationDetail({ pitcherId, params, data, restart }) {
       />
     )
   const points = req.data?.points || []
+  const point = points[selected]
+  const bounds = Number.isFinite(point?.zone_top) && Number.isFinite(point?.zone_bottom)
   return (
     <div className="arsenal-enlarged">
       <Locations
@@ -93,6 +98,22 @@ function LocationDetail({ pitcherId, params, data, restart }) {
         }))}
         caption={`Catcher’s view · ${points.length} of ${number(data.paired_locations)} paired locations · feet. Up to 240 pitches, sampled deterministically.`}
       />
+      {points.length > 0 && <details>
+        <summary className="cursor-pointer text-sm text-amber">Batter-specific zone and spin axis</summary>
+        <Select label="Sampled observation" value={String(selected)}
+          options={points.map((p,i) => [String(i), (i+1) + ' · ' + (p.kind || 'Unclassified')])}
+          onChange={(v) => setSelected(Number(v))} />
+        {bounds ? <figure className="my-2">
+          <svg width="190" height="74" viewBox="0 0 190 74" role="img"
+              aria-label={`Batter zone from ${point.zone_bottom} to ${point.zone_top} feet`}>
+            <path d="M24 12 H40 M32 12 V58 M24 58 H40" fill="none" stroke="currentColor"/>
+            <text x="52" y="16" fill="currentColor">{number(point.zone_top,2)} ft · upper</text>
+            <text x="52" y="62" fill="currentColor">{number(point.zone_bottom,2)} ft · lower</text>
+          </svg>
+          <figcaption className={note}>Savant batter limits · {Number(point.game_date.slice(0,4)) >= 2026 ? 'ABS-defined' : 'operator-set'}</figcaption>
+        </figure> : <p className={note}>Paired batter limits unavailable for this throw.</p>}
+        <p className={note}>Savant spin axis · {point?.spin_axis == null ? 'unavailable' : number(point.spin_axis) + '°'}</p>
+      </details>}
       <details>
         <summary className="cursor-pointer text-sm text-amber">Location values</summary>
         <div className="max-h-64 overflow-auto">
@@ -292,6 +313,7 @@ function Read({ pitcherId, params, view, change }) {
     called_strike: 'Called strike',
     csw: 'CSW',
     contact: 'Contact',
+    chase: 'Chase', zone_contact: 'In-zone contact', outside_contact: 'Out-of-zone contact', hard_hit: 'Hard hit',
   }
   return (
     <div className="space-y-2">
@@ -317,6 +339,10 @@ function Read({ pitcherId, params, view, change }) {
           options={[['', 'All types'], ...options(d.types)]}
           onChange={(v) => change('Type', v)}
         />
+        {(d.stances?.length > 0 || view.Stance) && <Select label="Batter stance" value={view.Stance}
+          options={[['','Both sides'], ...options(d.stances || [])]} onChange={(v)=>change('Stance',v)} />}
+        {(d.before_counts?.length > 0 || view.Before) && <Select label="Count before pitch" value={view.Before}
+          options={[['','All counts'], ...options(d.before_counts || [])]} onChange={(v)=>change('Before',v)} />}
         <Select
           label="Count after pitch"
           value={view.Count}
@@ -428,7 +454,7 @@ function Read({ pitcherId, params, view, change }) {
                           'Recent mph',
                           'Recent speed sample',
                           'Spin sample',
-                          'Extension sample',
+                          'Extension sample', 'Release height (ft · n)', 'Release side (ft · n)',
                         ]
                       : []),
                   ]}
@@ -447,10 +473,16 @@ function Read({ pitcherId, params, view, change }) {
                           r.recent_speed_n + '/' + r.recent,
                           r.spin_n + '/' + r.pitches,
                           r.extension_n + '/' + r.pitches,
+                          number(r.height_ft,2) + ' · ' + number(r.height_n), number(r.side_ft,2) + ' · ' + number(r.side_n),
                         ]
                       : []),
                   ])}
                 />
+                {d.axis_bins?.length > 0 && <details>
+                  <summary className="cursor-pointer text-sm text-amber">Spin-axis distribution</summary>
+                  <Table label="Native spin axis" headers={['Pitch','Axis (degrees)','Measured throws']}
+                    rows={d.axis_bins.map(b=>[b.kind+'/'+b.lower_deg,<Type code={b.kind}/>,b.lower_deg+'–<'+(Number(b.lower_deg)+30),b.n])} />
+                </details>}
                 <details>
                   <summary className="cursor-pointer text-sm text-amber">Velocity distribution</summary>
                   <div className="mt-2 grid gap-1">
@@ -514,7 +546,7 @@ function Read({ pitcherId, params, view, change }) {
                           k,
                           metrics[k],
                           pct(m.percent),
-                          m.numerator + ' / ' + m.denominator,
+                          m.numerator + ' / ' + m.denominator + (m.unresolved ? ' · ' + m.unresolved + ' unresolved' : ''),
                         ])}
                       />
                     ) : (
@@ -583,9 +615,18 @@ function Read({ pitcherId, params, view, change }) {
                 rates exclude automatic calls. Whiff and contact use swings. Strike, swing, called strike and
                 CSW use thrown pitches. A zero denominator leaves the rate undefined.
               </p>
+              {d.tracking_coverage && <Table label="Savant input coverage before pitch filters"
+                headers={['Measurement','Known / qualified throws']}
+                rows={Object.entries({projected:'Projected throws',stance:'Batter stance',before_count:'Before-count',
+                  zone:'Savant zone',paired_bounds:'Paired batter limits',spin_axis:'Native spin axis',
+                  release_height:'Release height',release_side:'Release side'}).map(([key,label]) =>
+                    [key,label,number(d.tracking_coverage[key]) + ' / ' + number(d.tracking_coverage.throws)])} />}
               <p>
-                Batter stance, physical release coordinates, spin axis, chase, zone contact and hard-hit rates
-                require pitch-specific Savant fields. Normalized horizontal movement, arm-side movement,
+                {number(d.projected_pitches ?? 0)} selected throws carry pitch-specific Savant evidence.
+                Stance and before-count come from the matched throw. Zone contact uses swings in the
+                corresponding Savant zone. Chase uses outside pitches. Hard hit uses in-play throws and
+                the 95 mph threshold. Missing required inputs withhold the full rate. Release positions
+                are measured in feet from the catcher’s perspective. Normalized horizontal movement, arm-side movement,
                 gravity-inclusive vertical break and induced vertical break remain unavailable.
               </p>
             </div>
@@ -599,6 +640,8 @@ function Content({ pitcherId, query, view, change, reset }) {
   const { sort, venue, opponent_id, ...population } = query
   if (
     (view.Count && !/^[0-4]-[0-3]$/.test(view.Count)) ||
+    (view.Before && !/^[0-3]-[0-2]$/.test(view.Before)) ||
+    (view.Stance && !['L','R'].includes(view.Stance)) ||
     (view.Type && !/^[A-Z0-9]{1,12}$/.test(view.Type)) ||
     (view.Recent && !['5', '10', '20'].includes(view.Recent)) ||
     (view.Compare && !['5', '10', '20', 'days7', 'days14', 'days30'].includes(view.Compare))
@@ -614,6 +657,7 @@ function Content({ pitcherId, query, view, change, reset }) {
     compare: view.Compare || '5',
     type: view.Type,
     count_after: view.Count,
+    count_before: view.Before, stance: view.Stance,
   }
   return <Read {...{ pitcherId, params, view, change }} />
 }

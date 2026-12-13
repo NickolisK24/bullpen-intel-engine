@@ -122,3 +122,39 @@ test('pitch filters, comparison period, history and correction recovery', async 
   await page.getByRole('button', { name: /try again|retry/i }).click()
   await expect.poll(() => calls.filter((x) => x === 'arsenal').length).toBe(before + 1)
 })
+
+for (const width of [1440, 390]) {
+  test('retained Savant filters and batter limits at width ' + width, async ({page}) => {
+    const fx = load('./pp06-fixtures/tracking.json')
+    await page.setViewportSize({width,height:width === 390 ? 844 : 1000})
+    const calls = []
+    await page.route('**/api/**', route => {
+      const u = new URL(route.request().url())
+      const kind = u.pathname.split('/').at(-1)
+      if (kind !== 'arsenal') return route.fulfill({json:kind === '124' ? fx.shell : fx.catalog})
+      calls.push(u.searchParams)
+      const key = u.searchParams.get('section') || (u.searchParams.get('count_before') ? 'first' : u.searchParams.get('stance') ? 'left' : 'summary')
+      return route.fulfill({json:fx[key]})
+    })
+    await page.goto('/pitcher/124?tab=arsenal&arsSeason=2024&arsCompetition=postseason&arsFrom=2024-10-12&arsThrough=2024-10-12')
+    await expect(page.getByLabel('Count before pitch')).toBeVisible()
+    await page.getByLabel('Batter stance').selectOption('L')
+    await page.getByLabel('Count before pitch').selectOption('0-0')
+    await expect(page.getByRole('table',{name:'Pitch composition'})).toBeVisible()
+    expect(calls.at(-1).get('stance')).toBe('L')
+    expect(calls.at(-1).get('count_before')).toBe('0-0')
+    expect(calls.at(-1).has('count_after')).toBe(false)
+    await page.goBack()
+    await page.goBack()
+    await expect(page.getByLabel('Batter stance')).toHaveValue('')
+    await page.getByRole('button',{name:'Expand location plot'}).click()
+    await page.getByText('Batter-specific zone and spin axis',{exact:true}).click()
+    await expect(page.getByRole('img',{name:/Batter zone from/})).toBeVisible()
+    await expect(page.getByRole('table',{name:'Matched pitch outcomes'}).getByText('In-zone contact',{exact:true})).toBeVisible()
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+    if (process.env.PP06_SCREENSHOTS) {
+      await page.getByText('Batter-specific zone and spin axis',{exact:true}).scrollIntoViewIfNeeded()
+      await page.screenshot({path:resolve(process.env.PP06_SCREENSHOTS, width===390?'tracking-mobile.png':'tracking-desktop.png')})
+    }
+  })
+}
