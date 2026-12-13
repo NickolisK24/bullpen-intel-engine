@@ -19,7 +19,8 @@ const advancedRates = { avg: 'Opponent AVG', obp: 'Opponent OBP', slg: 'Opponent
 const advancedLabels = { ...advancedRates, singles: 'Singles', doubles: 'Doubles', triples: 'Triples',
   extraBaseHits: 'Extra-base hits', totalBases: 'Total bases' }
 const fipLabels = { fip: 'FIP', era_minus_fip: 'ERA minus FIP' }
-const trendRates = { ...rates, ...advancedRates, ...fipLabels }
+const wobaLabel = 'BaseballOS wOBA allowed'
+const trendRates = { ...rates, ...advancedRates, ...fipLabels, woba: wobaLabel }
 const fields = {
   outs: 'Recorded outs',
   pitches: 'Pitches',
@@ -256,11 +257,14 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
         </button>
       </div>
     )
+  const availableMetrics = { ...rates, ...advancedRates }
+  if (read.data?.fip_reference || metric in fipLabels) Object.assign(availableMetrics, fipLabels)
+  if (read.data?.woba_reference || metric === 'woba') availableMetrics.woba = wobaLabel
   const controls = (
     <div className="grid grid-cols-2 gap-2 text-xs text-chalk300 sm:grid-cols-4">
       {[
         [windows, 'Comparison', comparison],
-        [read.data?.fip_reference || metric in fipLabels ? trendRates : { ...rates, ...advancedRates }, 'Metric', metric],
+        [availableMetrics, 'Metric', metric],
         [{ 3: '3 outings', 5: '5 outings', 10: '10 outings' }, 'Rolling', rolling],
         [splits, 'Split', split],
       ].map(([opts, k, v]) => (
@@ -393,9 +397,17 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
           {b.advanced && <section className={card}>
             <h3 className={title}>Opponent performance</h3>
             <Table name="Opponent performance" headers={['Measure','Selected','Recent','Covered outings']} rows={
-              Object.entries(advancedRates).map(([k,label]) => [label,b.advanced[k].value,r.advanced[k].value,
+              Object.entries(d.woba_reference ? { ...advancedRates, woba: wobaLabel } : advancedRates).map(([k,label]) => [label,b.advanced[k].value,r.advanced[k].value,
                 b.advanced[k].covered+' / '+b.appearances])
             }/>
+            {d.woba_reference && <details className="mt-2">
+              <summary className="cursor-pointer text-sm">wOBA method and coverage</summary>
+              <p className={note}>BaseballOS independently calibrates six event weights from the {d.woba_reference.season} Retrosheet regular season. Weighted unintentional walks, hit batters and hits by type are pooled over AB + BB − IBB + HBP + SF.</p>
+              <Table name="wOBA allowed coverage" headers={['Sample','Covered outings','Eligible denominator']}
+                rows={[['Selected',b.advanced.woba.covered+' / '+b.appearances,b.advanced.woba.denominator],
+                  ['Recent',r.advanced.woba.covered+' / '+r.appearances,r.advanced.woba.denominator]]}/>
+              {!d.fip_reference && <p className={note}>{d.woba_reference.attribution}</p>}
+            </details>}
             <details className="mt-2">
               <summary className="cursor-pointer text-sm">Hits and total bases</summary>
               <Table name="Hits allowed by type" headers={['Measure','Selected','Recent','Covered outings']} rows={
@@ -410,7 +422,10 @@ function Analysis({ pitcherId, query, view, change, reset, clubs }) {
             {contactOpen && <ContactProfile pitcherId={pitcherId} query={{season:query.season,from:query.from,through:query.through,competition:query.competition,scope:query.scope,team_id:query.team_id}}/>}
           </details>
           <div className="grid grid-cols-1 items-start gap-3 lg:grid-cols-2">
-            <Trend data={d} />
+            {metric === 'woba' && !d.woba_reference
+              ? <section className={card}><h3 className={title}>Rolling {wobaLabel}</h3>
+                <p className={note}>This selection has no approved regular-season wOBA calibration.</p></section>
+              : <Trend data={d} />}
             <section className={card}>
               <h3 className={title}>Recent versus baseline</h3>
               <p className={note}>

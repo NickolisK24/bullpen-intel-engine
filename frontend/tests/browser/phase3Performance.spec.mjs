@@ -88,3 +88,44 @@ for (const width of [1440, 390]) {
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
   })
 }
+
+for (const width of [1440, 390]) {
+  test('independent wOBA allowed and eligible denominators at '+width, async ({page}) => {
+    const performance = fixture('./phase3-fixtures/chavez-woba.json')
+    await page.setViewportSize({width,height:900})
+    await page.route('**/api/**', route => {
+      const key = new URL(route.request().url()).pathname.split('/').at(-1)
+      return route.fulfill({json:({performance,'appearance-filters':catalog})[key] ?? shell})
+    })
+    await page.goto('/pitcher/1434?tab=performance&perfSeason=2024&perfCompetition=regular&perfMetric=woba&perfSplit=competition')
+    const outcome = page.getByRole('row',{name:/BaseballOS wOBA allowed/}).first()
+    await expect(outcome).toContainText('0.314')
+    await expect(outcome).toContainText('0.226')
+    await page.getByText('wOBA method and coverage',{exact:true}).click()
+    const coverage = page.getByRole('table',{name:'wOBA allowed coverage'})
+    await expect(coverage.getByRole('row',{name:/Selected/})).toContainText('262')
+    await expect(coverage.getByRole('row',{name:/Recent/})).toContainText('28')
+    await expect(page.getByRole('heading',{name:'Rolling BaseballOS wOBA allowed'})).toBeVisible()
+    await expect(page.getByText(performance.woba_reference.attribution,{exact:true})).toBeVisible()
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+    if (process.env.WOBA_SHOTS) {
+      await page.getByRole('heading',{name:'Opponent performance'}).evaluate(e=>e.scrollIntoView({block:'start'}))
+      await page.screenshot({path:join(process.env.WOBA_SHOTS,width+'-woba.png')})
+    }
+  })
+}
+
+test('uncalibrated wOBA selection explains the competition restriction', async ({page}) => {
+  const performance = { ...structuredClone(boyd.performance), metric:'woba', woba_reference:null }
+  // Model the unsupported metric contract returned by the same Performance reader.
+  for (const sample of [performance.baseline, performance.recent, ...Object.values(performance.splits)]) {
+    sample.advanced = {...sample.advanced, woba:{value:null, covered:0, denominator:null}}
+  }
+  await page.route('**/api/**', route => {
+    const key = new URL(route.request().url()).pathname.split('/').at(-1)
+    return route.fulfill({json:key==='performance' ? performance : boyd[key] ?? boyd.shell})
+  })
+  await page.goto('/pitcher/124?tab=performance&perfSeason=2024&perfCompetition=postseason&perfMetric=woba')
+  await expect(page.getByText('This selection has no approved regular-season wOBA calibration.')).toBeVisible()
+  await expect(page.getByRole('table',{name:'Opponent performance'})).not.toContainText('BaseballOS wOBA allowed')
+})
