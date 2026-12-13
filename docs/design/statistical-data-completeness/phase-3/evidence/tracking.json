@@ -1,0 +1,31 @@
+{
+  "dates": 372,
+  "slate": {
+    "rows": 1321088,
+    "in_play": 231296,
+    "stance": 1321088,
+    "before_count": 1321088,
+    "zone": 1320551,
+    "bottom": 1320551,
+    "top_height": 1320551,
+    "release_x": 1320549,
+    "release_z": 1320549,
+    "spin_axis": 1316239,
+    "in_play_ev": 230451
+  },
+  "selected": {
+    "rows": 1260857,
+    "in_play": 220363,
+    "stance": 1260857,
+    "before_count": 1260857,
+    "zone": 1260330,
+    "bottom": 1260330,
+    "top_height": 1260330,
+    "release_x": 1260328,
+    "release_z": 1260328,
+    "spin_axis": 1256146,
+    "in_play_ev": 219550
+  },
+  "selected_games": 4508,
+  "selected_appearances": 36551
+}

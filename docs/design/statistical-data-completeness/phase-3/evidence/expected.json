@@ -1,0 +1,116 @@
+{
+  "populations": {
+    "all": {
+      "rows": 1321088,
+      "in_play": 231296,
+      "estimated_ba_using_speedangle": 227050,
+      "estimated_slg_using_speedangle": 227050,
+      "estimated_woba_using_speedangle": 229451,
+      "launch_speed_angle": 230449,
+      "bb_type": 231296,
+      "launch_speed": 230451,
+      "launch_angle": 230578
+    },
+    "2024-R": {
+      "rows": 478145,
+      "in_play": 83550,
+      "estimated_ba_using_speedangle": 82119,
+      "estimated_slg_using_speedangle": 82119,
+      "estimated_woba_using_speedangle": 82978,
+      "launch_speed_angle": 83283,
+      "bb_type": 83550,
+      "launch_speed": 83283,
+      "launch_angle": 83322
+    },
+    "2025-R": {
+      "rows": 507425,
+      "in_play": 89169,
+      "estimated_ba_using_speedangle": 87531,
+      "estimated_slg_using_speedangle": 87531,
+      "estimated_woba_using_speedangle": 88473,
+      "launch_speed_angle": 88855,
+      "bb_type": 89169,
+      "launch_speed": 88857,
+      "launch_angle": 88915
+    },
+    "2026-R": {
+      "rows": 322956,
+      "in_play": 56466,
+      "estimated_ba_using_speedangle": 55334,
+      "estimated_slg_using_speedangle": 55334,
+      "estimated_woba_using_speedangle": 55910,
+      "launch_speed_angle": 56206,
+      "bb_type": 56466,
+      "launch_speed": 56206,
+      "launch_angle": 56235
+    },
+    "2024-D": {
+      "rows": 1651,
+      "in_play": 283,
+      "estimated_ba_using_speedangle": 281,
+      "estimated_slg_using_speedangle": 281,
+      "estimated_woba_using_speedangle": 282,
+      "launch_speed_angle": 283,
+      "bb_type": 283,
+      "launch_speed": 283,
+      "launch_angle": 283
+    },
+    "2024-L": {
+      "rows": 3540,
+      "in_play": 578,
+      "estimated_ba_using_speedangle": 562,
+      "estimated_slg_using_speedangle": 562,
+      "estimated_woba_using_speedangle": 572,
+      "launch_speed_angle": 577,
+      "bb_type": 578,
+      "launch_speed": 577,
+      "launch_angle": 578
+    },
+    "2024-W": {
+      "rows": 1576,
+      "in_play": 258,
+      "estimated_ba_using_speedangle": 252,
+      "estimated_slg_using_speedangle": 252,
+      "estimated_woba_using_speedangle": 257,
+      "launch_speed_angle": 258,
+      "bb_type": 258,
+      "launch_speed": 258,
+      "launch_angle": 258
+    },
+    "2025-D": {
+      "rows": 1449,
+      "in_play": 246,
+      "estimated_ba_using_speedangle": 244,
+      "estimated_slg_using_speedangle": 244,
+      "estimated_woba_using_speedangle": 244,
+      "launch_speed_angle": 246,
+      "bb_type": 246,
+      "launch_speed": 246,
+      "launch_angle": 246
+    },
+    "2025-L": {
+      "rows": 1962,
+      "in_play": 333,
+      "estimated_ba_using_speedangle": 327,
+      "estimated_slg_using_speedangle": 327,
+      "estimated_woba_using_speedangle": 329,
+      "launch_speed_angle": 332,
+      "bb_type": 333,
+      "launch_speed": 332,
+      "launch_angle": 332
+    },
+    "2025-W": {
+      "rows": 2384,
+      "in_play": 413,
+      "estimated_ba_using_speedangle": 400,
+      "estimated_slg_using_speedangle": 400,
+      "estimated_woba_using_speedangle": 406,
+      "launch_speed_angle": 409,
+      "bb_type": 413,
+      "launch_speed": 409,
+      "launch_angle": 409
+    }
+  },
+  "reused_profiles": 370,
+  "read_retained": 2
+}

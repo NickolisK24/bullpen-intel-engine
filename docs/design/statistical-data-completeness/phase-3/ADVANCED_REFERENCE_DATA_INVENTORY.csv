@@ -1,0 +1,8 @@
+request_key,metric,season,competition,resource,required_fields,reviewed_cFIP,status,validation_and_rights
+FG-GUTS,FIP and wOBA,2023,MLB regular,https://www.fangraphs.com/tools/guts?type=cn,cFIP and six event weights,3.255,reference reviewed only,Pin final season and method plus permitted automated access and public derived use
+FG-GUTS,FIP and wOBA,2024,MLB regular,https://www.fangraphs.com/tools/guts?type=cn,cFIP and six event weights,3.166,reference reviewed only,Same publication and same acquisition scope as 2023
+FG-GUTS,FIP and wOBA,2025,MLB regular,https://www.fangraphs.com/tools/guts?type=cn,cFIP and six event weights,3.135,reference reviewed only,Same publication and same acquisition scope as 2023
+FG-GUTS,FIP and wOBA,2026,MLB regular,https://www.fangraphs.com/tools/guts?type=cn,cFIP and six event weights,3.100,reference reviewed only,Verify final publisher snapshot prior to use
+FG-BIP,xFIP,2023–2026,MLB regular,https://library.fangraphs.com/pitching/xfip/,season league HR/FB and pitcher FB under identical provider definition,,blocked,Licensed source and denominator including IFFB and HR need verification before an executable manifest
+MLB-EXPECTED,Official xBA xSLG xwOBA xERA,2023–2026,official pitcher regular season only,https://baseballsavant.mlb.com/leaderboard/expected_statistics,pitcher id model season eligible sample and official metric,,deferred,Verify fields scope access conditions exact licensed delivery and eligibility before proposing execution
+RETAINED-DAYS,Barrels and expected contact,2024–2026,recorded receipted slates,existing retained daily source receipts,launch_speed_angle and expected contact fields,,retained,Separate field binding and eligibility required; zero additional requests proposed

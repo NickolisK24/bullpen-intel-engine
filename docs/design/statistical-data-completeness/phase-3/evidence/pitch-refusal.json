@@ -1,0 +1,133 @@
+{
+  "before": {
+    "batted": {
+      "angle_n": 2,
+      "exit_mph": 89.65,
+      "exit_n": 2,
+      "in_play": 2,
+      "launch_degrees": 39
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 33,
+      "qualified_pitches": 33
+    },
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 2,
+      "numerator": 0,
+      "percent": 0.0,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 124,
+      "mlb_id": 571510
+    },
+    "selection_id": "53c49a32e8e34ca548d8599477252e7ec1dc1f1f0103cbb84d2ef4e85ee51362",
+    "trajectory": {
+      "counts": {
+        "fly_ball": 1,
+        "ground_ball": 0,
+        "line_drive": 1,
+        "popup": 0
+      },
+      "ground_to_fly": 0.0,
+      "known": 2,
+      "percentages": {
+        "fly_ball": 50.0,
+        "ground_ball": 0.0,
+        "line_drive": 50.0,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  "after": {
+    "batted": {
+      "angle_n": 2,
+      "exit_mph": 89.65,
+      "exit_n": 2,
+      "in_play": 2,
+      "launch_degrees": 39
+    },
+    "context": "recorded_game_facts",
+    "coverage": {
+      "appearances": 1,
+      "complete_sequences": 1,
+      "first": "2024-10-12",
+      "last": "2024-10-12",
+      "official_known": 1,
+      "official_pitches": 33,
+      "qualified_pitches": 33
+    },
+    "filters": {
+      "anchor_snapshot_id": null,
+      "compare": "5",
+      "competition": "postseason",
+      "count_after": null,
+      "count_before": null,
+      "recent": null,
+      "scope": "all",
+      "season": 2024,
+      "sort": "date_desc",
+      "stance": null,
+      "start": "2024-10-12",
+      "team_id": null,
+      "through": "2024-10-12",
+      "type": null,
+      "window": null
+    },
+    "hard_hit": {
+      "denominator": 0,
+      "numerator": 0,
+      "percent": null,
+      "unresolved": 0
+    },
+    "method": "arsenal_v2",
+    "pitcher": {
+      "id": 124,
+      "mlb_id": 571510
+    },
+    "selection_id": "ba76d980f0ac78eaafc87db5ac531a8ece6542a90788da4e1852a60e336602fd",
+    "trajectory": {
+      "counts": {
+        "fly_ball": 1,
+        "ground_ball": 0,
+        "line_drive": 1,
+        "popup": 0
+      },
+      "ground_to_fly": 0.0,
+      "known": 2,
+      "percentages": {
+        "fly_ball": 50.0,
+        "ground_ball": 0.0,
+        "line_drive": 50.0,
+        "popup": 0.0
+      },
+      "unknown": 0
+    }
+  },
+  "stale_status": 409
+}

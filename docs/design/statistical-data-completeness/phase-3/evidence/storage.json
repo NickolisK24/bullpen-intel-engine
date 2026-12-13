@@ -1,0 +1,27 @@
+{
+  "phase3_advanced_lab": {
+    "table_and_index_bytes": 26869760,
+    "witness_artifacts": [
+      [
+        1,
+        4694,
+        30459339
+      ],
+      [
+        2,
+        4693,
+        42684898
+      ]
+    ]
+  },
+  "pp06_projection_review": {
+    "table_and_index_bytes": 14516224,
+    "witness_artifacts": [
+      [
+        1,
+        4694,
+        30459339
+      ]
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "pitcher": 1434,
+    "params": {
+      "season": 2024,
+      "competition": "regular",
+      "scope": "all",
+      "metric": "avg",
+      "split": "competition"
+    },
+    "bytes": 11093,
+    "request_ms": 184.2,
+    "sql_ms": 33.48,
+    "statements": 3
+  },
+  {
+    "pitcher": 1434,
+    "params": {
+      "season": 2024,
+      "competition": "regular",
+      "scope": "all",
+      "section": "contact_profile"
+    },
+    "bytes": 1010,
+    "request_ms": 106.73,
+    "sql_ms": 26.95,
+    "statements": 2
+  },
+  {
+    "pitcher": 722,
+    "params": {
+      "season": 2025,
+      "competition": "regular",
+      "scope": "all",
+      "team_id": 121,
+      "metric": "avg",
+      "split": "competition"
+    },
+    "bytes": 6454,
+    "request_ms": 22.02,
+    "sql_ms": 15.19,
+    "statements": 3
+  },
+  {
+    "pitcher": 722,
+    "params": {
+      "season": 2025,
+      "competition": "regular",
+      "scope": "all",
+      "team_id": 121,
+      "section": "contact_profile"
+    },
+    "bytes": 968,
+    "request_ms": 16.66,
+    "sql_ms": 14.41,
+    "statements": 2
+  },
+  {
+    "pitcher": 722,
+    "params": {
+      "season": 2025,
+      "competition": "regular",
+      "scope": "all",
+      "team_id": 147,
+      "metric": "avg",
+      "split": "competition"
+    },
+    "bytes": 6549,
+    "request_ms": 16.22,
+    "sql_ms": 11.69,
+    "statements": 3
+  },
+  {
+    "pitcher": 722,
+    "params": {
+      "season": 2025,
+      "competition": "regular",
+      "scope": "all",
+      "team_id": 147,
+      "section": "contact_profile"
+    },
+    "bytes": 968,
+    "request_ms": 22.93,
+    "sql_ms": 20.08,
+    "statements": 2
+  },
+  {
+    "pitcher": 124,
+    "params": {
+      "season": 2024,
+      "competition": "postseason",
+      "scope": "all",
+      "metric": "avg",
+      "split": "competition"
+    },
+    "bytes": 6089,
+    "request_ms": 9.8,
+    "sql_ms": 6.52,
+    "statements": 3
+  },
+  {
+    "pitcher": 124,
+    "params": {
+      "season": 2024,
+      "competition": "postseason",
+      "scope": "all",
+      "section": "contact_profile"
+    },
+    "bytes": 968,
+    "request_ms": 15.35,
+    "sql_ms": 12.77,
+    "statements": 2
+  },
+  {
+    "pitcher": 722,
+    "params": {
+      "season": 2026,
+      "competition": "competitive",
+      "scope": "all",
+      "metric": "avg",
+      "split": "competition"
+    },
+    "bytes": 15137,
+    "request_ms": 47.96,
+    "sql_ms": 29.14,
+    "statements": 3
+  },
+  {
+    "pitcher": 722,
+    "params": {
+      "season": 2026,
+      "competition": "competitive",
+      "scope": "all",
+      "section": "contact_profile"
+    },
+    "bytes": 1030,
+    "request_ms": 33.09,
+    "sql_ms": 30.68,
+    "statements": 2
+  }
+]
