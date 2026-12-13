@@ -38,3 +38,35 @@ for (const width of [1440,390]) {
     }
   })
 }
+
+const boyd = fixture('./phase3-fixtures/boyd-terminal.json')
+for (const width of [1440,390]) {
+  test('credited final pitches and classified contact at '+width, async ({ page }) => {
+    await page.setViewportSize({width,height:900})
+    let contactReads = 0
+    await page.route('**/api/**', route => {
+      const url = new URL(route.request().url())
+      const key = url.pathname.split('/').at(-1)
+      if (key === 'arsenal') {
+        expect(url.searchParams.get('section')).toBe('contact_profile')
+        contactReads++
+      }
+      return route.fulfill({json:boyd[key] ?? boyd.shell})
+    })
+    await page.goto('/pitcher/124?perfSeason=2024&perfCompetition=postseason&perfThrough=2024-10-12&perfFrom=2024-10-12')
+    await page.getByRole('tab',{name:'Performance'}).click()
+    expect(contactReads).toBe(0)
+    await page.getByText('Batted-ball profile',{exact:true}).click()
+    await expect(page.getByRole('row',{name:/Barrels/})).toContainText('0 / 2 classified')
+    await page.getByText('Terminating-pitch situations',{exact:true}).click()
+    await page.getByLabel('Group outcomes by').selectOption('count')
+    await expect(page.getByRole('table',{name:'Terminating-pitch outcomes'}).getByRole('row',{name:/0-2/})).toContainText('3')
+    if (process.env.PHASE3_CONTACT_SHOTS) {
+      await page.getByRole('table',{name:'Contact measurements'}).scrollIntoViewIfNeeded()
+      await page.getByRole('table',{name:'Terminating-pitch outcomes'}).scrollIntoViewIfNeeded()
+      await page.screenshot({path:join(process.env.PHASE3_CONTACT_SHOTS,width+'-boyd.png')})
+    }
+    expect(contactReads).toBe(1)
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  })
+}
