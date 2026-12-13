@@ -153,7 +153,7 @@ for (const width of [1440, 390]) {
     await expect(page.getByRole('table',{name:'Matched pitch outcomes'}).getByText('In-zone contact',{exact:true})).toBeVisible()
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
     if (process.env.PP06_SCREENSHOTS) {
-      await page.getByText('Batter-specific zone and spin axis',{exact:true}).scrollIntoViewIfNeeded()
+      await page.getByText('Batter-specific zone and spin axis',{exact:true}).evaluate(node => node.scrollIntoView({block:'center'}))
       await page.screenshot({path:resolve(process.env.PP06_SCREENSHOTS, width===390?'tracking-mobile.png':'tracking-desktop.png')})
     }
   })

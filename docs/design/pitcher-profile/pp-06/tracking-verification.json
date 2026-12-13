@@ -1,0 +1,126 @@
+{
+  "environment": "isolated PostgreSQL 16, retained replay only",
+  "game_775326": {
+    "game": 775326,
+    "pitch_types_across_arms": 42,
+    "automatic_excluded": 4,
+    "csw_num": 106,
+    "csw_den": 313,
+    "strike_num": 209,
+    "strike_den": 313,
+    "swing_num": 164,
+    "swing_den": 313,
+    "whiff_num": 61,
+    "whiff_den": 164,
+    "contact_num": 103,
+    "contact_den": 164,
+    "called_strike_num": 45,
+    "called_strike_den": 313,
+    "chase_num": 64,
+    "chase_den": 166,
+    "zone_contact_num": 75,
+    "zone_contact_den": 100,
+    "outside_contact_num": 28,
+    "outside_contact_den": 64,
+    "hard_hit_num": 15,
+    "hard_hit_den": 43,
+    "spin_n": 313,
+    "pitches": 313,
+    "arms": 12
+  },
+  "projected_rows": 313,
+  "repeated_inserts": 0,
+  "projection_bytes_local_including_index": 106496,
+  "explain_analyze": [
+    {
+      "pitcher": 1434,
+      "year": 2024,
+      "competition": "regular",
+      "section": "summary",
+      "execution_ms": 27.073,
+      "planning_ms": 24.835,
+      "shared_buffers_hit": 1109,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 1434,
+      "year": 2024,
+      "competition": "regular",
+      "section": "locations",
+      "execution_ms": 24.056,
+      "planning_ms": 11.17,
+      "shared_buffers_hit": 1067,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 124,
+      "year": 2024,
+      "competition": "postseason",
+      "section": "summary",
+      "execution_ms": 11.111,
+      "planning_ms": 12.808,
+      "shared_buffers_hit": 512,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 124,
+      "year": 2024,
+      "competition": "postseason",
+      "section": "locations",
+      "execution_ms": 7.569,
+      "planning_ms": 9.03,
+      "shared_buffers_hit": 512,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 722,
+      "year": 2026,
+      "competition": "competitive",
+      "section": "summary",
+      "execution_ms": 30.314,
+      "planning_ms": 13.437,
+      "shared_buffers_hit": 1213,
+      "shared_buffers_read": 0
+    },
+    {
+      "pitcher": 722,
+      "year": 2026,
+      "competition": "competitive",
+      "section": "locations",
+      "execution_ms": 25.514,
+      "planning_ms": 9.534,
+      "shared_buffers_hit": 1213,
+      "shared_buffers_read": 0
+    }
+  ],
+  "api_reads": [
+    {
+      "section": "summary",
+      "statements": 2,
+      "sql_roundtrip_ms": 56.69,
+      "request_ms": 149.47,
+      "bytes": 7960
+    },
+    {
+      "section": "locations",
+      "statements": 2,
+      "sql_roundtrip_ms": 18.73,
+      "request_ms": 23.97,
+      "bytes": 5503
+    },
+    {
+      "section": "left",
+      "statements": 2,
+      "sql_roundtrip_ms": 21.18,
+      "request_ms": 24.79,
+      "bytes": 5152
+    },
+    {
+      "section": "first",
+      "statements": 2,
+      "sql_roundtrip_ms": 23.85,
+      "request_ms": 27.56,
+      "bytes": 4022
+    }
+  ]
+}

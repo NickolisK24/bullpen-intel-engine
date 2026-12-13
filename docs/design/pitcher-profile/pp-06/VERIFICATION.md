@@ -38,7 +38,7 @@ Chavez's baseline includes 533 cutters out of 1,044, or 51.05%. The recent five 
 
 Game 747062 contains an official FF that Savant classified PO. Seven official four-seam observations remain available in the selected outing; six enter the matched four-seam call population. Game 822934 retains its withheld outcome for at-bat index 26. Its 101 official pitches remain visible as the parent total; zero qualify for an Arsenal sequence. Isolated controls also show that a held batter outcome alone leaves independently qualified pitches unchanged.
 
-## Regression and performance
+## Original review baseline regressions and performance
 
 - 47 backend tests passed in the PP-02 through PP-05 ledger, public recent-work and existing Arsenal suites. The new PostgreSQL controls cover exact source/marker binding, an unknown type, independent missing speed and spin, coordinate zero, count and club filters, date and recent windows, zero denominators, cross-provider type disagreement, held batter outcomes, superseded daily match receipts and stale location identities.
 - 1,337 frontend unit tests passed. The Vite production build completed. Arsenal's lazy chunk is 15.25 kB uncompressed and 5.53 kB gzip in the measured build. Shared Game Log presentation is a separate reusable chunk.
@@ -48,3 +48,22 @@ Game 747062 contains an official FF that Savant classified PO. Seven official fo
 - GitHub hosted CI, production deployment and post-deployment smoke tests belong to a separately approved release.
 
 [Machine-readable comparisons and plans](verification-evidence.json) · [Desktop](desktop.png) · [Mobile](mobile.png)
+
+## Final tracking review
+
+The isolated date projection replayed the retained Savant and official play-by-play bytes at their original SHA-256 values, checked the current receipt and all official pitch participants and ordinals, and reproduced its field exceptions. The first run inserted 313 rows. The second returned zero. The relation occupied 106,496 bytes including its index in this isolated database. This single-date footprint is not a production storage forecast.
+
+All 313 throws had a known stance, before-count, provider zone, paired batter limits, spin axis, release side and release height. All 43 eligible in-play events had a Savant EV. The independent source verifier compared classification groups, measured release means, native-axis bins and L/R first-pitch selections for all 12 pitchers. Chase reconciled to 64/166, CSW to 106/313, contact to 103/164, in-zone contact to 75/100, out-of-zone contact to 28/64 and hard hit to 15/43. Matthew Boyd’s selected outing had 33 throws; three matched left-handed, 0–0 before-pitch. Browser controls exercised both filters and the source-specific paired limits on this real replay.
+
+PostgreSQL controls covered empty inputs, missing zone on take versus swing, missing eligible exit velocity, true zero, classification disagreement, missing limits, an independent terminal batter refusal, a superseding daily receipt and stale detail after projection. The full API reads used the isolated replay owner. A separate product-role check verified SELECT on the projection and absence of INSERT, UPDATE, DELETE and raw payload SELECT. A separate end-to-end request under an emulated product login returned all 33 Boyd pitches. The local writer-rehearsal fixture required transaction-local read grants and read policies on its existing baseline relations for that role simulation; they rolled back. The proposed production DDL changes only the new relation. The final DDL was also exercised transactionally and rolled back in isolation.
+
+| Isolated request | SQL statements | Request ms | JSON bytes |
+|---|---:|---:|---:|
+| Boyd, full outing | 2 | 149.47 | 7,960 |
+| Expanded locations | 2 | 23.97 | 5,503 |
+| Left-handed stance | 2 | 24.79 | 5,152 |
+| Left-handed, 0–0 before | 2 | 27.56 | 4,022 |
+
+Six EXPLAIN ANALYZE plans across regular, postseason and combined samples measured 7.569–30.314 ms execution. Local timings include no production latency guarantee. A populated projection across multiple production seasons remains a release verification step.
+
+48 relevant backend tests, 1,337 frontend unit tests, 36 Chromium and 17 WebKit browser scenarios passed. The Vite production build passed. The final lazy bundle measured 18.77 kB (6.59 kB gzip). All six Arsenal scenarios passed again in each browser after the vertical-scale adjustment. Both screenshot scenarios passed on a fresh preview. The Arsenal-only browser suite includes retained Matthew Boyd controls at 1440 px and 390 px. [Measured results](tracking-verification.json) · [Desktop tracking](tracking-desktop.png) · [Mobile tracking](tracking-mobile.png)
