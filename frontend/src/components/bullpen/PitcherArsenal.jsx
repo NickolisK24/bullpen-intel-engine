@@ -174,7 +174,11 @@ function Trends({ data }) {
   const lo = Math.floor(Math.min(...values)),
     hi = Math.max(lo + 1, Math.ceil(Math.max(...values)))
   const y = (v) => 118 - (88 * (v - lo)) / (hi - lo)
-  const x = (i) => (months.length === 1 ? 220 : 50 + (350 * i) / (months.length - 1))
+  const monthNumbers = months.map((month) => Number(month.slice(0, 4)) * 12 + Number(month.slice(5)))
+  const x = (i) =>
+    months.length === 1
+      ? 220
+      : 50 + (350 * (monthNumbers[i] - monthNumbers[0])) / (monthNumbers.at(-1) - monthNumbers[0])
   return (
     <section className={panel}>
       <h3 className={title}>Monthly pitch trends</h3>
