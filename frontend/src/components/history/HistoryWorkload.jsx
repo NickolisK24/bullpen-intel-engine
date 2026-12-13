@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useFetch } from '../../hooks/useFetch'
 import { getTeamHistoryPitcher } from '../../utils/api'
 
-function innings(outs) {
+export function innings(outs) {
   return `${Math.floor(outs / 3)}.${outs % 3}`
 }
 
@@ -31,21 +31,23 @@ function signedChange(current, prior, unit) {
 }
 
 export function PitchMonths({ months }) {
-  return <ul className="mt-3 space-y-3">{months.map((month, index) => {
+  return <ul className="mt-3 grid gap-3 lg:grid-cols-2">{months.map((month, index) => {
     const previous = months[index - 1]
     const adjacent = previous && previous.month.slice(0, 4) === month.month.slice(0, 4)
       && Number(month.month.slice(5)) - Number(previous.month.slice(5)) === 1
-    return <li key={month.month}><strong>{month.month}</strong> · {month.verified_outings}/{month.outings} verified outings
+    return <li key={month.month} className="rounded border border-line-default bg-dugout p-4 text-sm text-chalk300"><strong className="text-metadata-accent font-mono">{month.month}</strong> · {month.verified_outings}/{month.outings} verified outings
       {month.types.length === 0 && <p>Pitch measurements unavailable.</p>}
       <ul>{month.types.map(type => {
         const prior = adjacent && previous.types.find(item => item.type === type.type)
-        return <li key={type.type}>{type.type} · {type.pitches} pitches · {type.mean_mph == null ? 'Speed unknown' : `${type.mean_mph} mph`}
-          {signedChange(type.mean_mph, prior?.mean_mph, 'mph')} · {type.mix_percent}% mix{signedChange(type.mix_percent, prior?.mix_percent, 'pp')}</li>
+        return <li key={type.type} className="mt-3 text-sm text-chalk100">{type.type} · {type.pitches} pitches · {type.mean_mph == null ? 'Speed unknown' : `${type.mean_mph} mph`}
+          {signedChange(type.mean_mph, prior?.mean_mph, 'mph')} · {type.mix_percent}% mix{signedChange(type.mix_percent, prior?.mix_percent, 'pp')}
+            <div aria-hidden="true" className="mt-1 h-1 rounded bg-dirt"><div className="h-1 rounded bg-brand-blue" style={{ width: type.mix_percent + '%' }} /></div>
+          </li>
       })}</ul></li>
   })}</ul>
 }
 
-function PitchHistory({ team, season, pitcherId }) {
+export function PitchHistory({ team, season, pitcherId }) {
   const read = useFetch(options => getTeamHistoryPitcher(team, season, pitcherId, options), [team, season, pitcherId])
   if (read.loading) return <p>Loading pitch history…</p>
   if (read.error) return <p role="status">Pitch history unavailable. <button onClick={read.refetch}>Retry</button></p>

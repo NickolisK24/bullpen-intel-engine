@@ -208,6 +208,10 @@ async function installApiFixtures(page, {
     }
     if (path === '/api/share-cards/team-state/111') return json(teamShareProjection)
     if (path === '/api/bullpen/matchups/999') return json(matchupPayload)
+    if (path === '/api/bullpen/teams/BOS/history/research') return json({
+      team: historyPayload.team, contract: 'team_archive_v1', season: 2026, view: 'timeline',
+      page_size: 20, page: 1, count: 0, selection: 'x', coverage: { states: [] }, rows: [],
+    })
     if (path === '/api/bullpen/teams/BOS/history') return json(historyPayload)
     if (path === '/api/share-artifacts/fixture-share') return json({ status: 'published', artifact: shareArtifact })
     if (path.startsWith('/api/share-artifacts/')) return route.fulfill({ status: 404, contentType: 'application/json', body: '{}' })
@@ -947,11 +951,17 @@ test('Pitcher, matchup, and history direct entries retain primary identities', a
 
 test('History loads club pitch trends on selection and preserves workload dates', async ({ page }) => {
   await installApiFixtures(page)
-  await page.route('**/teams/BOS/history?*', route => route.fulfill({ json: {
-    ...historyPayload, workload: { pitchers: [{ id: 101, name: 'Fixture Reliever' }], events: [
-      { date: '2026-08-25', kind: 'off_day', game_pks: [123, 125] },
-    ] },
-  } }))
+  const views = []
+  await page.route('**/teams/BOS/history/research?*', route => {
+    const view = new URL(route.request().url()).searchParams.get('view') || 'timeline'
+    views.push(view)
+    return route.fulfill({ json: {
+      team: historyPayload.team, contract: 'team_archive_v1', season: 2026, view,
+      page_size: 20, page: 1, count: 1, selection: 'x', coverage: { states: [] },
+      pitchers: [{ id: 101, name: 'Fixture Reliever' }],
+      rows: view === 'games' ? [{ date: '2026-08-25', kind: 'off_day', game_pks: [123, 125] }] : [],
+    } })
+  })
   let requests = 0
   await page.route('**/history/pitchers/101?season=2026', route => {
     requests++
@@ -961,7 +971,11 @@ test('History loads club pitch trends on selection and preserves workload dates'
     ] } })
   })
   await page.goto('/history/team/BOS')
-  await expect(page.getByText('Scheduled off-day')).toBeVisible()
+  await expect.poll(() => views).toEqual(['timeline'])
+  await page.getByRole('button', { name: 'Game Workload' }).click()
+  await expect(page.locator('summary').filter({ hasText: 'Scheduled off-day' })).toBeVisible()
+  await page.getByRole('button', { name: 'Pitcher Trends' }).click()
+  await expect.poll(() => views).toEqual(['timeline','games','trends'])
   expect(requests).toBe(0)
   await page.getByRole('combobox', { name: 'Pitcher' }).selectOption('101')
   await expect(page.getByText(/93 mph.*-1 mph.*50% mix.*-5 pp/)).toBeVisible()
@@ -1132,6 +1146,33 @@ for (const width of [390, 1440]) {
     expect(historyRequests).toEqual([])
     await page.goto('/history/team/BOS?season=2026')
     await expect(page.getByText('History · 2026')).toBeVisible()
-    expect(historyRequests.map(url => new URL(url).search)).toEqual(['?season=2026'])
+    await expect.poll(() => historyRequests.map(url => new URL(url).search)).toEqual(['?season=2026'])
   })
 }
+
+test('Archive month links and stale pages return to the same filtered first page', async ({ page }) => {
+  await installApiFixtures(page)
+  const requests = []
+  await page.route('**/teams/BOS/history/research?*', route => {
+    const filters = Object.fromEntries(new URL(route.request().url()).searchParams)
+    requests.push(filters)
+    if (filters.page) return route.fulfill({ status: 409, json: { error: 'archive_changed' } })
+    return route.fulfill({ json: {
+      team: historyPayload.team, contract: 'team_archive_v1', season: 2026, view: 'timeline',
+      page_size: 20, page: 1, count: 21, selection: 'test', coverage: { states: [] },
+      rows: Array.from({ length: 20 }, (_, i) => ({
+        kind: 'edition', id: String(i), date: '2026-09-' + (30 - i),
+        state: 'Fresh', code: 'fresh', outcome: 'unavailable',
+      })),
+    } })
+  })
+  await page.goto('/history/team/BOS#history-month-2026-09')
+  const items = page.getByRole('button', { name: /Evidence for/ })
+  await expect(items).toHaveCount(20)
+  expect(requests).toEqual([{ season: '2026', category: 'all', month: '2026-09' }])
+  await page.getByRole('button', { name: 'Next', exact: true }).first().click()
+  await page.getByRole('button', { name: 'Refresh archive' }).click()
+  await expect(items).toHaveCount(20)
+  expect(requests[1]).toEqual({ ...requests[0], page: '2', selection: 'test' })
+  expect(requests.at(-1)).toEqual(requests[0])
+})

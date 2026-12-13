@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { useFetch } from '../../hooks/useFetch'
+import TeamArchive from './TeamArchive'
 import { GameContext, PitchHistoryPicker } from './HistoryWorkload'
-import { getTeamStateHistory } from '../../utils/api'
 import { buildTeamBoardHref, buildTeamHistoryHref } from '../../utils/evidenceLinks'
 import { readPublicTeamState } from '../../adapters/publicTeamState'
 import { formatFreshnessDate } from '../UI/Freshness'
@@ -493,22 +492,6 @@ export default function TeamHistoryPage() {
       </section>
     )
   }
-  return <RetainedTeamHistory key={teamAbbreviation} teamAbbreviation={teamAbbreviation} />
-}
-
-function RetainedTeamHistory({ teamAbbreviation }) {
-  const history = useFetch(
-    options => (teamAbbreviation
-      ? getTeamStateHistory(teamAbbreviation, 2026, options)
-      : Promise.reject(new Error('This History destination does not contain a valid team abbreviation.'))),
-    [teamAbbreviation],
-  )
-  return (
-    <TeamHistoryPageView
-      payload={history.data?.season === 2026 ? history.data : null}
-      loading={history.loading}
-      error={history.error}
-      onRetry={history.refetch}
-    />
-  )
+  if (!teamAbbreviation) return <ErrorState message="Invalid team abbreviation." />
+  return <TeamArchive key={teamAbbreviation} team={teamAbbreviation} Details={ExpandedRowDetails} Badge={StateBadge} />
 }

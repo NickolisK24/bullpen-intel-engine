@@ -571,6 +571,12 @@ export const getTeams          = (options = {}) => request('/bullpen/teams', {
   cachePolicy: { ttlMs: IMMUTABLE_SNAPSHOT_TTL_MS },
   ...options,
 })
+export const getTeamArchive = (team, params, options = {}) => (
+  request(`/bullpen/teams/${encodeURIComponent(team)}/history/research?${params}`, {
+    timeoutMs: SEASON_HISTORY_TIMEOUT_MS,
+    ...options,
+  })
+)
 export const getTeamStateHistory = (teamAbbreviation, season = 2026, options = {}) => (
   request(`/bullpen/teams/${encodeURIComponent(teamAbbreviation)}/history${buildQuery({ season })}`, {
     timeoutMs: SEASON_HISTORY_TIMEOUT_MS,
