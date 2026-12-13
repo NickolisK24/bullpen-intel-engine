@@ -1,0 +1,173 @@
+[
+  {
+    "game": 716883,
+    "receipt": 107438,
+    "plate_appearances": 68,
+    "throws": 260,
+    "source": 66494,
+    "selected_pitches": 105,
+    "selected_appearances": 1
+  },
+  {
+    "game": 717579,
+    "receipt": 107454,
+    "plate_appearances": 71,
+    "throws": 277,
+    "source": 65024,
+    "selected_pitches": 83,
+    "selected_appearances": 3
+  },
+  {
+    "game": 717779,
+    "receipt": 107440,
+    "plate_appearances": 84,
+    "throws": 329,
+    "source": 64635,
+    "selected_pitches": 10,
+    "selected_appearances": 1
+  },
+  {
+    "game": 744902,
+    "receipt": 107442,
+    "plate_appearances": 73,
+    "throws": 260,
+    "source": 52764,
+    "selected_pitches": 242,
+    "selected_appearances": 5
+  },
+  {
+    "game": 745153,
+    "receipt": 107456,
+    "plate_appearances": 72,
+    "throws": 287,
+    "source": 71871,
+    "selected_pitches": 274,
+    "selected_appearances": 8
+  },
+  {
+    "game": 745457,
+    "receipt": 107458,
+    "plate_appearances": 72,
+    "throws": 278,
+    "source": 53027,
+    "selected_pitches": 278,
+    "selected_appearances": 8
+  },
+  {
+    "game": 746734,
+    "receipt": 107460,
+    "plate_appearances": 74,
+    "throws": 299,
+    "source": 69779,
+    "selected_pitches": 299,
+    "selected_appearances": 9
+  },
+  {
+    "game": 746862,
+    "receipt": 107444,
+    "plate_appearances": 74,
+    "throws": 324,
+    "source": 52557,
+    "selected_pitches": 312,
+    "selected_appearances": 8
+  },
+  {
+    "game": 776904,
+    "receipt": 107462,
+    "plate_appearances": 76,
+    "throws": 316,
+    "source": 75509,
+    "selected_pitches": 316,
+    "selected_appearances": 10
+  },
+  {
+    "game": 777076,
+    "receipt": 107446,
+    "plate_appearances": 77,
+    "throws": 303,
+    "source": 56521,
+    "selected_pitches": 303,
+    "selected_appearances": 7
+  },
+  {
+    "game": 777342,
+    "receipt": 107448,
+    "plate_appearances": 89,
+    "throws": 334,
+    "source": 55800,
+    "selected_pitches": 334,
+    "selected_appearances": 9
+  },
+  {
+    "game": 777381,
+    "receipt": 107464,
+    "plate_appearances": 80,
+    "throws": 311,
+    "source": 51411,
+    "selected_pitches": 311,
+    "selected_appearances": 11
+  },
+  {
+    "game": 777721,
+    "receipt": 107466,
+    "plate_appearances": 79,
+    "throws": 317,
+    "source": 54406,
+    "selected_pitches": 317,
+    "selected_appearances": 11
+  },
+  {
+    "game": 777869,
+    "receipt": 107468,
+    "plate_appearances": 70,
+    "throws": 249,
+    "source": 54274,
+    "selected_pitches": 249,
+    "selected_appearances": 7
+  },
+  {
+    "game": 823517,
+    "receipt": 107450,
+    "plate_appearances": 65,
+    "throws": 248,
+    "source": 61459,
+    "selected_pitches": 248,
+    "selected_appearances": 6
+  },
+  {
+    "game": 823519,
+    "receipt": 107452,
+    "plate_appearances": 61,
+    "throws": 233,
+    "source": 61308,
+    "selected_pitches": 233,
+    "selected_appearances": 8
+  },
+  {
+    "game": 823717,
+    "receipt": 107470,
+    "plate_appearances": 79,
+    "throws": 345,
+    "source": 75775,
+    "selected_pitches": 345,
+    "selected_appearances": 11
+  },
+  {
+    "game": 824682,
+    "receipt": 107472,
+    "plate_appearances": 81,
+    "throws": 335,
+    "source": 75804,
+    "selected_pitches": 335,
+    "selected_appearances": 11
+  },
+  {
+    "game": 825022,
+    "receipt": 107474,
+    "plate_appearances": 69,
+    "throws": 285,
+    "source": 58297,
+    "selected_pitches": 285,
+    "selected_appearances": 10
+  }
+]

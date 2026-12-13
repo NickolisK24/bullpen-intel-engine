@@ -1,0 +1,79 @@
+[
+  {
+    "game": 716929,
+    "date": "2023-08-20",
+    "historical_club": 143,
+    "ortiz_throws": 15,
+    "whole_game_pitches": 253,
+    "projector_repeat": true,
+    "namesake_preserved": true,
+    "selected_appearances": 3,
+    "selected_throws": 29
+  },
+  {
+    "game": 716941,
+    "date": "2023-08-19",
+    "historical_club": 143,
+    "ortiz_throws": 17,
+    "whole_game_pitches": 287,
+    "projector_repeat": true,
+    "namesake_preserved": true,
+    "selected_appearances": 2,
+    "selected_throws": 23
+  },
+  {
+    "game": 717397,
+    "date": "2023-07-15",
+    "historical_club": 143,
+    "ortiz_throws": 30,
+    "whole_game_pitches": 323,
+    "projector_repeat": true,
+    "namesake_preserved": true,
+    "selected_appearances": 1,
+    "selected_throws": 16
+  },
+  {
+    "game": 718343,
+    "date": "2023-05-01",
+    "historical_club": 143,
+    "ortiz_throws": 25,
+    "whole_game_pitches": 327,
+    "projector_repeat": true,
+    "namesake_preserved": true,
+    "selected_appearances": 3,
+    "selected_throws": 128
+  },
+  {
+    "game": 718354,
+    "date": "2023-04-30",
+    "historical_club": 143,
+    "ortiz_throws": 18,
+    "whole_game_pitches": 287,
+    "projector_repeat": true,
+    "namesake_preserved": true,
+    "selected_appearances": 4,
+    "selected_throws": 67
+  },
+  {
+    "game": 718458,
+    "date": "2023-04-23",
+    "historical_club": 143,
+    "ortiz_throws": 19,
+    "whole_game_pitches": 314,
+    "projector_repeat": true,
+    "namesake_preserved": true,
+    "selected_appearances": 1,
+    "selected_throws": 15
+  },
+  {
+    "game": 745599,
+    "date": "2024-03-30",
+    "historical_club": 143,
+    "ortiz_throws": 10,
+    "whole_game_pitches": 307,
+    "projector_repeat": true,
+    "namesake_preserved": true,
+    "selected_appearances": 9,
+    "selected_throws": 269
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "replays": [
+    {
+      "day": "2024-04-13",
+      "games": 17,
+      "exceptions": [
+        {
+          "game_pk": 746490,
+          "pa": 14,
+          "savant_ordinal": 3,
+          "official_ordinal": 3,
+          "official_source": 187,
+          "fields": {
+            "release_speed": {
+              "status": "disagreement",
+              "official": 82.2,
+              "savant": "82.3"
+            }
+          }
+        },
+        {
+          "game_pk": 747054,
+          "pa": 1,
+          "savant_ordinal": 2,
+          "official_ordinal": 2,
+          "official_source": 199,
+          "fields": {
+            "release_speed": {
+              "status": "disagreement",
+              "official": 93.9,
+              "savant": "93.8"
+            }
+          }
+        }
+      ],
+      "verified": 141,
+      "qualified": 5031,
+      "worker": {
+        "database": "postgres",
+        "baseball_date": "2024-04-13",
+        "receipts": {
+          "received": 1
+        },
+        "jobs_for_date": {
+          "done": 205
+        },
+        "prior_dead_job": null,
+        "publication_attempted": false
+      },
+      "projector_repeat": true,
+      "publisher_selection": true,
+      "seconds": 11.006747687002644
+    }
+  ],
+  "cpu_seconds": 18.570169,
+  "max_rss_bytes_macos": 332242944
+}

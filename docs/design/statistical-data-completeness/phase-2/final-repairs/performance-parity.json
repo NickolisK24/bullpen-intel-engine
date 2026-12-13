@@ -1,0 +1,103 @@
+[
+  {
+    "pitcher": 722,
+    "query": {
+      "season": 2026,
+      "competition": "regular",
+      "scope": "all"
+    },
+    "appearance_count": 62,
+    "era": "1.59",
+    "whip": "1.08",
+    "source_authority": "individual_regular_source_v1"
+  },
+  {
+    "pitcher": 722,
+    "query": {
+      "season": 2026,
+      "competition": "postseason",
+      "scope": "all"
+    },
+    "appearance_count": 4,
+    "era": "0.00",
+    "whip": "0.33",
+    "source_authority": "individual_round_source_v1"
+  },
+  {
+    "pitcher": 722,
+    "query": {
+      "season": 2026,
+      "competition": "competitive",
+      "scope": "all"
+    },
+    "appearance_count": 66,
+    "era": "1.48",
+    "whip": "1.03",
+    "source_authority": "individual_round_source_v1"
+  },
+  {
+    "pitcher": 1443,
+    "query": {
+      "season": 2024,
+      "competition": "postseason",
+      "scope": "all"
+    },
+    "appearance_count": 8,
+    "era": "5.00",
+    "whip": "1.22",
+    "source_authority": "individual_round_source_v1"
+  },
+  {
+    "pitcher": 83,
+    "query": {
+      "season": 2026,
+      "competition": "postseason",
+      "scope": "all"
+    },
+    "appearance_count": 1,
+    "era": null,
+    "whip": null,
+    "source_authority": "individual_round_source_v1"
+  },
+  {
+    "pitcher": 1434,
+    "query": {
+      "season": 2024,
+      "competition": "regular",
+      "scope": "all",
+      "team_id": 144
+    },
+    "appearance_count": 46,
+    "era": "3.13",
+    "whip": "1.25",
+    "source_authority": "individual_regular_source_v1"
+  },
+  {
+    "pitcher": 407,
+    "query": {
+      "season": 2024,
+      "competition": "regular",
+      "scope": "all",
+      "from": "2024-04-06",
+      "through": "2024-04-06"
+    },
+    "appearance_count": 1,
+    "era": null,
+    "whip": "3.00",
+    "source_authority": "individual_regular_source_v1"
+  },
+  {
+    "pitcher": 417,
+    "query": {
+      "season": 2026,
+      "competition": "regular",
+      "scope": "all",
+      "from": "2026-06-17",
+      "through": "2026-06-17"
+    },
+    "appearance_count": 1,
+    "era": null,
+    "whip": "0.00",
+    "source_authority": "individual_regular_source_v1"
+  }
+]

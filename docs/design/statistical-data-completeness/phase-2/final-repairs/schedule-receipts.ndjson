@@ -1,0 +1,4 @@
+{"day": "2026-03-25", "receipt": 76146, "wire": null, "decoded": 1673, "games": 1, "dependent_games": [823244], "missing_from_slate": []}
+{"day": "2026-04-03", "receipt": 76147, "wire": 2704, "decoded": 20295, "games": 15, "dependent_games": [822758, 822919, 823240, 823406, 823568, 823732, 824056, 824299, 824377, 824458, 824621, 824786, 825026, 825103], "missing_from_slate": []}
+{"day": "2026-04-23", "receipt": 76148, "wire": 1899, "decoded": 12022, "games": 9, "dependent_games": [822745, 822912, 823233, 823639, 824288, 824368, 824689, 824770, 825096], "missing_from_slate": []}
+{"day": "2026-05-04", "receipt": 76149, "wire": 2284, "decoded": 15959, "games": 12, "dependent_games": [822984, 823064, 823143, 823228, 823552, 823874, 824039, 824120, 824201, 824283, 824363, 824684], "missing_from_slate": []}

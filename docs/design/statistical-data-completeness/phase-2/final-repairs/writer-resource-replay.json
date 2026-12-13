@@ -1,0 +1,36 @@
+{
+  "replays": [
+    {
+      "game": 823440,
+      "date": "2026-07-16",
+      "pitches": 258,
+      "appearances": 8,
+      "elapsed_seconds": 3.3298625610768795,
+      "official_receipts": 4,
+      "repeat": true,
+      "publication_binding": true,
+      "corrected_speed_control": [
+        "92.1",
+        120
+      ],
+      "original_receipt_preserved": true
+    },
+    {
+      "game": 775326,
+      "date": "2024-10-12",
+      "pitches": 313,
+      "appearances": 12,
+      "elapsed_seconds": 3.3407900480087847,
+      "official_receipts": 4,
+      "repeat": true,
+      "publication_binding": true,
+      "corrected_speed_control": [
+        "95.7",
+        120
+      ],
+      "original_receipt_preserved": true
+    }
+  ],
+  "process_cpu_seconds": 3.229301,
+  "peak_process_rss_bytes_macos": 140230656
+}

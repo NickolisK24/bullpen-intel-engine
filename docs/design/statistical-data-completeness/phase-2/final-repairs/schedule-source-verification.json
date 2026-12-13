@@ -1,0 +1,34 @@
+[
+  {
+    "receipt": 76146,
+    "day": "2026-03-25",
+    "raw_decoded_sha256": "d556451f7a8a0f500779c3efa7734fc491823b962220f959dae22df1a8f3e2ee",
+    "retained_sha256": "8806b096bdb5cccfe6025a1379b4efea624d55f8b4aabffcc75ca600bc0ce116",
+    "received_at": "2026-12-12T23:42:59.458058+00:00",
+    "confirmed_game_scopes": 1
+  },
+  {
+    "receipt": 76147,
+    "day": "2026-04-03",
+    "raw_decoded_sha256": "5745a5c0449af2efaa541a916e91bdbcad3b8b9601cd743ec8a7539a3e497085",
+    "retained_sha256": "b14e51f60a3a32cf3acd7b04f155d4505cd535b1b7353d509a2efb5929a3b57a",
+    "received_at": "2026-12-12T23:43:42.746625+00:00",
+    "confirmed_game_scopes": 14
+  },
+  {
+    "receipt": 76148,
+    "day": "2026-04-23",
+    "raw_decoded_sha256": "f9e70ef6e7ee4122895855ef9990756cce49b2b2d3f14a52eee900b040c53350",
+    "retained_sha256": "fbb1ec3649a7b7b6de51aa6f79d9d6a60f81501eae04963bcb4f46eb2cb10ae2",
+    "received_at": "2026-12-12T23:43:45.211371+00:00",
+    "confirmed_game_scopes": 9
+  },
+  {
+    "receipt": 76149,
+    "day": "2026-05-04",
+    "raw_decoded_sha256": "db3a8ae12fa11f36303b213aef0576fcc539e7d66e103902adcbaacaceaba66d",
+    "retained_sha256": "b1538177676d38e9e0ef7108ffd855583a5500e5ce0c5997d022c074ecc5e043",
+    "received_at": "2026-12-12T23:48:01.841087+00:00",
+    "confirmed_game_scopes": 12
+  }
+]

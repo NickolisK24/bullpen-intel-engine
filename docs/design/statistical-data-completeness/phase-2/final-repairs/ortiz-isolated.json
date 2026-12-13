@@ -1,0 +1,93 @@
+[
+  {
+    "game": 716929,
+    "date": "2023-08-20",
+    "historical_club": 143,
+    "throws": 15,
+    "box": 66463,
+    "pbp": 66464,
+    "pins": {
+      "box": "4180178728e081e32f6a0c6f58bc3d8dc34979a1c16f74a1fec3df7c309355f2",
+      "pbp": "1f6b8d7f12d2fee4b146df7a0b6a87c69cf90b520470da6125e91f5628d21654",
+      "schedule": "f2338be71390c9cb76fdf594a806bedb867dc5171d4b71ebfbfce20659675f89"
+    }
+  },
+  {
+    "game": 716941,
+    "date": "2023-08-19",
+    "historical_club": 143,
+    "throws": 17,
+    "box": 66451,
+    "pbp": 66452,
+    "pins": {
+      "box": "9ce65a1431f4b13b266973903c65c118c82f3ff206e3a619b88dbadd0e0f9fef",
+      "pbp": "b1a60d1dac7586f335cbf16b7cff9084c0fd5e33940dd48114fa9502ec4f0a09",
+      "schedule": "83932101b23a9dc5f2b08cf1d927df8d222758cdb3574b4b1f51bc2ea5ea41e0"
+    }
+  },
+  {
+    "game": 717397,
+    "date": "2023-07-15",
+    "historical_club": 143,
+    "throws": 30,
+    "box": 68414,
+    "pbp": 68415,
+    "pins": {
+      "box": "9ee2fed296c578e687f58bee358c8d2df2fadbb1c36f9d8e1c4df11bd2c8f780",
+      "pbp": "5ae09ef7172e6d9080cc1789c75e4019bec8da7109f9bdf8c65eeb03a60874e2",
+      "schedule": "8628d75e69e7faed86e33911933e93e5ea52513a1517b38211af457f7d2f7fd0"
+    }
+  },
+  {
+    "game": 718343,
+    "date": "2023-05-01",
+    "historical_club": 143,
+    "throws": 25,
+    "box": 67886,
+    "pbp": 67887,
+    "pins": {
+      "box": "122f90ae861696e5734e9e9d9f544e2749369e12b900188ff09ece0b22143b5f",
+      "pbp": "8c7198d7fbeb72e41ca764e785e0c2a78c8e026f48dea6fd81408f08ef952f82",
+      "schedule": "c2421e9ca3aa1aa8bb8286350b7cad170a90600a51381ed65c0e28ac4c5a821e"
+    }
+  },
+  {
+    "game": 718354,
+    "date": "2023-04-30",
+    "historical_club": 143,
+    "throws": 18,
+    "box": 67864,
+    "pbp": 67865,
+    "pins": {
+      "box": "d5edfc95b3984c7f6321f0501dc60645d1f75ec86697527ed93e443552800417",
+      "pbp": "9d8615ed21fec13d476f6c3bfcdfaafdd18d0753b5954336eae556f4ff83b3ae",
+      "schedule": "73c31f80f1ef3512877b771031062c476dd5e092af76104d15ba8810c3fa1764"
+    }
+  },
+  {
+    "game": 718458,
+    "date": "2023-04-23",
+    "historical_club": 143,
+    "throws": 19,
+    "box": 67794,
+    "pbp": 67795,
+    "pins": {
+      "box": "1237d0ce3a944f07c79b25683972097fb761e6ba0d52db76b8dbf27ed8f2f3cd",
+      "pbp": "f739df3a455a81f72a6260bc6ca02325a72475e8ac9efe0422858c281657e150",
+      "schedule": "6c70b0e3c37ac1374793533a545ca3f7b77c5dc55f4f463eec3e1b7eb0cf36a5"
+    }
+  },
+  {
+    "game": 745599,
+    "date": "2024-03-30",
+    "historical_club": 143,
+    "throws": 10,
+    "box": 69051,
+    "pbp": 69052,
+    "pins": {
+      "box": "954973781a94c70964effea5fbad4cc2db917907541ab24745dd66e2aa195c96",
+      "pbp": "eb522862b5a9186dfca9b8d9061359441a05074a30b9879deca4e02a4edc541f",
+      "schedule": "00d7d76b7792603e8111fa5c33a48eb4d843c6e95d9c83f70f494bf7fe25e66c"
+    }
+  }
+]

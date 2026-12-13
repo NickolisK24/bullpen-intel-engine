@@ -1,0 +1,32 @@
+{
+  "production": {
+    "api": "f6a71f215b1d60dd4f56cb57a7424c7bbd7df647",
+    "frontend": "37c55398b55121c2f90c01f1d54d27d997d72042",
+    "writer": "300e846642b5644a133bfd904ce3caf7d74247fc"
+  },
+  "signatures": "Matched live PP-02 inputs and checkpoint revisions 1101 pitchers 63511 rows",
+  "security": {
+    "acl": {
+      "count": 205,
+      "sha256": "a28d87aeedf5679322a34a95a9d3cf32ceb03d7f6fb46972b5ddcb3301c8f08f"
+    },
+    "columns": {
+      "count": 16100,
+      "sha256": "589370cbe4fda7ffd06e98c14437c9305755146bcd1a96732fe84abc67ef5b6e"
+    },
+    "policies": {
+      "count": 608,
+      "sha256": "ac501423bb9a0ee66f600b07fabf58cbbd0a0df605b1b904c350e744abba7b67"
+    }
+  },
+  "account_and_publication": "Verified original receipt 35632cb584feb0f06a89047c724dc8780b872c7a489421a8100ddb82f80ad191 chain length 38 tip 5890 root 5849 edition ('success', 'published', 5890, datetime.date(2026, 10, 28)) account and immutable-publication checksums all match",
+  "recovery": "5890 proof_valid {'through': '2026-10-28', 'schedule_source': 180, 'source_ids': [206, 207], 'games': [849799], 'appearances': 11, 'digest': '701918bdc5b38af0fc6bc99b482990a10102e7821bbca126ebf57cd5e3e9b073'}",
+  "operational": [
+    "leases []",
+    "policies []",
+    "protected [('accepted_pitch_source_authority', False), ('current_pitch_count', False), ('pitches_seen', False), ('pitches_stored', False)]",
+    "locks []",
+    "checkpoint_orphans [(0,)]",
+    "queue_counts [('historical', 'pending', 8), ('historical', 'dead', 3), ('historical', 'done', 28378)]"
+  ]
+}

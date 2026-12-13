@@ -1,0 +1,32 @@
+{
+  "CSW": {
+    "numerator": 106,
+    "denominator": 313,
+    "unknown": 0,
+    "percent": 33.86581469648562
+  },
+  "contact": {
+    "numerator": 103,
+    "denominator": 164,
+    "unknown": 0,
+    "percent": 62.80487804878049
+  },
+  "in_zone_contact": {
+    "numerator": 75,
+    "denominator": 100,
+    "unknown": 0,
+    "percent": 75.0
+  },
+  "out_zone_contact": {
+    "numerator": 28,
+    "denominator": 64,
+    "unknown": 0,
+    "percent": 43.75
+  },
+  "hard_hit": {
+    "numerator": 15,
+    "denominator": 43,
+    "unknown": 0,
+    "percent": 34.883720930232556
+  }
+}

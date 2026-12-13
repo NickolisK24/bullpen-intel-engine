@@ -1,0 +1,822 @@
+[
+  {
+    "day": "2026-03-25",
+    "scope": "box",
+    "endpoint": "/game/823244/boxscore",
+    "params": {},
+    "games": [
+      823244
+    ],
+    "schedule": 76146
+  },
+  {
+    "day": "2026-03-25",
+    "scope": "pbp",
+    "endpoint": "/game/823244/playByPlay",
+    "params": {},
+    "games": [
+      823244
+    ],
+    "schedule": 76146
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/822758/boxscore",
+    "params": {},
+    "games": [
+      822758
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/822758/playByPlay",
+    "params": {},
+    "games": [
+      822758
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/824299/boxscore",
+    "params": {},
+    "games": [
+      824299
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/824299/playByPlay",
+    "params": {},
+    "games": [
+      824299
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/823568/boxscore",
+    "params": {},
+    "games": [
+      823568
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/823568/playByPlay",
+    "params": {},
+    "games": [
+      823568
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/824786/boxscore",
+    "params": {},
+    "games": [
+      824786
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/824786/playByPlay",
+    "params": {},
+    "games": [
+      824786
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/824621/boxscore",
+    "params": {},
+    "games": [
+      824621
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/824621/playByPlay",
+    "params": {},
+    "games": [
+      824621
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/822919/boxscore",
+    "params": {},
+    "games": [
+      822919
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/822919/playByPlay",
+    "params": {},
+    "games": [
+      822919
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/824458/boxscore",
+    "params": {},
+    "games": [
+      824458
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/824458/playByPlay",
+    "params": {},
+    "games": [
+      824458
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/823732/boxscore",
+    "params": {},
+    "games": [
+      823732
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/823732/playByPlay",
+    "params": {},
+    "games": [
+      823732
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/824377/boxscore",
+    "params": {},
+    "games": [
+      824377
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/824377/playByPlay",
+    "params": {},
+    "games": [
+      824377
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/823406/boxscore",
+    "params": {},
+    "games": [
+      823406
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/823406/playByPlay",
+    "params": {},
+    "games": [
+      823406
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/824056/boxscore",
+    "params": {},
+    "games": [
+      824056
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/824056/playByPlay",
+    "params": {},
+    "games": [
+      824056
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/825026/boxscore",
+    "params": {},
+    "games": [
+      825026
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/825026/playByPlay",
+    "params": {},
+    "games": [
+      825026
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/825103/boxscore",
+    "params": {},
+    "games": [
+      825103
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/825103/playByPlay",
+    "params": {},
+    "games": [
+      825103
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "box",
+    "endpoint": "/game/823240/boxscore",
+    "params": {},
+    "games": [
+      823240
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "pbp",
+    "endpoint": "/game/823240/playByPlay",
+    "params": {},
+    "games": [
+      823240
+    ],
+    "schedule": 76147
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/822745/boxscore",
+    "params": {},
+    "games": [
+      822745
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/822745/playByPlay",
+    "params": {},
+    "games": [
+      822745
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/824288/boxscore",
+    "params": {},
+    "games": [
+      824288
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/824288/playByPlay",
+    "params": {},
+    "games": [
+      824288
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/824689/boxscore",
+    "params": {},
+    "games": [
+      824689
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/824689/playByPlay",
+    "params": {},
+    "games": [
+      824689
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/824368/boxscore",
+    "params": {},
+    "games": [
+      824368
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/824368/playByPlay",
+    "params": {},
+    "games": [
+      824368
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/825096/boxscore",
+    "params": {},
+    "games": [
+      825096
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/825096/playByPlay",
+    "params": {},
+    "games": [
+      825096
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/823233/boxscore",
+    "params": {},
+    "games": [
+      823233
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/823233/playByPlay",
+    "params": {},
+    "games": [
+      823233
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/824770/boxscore",
+    "params": {},
+    "games": [
+      824770
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/824770/playByPlay",
+    "params": {},
+    "games": [
+      824770
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/823639/boxscore",
+    "params": {},
+    "games": [
+      823639
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/823639/playByPlay",
+    "params": {},
+    "games": [
+      823639
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "box",
+    "endpoint": "/game/822912/boxscore",
+    "params": {},
+    "games": [
+      822912
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "pbp",
+    "endpoint": "/game/822912/playByPlay",
+    "params": {},
+    "games": [
+      822912
+    ],
+    "schedule": 76148
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/824363/boxscore",
+    "params": {},
+    "games": [
+      824363
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/824363/playByPlay",
+    "params": {},
+    "games": [
+      824363
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/824283/boxscore",
+    "params": {},
+    "games": [
+      824283
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/824283/playByPlay",
+    "params": {},
+    "games": [
+      824283
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/822984/boxscore",
+    "params": {},
+    "games": [
+      822984
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/822984/playByPlay",
+    "params": {},
+    "games": [
+      822984
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/823874/boxscore",
+    "params": {},
+    "games": [
+      823874
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/823874/playByPlay",
+    "params": {},
+    "games": [
+      823874
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/823552/boxscore",
+    "params": {},
+    "games": [
+      823552
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/823552/playByPlay",
+    "params": {},
+    "games": [
+      823552
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/824684/boxscore",
+    "params": {},
+    "games": [
+      824684
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/824684/playByPlay",
+    "params": {},
+    "games": [
+      824684
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/824120/boxscore",
+    "params": {},
+    "games": [
+      824120
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/824120/playByPlay",
+    "params": {},
+    "games": [
+      824120
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/823064/boxscore",
+    "params": {},
+    "games": [
+      823064
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/823064/playByPlay",
+    "params": {},
+    "games": [
+      823064
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/824201/boxscore",
+    "params": {},
+    "games": [
+      824201
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/824201/playByPlay",
+    "params": {},
+    "games": [
+      824201
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/824039/boxscore",
+    "params": {},
+    "games": [
+      824039
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/824039/playByPlay",
+    "params": {},
+    "games": [
+      824039
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/823143/boxscore",
+    "params": {},
+    "games": [
+      823143
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/823143/playByPlay",
+    "params": {},
+    "games": [
+      823143
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "box",
+    "endpoint": "/game/823228/boxscore",
+    "params": {},
+    "games": [
+      823228
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "pbp",
+    "endpoint": "/game/823228/playByPlay",
+    "params": {},
+    "games": [
+      823228
+    ],
+    "schedule": 76149
+  },
+  {
+    "day": "2026-03-25",
+    "scope": "savant",
+    "endpoint": "https://baseballsavant.mlb.com/statcast_search/csv",
+    "params": {
+      "all": "true",
+      "type": "details",
+      "player_type": "pitcher",
+      "game_date_gt": "2026-03-25",
+      "game_date_lt": "2026-03-25"
+    },
+    "games": [
+      823244
+    ],
+    "schedule": 76146,
+    "qualification_limitation": null
+  },
+  {
+    "day": "2026-04-03",
+    "scope": "savant",
+    "endpoint": "https://baseballsavant.mlb.com/statcast_search/csv",
+    "params": {
+      "all": "true",
+      "type": "details",
+      "player_type": "pitcher",
+      "game_date_gt": "2026-04-03",
+      "game_date_lt": "2026-04-03"
+    },
+    "games": [
+      822758,
+      824299,
+      823568,
+      824786,
+      824621,
+      822919,
+      824458,
+      823732,
+      824377,
+      823406,
+      824056,
+      825026,
+      825103,
+      823240
+    ],
+    "schedule": 76147,
+    "qualification_limitation": "Postponed listing 824134 requires a qualified non-played slate disposition"
+  },
+  {
+    "day": "2026-04-23",
+    "scope": "savant",
+    "endpoint": "https://baseballsavant.mlb.com/statcast_search/csv",
+    "params": {
+      "all": "true",
+      "type": "details",
+      "player_type": "pitcher",
+      "game_date_gt": "2026-04-23",
+      "game_date_lt": "2026-04-23"
+    },
+    "games": [
+      822745,
+      824288,
+      824689,
+      824368,
+      825096,
+      823233,
+      824770,
+      823639,
+      822912
+    ],
+    "schedule": 76148,
+    "qualification_limitation": null
+  },
+  {
+    "day": "2026-05-04",
+    "scope": "savant",
+    "endpoint": "https://baseballsavant.mlb.com/statcast_search/csv",
+    "params": {
+      "all": "true",
+      "type": "details",
+      "player_type": "pitcher",
+      "game_date_gt": "2026-05-04",
+      "game_date_lt": "2026-05-04"
+    },
+    "games": [
+      824363,
+      824283,
+      822984,
+      823874,
+      823552,
+      824684,
+      824120,
+      823064,
+      824201,
+      824039,
+      823143,
+      823228
+    ],
+    "schedule": 76149,
+    "qualification_limitation": null
+  }
+]

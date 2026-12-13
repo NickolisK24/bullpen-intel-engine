@@ -1,0 +1,97 @@
+[
+  {
+    "game": 716883,
+    "idempotent": true,
+    "pitch_count": 260
+  },
+  {
+    "game": 717779,
+    "idempotent": true,
+    "pitch_count": 329
+  },
+  {
+    "game": 744902,
+    "idempotent": true,
+    "pitch_count": 260
+  },
+  {
+    "game": 746862,
+    "idempotent": true,
+    "pitch_count": 324
+  },
+  {
+    "game": 777076,
+    "idempotent": true,
+    "pitch_count": 303
+  },
+  {
+    "game": 777342,
+    "idempotent": true,
+    "pitch_count": 334
+  },
+  {
+    "game": 823517,
+    "idempotent": true,
+    "pitch_count": 248
+  },
+  {
+    "game": 823519,
+    "idempotent": true,
+    "pitch_count": 233
+  },
+  {
+    "game": 717579,
+    "idempotent": true,
+    "pitch_count": 277
+  },
+  {
+    "game": 745153,
+    "idempotent": true,
+    "pitch_count": 287
+  },
+  {
+    "game": 745457,
+    "idempotent": true,
+    "pitch_count": 278
+  },
+  {
+    "game": 746734,
+    "idempotent": true,
+    "pitch_count": 299
+  },
+  {
+    "game": 776904,
+    "idempotent": true,
+    "pitch_count": 316
+  },
+  {
+    "game": 777381,
+    "idempotent": true,
+    "pitch_count": 311
+  },
+  {
+    "game": 777721,
+    "idempotent": true,
+    "pitch_count": 317
+  },
+  {
+    "game": 777869,
+    "idempotent": true,
+    "pitch_count": 249
+  },
+  {
+    "game": 823717,
+    "idempotent": true,
+    "pitch_count": 345
+  },
+  {
+    "game": 824682,
+    "idempotent": true,
+    "pitch_count": 335
+  },
+  {
+    "game": 825022,
+    "idempotent": true,
+    "pitch_count": 285
+  }
+]

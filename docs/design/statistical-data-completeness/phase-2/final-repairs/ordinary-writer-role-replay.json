@@ -1,0 +1,51 @@
+{
+  "replays": [
+    {
+      "game": 823440,
+      "verified": 8,
+      "qualified": 258,
+      "worker": {
+        "database": "postgres",
+        "baseball_date": "2026-07-16",
+        "receipts": {
+          "received": 1
+        },
+        "jobs_for_date": {
+          "done": 157
+        },
+        "prior_dead_job": null,
+        "publication_attempted": false
+      },
+      "projector_repeat": true,
+      "publisher_selection": true,
+      "seconds": 1.3552224839804694,
+      "contradiction_held": true,
+      "repeat_refusal_idempotent": true,
+      "superseding_source_cleared_hold": true,
+      "retained_original_code": "strikeout",
+      "unaffected_thrown_count": 258
+    },
+    {
+      "game": 775326,
+      "verified": 12,
+      "qualified": 313,
+      "worker": {
+        "database": "postgres",
+        "baseball_date": "2024-10-12",
+        "receipts": {
+          "received": 1
+        },
+        "jobs_for_date": {
+          "done": 157
+        },
+        "prior_dead_job": null,
+        "publication_attempted": false
+      },
+      "projector_repeat": true,
+      "publisher_selection": true,
+      "seconds": 1.6253768960013986
+    }
+  ],
+  "cpu_seconds": 12.734256,
+  "max_rss_bytes_macos": 206827520
+}
