@@ -10,17 +10,17 @@ const pitchColors = {
   KC: '#deabdb',
   KN: '#93d59c',
 }
-const color = (type) => pitchColors[type] ?? '#b1bac5'
+export const pitchColor = (type) => pitchColors[type] ?? '#b1bac5'
 const value = (v) => v ?? '—'
 const speed = (v) => value(v?.toFixed(1))
 
-function Type({ code }) {
+export function Type({ code }) {
   return (
     <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
       <i
         aria-hidden="true"
         className="inline-block h-2 w-2 rounded-full"
-        style={{ backgroundColor: color(code) }}
+        style={{ backgroundColor: pitchColor(code) }}
       />
       {code ?? 'Unclassified'}
     </span>
@@ -52,7 +52,7 @@ export function PitchMix({ groups }) {
       <h5>Pitch mix</h5>
       <div className="my-2 flex h-2 gap-px overflow-hidden rounded" aria-hidden="true">
         {groups.map((g) => (
-          <span key={g.type} style={{ flex: g.pitches, backgroundColor: color(g.type) }} />
+          <span key={g.type} style={{ flex: g.pitches, backgroundColor: pitchColor(g.type) }} />
         ))}
       </div>
       <StatTable title="Pitch composition" headers={['Type', 'Pitches', 'Usage', 'Avg mph', 'Measured']}>
@@ -74,7 +74,7 @@ export function PitchMix({ groups }) {
   )
 }
 
-function Locations({ pitches }) {
+export function Locations({ pitches, caption }) {
   const located = pitches.filter((p) => Number.isFinite(p.plate_x) && Number.isFinite(p.plate_z))
   if (!located.length) return <p className="gl-module">No paired plate-location measurements.</p>
   const half = Math.max(2, Math.ceil(Math.max(...located.map((p) => Math.abs(p.plate_x)))))
@@ -89,7 +89,7 @@ function Locations({ pitches }) {
       <figcaption>
         <h5>Plate location</h5>
         <p className="text-xs text-chalk300">
-          {located.length}/{pitches.length} paired observations
+          {caption ?? `${located.length}/${pitches.length} paired observations`}
         </p>
       </figcaption>
       <div className="gl-chart" aria-hidden="true">
@@ -111,7 +111,7 @@ function Locations({ pitches }) {
               title={p.pitch_type_code ?? 'Unclassified'}
               className="gl-marker"
               style={{
-                background: color(p.pitch_type_code),
+                background: pitchColor(p.pitch_type_code),
                 left: 50 + (50 * p.plate_x) / half + '%',
                 bottom: (100 * (p.plate_z - low)) / (top - low) + '%',
               }}
