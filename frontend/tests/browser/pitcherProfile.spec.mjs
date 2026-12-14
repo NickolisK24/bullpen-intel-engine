@@ -196,3 +196,18 @@ for (const [device, width, height] of [['desktop', 1440, 1000], ['mobile', 390, 
     await page.screenshot({ path: testInfo.outputPath(`overview-${device}.png`), fullPage: true, animations: 'disabled' })
   })
 }
+
+test('represented roster day survives UTC midnight independently of baseball evidence', async ({ page }) => {
+  await fixture(page, {
+    ...active,
+    pitcher: { ...active.pitcher, club_as_of: '2026-12-13', roster_as_of: '2026-12-13',
+      team_assignment_updated_at: '2026-12-14T00:03:00Z', roster_status_updated_at: '2026-12-14T00:03:00Z' },
+    arm_context: { mode: 'historical' },
+    freshness: { ...active.freshness, product_current_date: '2026-12-13', data_through: '2026-10-28',
+      availability_reference_date: '2026-10-29', fail_closed: true, is_current: false },
+  })
+  await page.goto('/pitcher/101')
+  await expect(page.getByText('Club as of 2026-12-13')).toBeVisible()
+  await expect(page.getByText('Roster as of 2026-12-13')).toBeVisible()
+  await expect(page.getByText('Historical availability reference')).toBeVisible()
+})

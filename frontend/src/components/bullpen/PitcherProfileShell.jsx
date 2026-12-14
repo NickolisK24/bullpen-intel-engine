@@ -22,8 +22,8 @@ export default function PitcherProfileShell({ data, current, children }) {
     current ? productCurrentDateFromFreshness(freshness) : null)
   const through = freshness?.data_through
   const recorded = facts?.calculated_at?.slice(0, 10)
-  const assigned = pitcher?.team_assignment_updated_at?.slice(0, 10)
-  const rosterDate = pitcher?.roster_status_updated_at?.slice(0, 10)
+  const assigned = pitcher?.club_as_of === undefined ? pitcher?.team_assignment_updated_at?.slice(0, 10) : pitcher.club_as_of
+  const rosterDate = pitcher?.roster_as_of === undefined ? pitcher?.roster_status_updated_at?.slice(0, 10) : pitcher.roster_as_of
 
   return <article className="min-w-0 space-y-2.5 font-body">
     <header className="card border-t-2 border-t-amber px-3 pb-3 sm:px-5 sm:pb-4">
@@ -65,7 +65,7 @@ export default function PitcherProfileShell({ data, current, children }) {
           <Fact label="Current Read" value={read?.label ?? 'Withheld'} tone={read?.tone} />
         </dl>
         <dl className="rounded border border-line-default bg-surface-raised px-3 py-2">
-          <Fact label="Observed Role" value={APPROVED_ROLE_LABELS.includes(labels?.role?.label) ? labels.role.label : null} />
+          <Fact label={current ? 'Observed Role' : 'Historical Observed Role'} value={APPROVED_ROLE_LABELS.includes(labels?.role?.label) ? labels.role.label : null} />
         </dl>
         <dl className="rounded bg-field px-3 py-2">
           <Fact label="Pitches / 7d" value={facts?.pitches_last_7_days} />

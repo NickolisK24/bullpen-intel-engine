@@ -1176,3 +1176,14 @@ test('Archive month links and stale pages return to the same filtered first page
   expect(requests[1]).toEqual({ ...requests[0], page: '2', selection: 'test' })
   expect(requests.at(-1)).toEqual(requests[0])
 })
+
+test('Finder distinguishes expired workload from an empty team search', async ({ page }) => {
+  await installApiFixtures(page)
+  await page.route('**/api/bullpen/reliever-finder**', route => route.fulfill({ json: {
+    status: 'workload_unavailable', data: [], data_through: '2026-10-28', evaluated_on: '2026-12-13',
+  } }))
+  await page.goto('/bullpen?view=pitchers')
+  await page.getByRole('searchbox', { name: 'Search relievers by name' }).fill('Fixture')
+  await expect(page.getByRole('status')).toContainText('Evaluated on 2026-12-13')
+  await expect(page.getByRole('status')).toContainText('Baseball data through 2026-10-28')
+})

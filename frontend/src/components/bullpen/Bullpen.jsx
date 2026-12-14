@@ -468,6 +468,12 @@ function PitcherView({
               <LoadingPane message="Loading recent workload data..." />
             ) : allScores.error ? (
               <ErrorState message={allScores.error} onRetry={allScores.refetch} />
+            ) : fatiguePayload?.status === 'workload_unavailable' ? (
+              <div role="status" className="p-5 text-sm text-chalk300">
+                <h2 className="font-display text-xl text-chalk100">Current workload unavailable</h2>
+                <p>Evaluated on {fatiguePayload.evaluated_on} · Baseball data through {fatiguePayload.data_through || 'unknown'}</p>
+                <p>Use pitcher search to explore recorded appearances and historical statistics.</p>
+              </div>
             ) : allRows.length === 0 ? (
               <div role="status" aria-live="polite">
                 <EmptyState title={emptyState.title} subtitle={emptyState.subtitle} />

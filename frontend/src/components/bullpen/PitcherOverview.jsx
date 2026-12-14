@@ -61,8 +61,9 @@ export default function PitcherOverview({ data, pitcherId, current, onSelect }) 
       <dl className="mt-2 grid gap-x-5 gap-y-1 text-xs sm:grid-cols-2">
         {[
           ['Workload through', freshness?.data_through],
-          ['Availability reference', freshness?.availability_reference_date],
-          ['Last successful sync', freshness?.last_successful_sync],
+          ['Current workload evaluated on', freshness?.product_current_date],
+          [current ? 'Availability reference' : 'Historical availability reference', freshness?.availability_reference_date],
+          ['Last successful public data sync', freshness?.last_successful_sync],
           ['Game processing', coverage?.coverage_known && coverage.games_fully_ingested != null && coverage.games_scheduled != null
             ? `${coverage.games_fully_ingested} of ${coverage.games_scheduled} scheduled games processed${coverage.slate_date ? ` · ${coverage.slate_date}` : ''}` : null],
         ].map(([label, value]) => <div key={label} className="flex flex-wrap justify-between gap-x-3 border-t border-dirt pt-2">

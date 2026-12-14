@@ -19,9 +19,9 @@ export function getPitcherSearchResultView(result = {}) {
     position: result.position || 'P',
     teamLabel: formatTeamLabel(result),
     rosterLabel: rosterStatus?.label || result.roster_status || 'Roster Unknown',
-    availability: result.availability || 'Monitor',
+    availability: result.availability || null,
     availabilityPayload: {
-      availability_status: result.availability || 'Monitor',
+      availability_status: result.availability || null,
       confidence: result.availability_confidence,
       data_state: result.availability_data_state,
     },
@@ -100,7 +100,7 @@ export function PitcherSearchPanel({
                           <span>{view.rosterLabel}</span>
                         </div>
                       </div>
-                      <AvailabilityBadge availability={view.availabilityPayload} />
+                      {view.availability ? <AvailabilityBadge availability={view.availabilityPayload} /> : <span className="text-xs text-chalk400">Current read withheld</span>}
                     </div>
                   </button>
                 )
