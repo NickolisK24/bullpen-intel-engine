@@ -1483,6 +1483,10 @@
         {
           "path": "tests/test_publication_candidate_reference_dates.py",
           "measured_seconds": 1.0
+        },
+        {
+          "path": "tests/test_historical_card_boundaries.py",
+          "measured_seconds": 1.72
         }
       ]
     },
