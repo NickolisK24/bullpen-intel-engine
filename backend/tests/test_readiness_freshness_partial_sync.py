@@ -42,6 +42,7 @@ from services.share_artifact_generation import (
     generate_team_state_artifact,
     resolve_team_readiness_payload,
 )
+from tests.historical_card_fixture import capture_active_roster, completed_game
 from tests.db_config import configure_test_database, create_test_schema, drop_test_schema
 from tests.roster_readiness_fixture import seed_roster_readiness_snapshots
 from utils.db import db
@@ -83,17 +84,13 @@ def _add_reliever(seed):
     # Authority classifies a reliever while availability sees the arm as rested.
     for offset in (0, 2):
         gd = OLD_APPEARANCE - timedelta(days=offset)
-        gpk = 971000 + seed * 10 + offset
+        gpk = 971000 + offset
+        completed_game(TEAM_ID, 900000 + TEAM_ID, gpk, gd)
         db.session.add(GameLog(
-            pitcher_id=pitcher.id, mlb_game_pk=gpk, game_date=gd,
-            pitches_thrown=12, innings_pitched=1.0, innings_pitched_outs=3,
+            pitcher_id=pitcher.id, mlb_game_pk=gpk, game_date=gd, created_at=datetime.combine(gd, datetime.min.time()),
+            pitches_thrown=12, innings_pitched=1.0, innings_pitched_outs=3, games_started=0,
+            appearance_team_status='resolved', appearance_team_id=TEAM_ID,
         ))
-        db.session.add_all([
-            ScheduledGame(game_type='R', team_id=TEAM_ID, game_pk=gpk, game_date=gd, status_state='final',
-                          home_away='home', opponent_team_id=900000 + TEAM_ID),
-            ScheduledGame(game_type='R', team_id=900000 + TEAM_ID, game_pk=gpk, game_date=gd, status_state='final',
-                          home_away='away', opponent_team_id=TEAM_ID),
-        ])
     db.session.add(FatigueScore(
         pitcher_id=pitcher.id, calculated_at=datetime(2026, 6, 3, 12, 0, seed),
         raw_score=10.0, pitch_count_score=0.0, rest_days_score=0.0,
@@ -149,7 +146,7 @@ def _make_snapshot(*, data_through=SNAPSHOT_DATA_THROUGH, is_published=True,
         sync_run_id=run.id,
         status=status or dashboard_snapshot_service.SNAPSHOT_STATUS_READY,
         is_published=is_published,
-        published_at=datetime(2026, 7, 24, 6, 0, 0) if publish_time else None,
+        published_at=datetime.combine(data_through, datetime.min.time()).replace(hour=18) if publish_time else None,
         payload=_trusted_payload(data_through),
         payload_version=dashboard_snapshot_service.DASHBOARD_PAYLOAD_VERSION,
         data_through=data_through,
@@ -165,6 +162,8 @@ def _seed_rested_team():
     for seed in range(1, 9):
         _add_reliever(seed)
     _add_stale_sync_run()
+    completed_game(TEAM_ID, 900000 + TEAM_ID, 971005, OLD_APPEARANCE - timedelta(days=5))
+    capture_active_roster(TEAM_ID, SNAPSHOT_DATA_THROUGH)
     # A club in its season has an upcoming game on the schedule authority; the
     # rested relievers are idle, not out of competition (WP-0.1).
     db.session.add(ScheduledGame(

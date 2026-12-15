@@ -42,3 +42,48 @@ def seed_card_authorities(pitchers, day):
         _record_view(team_id, 'active', day, {'records': entries, 'roster_sha256': _digest(entries)},
                      (at, at), True, None)
     seed_roster_readiness_snapshots([day])
+
+
+def published_snapshot(snapshot_id, day, cutoff, sync_run_id=None):
+    from models.dashboard_snapshot import DashboardSnapshot
+    from models.sync_run import SyncRun
+
+    snapshot = db.session.get(DashboardSnapshot, snapshot_id)
+    if snapshot is None:
+        if sync_run_id is None:
+            run = SyncRun(job_name='dated_publication_fixture')
+            db.session.add(run)
+            db.session.flush()
+            sync_run_id = run.id
+        snapshot = DashboardSnapshot(id=snapshot_id, snapshot_type='bullpen_dashboard', status='ready',
+                                     data_through=day, published_at=cutoff, is_published=True,
+                                     sync_run_id=sync_run_id, payload={})
+        db.session.add(snapshot)
+        db.session.flush()
+    return snapshot
+
+
+def capture_active_roster(team_id, day):
+    from models.pitcher import Pitcher
+
+    pitchers = Pitcher.query.filter_by(team_id=team_id, active=True).order_by(Pitcher.id).all()
+    entries = [
+        {'person': {'id': p.mlb_id}, 'position': {'abbreviation': p.position or 'P'}}
+        for p in pitchers if (p.roster_status or '').upper() == 'ACTIVE'
+    ]
+    at = datetime.combine(day, datetime.min.time())
+    _record_view(team_id, 'active', day, {'records': entries, 'roster_sha256': _digest(entries)},
+                 (at, at), True, None)
+
+
+def completed_game(team_id, opponent, pk, day, *, number=1, lines=1):
+    final = datetime.combine(day, datetime.min.time()) + timedelta(hours=number + 12)
+    for club, other, side in ((team_id, opponent, 'home'), (opponent, team_id, 'away')):
+        if not ScheduledGame.query.filter_by(team_id=club, game_pk=pk).first():
+            db.session.add(ScheduledGame(team_id=club, opponent_team_id=other, home_away=side,
+                                         game_type='R', game_pk=pk, game_date=day, status_state='final',
+                                         game_number=number, game_datetime=final - timedelta(hours=3)))
+    if not PostgameProcessedGame.query.filter_by(mlb_game_pk=pk).first():
+        db.session.add(PostgameProcessedGame(mlb_game_pk=pk, game_date=day, game_type='R',
+                       home_team_id=team_id, away_team_id=opponent, processed_at=final,
+                       pitching_lines_seen=lines, processing_status=PostgameProcessedGame.STATUS_FULLY_PROCESSED))

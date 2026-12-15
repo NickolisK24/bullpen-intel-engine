@@ -644,6 +644,9 @@ def generate_team_state_artifact(
     #    shared league serving snapshot) so the resolver anchors the read's freshness
     #    to the source it is generated from. Passed only when the resolver accepts it,
     #    so injected/legacy resolvers keep working unchanged.
+    if readiness_resolver is None and source_authority is None:
+        from services.team_state_source import resolve_latest_trusted_snapshot
+        snapshot, source_authority = resolve_latest_trusted_snapshot(snapshot)
     freshness_source = source_authority if source_authority is not None else snapshot
     resolver_kwargs = {'requested_date': requested_date, 'session': session}
     if _resolver_accepts(resolver, 'source_snapshot'):

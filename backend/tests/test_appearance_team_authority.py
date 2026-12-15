@@ -746,12 +746,18 @@ def test_season_era_reader_is_not_migrated_in_this_step():
     assert 'Game logs do not store team-at-appearance' in src
 
 
-def test_card_metrics_does_not_depend_on_new_authority():
-    # The v1.2 card already attributes appearances by the game-side (schedule ∩
-    # game_pk) pattern and must not be changed to depend on the new columns yet.
-    from services import team_state_card_metrics
-    src = open(team_state_card_metrics.__file__).read()
-    assert 'appearance_team' not in src
+def test_historical_card_requires_resolved_appearance_team(app):
+    import pytest
+    from tests.test_team_state_card_v1_2 import _seed_team, _source
+    from services.team_state_payload import TEAM_STATE_LATEST, TeamStatePayloadRefused, build_team_state_payload
+
+    _seed_team()
+    row = GameLog.query.filter_by(mlb_game_pk=7002).first()
+    row.appearance_team_status = 'unresolved'
+    row.appearance_team_id = None
+    with pytest.raises(TeamStatePayloadRefused) as refusal:
+        build_team_state_payload(_source(), version=TEAM_STATE_LATEST)
+    assert 'appearance_team_unresolved' in refusal.value.eligibility.reasons
 
 
 # ===========================================================================

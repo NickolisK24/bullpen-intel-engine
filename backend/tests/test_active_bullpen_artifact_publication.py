@@ -53,6 +53,7 @@ from services.team_state_payload import (
     TEAM_STATE_LATEST,
     TEAM_STATE_V1_1,
 )
+from tests.historical_card_fixture import capture_active_roster, completed_game
 from tests.db_config import configure_test_database, create_test_schema, drop_test_schema
 from tests.roster_readiness_fixture import seed_roster_readiness_snapshots
 from tests.schedule_evidence_fixture import add_league_regular_season_game_ahead
@@ -79,13 +80,8 @@ def app():
 
 
 def _install_trusted_snapshot(monkeypatch, *, sync_run_id=None):
-    class _Snap:
-        pass
-    snap = _Snap()
-    snap.id = SNAPSHOT_ID
-    snap.sync_run_id = sync_run_id
-    snap.data_through = PRODUCT_DATE
-    snap.published_at = datetime(2026, 7, 24, 13, 0, 0)
+    from tests.historical_card_fixture import published_snapshot
+    snap = published_snapshot(SNAPSHOT_ID, PRODUCT_DATE, datetime.combine(PRODUCT_DATE, datetime.min.time()).replace(hour=18), sync_run_id)
     monkeypatch.setattr(source_module, 'get_latest_dashboard_snapshot', lambda *a, **k: snap)
     monkeypatch.setattr(source_module, 'snapshot_unavailable_reason', lambda s, *a, **k: None)
     return snap
@@ -101,53 +97,26 @@ def _add_reliever(team_id, seed, *, usable=True, hand='R', roster_status='ACTIVE
     db.session.add(pitcher)
     db.session.flush()
 
-    def _game(offset, gpk, *, pitches=12, outs=3, ip=1.0, starts=0):
-        gd = date.today() - timedelta(days=offset)
+    def _game(offset, *, pitches=12, outs=3, ip=1.0, starts=0):
+        gd = PRODUCT_DATE - timedelta(days=offset)
+        pk = team_id * 1000 + offset
+        completed_game(team_id, 800000 + team_id, pk, gd)
         db.session.add(GameLog(
-            pitcher_id=pitcher.id, mlb_game_pk=gpk, game_date=gd, pitches_thrown=pitches,
+            pitcher_id=pitcher.id, mlb_game_pk=pk, game_date=gd, pitches_thrown=pitches,
             innings_pitched=ip, innings_pitched_outs=outs, games_started=starts,
-        ))
-        db.session.add_all([
-            ScheduledGame(game_type='R', team_id=team_id, game_pk=gpk, game_date=gd, status_state='final',
-                          home_away='home', opponent_team_id=800000 + team_id),
-            ScheduledGame(game_type='R', team_id=800000 + team_id, game_pk=gpk, game_date=gd, status_state='final',
-                          home_away='away', opponent_team_id=team_id),
-        ])
-        add_league_regular_season_game_ahead(date.today())
-        db.session.add(PostgameProcessedGame(
-            mlb_game_pk=gpk, game_date=gd,
-            processing_status=PostgameProcessedGame.STATUS_FULLY_PROCESSED,
+            appearance_team_id=team_id, appearance_team_status='resolved',
+            created_at=datetime.combine(gd, datetime.min.time()).replace(hour=14),
         ))
 
-    base = team_id * 1000 + seed * 10
     if starter:
-        # Long, started outings -> Role Authority classifies a Starter (excluded).
-        _game(2, base + 2, pitches=95, outs=18, ip=6.0, starts=1)
-        _game(7, base + 7, pitches=90, outs=18, ip=6.0, starts=1)
+        _game(2, pitches=95, outs=18, ip=6.0, starts=1)
+        _game(7, pitches=90, outs=18, ip=6.0, starts=1)
     else:
-        _game(2, base + 2)
-        _game(4, base + 4)
+        _game(2)
+        _game(4)
         if not usable:
-            # Latest appearance carries incomplete source data (null pitch count) ->
-            # data_state 'incomplete' -> unresolved, still a classified bullpen arm.
-            gd = date.today() - timedelta(days=1)
-            gpk = base + 1
-            db.session.add(GameLog(
-                pitcher_id=pitcher.id, mlb_game_pk=gpk, game_date=gd,
-                pitches_thrown=None, innings_pitched=1.0, innings_pitched_outs=3, games_started=0,
-            ))
-            db.session.add_all([
-                ScheduledGame(game_type='R', team_id=team_id, game_pk=gpk, game_date=gd, status_state='final',
-                              home_away='home', opponent_team_id=800000 + team_id),
-                ScheduledGame(game_type='R', team_id=800000 + team_id, game_pk=gpk, game_date=gd, status_state='final',
-                              home_away='away', opponent_team_id=team_id),
-            ])
-            add_league_regular_season_game_ahead(date.today())
-            db.session.add(PostgameProcessedGame(
-                mlb_game_pk=gpk, game_date=gd,
-                processing_status=PostgameProcessedGame.STATUS_FULLY_PROCESSED,
-            ))
-
+            _game(1, pitches=None)
+    add_league_regular_season_game_ahead(PRODUCT_DATE)
     db.session.add(FatigueScore(
         pitcher_id=pitcher.id, calculated_at=datetime(2026, 6, 3, 12, 0, seed % 60),
         raw_score=20.0, pitch_count_score=0.0, rest_days_score=0.0, appearances_score=0.0,
@@ -183,6 +152,9 @@ def _seed_team(team_id, *, usable, total, extra_inactive=True):
         # neither may collapse or count toward the active-bullpen read.
         _add_reliever(team_id, start + total + 1, usable=False, roster_status='IL_15')
         _add_reliever(team_id, start + total + 2, usable=True, starter=True)
+
+
+    capture_active_roster(team_id, PRODUCT_DATE)
 
 
 def _publish(team_id):

@@ -41,6 +41,7 @@ from services.sync_publication_proof import (
     build_candidate_publication_proof,
 )
 from services.team_progressive_publication import publish_team_state_for_final_game
+from tests.historical_card_fixture import capture_active_roster, completed_game
 from tests.db_config import configure_test_database, create_test_schema, drop_test_schema
 from tests.test_postgame_refresh import _game, _patch_mlb, _run, _seed_pitchers
 from tests.schedule_evidence_fixture import add_league_regular_season_game_ahead
@@ -157,11 +158,14 @@ def _relievers(team_id, base):
         db.session.add(p); db.session.flush()
         for off in (2, 4):
             gd = TODAY - timedelta(days=off)
-            db.session.add(GameLog(pitcher_id=p.id, mlb_game_pk=base * 10 + s * 10 + off,
+            completed_game(team_id, 900000 + team_id, base * 10 + off, gd)
+            db.session.add(GameLog(pitcher_id=p.id, mlb_game_pk=base * 10 + off,
+                                   games_started=0, appearance_team_status="resolved", appearance_team_id=team_id,
                                    game_date=gd, pitches_thrown=12, innings_pitched=1.0,
                                    innings_pitched_outs=3))
         if s < 3:
             db.session.add(GameLog(pitcher_id=p.id, mlb_game_pk=GAME_PK, game_date=SLATE,
+                                   games_started=0, appearance_team_status="resolved", appearance_team_id=team_id,
                                    pitches_thrown=14, innings_pitched=1.0, innings_pitched_outs=3))
         db.session.add(FatigueScore(pitcher_id=p.id, calculated_at=datetime(2026, 6, 3, 12, 0, s),
             raw_score=20.0, pitch_count_score=0.0, rest_days_score=0.0, appearances_score=0.0,
@@ -179,10 +183,13 @@ def _seed_final_game(with_slate_roster=True):
         ScheduledGame(game_type='R', team_id=AWAY, game_pk=GAME_PK, game_date=SLATE, status_state='final',
                       home_away='away', opponent_team_id=HOME)])
     add_league_regular_season_game_ahead(date.today())
-    db.session.add(PostgameProcessedGame(mlb_game_pk=GAME_PK, game_date=SLATE,
+    db.session.add(PostgameProcessedGame(mlb_game_pk=GAME_PK, game_date=SLATE, processed_at=utc_now_naive(),
+        home_team_id=HOME, away_team_id=AWAY, pitching_lines_seen=6,
         processing_status=PostgameProcessedGame.STATUS_FULLY_PROCESSED))
     db.session.commit()
     if with_slate_roster:
+        for club in (HOME, AWAY):
+            capture_active_roster(club, SLATE)
         ts = utc_now_naive()
         run = SyncRun(job_name='r', started_at=ts, completed_at=ts, status='success',
                       stage='roster_status', source='r', created_at=ts)

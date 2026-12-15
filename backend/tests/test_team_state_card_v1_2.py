@@ -520,10 +520,21 @@ def _readiness(team_name='Test Club', team_abbreviation='TST',
 
 
 def _authority(subject_type=None, snapshot_id=8001):
+    from tests.historical_card_fixture import published_snapshot
+    from models.team_progressive_publication import TeamProgressivePublication
+    at = datetime.combine(SLATE, datetime.min.time()).replace(hour=13)
+    if subject_type == 'team_progressive':
+        source = db.session.get(TeamProgressivePublication, snapshot_id)
+        if source is None:
+            source = TeamProgressivePublication(id=snapshot_id, team_id=TEAM_ID, trigger_type='game_final',
+                        data_through=SLATE, trusted=True, status='trusted', created_at=at)
+            db.session.add(source)
+            db.session.flush()
+    else:
+        source = published_snapshot(snapshot_id, SLATE, at)
     return TeamStateSnapshotAuthority(
-        snapshot_id=snapshot_id, sync_run_id=None, data_through=SLATE,
-        published_at=datetime(2026, 7, 23, 13, 0, 0), unavailable_reason=None,
-        subject_type=subject_type,
+        snapshot_id=snapshot_id, sync_run_id=source.sync_run_id, data_through=SLATE,
+        published_at=at, unavailable_reason=None, subject_type=subject_type,
     )
 
 

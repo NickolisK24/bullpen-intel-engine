@@ -396,21 +396,16 @@ def publish_share_artifact(
             session.flush()
             return existing
 
+    published_at = published_at or utc_now_naive()
     if artifact.artifact_type == 'team_state' and artifact.render_version in (
         'team-state-1.2.0', 'team-state-1.2.1',
     ):
-        document = artifact.payload or {}
-        window = (document.get('card') or {}).get('evidence_window') or {}
-        represented = artifact.product_date.isoformat() if artifact.product_date else None
-        keys = window.get('game_pks')
-        if (not represented or window.get('roster_through') != represented
-                or window.get('game_through') != represented
-                or not window.get('active_roster_observation_id')
-                or not isinstance(keys, list) or len(keys) != 3
-                or any(type(key) is not int for key in keys) or len(set(keys)) != 3):
-            raise ShareArtifactLifecycleError('cannot publish a card without dated roster and game evidence')
+        from services.historical_card_authority import HistoricalEvidenceUnavailable, verify_draft_evidence
+        try:
+            verify_draft_evidence(artifact, published_at, session)
+        except HistoricalEvidenceUnavailable as exc:
+            raise ShareArtifactLifecycleError(f'cannot publish without dated roster and game evidence: {exc}') from exc
 
-    published_at = published_at or utc_now_naive()
     # Hash construction traverses evidence and may lazy-load the relationship.
     # Keep the persisted artifact draft until every frozen publication field is
     # ready, then expose the sealed state in one flush. Without no_autoflush, the

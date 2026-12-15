@@ -60,6 +60,7 @@ from services.team_progressive_publication import (
     publish_team_state_for_final_game,
 )
 import services.team_progressive_publication as progressive
+from tests.historical_card_fixture import capture_active_roster, completed_game
 from tests.db_config import configure_test_database, create_test_schema, drop_test_schema
 from tests.roster_readiness_fixture import seed_roster_readiness_snapshots
 from tests.schedule_evidence_fixture import add_league_regular_season_game_ahead
@@ -102,21 +103,13 @@ def _add_relievers(team_id, base_mlb, count=8):
         db.session.flush()
         for offset in (2, 4):
             gd = TODAY - timedelta(days=offset)
-            gpk = base_mlb * 10 + seed * 10 + offset
+            gpk = base_mlb * 10 + offset
+            completed_game(team_id, 900000 + team_id, gpk, gd)
             db.session.add(GameLog(
                 pitcher_id=pitcher.id, mlb_game_pk=gpk, game_date=gd,
                 pitches_thrown=12, innings_pitched=1.0, innings_pitched_outs=3,
-            ))
-            db.session.add_all([
-                ScheduledGame(game_type='R', team_id=team_id, game_pk=gpk, game_date=gd, status_state='final',
-                              home_away='home', opponent_team_id=900000 + team_id),
-                ScheduledGame(game_type='R', team_id=900000 + team_id, game_pk=gpk, game_date=gd, status_state='final',
-                              home_away='away', opponent_team_id=team_id),
-            ])
-            add_league_regular_season_game_ahead(date.today())
-            db.session.add(PostgameProcessedGame(
-                mlb_game_pk=gpk, game_date=gd,
-                processing_status=PostgameProcessedGame.STATUS_FULLY_PROCESSED,
+                games_started=0, appearance_team_id=team_id, appearance_team_status='resolved',
+                created_at=datetime.combine(gd, datetime.min.time()).replace(hour=14),
             ))
         db.session.add(FatigueScore(
             pitcher_id=pitcher.id, calculated_at=datetime(2026, 6, 3, 12, 0, seed),
@@ -127,13 +120,14 @@ def _add_relievers(team_id, base_mlb, count=8):
             risk_level='LOW',
         ))
     db.session.flush()
+    capture_active_roster(team_id, GAME_DATE)
 
 
 def _add_final_game(game_pk, home, away, game_date, *, ledger=True):
     db.session.add_all([
-        ScheduledGame(game_type='R', team_id=home, game_pk=game_pk, game_date=game_date, status_state='final',
+        ScheduledGame(game_type='R', team_id=home, game_pk=game_pk, game_date=game_date, game_number=2 if game_pk == FINAL_GAME_PK_2 else 1, status_state='final',
                       home_away='home', opponent_team_id=away),
-        ScheduledGame(game_type='R', team_id=away, game_pk=game_pk, game_date=game_date, status_state='final',
+        ScheduledGame(game_type='R', team_id=away, game_pk=game_pk, game_date=game_date, game_number=2 if game_pk == FINAL_GAME_PK_2 else 1, status_state='final',
                       home_away='away', opponent_team_id=home),
     ])
     add_league_regular_season_game_ahead(date.today())
@@ -144,11 +138,13 @@ def _add_final_game(game_pk, home, away, game_date, *, ledger=True):
     )
     db.session.add(GameLog(
         pitcher_id=home_pitcher.id, mlb_game_pk=game_pk, game_date=game_date,
+        appearance_team_id=home, appearance_team_status="resolved", games_started=0,
         pitches_thrown=15, innings_pitched=1.0, innings_pitched_outs=3,
     ))
     if ledger:
         db.session.add(PostgameProcessedGame(
-            mlb_game_pk=game_pk, game_date=game_date,
+            mlb_game_pk=game_pk, game_date=game_date, home_team_id=home, away_team_id=away, pitching_lines_seen=2,
+            processed_at=datetime.combine(game_date, datetime.min.time()).replace(hour=18),
             processing_status=PostgameProcessedGame.STATUS_FULLY_PROCESSED,
         ))
     db.session.flush()

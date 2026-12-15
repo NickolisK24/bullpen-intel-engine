@@ -91,14 +91,35 @@ def test_frozen_readiness_population_must_match_dated_roster(app):
     assert 'readiness_and_dated_roster_disagree' in error.value.eligibility.reasons
 
 
-def test_draft_sealing_rejects_unproven_historical_window(app):
+@pytest.mark.parametrize('damage', [
+    'missing_observation', 'unknown_observation', 'unknown_games', 'reversed_games',
+    'different_cutoff', 'different_population', 'altered_outs', 'wrong_source',
+])
+def test_draft_sealing_rejects_unproven_historical_window(app, damage):
     from models.share_artifact import ShareArtifactLifecycleError
     from services.share_artifacts import build_share_artifact_draft, publish_share_artifact
 
     _seed_team()
     payload = build_team_state_payload(_source(), version=TEAM_STATE_LATEST)
     kwargs = payload.to_share_artifact_kwargs()
-    kwargs['payload']['card']['evidence_window'].pop('active_roster_observation_id')
+    card = kwargs['payload']['card']
+    window = card['evidence_window']
+    if damage == 'missing_observation':
+        del window['active_roster_observation_id']
+    elif damage == 'unknown_observation':
+        window['active_roster_observation_id'] = 888888
+    elif damage == 'unknown_games':
+        window['game_pks'] = [987653, 987652, 987651]
+    elif damage == 'reversed_games':
+        window['game_pks'].reverse()
+    elif damage == 'different_cutoff':
+        window['source_publication_cutoff'] = '2026-07-25T00:00:00Z'
+    elif damage == 'different_population':
+        window['member_pitcher_ids'] = [99999]
+    elif damage == 'altered_outs':
+        card['reliever_evidence'][0]['recorded_outs'] = 999
+    elif damage == 'wrong_source':
+        kwargs['source_snapshot_id'] = 99999
     draft = build_share_artifact_draft(**kwargs)
     with pytest.raises(ShareArtifactLifecycleError, match='dated roster and game evidence'):
         publish_share_artifact(draft)

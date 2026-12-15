@@ -74,3 +74,46 @@ def dated_bullpen(team_id, day, cutoff):
     if not members:
         raise HistoricalEvidenceUnavailable('dated_bullpen_population_unresolved')
     return members, observation.id
+
+
+def verify_draft_evidence(artifact, sealed_at, session):
+    """Reconcile a staged card against its persisted source and dated observations."""
+    from models.dashboard_snapshot import DashboardSnapshot
+    from models.team_progressive_publication import TeamProgressivePublication
+    from services.team_state_card_metrics import build_team_state_card_metrics
+    from services.availability_reference_date import trusted_slate_reference_dates
+
+    if artifact.subject_type == 'team_progressive':
+        source = session.query(
+            TeamProgressivePublication.created_at, TeamProgressivePublication.data_through,
+            TeamProgressivePublication.source_sync_run_id, TeamProgressivePublication.availability_reference_date,
+        ).filter_by(id=artifact.source_snapshot_id, team_id=artifact.team_id, trusted=True).first()
+    elif artifact.subject_type is None:
+        source = session.query(
+            DashboardSnapshot.published_at, DashboardSnapshot.data_through, DashboardSnapshot.sync_run_id,
+            DashboardSnapshot.availability_reference_date,
+        ).filter_by(id=artifact.source_snapshot_id, snapshot_type='bullpen_dashboard', status='ready',
+                    is_published=True).first()
+    else:
+        source = None
+    if not source or not source[0] or source[0] > sealed_at or source[1] != artifact.product_date:
+        raise HistoricalEvidenceUnavailable('dated_source_publication_unresolved')
+    cutoff, day, sync_run_id, availability = source
+    document = artifact.payload or {}
+    authority = document.get('authority') or {}
+    if (authority.get('source_snapshot_id') != artifact.source_snapshot_id
+            or sync_run_id != artifact.source_sync_run_id or authority.get('source_sync_run_id') != sync_run_id
+            or authority.get('published_at') != cutoff.isoformat() or authority.get('data_through') != day.isoformat()
+            or (document.get('team') or {}).get('team_id') != artifact.team_id):
+        raise HistoricalEvidenceUnavailable('source_publication_identity_mismatch')
+    card = document.get('card') or {}
+    window = card.get('evidence_window') or {}
+    expected = build_team_state_card_metrics(
+        artifact.team_id, reference_date=day, publication_cutoff=cutoff,
+        availability_reference_date=trusted_slate_reference_dates(day, availability)[1],
+        readiness_membership={'team_id': artifact.team_id, 'member_pitcher_ids': window.get('member_pitcher_ids'),
+                              'membership_reference_date': day.isoformat(),
+                              'availability_reference_date': window.get('availability_reference_date')},
+    )
+    if any(card.get(key) != value for key, value in expected.items()):
+        raise HistoricalEvidenceUnavailable('draft_evidence_differs_from_dated_authority')

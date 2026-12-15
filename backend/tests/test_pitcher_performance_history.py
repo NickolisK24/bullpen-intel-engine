@@ -62,24 +62,44 @@ def test_cited_labels_require_exact_published_editions_and_never_bridge_gaps(cli
     with client.application.app_context():
         arm = _pitcher()
         arm.id = 7
+        arm.team_id = TEAM_ID
+        arm.position = "RP"
         db.session.add(arm)
         run = SyncRun(status='success')
         db.session.add(run)
         db.session.flush()
+        from tests.historical_card_fixture import capture_active_roster, seed_card_authorities
+        from tests.test_share_artifact_batch_generation import _readiness
+        from services.team_state_source import TeamStateSource, TeamStateSnapshotAuthority
+        from services.team_state_payload import build_team_state_payload, TEAM_STATE_LATEST
+        first_day = date(2026, 9, 19)
+        seed_card_authorities([arm], first_day)
         citations = {}
         for day, read, role in [(19, 'watch_arm', 'trust_arm'), (21, 'clean_option', 'bridge_arm'),
                                 (22, 'watch_arm', 'trust_arm'), (23, 'clean_option', 'depth_arm')]:
             fake = _snapshot(day, f'2026-09-{day}')
             team = _install_board_inputs(fake, read, 0)
             team['records'][0]['public_role_read'] = ROLE_PUBLIC_LABELS[role]
-            source = DashboardSnapshot(id=day, snapshot_type='bullpen_dashboard', status='ready', is_published=False,
+            source = DashboardSnapshot(id=day, snapshot_type='bullpen_dashboard', status='ready', is_published=True,
                 data_through=fake.data_through, availability_reference_date=fake.availability_reference_date,
                 sync_run_id=run.id, payload=fake.payload, published_at=datetime(2026, 9, day))
             db.session.add(source)
             db.session.flush()
-            draft = build_share_artifact_draft(artifact_type='team_state', team_id=TEAM_ID,
-                source_snapshot_id=source.id, source_sync_run_id=run.id, product_date=fake.data_through,
-                payload={'team': {'team_id': TEAM_ID}}, render_version='team-state-1.2.0', source='test')
+            if fake.data_through != first_day:
+                capture_active_roster(TEAM_ID, fake.data_through)
+            availability = fake.availability_reference_date
+            authority = TeamStateSnapshotAuthority(source.id, run.id, fake.data_through, source.published_at, None,
+                                                   availability_reference_date=availability)
+            readiness = _readiness(TEAM_ID)
+            readiness['freshness']['data_through'] = fake.data_through.isoformat()
+            source_inputs = TeamStateSource(team_id=TEAM_ID, team_valid=True, snapshot=authority,
+                readiness=readiness, requested_date=None, readiness_membership={
+                    'team_id': TEAM_ID, 'member_pitcher_ids': [arm.id],
+                    'membership_reference_date': fake.data_through.isoformat(),
+                    'availability_reference_date': (fake.data_through + timedelta(days=1)).isoformat(),
+                })
+            built = build_team_state_payload(source_inputs, version=TEAM_STATE_LATEST)
+            draft = build_share_artifact_draft(**built.to_share_artifact_kwargs())
             db.session.commit()
             if day != 23:
                 published = publish_share_artifact(draft)

@@ -35,9 +35,12 @@ def historical_card_notice(public_id, *, legacy_roster=False):
                      'Window totals and dependent conclusions are under review.')
     elif 'game_order' in flags:
         notes.append('The same three games appear in a different order in the retained schedule.')
-    if 'roster_conflict' in flags or 'roster_unresolved' in flags:
-        notes.append('Dated active-roster evidence does not establish the published group. '
-                     'Its membership, counts and dependent state are unverified.')
-    elif legacy_roster:
+    if 'roster_conflict' in flags:
+        notes.append('Dated roster records contradict at least one named membership in the original edition. '
+                     'The published population, counts and dependent state are unverified.')
+    if 'roster_unresolved' in flags:
+        notes.append('Dated roster evidence is missing for at least one named pitcher. '
+                     'Membership and dependent conclusions cannot be verified for that pitcher.')
+    if not {'roster_conflict', 'roster_unresolved'}.intersection(flags) and legacy_roster:
         notes.append('The full active roster used for this edition was not frozen at the represented date.')
     return ' '.join(notes)

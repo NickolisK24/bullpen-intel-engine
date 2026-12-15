@@ -277,3 +277,12 @@ def test_api_response_has_no_admin_or_internal_fields(client, monkeypatch):
     text = str(body)
     for forbidden in ('equivalence_key', 'integrity_hash', 'trust_metadata', 'audit', 'admin'):
         assert forbidden not in text
+
+
+def test_review_distinguishes_conflicting_membership_from_missing_evidence():
+    from services.historical_card_review import historical_card_notice
+
+    conflict = historical_card_notice('f0b05c6a29f04f02bc387cd5cad0102f', legacy_roster=True)
+    missing = historical_card_notice('06144d0c771248ff85d07040a65a1f99', legacy_roster=True)
+    assert 'contradict' in conflict and 'evidence is missing' not in conflict
+    assert 'evidence is missing' in missing and 'contradict' not in missing

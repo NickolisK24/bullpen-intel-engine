@@ -947,9 +947,9 @@ def test_rehearsal_persists_league_artifacts_from_frozen_receipts(monkeypatch):
             snapshot = DashboardSnapshot(
                 snapshot_type='bullpen_dashboard', sync_run_id=run.id,
                 status=dashboard_snapshot.SNAPSHOT_STATUS_READY,
-                is_published=True, published_at=datetime(2026, 9, 23, 12),
+                is_published=True, published_at=utc_now_naive(),
                 payload={}, payload_version=1, data_through=product_date,
-                snapshot_generated_at=datetime(2026, 9, 23, 11, 59),
+                snapshot_generated_at=utc_now_naive(),
                 source='trusted_publication_rehearsal',
             )
             db.session.add(snapshot)
@@ -982,11 +982,13 @@ def test_rehearsal_persists_league_artifacts_from_frozen_receipts(monkeypatch):
                         'availability_reference_date': (
                             product_date + timedelta(days=1)
                         ).isoformat(),
-                        'member_pitcher_ids': [],
+                        'member_pitcher_ids': [Pitcher.query.filter_by(team_id=team_id).one().id],
                         'missing_record_pitcher_ids': [],
                         'records': [],
                     },
                 }
+            from tests.historical_card_fixture import seed_card_authorities
+            seed_card_authorities(Pitcher.query.all(), product_date)
             snapshot.payload = {
                 'trusted_team_boards': {
                     'contract': 'trusted_team_board_publication_v1',

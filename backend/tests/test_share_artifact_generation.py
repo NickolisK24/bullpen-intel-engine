@@ -162,13 +162,8 @@ def _versioned_readiness():
 
 def _install_trusted_snapshot(monkeypatch, *, snapshot_id=SNAPSHOT_ID, sync_run_id=None,
                               data_through=date(2026, 7, 20), unavailable_reason=None):
-    class _Snap:
-        pass
-    snap = _Snap()
-    snap.id = snapshot_id
-    snap.sync_run_id = sync_run_id
-    snap.data_through = data_through
-    snap.published_at = datetime.combine(data_through, datetime.min.time()).replace(hour=13)
+    from tests.historical_card_fixture import published_snapshot
+    snap = published_snapshot(snapshot_id, data_through, datetime.combine(data_through, datetime.min.time()).replace(hour=13), sync_run_id)
     monkeypatch.setattr(source_module, 'get_latest_dashboard_snapshot', lambda *a, **k: snap)
     monkeypatch.setattr(source_module, 'snapshot_unavailable_reason', lambda s, *a, **k: unavailable_reason)
     return snap

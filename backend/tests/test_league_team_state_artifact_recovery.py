@@ -316,6 +316,8 @@ def test_frozen_receipts_generate_persisted_artifacts_without_mutable_recalculat
             team_id=team_id, active=True,
         ))
 
+    from tests.historical_card_fixture import seed_card_authorities
+    seed_card_authorities(Pitcher.query.all(), PRODUCT_DATE)
     receipts = {}
     inputs = {}
     for team_id in team_ids:
@@ -331,7 +333,7 @@ def test_frozen_receipts_generate_persisted_artifacts_without_mutable_recalculat
                 'team_id': team_id,
                 'membership_reference_date': PRODUCT_DATE.isoformat(),
                 'availability_reference_date': '2026-09-23',
-                'member_pitcher_ids': [],
+                'member_pitcher_ids': [Pitcher.query.filter_by(team_id=team_id).one().id],
                 'missing_record_pitcher_ids': [],
                 'records': [],
             },
