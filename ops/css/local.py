@@ -9,7 +9,7 @@ import subprocess
 
 import psycopg2
 
-REVISION = '857a3babf9682a2c8938899378cf9450508f8e46'
+REVISION = '81b784e1965d1c81a4a1d0c12aaf2b12067873d4'
 ROOT = Path(os.environ['CSS_ROOT']).resolve()
 WRITER = Path(os.environ['CSS_WRITER']).resolve()
 STATE = Path('/tmp') / f'bos-css-{os.getuid()}-{hashlib.sha256(str(ROOT).encode()).hexdigest()[:10]}'

@@ -19,7 +19,7 @@ checkout_css_revision() {
     git -C "$1" checkout -q --detach FETCH_HEAD &&
     test "$(git -C "$1" rev-parse HEAD)" = "$2"
 }
-checkout_css_revision "$CSS_WRITER" 857a3babf9682a2c8938899378cf9450508f8e46
+checkout_css_revision "$CSS_WRITER" 81b784e1965d1c81a4a1d0c12aaf2b12067873d4
 checkout_css_revision "$CSS_READER" d8db042bc9282ffc6dd16ff15467c5cd7ef6b3c2
 python3.11 -m venv "$CSS_DEPS/venv"
 "$CSS_PYTHON" -m pip install -r "$CSS_WRITER/backend/requirements-dev.txt"
@@ -40,7 +40,7 @@ ops/css/css reset
 
 Use a fresh simulator for the full default qualification. The first morning represents day 15. Each successful advance introduces one more day's finals. A failed qualification exits nonzero. Read the JSON output for the first failed assertion. The private worktree-specific directory under the system temporary directory retains report.json, facts.json and qualification.json until reset. Snapshot IDs, receipt IDs and the database system identifier are runtime identifiers. Baseball identities and fixtures are seed/date bound.
 
-The private cluster has no TCP listener. The name postgres and the owner role postgres are required by the existing handoff contract. Each runtime role logs in over the private Unix socket. Reset compares the on-disk and live system identifiers before removing the CSS cluster. The actual writer is pinned to 857a3babf9682a2c8938899378cf9450508f8e46 and the reader to d8db042bc9282ffc6dd16ff15467c5cd7ef6b3c2.
+The private cluster has no TCP listener. The name postgres and the owner role postgres are required by the existing handoff contract. Each runtime role logs in over the private Unix socket. Reset compares the on-disk and live system identifiers before removing the CSS cluster. The actual writer is pinned to 81b784e1965d1c81a4a1d0c12aaf2b12067873d4 and the reader to d8db042bc9282ffc6dd16ff15467c5cd7ef6b3c2.
 
 ## Verification scope
 
