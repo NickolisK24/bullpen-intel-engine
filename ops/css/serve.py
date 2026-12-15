@@ -35,9 +35,10 @@ if __name__=='__main__':
         import json
         from sync_v3.staging_product_delivery import http_session
         from scripts.verify_public_sync_edition import verify
-        _,morning,snapshot,sync_id=sys.argv
+        _,morning,snapshot,sync_id,*review=sys.argv
         with freeze_time(morning+' 17:00',real_asyncio=True),http_session(app) as (session,base):
-            observed=verify(session,base,int(snapshot),int(sync_id))
+            binding=json.loads((local.STATE/'reviewed-generation.json').read_text()) if review else None
+            observed=verify(session,base,int(snapshot),int(sync_id),binding)
         (local.STATE/'public-readback.json').write_text(json.dumps(observed,indent=2))
         sys.exit(0)
     from flask import Flask

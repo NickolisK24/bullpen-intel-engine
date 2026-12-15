@@ -33,6 +33,13 @@ def publish(season, morning, report):
             (MLBApiClient,'_get',lambda self,endpoint,params=None,**kwargs: season.fetch(endpoint,params or {},morning))
         ]:
             stack.enter_context(patch.object(module,attr,replace))
+        report_mismatch=delivery.report_state_differences
+        def record_mismatch(snapshot,binding,password,user):
+            frozen=snapshot.payload['trusted_team_boards']['frozen_team_state_by_team_id']
+            report['frozen_state_mismatches']={club:dict(expected=row['state'],observed=frozen[club]['value'])
+                for club,row in binding['teams'].items() if row['state']!=frozen[club]['value']}
+            return report_mismatch(snapshot,binding,password,user)
+        stack.enter_context(patch.object(delivery,'report_state_differences',record_mismatch))
         for module, attr in [(projector,'_connect'),(delivery,'connect'),(render_staging,'connect'),(staging_reader,'_connect')]:
             stack.enter_context(patch.object(module,attr,lambda role,password: local.connect(role)))
         with closing(local.connect(roles.WORKER)) as worker:
@@ -60,6 +67,7 @@ def publish(season, morning, report):
             if created: run_post_commit_snapshot_publication(db.session.get(DashboardSnapshot,snapshot))
             row=db.session.get(DashboardSnapshot,snapshot)
             report['publication']=dict(snapshot=snapshot,sync=row.sync_run_id,created=created,generation=digest)
+        (local.STATE/'reviewed-generation.json').write_text(json.dumps(reviewed,sort_keys=True,default=str))
         from serve import start
-        start(local.configuration(),(str(morning),str(snapshot),str(report['publication']['sync'])))
+        start(local.configuration(),(str(morning),str(snapshot),str(report['publication']['sync']),'reviewed'))
         report['public_readback']=json.loads((local.STATE/'public-readback.json').read_text())

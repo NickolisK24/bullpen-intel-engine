@@ -76,7 +76,7 @@ def verify(worker,season,morning):
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures'])
+    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures','retry'])
     p.add_argument('--seed',type=int,default=17);p.add_argument('--opening',type=date.fromisoformat,default=date(2026,6,1))
     args=p.parse_args()
     if args.action=='fixtures':
@@ -126,7 +126,7 @@ def main():
                 report['workloads']=workloads(worker,season,morning)
                 return
             first=morning if clock.exists() else season.opening
-            if not clock.exists():
+            if not clock.exists() and args.action!='retry':
                 from sync_v3.staging_publication_target import acquire_window_source
                 # Thirty-day windows include authoritative, empty pre-opening dates.
                 class LocalSource:
@@ -137,7 +137,7 @@ def main():
                     req=calendar_requests(represented)[0]
                     acquire_window_source(worker,LocalSource(),represented,req.endpoint,req.params())
             if args.action=='next-day':first=morning-timedelta(days=1)
-            for i in range((morning-first).days+1):
+            for i in range(0 if args.action=='retry' else (morning-first).days+1):
                 day=first+timedelta(days=i)
                 synchronize(worker,season,day,morning)
             report['population']=verify(worker,season,morning)

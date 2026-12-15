@@ -2,7 +2,7 @@
 import json
 import os
 from contextlib import closing
-from datetime import timedelta
+from datetime import date, timedelta
 from freezegun import freeze_time
 from flask import Flask
 from sqlalchemy import text
@@ -36,7 +36,8 @@ def bootstrap(opening):
     from app import app
     app.config['TRUSTED_PUBLIC_SERVING_ENABLED']=True
     public_serving_authority.install_public_serving_authority(app)
-    old=opening-timedelta(days=90)
+    old=date(opening.year-1,10,28)
+    offseason=old+timedelta(days=31)
     admin=application(local.OWNER)
     with freeze_time(f'{old} 17:00:00',real_asyncio=True),admin.app_context():
         _seed(old,dict(SMALL_SHAPE,world_series_decided=True,league_schedule_ahead=False))
@@ -51,7 +52,7 @@ def bootstrap(opening):
         generate_tonight_v1_for_snapshot(snapshot,reference_date=old,commit=False)
         db.session.commit()
         root,run_id=snapshot.id,run.id
-    with freeze_time(f'{opening-timedelta(days=30)} 17:00:00',real_asyncio=True),admin.app_context():
+    with freeze_time(f'{offseason} 17:00:00',real_asyncio=True),admin.app_context():
         summary=qualify(root)
         db.session.remove()
         cluster=local.configuration()['cluster']
@@ -61,7 +62,7 @@ def bootstrap(opening):
     # Use the rehearsal's original-cluster topology only after verifying this unique local socket.
     binding.PROJECT=binding.ORIGINAL_PROJECT
     binding.ORIGINAL_CLUSTER=cluster
-    with freeze_time(f"{opening-timedelta(days=30)} 17:00:00"),closing(local.connect()) as c,c,c.cursor() as q:
+    with freeze_time(f"{offseason} 17:00:00"),closing(local.connect()) as c,c,c.cursor() as q:
         transition(q,'legacy','v3',local.REVISION,pin,drain=dict(project=binding.PROJECT,
              revision=local.REVISION,endpoints=['DIRECT','SESSION','TRANSACTION'],provider_operation='css-private-socket'))
     (local.STATE/'predecessor.json').write_text(json.dumps(pin))

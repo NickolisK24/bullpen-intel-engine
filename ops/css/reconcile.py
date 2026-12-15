@@ -91,3 +91,26 @@ def team_states(worker,season,morning):
             raise AssertionError(f"Team {team}: expected {expected} from {statuses}, observed {facts['team_state']}")
         states[str(team)]=expected
     return states
+
+
+def publication_changes(previous,current):
+    """Compare the next edition's change claims with the two verified club populations."""
+    prior_id=previous['publication']['snapshot']
+    new_id=current['publication']['snapshot']
+    with closing(local.connect('baseballos_product_api')) as c,c.cursor() as q:
+        q.execute("select payload::jsonb->'trusted_team_boards'->'by_team_id' from dashboard_snapshots where id=%s",(new_id,))
+        teams=q.fetchone()[0]
+    changed=[]
+    if set(teams)!=set(previous['team_states']) or set(teams)!=set(current['team_states']):
+        raise AssertionError('What Changed club populations differ')
+    for team,board in teams.items():
+        comparison=board['frozen_what_changed']
+        identity=comparison.get('comparison_identity') or {}
+        if (identity.get('previous_snapshot_id'),identity.get('current_snapshot_id'))!=(prior_id,new_id):
+            raise AssertionError(f'Team {team} change refers to another publication pair')
+        different=previous['team_states'][team]!=current['team_states'][team]
+        domain=comparison['domains']['team_state']
+        if domain['status']!='complete' or domain.get('outcome')!=('changed' if different else 'unchanged'):
+            raise AssertionError(f'Team {team} material change differs from independently classified editions: {domain}')
+        if different: changed.append(team)
+    return dict(clubs=len(teams),changed=sorted(changed))
