@@ -47,6 +47,17 @@ def synchronize(worker,season,day,morning):
         if len(batch)<256: return total
 
 
+LINE_FIELDS={
+    'pitches_thrown':'numberOfPitches','batters_faced':'battersFaced','hits_allowed':'hits',
+    'home_runs_allowed':'homeRuns','runs_allowed':'runs','earned_runs':'earnedRuns','walks':'baseOnBalls',
+    'strikeouts':'strikeOuts','balls':'balls','strikes':'strikes','games_finished':'gamesFinished',
+    'games_started':'gamesStarted','win':'wins','loss':'losses','save':'saves','hold':'holds',
+    'blown_save':'blownSaves','wild_pitches':'wildPitches','hit_batters':'hitBatsmen',
+    'inherited_runners':'inheritedRunners','inherited_runners_scored':'inheritedRunnersScored',
+    'save_situation':'saveOpportunities',
+}
+
+
 def verify(worker,season,morning):
     expected={}
     for offset in range((morning-season.opening).days):
@@ -55,8 +66,10 @@ def verify(worker,season,morning):
             for side,staff in season.box(day,spec)['teams'].items():
                 for ordinal,p in enumerate(staff['players'].values()):
                     line=p['stats']['pitching']
-                    expected[(spec[0],p['person']['id'])]=(staff['team']['id'],ordinal==0,
-                        int(line['inningsPitched'].split('.')[0])*3,line['numberOfPitches'],line['battersFaced'])
+                    full,part=line['inningsPitched'].split('.')
+                    opponent=spec[2] if side=='home' else spec[1]
+                    expected[(spec[0],p['person']['id'])]=(staff['team']['id'],opponent,side,str(day),
+                        ordinal+1,ordinal==0,3*int(full)+int(part),*(line.get(k) for k in LINE_FIELDS.values()))
     with worker,worker.cursor() as q:
         q.execute("""select distinct on(identity) identity,facts from candidate.revisions
                      where domain='final' order by identity,revision desc""")
@@ -65,7 +78,8 @@ def verify(worker,season,morning):
             for p in facts:
                 key=int(game),p['pitcher_mlb_id']
                 if key in actual: raise ValueError(f'duplicate {key}')
-                actual[key]=(p['team_id'],p['is_starter'],p['outs_recorded'],p['pitches_thrown'],p['batters_faced'])
+                actual[key]=(p['team_id'],p['opponent_team_id'],p['side'],p['game_date'],p['appearance_order'],
+                             p['is_starter'],p['outs_recorded'],*(p[k] for k in LINE_FIELDS))
         if expected!=actual:
             bad=next(k for k in sorted(expected.keys()|actual.keys()) if actual.get(k)!=expected.get(k))
             raise ValueError(f'appearance {bad}: expected {expected.get(bad)}, observed {actual.get(bad)}')
