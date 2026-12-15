@@ -93,7 +93,7 @@ def initialize(seed,opening,days=14):
             q.execute('create role '+role)
     env=dict(os.environ, DATABASE_URL=url(OWNER),TEST_DATABASE_URL=url(OWNER),DATABASE_MIGRATION_MODE='owner')
     import sys
-    subprocess.run([sys.executable,'-m','flask','--app','app','db','upgrade'],cwd=WRITER/'backend',env=env,check=True)
+    subprocess.run([sys.executable,'-m','scripts.database_migrations','startup'],cwd=WRITER/'backend',env=env,check=True)
     from sync_v3.handoff_admin import prepare
     with connect() as c,c.cursor() as q:
         prepare(q,REVISION)
