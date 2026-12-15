@@ -55,9 +55,9 @@ def run(args):
         backend=local.WRITER/'backend'
         step('fixture_correction_and_refusal',[sys.executable,'-m','pytest','-q','-p','no:cacheprovider',
             'tests/test_sync_v3_corrections.py','tests/test_sync_v3_deployment.py','tests/test_sync_v3_evidence.py',
-            'tests/test_sync_v3_competition.py','tests/test_team_state_vnext_contract_a.py','tests/test_sync_v3_private_publication.py','-k',
-            'changed_final_only or incomplete_or_contradictory_zero_credit or retry_capture_and_offline_replay or world_series_requires_four_prior or real_world_fixture_classifies_exactly or board_resume_only_uses_current_generation or official_transaction_recheck_creates_one_successor'],cwd=backend,
-            env=dict(os.environ,SYNC_V3_TEST_PG_BIN=os.environ['CSS_PG_BIN']))
+            'tests/test_sync_v3_competition.py','tests/test_team_state_vnext_contract_a.py','tests/test_sync_v3_private_publication.py','tests/test_team_game_pitching_splits.py','-k',
+            'changed_final_only or incomplete_or_contradictory_zero_credit or retry_capture_and_offline_replay or world_series_requires_four_prior or real_world_fixture_classifies_exactly or board_resume_only_uses_current_generation or official_transaction_recheck_creates_one_successor or recompute_is_idempotent or nullable_arithmetic or uses_historical_appearance_team'],cwd=backend,
+            env=dict(os.environ,TEST_DATABASE_URL='sqlite:///:memory:',SYNC_V3_TEST_PG_BIN=os.environ['CSS_PG_BIN']))
         from contextlib import closing
         last=summary['next_day']
         with closing(local.connect('baseballos_product_api')) as db,db.cursor() as q:

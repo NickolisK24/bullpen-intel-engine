@@ -22,11 +22,22 @@ from sync_v3.cycle import run_cycle
 def synchronize(worker,season,day,morning):
     now=datetime.combine(day,time(12),timezone.utc)
     if day<morning: now+=timedelta(hours=11,minutes=59)
+    # Product schedule predecessor lookup is bound to a receipt's exact instant.
+    # A frozen date must still order distinct fetches, including after restart.
+    with worker,worker.cursor() as q:
+        q.execute('select max(received_at) from candidate.fetches where received_at>=%s and received_at<%s',
+                  (now,now+timedelta(minutes=1)))
+        last=q.fetchone()[0]
+    tick=last or now
+    def clock():
+        nonlocal tick
+        tick+=timedelta(microseconds=1)
+        return tick
     def source(endpoint,params):
         return season.fetch(endpoint,params,min(day+timedelta(days=1),morning))
     total=0
     while True:
-        batch=run_cycle(worker,day,source,clock=lambda:now,max_jobs=256,competition=True,active_roster_profiles=day>=morning-timedelta(days=1))
+        batch=run_cycle(worker,day,source,clock=clock,max_jobs=256,competition=True,active_roster_profiles=day>=morning-timedelta(days=1))
         failed=[r for r in batch if r[1]!='received']
         if failed:
             with worker,worker.cursor() as q:
