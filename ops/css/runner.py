@@ -1,0 +1,160 @@
+import argparse
+from contextlib import closing
+from datetime import date,datetime,time,timedelta,timezone
+import json
+import os
+from pathlib import Path
+import sys
+import time as elapsed
+
+import local
+local.require_mode()
+sys.path.insert(0,str(local.WRITER/'backend'))
+sys.addaudithook(local.deny_network)
+# Production-compatible schema and role contracts on a socket-only test cluster.
+# No production DSN is ever constructed by this process.
+os.environ['SYNC_V3_DEPLOYMENT']='production'
+from universe import Season
+from sync_v3.current_worker import verify_target
+from sync_v3.cycle import run_cycle
+
+
+def synchronize(worker,season,day,morning):
+    now=datetime.combine(day,time(12),timezone.utc)
+    if day<morning: now+=timedelta(hours=11,minutes=59)
+    def source(endpoint,params):
+        return season.fetch(endpoint,params,min(day+timedelta(days=1),morning))
+    total=0
+    while True:
+        batch=run_cycle(worker,day,source,clock=lambda:now,max_jobs=256,competition=True,active_roster_profiles=day>=morning-timedelta(days=1))
+        failed=[r for r in batch if r[1]!='received']
+        if failed:
+            with worker,worker.cursor() as q:
+                q.execute('select f.endpoint,f.parameters,f.outcome,coalesce(r.reason,f.reason) from candidate.fetches f left join candidate.refusals r on r.source_id=f.id where f.id=any(%s)',([v[0] for v in failed],))
+                raise ValueError(str(q.fetchall()[:5]))
+        total+=len(batch)
+        if len(batch)<256: return total
+
+
+def verify(worker,season,morning):
+    expected={}
+    for offset in range((morning-season.opening).days):
+        day=season.opening+timedelta(days=offset)
+        for spec in season.slate(day):
+            for side,staff in season.box(day,spec)['teams'].items():
+                for ordinal,p in enumerate(staff['players'].values()):
+                    line=p['stats']['pitching']
+                    expected[(spec[0],p['person']['id'])]=(staff['team']['id'],ordinal==0,
+                        int(line['inningsPitched'].split('.')[0])*3,line['numberOfPitches'],line['battersFaced'])
+    with worker,worker.cursor() as q:
+        q.execute("""select distinct on(identity) identity,facts from candidate.revisions
+                     where domain='final' order by identity,revision desc""")
+        actual={}
+        for game,facts in q:
+            for p in facts:
+                key=int(game),p['pitcher_mlb_id']
+                if key in actual: raise ValueError(f'duplicate {key}')
+                actual[key]=(p['team_id'],p['is_starter'],p['outs_recorded'],p['pitches_thrown'],p['batters_faced'])
+        if expected!=actual:
+            bad=next(k for k in sorted(expected.keys()|actual.keys()) if actual.get(k)!=expected.get(k))
+            raise ValueError(f'appearance {bad}: expected {expected.get(bad)}, observed {actual.get(bad)}')
+        q.execute("""select distinct on(identity) facts from candidate.revisions where domain='roster'
+                    and facts->>'represented'=%s order by identity,revision desc""",(str(morning),))
+        roster={(r['team'],r['type']):{p['id'] for p in r['members']} for r, in q}
+        staff=set()
+        for team in season.clubs:
+            members=season.members(team,morning)
+            for kind in ['active','40Man']:
+                wanted={r['person']['id'] for active,r in members if active or kind=='40Man'}
+                if roster.get((team,kind))!=wanted: raise ValueError(f'roster mismatch {team}/{kind}')
+            staff.update(r['person']['id'] for active,r in members if active and r['position']['code']=='1')
+        q.execute("""select count(*) from candidate.revisions r left join candidate.fetches f on f.id=r.source_id
+                     where f.id is null or f.outcome<>'received'""")
+        if q.fetchone()[0]:raise ValueError('canonical revision without a received source')
+    return dict(teams=len(roster)//2,active_pitchers=len(staff),appearances=len(actual),
+                games=len({k[0] for k in actual}),roster_observations=len(roster))
+
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures'])
+    p.add_argument('--seed',type=int,default=17);p.add_argument('--opening',type=date.fromisoformat,default=date(2026,6,1))
+    args=p.parse_args()
+    if args.action=='fixtures':
+        from scenarios import check
+        print(json.dumps(check(Season(args.seed,args.opening)),indent=2))
+        return
+    if args.action=='test':
+        from qualify import run
+        return run(args)
+    if args.action=='init':
+        local.initialize(args.seed,args.opening)
+        os.environ.update(DATABASE_URL=local.url('baseballos_product_api'),TEST_DATABASE_URL=local.url('baseballos_product_api'))
+        from handoff import bootstrap
+        bootstrap(args.opening)
+        return
+    doc=local.configuration()
+    if args.action=='reset':
+        with closing(local.connect()) as owner, owner.cursor() as q:
+            q.execute('select system_identifier::text from pg_control_system()')
+            if q.fetchone()[0]!=doc['cluster']: raise ValueError('Live disposable cluster mismatch')
+        local.pg('pg_ctl','-D',local.STATE/'pg','-m','fast','-w','stop')
+        import shutil
+        shutil.rmtree(local.STATE)
+        return
+    os.environ.update(DATABASE_URL=local.url('baseballos_product_api'),TEST_DATABASE_URL=local.url('baseballos_product_api'))
+    if args.action=='start':
+        import serve
+        return serve.start(doc)
+    season=Season(doc['seed'],date.fromisoformat(doc['opening']))
+    from sync_v3.discovery import calendar_requests
+    clock=local.STATE/'morning'
+    morning=date.fromisoformat(clock.read_text()) if clock.exists() else season.opening+timedelta(days=14)
+    if args.action=='next-day': morning+=timedelta(days=1)
+    start=elapsed.monotonic()
+    report=dict(application=local.revision(local.ROOT),writer=local.REVISION,seed=doc['seed'],morning=str(morning),
+                opening=doc['opening'],checks={})
+    try:
+        from scenarios import check
+        report['fixture_checks']=check(season)
+        with closing(local.connect('sync_v3_worker')) as worker:
+            verify_target(worker)
+            report['checks']['isolation_and_worker_admission']='passed'
+            if args.action=='facts':
+                from reconcile import splits,workloads,team_states
+                report['population']=verify(worker,season,morning)
+                report['team_game_splits']=splits(season,morning)
+                report['workloads']=workloads(worker,season,morning)
+                return
+            first=morning if clock.exists() else season.opening
+            if not clock.exists():
+                from sync_v3.staging_publication_target import acquire_window_source
+                # Thirty-day windows include authoritative, empty pre-opening dates.
+                class LocalSource:
+                    def _get(self, endpoint, params=None, **kwargs):
+                        return season.fetch(endpoint,params or {},morning)
+                for offset in range(1,17):
+                    represented=season.opening-timedelta(days=offset)
+                    req=calendar_requests(represented)[0]
+                    acquire_window_source(worker,LocalSource(),represented,req.endpoint,req.params())
+            if args.action=='next-day':first=morning-timedelta(days=1)
+            for i in range((morning-first).days+1):
+                day=first+timedelta(days=i)
+                synchronize(worker,season,day,morning)
+            report['population']=verify(worker,season,morning)
+            report['checks']['source_and_canonical_pitching_lines']='passed'
+            from delivery import publish
+            publish(season,morning,report)
+            from reconcile import splits,workloads,team_states
+            report['team_game_splits']=splits(season,morning)
+            report['workloads']=workloads(worker,season,morning)
+            report['team_states']=team_states(worker,season,morning)
+            clock.write_text(str(morning))
+    except Exception as e:
+        report['failure']=f'{type(e).__name__}: {e}'
+        raise
+    finally:
+        report['seconds']=round(elapsed.monotonic()-start,2)
+        (local.STATE/('facts.json' if args.action=='facts' else 'report.json')).write_text(json.dumps(report,indent=2)+'\n')
+        print(json.dumps(report,indent=2),flush=True)
+
+if __name__=='__main__':main()
