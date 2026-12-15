@@ -4,20 +4,31 @@ Work from the application feature worktree. CSS uses the existing Flask app, Vit
 
 ## Local setup
 
-Use **separate, clean local checkouts** of the Sync V3 execution repository at the writer and reader revisions below. The shell launcher drops ambient service settings. Use PostgreSQL 17 binaries, Node with the project's locked frontend dependencies and a Python 3.11 environment containing the writer's backend requirements and requirements-dev. Browser tests use the project's Playwright Chromium. Install dependencies ahead of offline operation.
+Start in a fresh BaseballOS application checkout. Use Git credentials with read access to the Sync V3 repository, Python 3.11, Node/npm, and PostgreSQL 17 with its `pg_config` on PATH. The setup below puts two ordinary Git checkouts and a Python environment alongside the application. Use an empty sibling directory the first time. The dependency installation needs network access or populated package caches. Simulation runs locally.
 
 ```sh
-export CSS_WRITER=/path/to/writer-857a3bab
-export CSS_READER=/path/to/reader-d8db042b
-export CSS_PYTHON=/path/to/python-3.11-venv/bin/python
-export CSS_PG_BIN=/path/to/postgresql17/bin
-(cd frontend && npm ci --offline --no-audit && ./node_modules/.bin/vite build --mode css)
-ops/css/css init --seed 17 --opening 2026-06-01
-ops/css/css sync
-ops/css/css facts
-ops/css/css next-day
+export CSS_DEPS="$(cd .. && pwd)/baseballos-css-deps"
+mkdir -p "$CSS_DEPS"
+export CSS_WRITER="$CSS_DEPS/writer" CSS_READER="$CSS_DEPS/reader"
+export CSS_PYTHON="$CSS_DEPS/venv/bin/python"
+export CSS_PG_BIN="$(pg_config --bindir)"
+repo=https://github.com/NickolisK24/baseballos-sync-v3-execution.git
+checkout_css_revision() {
+  git init -q "$1" &&
+    git -C "$1" fetch --depth 1 "$repo" "$2" &&
+    git -C "$1" checkout -q --detach FETCH_HEAD &&
+    test "$(git -C "$1" rev-parse HEAD)" = "$2"
+}
+checkout_css_revision "$CSS_WRITER" 857a3babf9682a2c8938899378cf9450508f8e46
+checkout_css_revision "$CSS_READER" d8db042bc9282ffc6dd16ff15467c5cd7ef6b3c2
+python3.11 -m venv "$CSS_DEPS/venv"
+"$CSS_PYTHON" -m pip install -r "$CSS_WRITER/backend/requirements-dev.txt"
+(cd frontend && npm ci --no-audit && ./node_modules/.bin/playwright install chromium && ./node_modules/.bin/vite build --mode css)
+ops/css/css test
 ops/css/css start
 ```
+
+The default test initializes the disposable cluster and exercises both mornings. For manual operation on a fresh simulator, use `ops/css/css init`, `ops/css/css sync` and `ops/css/css next-day`. Only the explicit CSS launcher sets the simulation environment. Ordinary API, worker and frontend entry points have no CSS startup hook. The launcher discards ambient service credentials. Set `CSS_HTTP_PORT` before running the commands if port 5179 is occupied.
 
 The local UI is at http://127.0.0.1:5179/ and the league API is at http://127.0.0.1:5179/api/bullpen/team-states. Stop the foreground server before running qualification or reset. The UI requires a build without external API overrides or dotenv files. The API runs with a read-only database session. The application uses its own publication selection rules.
 
