@@ -78,7 +78,9 @@ def verify(worker,season,morning):
 def main():
     p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures','retry'])
     p.add_argument('--seed',type=int,default=17);p.add_argument('--opening',type=date.fromisoformat,default=date(2026,6,1))
+    p.add_argument('--days',type=int,default=14,help='History before the first morning (minimum 14)')
     args=p.parse_args()
+    if args.days<14: p.error('The workload demonstration requires at least fourteen completed days')
     if args.action=='fixtures':
         from scenarios import check
         print(json.dumps(check(Season(args.seed,args.opening)),indent=2))
@@ -87,7 +89,7 @@ def main():
         from qualify import run
         return run(args)
     if args.action=='init':
-        local.initialize(args.seed,args.opening)
+        local.initialize(args.seed,args.opening,args.days)
         os.environ.update(DATABASE_URL=local.url('baseballos_product_api'),TEST_DATABASE_URL=local.url('baseballos_product_api'))
         from handoff import bootstrap
         bootstrap(args.opening)
@@ -108,7 +110,7 @@ def main():
     season=Season(doc['seed'],date.fromisoformat(doc['opening']))
     from sync_v3.discovery import calendar_requests
     clock=local.STATE/'morning'
-    morning=date.fromisoformat(clock.read_text()) if clock.exists() else season.opening+timedelta(days=14)
+    morning=date.fromisoformat(clock.read_text()) if clock.exists() else season.opening+timedelta(days=doc.get('days',14))
     if args.action=='next-day': morning+=timedelta(days=1)
     start=elapsed.monotonic()
     report=dict(application=local.revision(local.ROOT),writer=local.REVISION,seed=doc['seed'],morning=str(morning),

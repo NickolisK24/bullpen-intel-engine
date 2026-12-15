@@ -45,13 +45,35 @@ if __name__=='__main__':
     wrapper=Flask('css-static',static_folder=None)
     dist=local.ROOT/'frontend/dist'
 
+    def represented_morning():
+        clock=local.STATE/'morning'
+        if clock.exists():
+            return clock.read_text()
+        identity=local.configuration()
+        return str(date.fromisoformat(identity['opening'])+timedelta(days=identity.get('days',14)))
+
+    @wrapper.route('/css-clock.js')
+    def browser_clock():
+        # Only the CSS wrapper inserts this script into the isolated page.
+        stamp=represented_morning()+'T17:00:00Z'
+        script="""{
+          const original=Date;
+          const instant=original.parse('%s');
+          window.Date=new Proxy(original,{
+            apply:()=>new original(instant).toString(),
+            construct:(target,args)=>Reflect.construct(target,args.length?args:[instant]),
+            get:(target,key)=>key==='now'?()=>instant:Reflect.get(target,key)
+          });
+        }""" % stamp
+        return Response(script,mimetype='text/javascript')
+
     @wrapper.route('/',defaults={'path':''})
     @wrapper.route('/<path:path>')
     def frontend(path):
         target=(dist/path).resolve()
         if path and target.is_relative_to(dist) and target.is_file() and not path.endswith('.html'):
             return send_from_directory(dist,path)
-        html=(dist/'index.html').read_text().replace('<body>', '<body><aside aria-label="Simulation">LOCAL SIMULATION · Fictional baseball data</aside>')
+        html=(dist/'index.html').read_text().replace('<head>', '<head><script src="/css-clock.js"></script>').replace('<body>', '<body><aside aria-label="Simulation">LOCAL SIMULATION · Fictional baseball data</aside>')
         return Response(html,mimetype='text/html')
 
     def dispatch(env,respond):
@@ -65,9 +87,7 @@ if __name__=='__main__':
         def secure(status,headers,exc_info=None):
             headers.extend([('Content-Security-Policy',"default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; frame-src 'none'; form-action 'none'; object-src 'none'"),('Cache-Control','no-store')])
             return respond(status,headers,exc_info)
-        clock=local.STATE/'morning'
-        morning=clock.read_text() if clock.exists() else str(date.fromisoformat(local.configuration()['opening'])+timedelta(days=14))
-        with freeze_time(morning+' 12:00'):
+        with freeze_time(represented_morning()+' 17:00'):
             return handler(env,secure)
 
     if not (dist/'index.html').exists():

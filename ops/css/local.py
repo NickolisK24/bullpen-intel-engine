@@ -78,13 +78,13 @@ def deny_network(event,args):
         raise PermissionError('CSS denies outbound network access')
 
 
-def initialize(seed,opening):
+def initialize(seed,opening,days=14):
     require_mode()
     STATE.mkdir(mode=0o700,exist_ok=False)
     pg('initdb','-D',STATE/'pg','-U',OWNER,'-A','trust','--no-locale','--encoding=UTF8',stdout=subprocess.DEVNULL)
     control=pg('pg_controldata',STATE/'pg',capture_output=True,text=True).stdout
     system=next(x.split(':')[1].strip() for x in control.splitlines() if x.startswith('Database system identifier:'))
-    (STATE/'identity.json').write_text(json.dumps(dict(cluster=system,root=str(ROOT),seed=seed,opening=str(opening))))
+    (STATE/'identity.json').write_text(json.dumps(dict(cluster=system,root=str(ROOT),seed=seed,opening=str(opening),days=days)))
     pg('pg_ctl','-D',STATE/'pg','-l',STATE/'postgres.log','-o',
        f"-k {STATE} -p {PORT} -c listen_addresses='' -c unix_socket_permissions=0700",'-w','start')
     with connect() as c,c.cursor() as q:

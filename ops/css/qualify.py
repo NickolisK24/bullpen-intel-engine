@@ -29,10 +29,10 @@ def run(args):
     report=local.STATE/'qualification.json'
     try:
         if not local.STATE.exists():
-            step('initialize',runner+['init','--opening',str(args.opening),'--seed',str(args.seed)])
+            step('initialize',runner+['init','--opening',str(args.opening),'--seed',str(args.seed),'--days',str(args.days)])
         doc=local.configuration()
-        if (doc['seed'],doc['opening'])!=(args.seed,str(args.opening)):
-            raise ValueError('Seed or opening differs from initialized universe')
+        if (doc['seed'],doc['opening'],doc.get('days',14))!=(args.seed,str(args.opening),args.days):
+            raise ValueError('Seed, opening or history length differs from initialized universe')
         for stage,action in [('morning','sync'),('replay','sync'),('next_day','next-day')]:
             step(stage,runner+[action])
             summary[stage]=json.loads((local.STATE/'report.json').read_text())
@@ -58,6 +58,15 @@ def run(args):
             'tests/test_sync_v3_competition.py','tests/test_team_state_vnext_contract_a.py','tests/test_sync_v3_private_publication.py','-k',
             'changed_final_only or incomplete_or_contradictory_zero_credit or retry_capture_and_offline_replay or world_series_requires_four_prior or real_world_fixture_classifies_exactly or board_resume_only_uses_current_generation or official_transaction_recheck_creates_one_successor'],cwd=backend,
             env=dict(os.environ,SYNC_V3_TEST_PG_BIN=os.environ['CSS_PG_BIN']))
+        from contextlib import closing
+        last=summary['next_day']
+        with closing(local.connect('baseballos_product_api')) as db,db.cursor() as q:
+            q.execute("select id,full_name from pitchers where mlb_id between 8010000 and 8019999 order by id limit 1")
+            pitcher,name=q.fetchone()
+            q.execute("select min(game_pk) from scheduled_games where game_date=%s",(last['morning'],))
+            matchup=q.fetchone()[0]
+        browser_input=dict(last,pitcher_id=pitcher,pitcher_name=name,game_pk=matchup,share_id=sorted(original_shares)[0])
+        (local.STATE/'browser-input.json').write_text(json.dumps(browser_input))
         import socket
         with socket.socket() as sock:
             sock.bind(('127.0.0.1',5179))
@@ -72,7 +81,7 @@ def run(args):
                 except OSError: pass
                 time.sleep(.2)
             else: raise RuntimeError('Local frontend startup timed out')
-            step('browser_navigation',['node',str(local.ROOT/'ops/css/browser.cjs'),str(local.STATE/'report.json')])
+            step('browser_navigation',['node',str(local.ROOT/'ops/css/browser.cjs'),str(local.STATE/'browser-input.json')])
         finally:
             if server.poll() is None: os.killpg(server.pid,signal.SIGTERM)
             server.wait()

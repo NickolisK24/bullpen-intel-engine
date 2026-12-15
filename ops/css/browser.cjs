@@ -14,8 +14,11 @@ const {chromium} = createRequire(require.resolve('../../frontend/package.json'))
     const page = await context.newPage();
     const rows = [];
     const paths=['/','/tonight','/dashboard','/bullpen?team=PIT','/bullpen?view=pitchers','/history/team/PIT','/trust'];
+    let expected;
     if (process.argv[2]) {
-      const expected=JSON.parse(require('node:fs').readFileSync(process.argv[2],'utf8'));
+      expected=JSON.parse(require('node:fs').readFileSync(process.argv[2],'utf8'));
+      if (expected.pitcher_id) paths.push('/pitcher/'+expected.pitcher_id,'/matchup/'+expected.game_pk,
+        '/share/'+expected.share_id,'/bullpen?view=compare&team_a=PIT&team_b=BOS');
       const league=await context.request.get(origin+'/api/bullpen/team-states');
       if (!league.ok()) throw new Error('League readback HTTP '+league.status());
       const data=await league.json();
@@ -26,6 +29,9 @@ const {chromium} = createRequire(require.resolve('../../frontend/package.json'))
       const response = await page.goto(origin + path);
       await page.getByRole('complementary',{name:'Simulation'}).waitFor();
       await page.waitForFunction(() => document.querySelector('#root')?.childElementCount > 0);
+      if (expected && (await page.evaluate(()=>new Date().toISOString().slice(0,10)))!==expected.morning)
+        throw new Error('Browser clock differs from represented morning');
+      if (path.startsWith('/pitcher/')) await page.getByText(expected.pitcher_name,{exact:true}).first().waitFor();
       if (/page not found/i.test(await page.title())) throw new Error('Unknown route '+path);
       rows.push({path,status:response.status(),title:await page.title(),banner:true});
     }
