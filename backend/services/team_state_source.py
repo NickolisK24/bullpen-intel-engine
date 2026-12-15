@@ -64,6 +64,7 @@ class TeamStateSnapshotAuthority:
     unavailable_reason: Optional[str]
     subject_type: Optional[str] = None
     subject_key: Optional[str] = None
+    availability_reference_date: Optional[date] = None
 
     @property
     def is_present(self) -> bool:
@@ -83,6 +84,7 @@ class TeamStateSource:
     snapshot: TeamStateSnapshotAuthority
     readiness: Optional[Mapping[str, Any]]
     requested_date: Optional[date] = None
+    readiness_membership: Optional[Mapping[str, Any]] = None
 
     @property
     def data_through(self) -> Optional[date]:
@@ -118,6 +120,7 @@ def _snapshot_authority(snapshot) -> TeamStateSnapshotAuthority:
         sync_run_id=snapshot.sync_run_id,
         data_through=snapshot.data_through,
         published_at=snapshot.published_at,
+        availability_reference_date=getattr(snapshot, 'availability_reference_date', None),
         unavailable_reason=snapshot_unavailable_reason(snapshot),
     )
 

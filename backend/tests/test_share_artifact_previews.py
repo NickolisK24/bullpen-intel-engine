@@ -160,6 +160,17 @@ def test_older_preview_does_not_change_when_a_new_team_state_is_published(app, m
         snapshot_id=5002,
         data_through=date(2026, 7, 21),
     )
+    from datetime import datetime
+    from models.pitcher import Pitcher
+    from services.primary_roster_inputs import _record_view, _digest
+    from tests.roster_readiness_fixture import seed_roster_readiness_snapshots
+
+    next_day = date(2026, 7, 21)
+    entries = [{'person': {'id': p.mlb_id}, 'position': {'abbreviation': 'RP'}} for p in Pitcher.query.all()]
+    then = datetime.combine(next_day, datetime.min.time())
+    _record_view(TEAM_ID, 'active', next_day, {'records': entries, 'roster_sha256': _digest(entries)},
+                 (then, then), True, None)
+    seed_roster_readiness_snapshots([next_day])
     current_readiness = _readiness(status_code='operationally_stable')
     current_readiness['freshness']['data_through'] = '2026-07-21'
     newer = generate_team_state_artifact(

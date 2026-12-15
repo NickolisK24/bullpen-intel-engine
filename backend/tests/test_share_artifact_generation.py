@@ -63,6 +63,7 @@ from tests.db_config import (
     create_test_schema,
     drop_test_schema,
 )
+from tests.historical_card_fixture import seed_card_authorities
 from utils.db import db
 from team_operations import TEAM_STATE_METHOD_VERSION
 
@@ -167,7 +168,7 @@ def _install_trusted_snapshot(monkeypatch, *, snapshot_id=SNAPSHOT_ID, sync_run_
     snap.id = snapshot_id
     snap.sync_run_id = sync_run_id
     snap.data_through = data_through
-    snap.published_at = datetime(2026, 7, 20, 13, 0, 0)
+    snap.published_at = datetime.combine(data_through, datetime.min.time()).replace(hour=13)
     monkeypatch.setattr(source_module, 'get_latest_dashboard_snapshot', lambda *a, **k: snap)
     monkeypatch.setattr(source_module, 'snapshot_unavailable_reason', lambda s, *a, **k: unavailable_reason)
     return snap
@@ -180,6 +181,7 @@ def _seed_team(team_id=TEAM_ID, mlb_id=910001):
 
 def _eligible_env(monkeypatch, *, with_sync_run=False):
     _seed_team()
+    seed_card_authorities(Pitcher.query.all(), date(2026, 7, 20))
     sync_run_id = None
     if with_sync_run:
         run = SyncRun(job_name='sc03a_test')

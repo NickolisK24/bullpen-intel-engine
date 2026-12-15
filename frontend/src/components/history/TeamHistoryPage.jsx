@@ -323,6 +323,7 @@ export function HistoryStateRow({ row, defaultDetailsOpen = false }) {
         <time dateTime={row.represented_date} className="font-mono text-xs font-semibold uppercase tracking-wider text-text-secondary">
           {dateLabel}
         </time>
+        {row.artifact?.historical_notice && <p className="text-sm">{row.artifact.historical_notice}</p>}
         {row.artifact?.corrected_publication && (
           <p className="mt-1 font-mono text-[10px] uppercase tracking-wider text-brand-gold">Corrected publication</p>
         )}

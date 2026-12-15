@@ -332,6 +332,7 @@ def _history_row(artifact, view):
             'published_at': artifact.published_at.isoformat() if artifact.published_at else None,
             'publication_scope': view.get('publication_scope'),
             'corrected_publication': corrected,
+            'historical_notice': view.get('historical_notice'),
         },
         'comparison': None,
         'event_overlay': _withheld_event_overlay(EVENT_PRIOR_PUBLICATION_MISSING),

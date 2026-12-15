@@ -73,7 +73,7 @@ from services.rotation_support_pressure import (
 )
 from services.roster_authority import VERSION as ROSTER_AUTHORITY_VERSION
 from services.team_state_public_vocabulary import PUBLIC_TEAM_STATE_CONTRACT
-from services.team_state_payload import TEAM_STATE_V1_2
+from services.team_state_payload import TEAM_STATE_V1_2, TEAM_STATE_V1_2_1
 from team_operations import TEAM_STATE_METHOD_VERSION
 from utils.db import db
 from utils.time import utc_now_naive
@@ -178,7 +178,7 @@ def _mapping(value) -> Mapping[str, Any]:
 def _artifact_public_state(artifact) -> Mapping[str, Any]:
     payload = _mapping(getattr(artifact, 'payload', None))
     team_state = _mapping(payload.get('team_state'))
-    if getattr(artifact, 'render_version', None) == TEAM_STATE_V1_2:
+    if getattr(artifact, 'render_version', None) in (TEAM_STATE_V1_2, TEAM_STATE_V1_2_1):
         public_state = _mapping(team_state.get('public_state'))
         return {
             'public_state': public_state.get('public_code'),
@@ -1209,7 +1209,7 @@ def _team_state_carrier_value(snapshot) -> Mapping[str, Any] | None:
         }
 
     source = _mapping(payload.get('source'))
-    if source.get('artifact_payload_version') != TEAM_STATE_V1_2:
+    if source.get('artifact_payload_version') not in (TEAM_STATE_V1_2, TEAM_STATE_V1_2_1):
         return None
     if public_label is not None or not isinstance(public_state, Mapping):
         return None

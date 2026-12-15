@@ -104,6 +104,10 @@ def _publish(represented_date, *, label='Stretched', code='stretched', snapshot_
              render_version='team-state-1.2.0', sync_run_id=None):
     payload = _payload(represented_date, label, code)
     payload['authority']['source_snapshot_id'] = snapshot_id
+    payload['card'] = {'evidence_window': {
+        'game_through': represented_date.isoformat(), 'roster_through': represented_date.isoformat(),
+        'active_roster_observation_id': 71, 'game_pks': [610, 609, 608], 'team_games': 3,
+    }}
     artifact = build_share_artifact_draft(
         artifact_type='team_state',
         team_id=TEAM_ID,

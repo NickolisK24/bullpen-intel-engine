@@ -88,7 +88,7 @@ def _seed_games():
     for gpk, gd in _GAMES:
         db.session.add(ScheduledGame(
             team_id=TEAM_ID, game_pk=gpk, game_date=gd, status_state='final',
-            home_away='home', opponent_team_id=900, game_number=1,
+            home_away='home', game_type='R', opponent_team_id=900, game_number=2 if gpk == 7002 else 1,
         ))
     # A future (post-slate) game must never enter a historical window.
     db.session.add(ScheduledGame(
@@ -111,6 +111,8 @@ def _add_reliever(seed, *, throws, appearances, last_date, opponent='SFG',
         gd = next(d for g, d in _GAMES if g == gpk)
         db.session.add(GameLog(
             pitcher_id=p.id, mlb_game_pk=gpk, game_date=gd, pitches_thrown=12,
+            appearance_team_id=TEAM_ID, appearance_team_status='resolved', games_started=0,
+            created_at=datetime.combine(gd, datetime.min.time()),
             innings_pitched=1.0, innings_pitched_outs=3, opponent_abbreviation=opponent,
         ))
     if post_slate:
@@ -165,6 +167,19 @@ def _seed_team():
     # temporal anchoring.
     _add_reliever(5, throws='R', appearances=[7002, 7003], last_date=SLATE, days_since=0,
                   post_slate=True)
+    from services.primary_roster_inputs import _record_view, _digest
+    from models.postgame_processed_game import PostgameProcessedGame
+
+    observed = datetime.combine(SLATE, datetime.min.time())
+    entries = [{'person': {'id': p.mlb_id}, 'position': {'abbreviation': 'P'}}
+               for p in Pitcher.query.all()]
+    _record_view(TEAM_ID, 'active', SLATE, {'records': entries, 'roster_sha256': _digest(entries)},
+                 (observed, observed), True, None)
+    for game_pk, day in _GAMES:
+        db.session.add(PostgameProcessedGame(
+            mlb_game_pk=game_pk, game_date=day, home_team_id=TEAM_ID, away_team_id=900,
+            pitching_lines_seen=2, processed_at=observed,
+        ))
     _seed_roster_authority()
 
 
@@ -524,7 +539,8 @@ def test_registry_registers_v1_2_and_keeps_prior_versions(app):
     assert TEAM_STATE_V1 in versions
     assert TEAM_STATE_V1_1 in versions
     assert TEAM_STATE_V1_2 in versions
-    assert TEAM_STATE_LATEST == TEAM_STATE_V1_2
+    assert TEAM_STATE_LATEST == 'team-state-1.2.1'
+    assert TEAM_STATE_LATEST in versions
 
 
 def test_v1_2_document_has_a_card_block_with_all_sections(app):

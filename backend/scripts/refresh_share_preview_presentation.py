@@ -104,6 +104,10 @@ def preview_from_generated_html(text, *, path=None):
     canonical_url = _canonical(text)
     live_destination = metadata.get('baseballos:live-destination')
     data_through = metadata.get('baseballos:data-through')
+    from services.historical_card_review import LEGACY_TEAM_STATE_VERSIONS, historical_card_notice
+    note = historical_card_notice(public_id, legacy_roster=metadata.get('baseballos:render-version') in LEGACY_TEAM_STATE_VERSIONS)
+    if note and description:
+        description = description.removeprefix(note + ' Original edition: ')
     required = {
         'public_id': public_id,
         'team': team_abbreviation,

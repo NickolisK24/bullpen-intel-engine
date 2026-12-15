@@ -349,6 +349,23 @@ def _authority_meta(preview):
     ]
 
 
+def qualify_historical_preview(markup, public_id, *, render_version=None):
+    """Attach an editorial note without regenerating archived baseball facts."""
+    from services.historical_card_review import LEGACY_TEAM_STATE_VERSIONS, historical_card_notice
+
+    note = historical_card_notice(public_id, legacy_roster=render_version in LEGACY_TEAM_STATE_VERSIONS)
+    if not note or 'data-historical-publication-notice' in markup:
+        return markup
+    escaped = html.escape(note, quote=True)
+    header = '      <header class="share-artifact-header">'
+    notice = f'      <aside data-historical-publication-notice><strong>{escaped}</strong></aside>'
+    markup = markup.replace(header, notice + '\n' + header, 1)
+    for field in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
+        tag = f'<meta {field} content="'
+        markup = markup.replace(tag, tag + escaped + ' Original edition: ', 1)
+    return markup
+
+
 def render_share_artifact_html(preview):
     title = preview['title']
     description = preview['description']
@@ -479,7 +496,8 @@ def render_share_artifact_html(preview):
         '</html>',
         '',
     ])
-    return '\n'.join(lines)
+    return qualify_historical_preview('\n'.join(lines), preview.get('public_id'),
+                                      render_version=preview.get('render_version'))
 
 
 def render_invalid_share_html():

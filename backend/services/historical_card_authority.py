@@ -1,0 +1,76 @@
+"""As-of authorities used only when freezing a Team State card."""
+from collections import defaultdict
+from datetime import timedelta
+from types import SimpleNamespace
+
+from models.game_log import GameLog
+from models.pitcher import Pitcher
+from models.source_observation import SourceObservation, SourceSubject
+from services.bullpen_eligibility import PITCHING_POSITIONS
+from services.pitcher_role import ROLE_WINDOW_DAYS
+from services.primary_roster_inputs import _digest
+from services.role_authority import ROLE_UNKNOWN, classify_role, role_authority_enabled
+from services.roster_evidence import roster_entry_player_id
+from services.roster_status_sync import roster_entry_position
+
+
+class HistoricalEvidenceUnavailable(ValueError):
+    """The historical population cannot support a published claim."""
+
+
+def dated_bullpen(team_id, day, cutoff):
+    if cutoff is None or not role_authority_enabled():
+        raise HistoricalEvidenceUnavailable('historical_role_or_publication_boundary_missing')
+    observation = (
+        SourceObservation.query.join(SourceSubject)
+        .filter(SourceSubject.provider == 'mlb_stats_api', SourceSubject.source_domain == 'roster',
+                SourceSubject.endpoint == f'/teams/{team_id}/roster',
+                SourceSubject.subject_key == f'primary:{team_id}:active',
+                SourceSubject.baseball_date == day, SourceObservation.observed_at <= cutoff)
+        .order_by(SourceObservation.observed_at.desc(), SourceObservation.version_number.desc())
+        .first()
+    )
+    if not observation or not observation.is_authoritative or observation.completeness != 'complete':
+        raise HistoricalEvidenceUnavailable('dated_active_roster_incomplete')
+    artifact = observation.payload_artifact
+    payload = artifact.payload_json if artifact else {}
+    entries = payload.get('records') if isinstance(payload, dict) else None
+    if (observation.subject.request_parameters != {'rosterType': 'active', 'date': day.isoformat()}
+            or not isinstance(entries, list) or not entries or len(entries) != observation.record_count
+            or _digest(entries) != payload.get('roster_sha256')
+            or _digest(payload) != artifact.content_hash or artifact.content_hash != observation.fingerprint):
+        raise HistoricalEvidenceUnavailable('dated_active_roster_integrity')
+    positions = {}
+    for entry in entries:
+        if not isinstance(entry, dict):
+            raise HistoricalEvidenceUnavailable('dated_roster_identity_unresolved')
+        mlb_id = roster_entry_player_id(entry)
+        position = roster_entry_position(entry)
+        if not mlb_id or not position or mlb_id in positions:
+            raise HistoricalEvidenceUnavailable('dated_roster_identity_unresolved')
+        positions[mlb_id] = position
+    pitching = {pid: pos for pid, pos in positions.items() if pos in PITCHING_POSITIONS or pos == '1'}
+    pitchers = Pitcher.query.filter(Pitcher.mlb_id.in_(pitching)).all()
+    if {p.mlb_id for p in pitchers} != set(pitching):
+        raise HistoricalEvidenceUnavailable('dated_pitcher_identity_missing')
+    logs = defaultdict(list)
+    for log in GameLog.query.filter(
+        GameLog.pitcher_id.in_([p.id for p in pitchers]),
+        GameLog.game_date.between(day - timedelta(days=ROLE_WINDOW_DAYS), day),
+        GameLog.created_at <= cutoff,
+    ).order_by(GameLog.game_date.desc(), GameLog.id).all():
+        if log.last_stat_correction_at and log.last_stat_correction_at > cutoff:
+            raise HistoricalEvidenceUnavailable('dated_role_line_corrected_after_boundary')
+        logs[log.pitcher_id].append(log)
+    members = set()
+    for pitcher in pitchers:
+        position = pitching[pitcher.mlb_id]
+        role = classify_role(SimpleNamespace(position='P' if position == '1' else position),
+                             logs[pitcher.id], reference_date=day)
+        if role['role'] == ROLE_UNKNOWN:
+            raise HistoricalEvidenceUnavailable('dated_pitcher_role_unresolved')
+        if role['eligible']:
+            members.add(pitcher.id)
+    if not members:
+        raise HistoricalEvidenceUnavailable('dated_bullpen_population_unresolved')
+    return members, observation.id

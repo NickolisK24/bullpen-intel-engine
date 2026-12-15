@@ -554,8 +554,7 @@ def _eligible_source():
 def test_render_version_registry_is_untouched_by_vnext():
     """The immutable Share Artifact builder is a frozen surface and stays frozen:
     the method-version boundary lives on the readiness payload, not the artifact.
-    LATEST is unchanged, so every historical artifact is byte-for-byte unaffected —
-    nothing is migrated, rewritten, or backfilled."""
+    Historical card versions stay registered alongside the boundary-certified version."""
     from services.team_state_payload import (
         TEAM_STATE_LATEST, TEAM_STATE_V1, TEAM_STATE_V1_1, TEAM_STATE_V1_2,
         team_state_payload_registry,
@@ -563,7 +562,7 @@ def test_render_version_registry_is_untouched_by_vnext():
     versions = team_state_payload_registry.versions()
     for legacy in (TEAM_STATE_V1, TEAM_STATE_V1_1, TEAM_STATE_V1_2):
         assert legacy in versions
-    assert TEAM_STATE_LATEST == TEAM_STATE_V1_2
+    assert TEAM_STATE_LATEST == 'team-state-1.2.1'
 
 
 def test_artifact_documents_do_not_carry_the_vnext_method_blocks():

@@ -30,6 +30,7 @@ import re
 from dataclasses import dataclass
 from typing import Any, Mapping, Optional
 
+from services.historical_card_review import LEGACY_TEAM_STATE_VERSIONS, historical_card_notice
 from models.share_artifact import (
     LIFECYCLE_DRAFT,
     LIFECYCLE_PUBLISHED,
@@ -347,6 +348,11 @@ def _public_view(artifact, session) -> dict:
     card = _card_view(artifact, document)
     if card is not None:
         view['card'] = card
+    notice = (card or {}).get('historical_notice') or historical_card_notice(
+        artifact.public_id, legacy_roster=card is None and artifact.render_version in LEGACY_TEAM_STATE_VERSIONS,
+    )
+    if notice:
+        view['historical_notice'] = notice
 
     if artifact.lifecycle_state == LIFECYCLE_SUPERSEDED:
         view['superseded'] = _replacement_pointer(artifact, session)
@@ -471,7 +477,23 @@ def _card_view(artifact, document: Mapping[str, Any]) -> Optional[dict]:
         'published_at': _iso(artifact.published_at),
     }
 
+    window = _mapping(card.get('evidence_window'))
+    artifact_context.update({
+        'represented_date': _iso(artifact.product_date),
+        'game_through': window.get('game_through') or context.get('data_through'),
+        'roster_through': window.get('roster_through'),
+        'availability_reference_date': window.get('availability_reference_date'),
+    })
     return {
+        'evidence_window': {
+            'game_pks': list(window.get('game_pks') or ()),
+            'team_games': window.get('team_games'),
+            'source_publication_cutoff': window.get('source_publication_cutoff'),
+        },
+        'historical_notice': historical_card_notice(
+            artifact.public_id, legacy_roster=card.get('card_version') == 'team-state-1.2.0'
+            and not window.get('active_roster_observation_id'),
+        ),
         'card_version': card.get('card_version'),
         'artifact_context': artifact_context,
         'team': dict(_mapping(card.get('team'))),

@@ -159,6 +159,7 @@ function Records({ data, category, team, Badge, Details, refresh }) {
                       <p className="mt-1 text-xs text-text-tertiary">
                         {r.first ? 'First verified edition' : 'Team comparison · ' + outcomes[r.outcome]}
                         {r.corrected && ' · Corrected edition'}
+                        {r.historical_notice && <span className="block">{r.historical_notice}</span>}
                         {r.changes && ' · ' + categories[category] + ' · ' + r.changes}
                       </p>
                     </div>
@@ -214,6 +215,7 @@ function Records({ data, category, team, Badge, Details, refresh }) {
                     <td>
                       {outcomes[r.outcome]}
                       {r.corrected && ' · Corrected'}
+                      {r.historical_notice && <p className="max-w-prose whitespace-normal">{r.historical_notice}</p>}
                     </td>
                     <td>
                       <Link className={link} title={r.id} aria-label={'Open edition ' + r.id} to={r.href}>

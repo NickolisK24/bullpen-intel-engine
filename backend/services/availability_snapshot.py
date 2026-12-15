@@ -123,8 +123,11 @@ def latest_fatigue_rows(
     limit=None,
     order_by_score=False,
     calculated_at_lte=None,
+    pitcher_ids=None,
 ):
     score_scope = db.session.query(FatigueScore)
+    if pitcher_ids is not None:
+        score_scope = score_scope.filter(FatigueScore.pitcher_id.in_(pitcher_ids))
     if calculated_at_lte is not None:
         score_scope = score_scope.filter(FatigueScore.calculated_at <= calculated_at_lte)
     score_scope = score_scope.subquery()
@@ -174,21 +177,22 @@ def latest_game_date_for(pitcher_id):
     )
 
 
-def latest_game_dates_for(pitcher_ids):
+def latest_game_dates_for(pitcher_ids, *, game_through=None):
     pitcher_ids = [pitcher_id for pitcher_id in pitcher_ids if pitcher_id is not None]
     if not pitcher_ids:
         return {}
 
-    rows = (
+    query = (
         db.session.query(
             GameLog.pitcher_id,
             db.func.max(GameLog.game_date),
         )
         .filter(GameLog.pitcher_id.in_(pitcher_ids))
         .filter(or_(GameLog.pitches_thrown > 0, GameLog.innings_pitched_outs > 0))
-        .group_by(GameLog.pitcher_id)
-        .all()
     )
+    if game_through is not None:
+        query = query.filter(GameLog.game_date <= game_through)
+    rows = query.group_by(GameLog.pitcher_id).all()
     return {pitcher_id: latest_game_date for pitcher_id, latest_game_date in rows}
 
 
@@ -307,11 +311,11 @@ def classify_fatigue_row(score, pitcher, reference_date=None, mode=CURRENT_AVAIL
     )
 
 
-def classify_fatigue_rows(rows, reference_date=None, mode=CURRENT_AVAILABILITY_MODE):
+def classify_fatigue_rows(rows, reference_date=None, mode=CURRENT_AVAILABILITY_MODE, *, game_through=None):
     rows = list(rows or [])
     current_reference_date = reference_date or product_current_date()
     pitcher_ids = [pitcher.id for _score, pitcher in rows]
-    latest_game_dates = latest_game_dates_for(pitcher_ids)
+    latest_game_dates = latest_game_dates_for(pitcher_ids, game_through=game_through)
     evaluation_dates = {
         pitcher.id: evaluation_date_for_mode(
             mode,
@@ -321,6 +325,9 @@ def classify_fatigue_rows(rows, reference_date=None, mode=CURRENT_AVAILABILITY_M
         for _score, pitcher in rows
     }
     logs_by_pitcher = logs_for_availability_windows(pitcher_ids, evaluation_dates)
+    if game_through is not None:
+        logs_by_pitcher = {pid: [log for log in logs if log.game_date <= game_through]
+                           for pid, logs in logs_by_pitcher.items()}
     fetch_failure_refs = (
         _unresolved_workload_fetch_failure_refs([pitcher for _score, pitcher in rows])
         if mode == CURRENT_AVAILABILITY_MODE
@@ -341,5 +348,5 @@ def classify_fatigue_rows(rows, reference_date=None, mode=CURRENT_AVAILABILITY_M
     ]
 
 
-def classify_latest_fatigue_rows(rows, reference_date=None, mode=CURRENT_AVAILABILITY_MODE):
-    return classify_fatigue_rows(rows, reference_date=reference_date, mode=mode)
+def classify_latest_fatigue_rows(rows, reference_date=None, mode=CURRENT_AVAILABILITY_MODE, *, game_through=None):
+    return classify_fatigue_rows(rows, reference_date=reference_date, mode=mode, game_through=game_through)

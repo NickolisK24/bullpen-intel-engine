@@ -212,6 +212,12 @@ export function ArtifactView({ artifact, superseded }) {
     <article className="share-artifact space-y-5">
       <HistoricalContextBar dataThrough={dataThrough} publishedAt={artifact.published_at} scope={scope} />
 
+      {!card && artifact.historical_notice && (
+        <aside aria-label="Historical publication notice" className="card p-4">
+          <strong>Historical publication notice</strong>
+          <p>{artifact.historical_notice}</p>
+        </aside>
+      )}
       {scope && scope.historical_note ? (
         <p className="text-xs leading-relaxed text-chalk500">{scope.historical_note}</p>
       ) : null}

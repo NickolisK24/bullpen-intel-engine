@@ -23,7 +23,7 @@ from __future__ import annotations
 import inspect
 import logging
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from typing import Any, Mapping, Optional
 
@@ -39,6 +39,7 @@ from services.team_state_eligibility import evaluate_team_state_eligibility
 from services.team_state_payload import (
     TEAM_STATE_LATEST,
     TeamStatePayloadError,
+    TeamStatePayloadRefused,
     build_team_state_payload,
 )
 from services.team_state_source import gather_team_state_source
@@ -678,8 +679,23 @@ def generate_team_state_artifact(
             failure_exception=exc,
         )
 
+    if readiness_resolver is None or 'member_pitcher_ids' in arm_read_capture:
+        source = replace(source, readiness_membership=arm_read_capture)
+
     # 3. Deterministic eligibility (stamped with the version we will publish).
     eligibility = evaluate_team_state_eligibility(source, payload_version=TEAM_STATE_LATEST)
+
+    if eligibility.eligible:
+        try:
+            payload = build_team_state_payload(source, version=TEAM_STATE_LATEST)
+        except TeamStatePayloadRefused as exc:
+            eligibility = exc.eligibility
+        except Exception as exc:
+            return _fail_closed(
+                session, team_id=team_id, requested_date=requested_date,
+                failure_code=FAILURE_PAYLOAD_BUILD, eligibility=eligibility, source=source,
+                actor=actor, request_source=request_source, failure_exception=exc,
+            )
 
     # 4. Refused -> durably audit the refusal, no publication.
     if not eligibility.eligible:
@@ -716,7 +732,6 @@ def generate_team_state_artifact(
     # 5. Eligible -> build canonical payload, publish (dedup), verify, audit;
     #    publication + audit commit atomically.
     try:
-        payload = build_team_state_payload(source, version=TEAM_STATE_LATEST)
         kwargs = payload.to_share_artifact_kwargs()
         # Stamp the DURABLE source-authority discriminator into the artifact's
         # immutable identity. subject_type/subject_key are part of the equivalence +

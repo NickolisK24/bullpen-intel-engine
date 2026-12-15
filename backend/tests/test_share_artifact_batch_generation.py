@@ -46,6 +46,7 @@ from tests.db_config import (
     create_test_schema,
     drop_test_schema,
 )
+from tests.historical_card_fixture import seed_card_authorities
 from utils.db import db
 
 
@@ -111,6 +112,7 @@ def _seed_teams(team_ids=TEAM_IDS):
         db.session.add(Pitcher(mlb_id=930000 + index, full_name=f'Arm {team_id}',
                                team_id=team_id, active=True))
     db.session.flush()
+    seed_card_authorities(Pitcher.query.all(), PRODUCT_DATE)
 
 
 def test_real_batch_team_universe_is_exactly_the_canonical_mlb_set(app):

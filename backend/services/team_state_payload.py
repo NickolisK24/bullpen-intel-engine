@@ -19,7 +19,7 @@ created under earlier versions.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date, datetime
 from typing import Any, Callable, Mapping, Optional
 
@@ -62,7 +62,8 @@ TEAM_STATE_V1_1 = 'team-state-1.1.0'
 TEAM_STATE_V1_2 = 'team-state-1.2.0'
 
 # The version new artifacts are generated under. Legacy versions stay registered.
-TEAM_STATE_LATEST = TEAM_STATE_V1_2
+TEAM_STATE_V1_2_1 = 'team-state-1.2.1'
+TEAM_STATE_LATEST = TEAM_STATE_V1_2_1
 
 
 TEAM_STATE_ARTIFACT_TYPE = 'team_state'
@@ -507,21 +508,24 @@ def _build_team_state_document_v1_2(
     data_through = source.snapshot.data_through
     data_through_iso = _iso(data_through)
 
-    if isinstance(data_through, date):
+    from services.historical_card_authority import HistoricalEvidenceUnavailable
+
+    try:
+        if not isinstance(data_through, date) or source.snapshot.published_at is None:
+            raise HistoricalEvidenceUnavailable('historical_publication_boundary_missing')
         metrics = build_team_state_card_metrics(
-            source.team_id,
-            reference_date=data_through,
-            # The publication's own schedule-aware date, so the card describes
-            # the same day as the snapshot's rest facts across off-days.
+            source.team_id, reference_date=data_through,
             availability_reference_date=trusted_slate_reference_dates(
-                data_through,
-                getattr(source.snapshot, 'availability_reference_date', None),
+                data_through, getattr(source.snapshot, 'availability_reference_date', None),
             )[1],
+            publication_cutoff=source.snapshot.published_at,
+            readiness_membership=source.readiness_membership,
         )
-    else:
-        # No slate to anchor to (eligibility should preclude this) — fail closed to
-        # empty card data rather than an unanchored computation.
-        metrics = {'readiness_summary': {}, 'reliever_evidence': [], 'evidence_window': {}}
+    except HistoricalEvidenceUnavailable as exc:
+        raise TeamStatePayloadRefused(replace(
+            eligibility, eligible=False, trust_state='insufficient',
+            blocking_conditions=('historical_evidence_unresolved',), reasons=(str(exc),),
+        )) from exc
 
     card = {
         'card_version': TEAM_STATE_V1_2,
@@ -566,6 +570,21 @@ team_state_payload_registry.register(TeamStatePayloadContract(
         'code-rendered card data blocks (readiness_summary + bounded reliever '
         'evidence + scope-aware artifact_context), no performance metrics or ranks.'
     ),
+))
+
+
+def _build_team_state_document_v1_2_1(source, eligibility):
+    built = _build_team_state_document_v1_2(source, eligibility)
+    built['document']['payload_version'] = TEAM_STATE_V1_2_1
+    built['document']['card']['card_version'] = TEAM_STATE_V1_2_1
+    built['trust_metadata']['payload_version'] = TEAM_STATE_V1_2_1
+    return built
+
+
+team_state_payload_registry.register(TeamStatePayloadContract(
+    version=TEAM_STATE_V1_2_1,
+    builder=_build_team_state_document_v1_2_1,
+    description='Team State card with ordered completed games and dated roster observation.',
 ))
 
 

@@ -169,6 +169,28 @@ export default function TeamStateArtifactCard({ card }) {
         </p>
       </header>
 
+      {card.historical_notice && (
+        <aside aria-label="Historical publication notice" className="border-b border-dirt px-5 py-3">
+          <strong>Historical publication notice</strong>
+          <p>{card.historical_notice}</p>
+        </aside>
+      )}
+      {ctx.game_through && (
+        <p className="px-5 py-2 text-xs">
+          Games through {fmtDate(ctx.game_through)} · Active roster through {fmtDate(ctx.roster_through) || 'unverified'}
+          {ctx.availability_reference_date && <> · Availability reference {fmtDate(ctx.availability_reference_date)}</>}
+          {card.evidence_window?.game_pks?.length > 0 && (
+            <span className="block">Games selected in this edition{' '}
+              {card.evidence_window.game_pks.map((id, index) => (
+                <span key={id}>{index > 0 && ', '}
+                  <a className="underline" href={`https://www.mlb.com/gameday/${id}`}>{id}</a>
+                </span>
+              ))}
+            </span>
+          )}
+        </p>
+      )}
+
       {/* Hero — team, state, why. */}
       <div className={`border-b border-dirt px-5 pb-5 pt-4 sm:px-6 ${accent.bg}`}>
         <p className="font-mono text-[11px] uppercase tracking-widest text-chalk500">

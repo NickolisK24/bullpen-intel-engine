@@ -26,9 +26,12 @@ from __future__ import annotations
 from datetime import date
 from typing import Any, Mapping, Optional
 
-from sqlalchemy import or_
+from sqlalchemy import func, or_
+
+from services.historical_card_authority import HistoricalEvidenceUnavailable, dated_bullpen
 
 from models.game_log import GameLog
+from models.postgame_processed_game import PostgameProcessedGame
 from models.pitcher import Pitcher
 from models.scheduled_game import ScheduledGame
 from services.availability import (
@@ -43,8 +46,9 @@ from services.availability_snapshot import (
 from services.availability_summary import STATUS_ORDER
 from services.bullpen_optionality_context import build_bullpen_optionality_context
 from services.public_bullpen_copy import public_availability_label
-from services.workload_appearance import is_workload_appearance_log, workload_out_count
+from services.workload_appearance import is_workload_appearance_log
 from utils.db import db
+from utils.time import to_utc_iso
 
 
 # Number of completed TEAM games in the reliever workload window. NOT calendar
@@ -105,18 +109,37 @@ def _last_completed_team_games(team_id: int, reference_date: date) -> list:
     one. Only ``final`` games count, so an off day is never mistaken for a game and
     the window is exactly N *played* games, never N calendar days.
     """
-    return (
-        ScheduledGame.query
-        .filter(ScheduledGame.team_id == team_id)
-        .filter(ScheduledGame.status_state == ScheduledGame.STATE_FINAL)
-        .filter(ScheduledGame.game_date <= reference_date)
-        .order_by(ScheduledGame.game_date.desc(), ScheduledGame.game_pk.desc())
-        .limit(TEAM_GAME_WINDOW)
-        .all()
+    completed_day = func.coalesce(ScheduledGame.resumed_game_date, ScheduledGame.game_date)
+    finals = ScheduledGame.query.filter(
+        ScheduledGame.team_id == team_id,
+        ScheduledGame.status_state == ScheduledGame.STATE_FINAL,
+        completed_day <= reference_date,
     )
+    days = finals.with_entities(completed_day).distinct().order_by(
+        completed_day.desc()
+    ).limit(TEAM_GAME_WINDOW).all()
+    ordered = []
+    for (day,) in days:
+        games = finals.filter(completed_day == day).all()
+        if len(games) > 1:
+            numbers = {game.game_number for game in games}
+            starts = {game.game_datetime for game in games}
+            if None not in numbers and len(numbers) == len(games):
+                games.sort(key=lambda g: g.game_number, reverse=True)
+                if (None not in starts and len(starts) == len(games)
+                        and games != sorted(games, key=lambda g: g.game_datetime, reverse=True)):
+                    raise HistoricalEvidenceUnavailable('same_day_game_order_conflict')
+            elif None not in starts and len(starts) == len(games):
+                games.sort(key=lambda g: g.game_datetime, reverse=True)
+            else:
+                raise HistoricalEvidenceUnavailable('same_day_game_order_unresolved')
+        ordered.extend(games)
+        if len(ordered) >= TEAM_GAME_WINDOW:
+            break
+    return ordered[:TEAM_GAME_WINDOW]
 
 
-def _window_workload_by_pitcher(active_ids, game_pks) -> dict:
+def _window_workload_by_pitcher(active_ids, game_pks, *, team_id=None, cutoff=None) -> dict:
     """Per-pitcher (appearances, recorded outs) within the team-game window.
 
     An appearance is a governed workload log (``is_workload_appearance_log``) whose
@@ -132,23 +155,43 @@ def _window_workload_by_pitcher(active_ids, game_pks) -> dict:
         .filter(GameLog.mlb_game_pk.in_(game_pks))
         .all()
     )
+    if cutoff is not None:
+        markers = PostgameProcessedGame.query.filter(
+            PostgameProcessedGame.mlb_game_pk.in_(game_pks),
+            PostgameProcessedGame.processing_status == PostgameProcessedGame.STATUS_FULLY_PROCESSED,
+            PostgameProcessedGame.processed_at <= cutoff,
+            PostgameProcessedGame.pitching_lines_seen > 0,
+            PostgameProcessedGame.pitcher_resolution_failures == 0,
+            PostgameProcessedGame.correction_attempts_failed == 0,
+            or_(PostgameProcessedGame.home_team_id == team_id, PostgameProcessedGame.away_team_id == team_id),
+        ).all()
+        if {m.mlb_game_pk for m in markers} != set(game_pks):
+            raise HistoricalEvidenceUnavailable('game_ingestion_unproven')
     workload: dict = {}
     for log in logs:
         if not is_workload_appearance_log(log):
             continue
+        if cutoff is not None:
+            if log.appearance_team_status != 'resolved':
+                raise HistoricalEvidenceUnavailable('appearance_team_unresolved')
+            if log.appearance_team_id != team_id:
+                continue
+            if log.created_at > cutoff or (log.last_stat_correction_at and log.last_stat_correction_at > cutoff):
+                raise HistoricalEvidenceUnavailable('appearance_after_publication_boundary')
+        if log.innings_pitched_outs is None or log.innings_pitched_outs < 0:
+            raise HistoricalEvidenceUnavailable('recorded_outs_missing')
         entry = workload.setdefault(log.pitcher_id, {'appearances': 0, 'outs': 0})
         entry['appearances'] += 1
-        entry['outs'] += int(workload_out_count(log) or 0)
+        entry['outs'] += log.innings_pitched_outs
     return workload
 
 
-def _last_appearances(active_ids, reference_date: date) -> dict:
+def _last_appearances(active_ids, reference_date: date, *, cutoff=None) -> dict:
     """Per-pitcher most-recent completed appearance on or before the slate.
 
     Returns ``{pitcher_id: {'date': date, 'opponent': abbr}}``. Anchored to the
     slate (``game_date <= reference_date``) so post-slate rows never leak into a
-    historical read. On a doubleheader date the higher ``mlb_game_pk`` (the later
-    game) wins, keeping the choice deterministic.
+    historical read. When opponents differ on the same day the official start times resolve order.
     """
     if not active_ids:
         return {}
@@ -157,16 +200,26 @@ def _last_appearances(active_ids, reference_date: date) -> dict:
         .filter(GameLog.pitcher_id.in_(active_ids))
         .filter(GameLog.game_date <= reference_date)
         .filter(or_(GameLog.pitches_thrown > 0, GameLog.innings_pitched_outs > 0))
-        .order_by(GameLog.game_date.desc(), GameLog.mlb_game_pk.desc())
+        .order_by(GameLog.game_date.desc())
         .all()
     )
     latest: dict = {}
     for log in logs:
-        if log.pitcher_id in latest:
-            continue  # first row per pitcher is the most recent (query is ordered)
+        if cutoff and (log.created_at > cutoff or (log.last_stat_correction_at and log.last_stat_correction_at > cutoff)):
+            raise HistoricalEvidenceUnavailable('appearance_after_publication_boundary')
+        previous = latest.get(log.pitcher_id)
+        if previous:
+            if previous['date'] != log.game_date or previous['opponent'] == log.opponent_abbreviation:
+                continue
+            times = dict(db.session.query(ScheduledGame.game_pk, ScheduledGame.game_datetime)
+                         .filter(ScheduledGame.game_pk.in_([log.mlb_game_pk, previous['game_pk']])).all())
+            current_start, prior_start = times.get(log.mlb_game_pk), times.get(previous['game_pk'])
+            if not current_start or not prior_start or current_start == prior_start:
+                raise HistoricalEvidenceUnavailable('last_appearance_order_unresolved')
+            if current_start < prior_start:
+                continue
         latest[log.pitcher_id] = {
-            'date': log.game_date,
-            'opponent': log.opponent_abbreviation,
+            'date': log.game_date, 'opponent': log.opponent_abbreviation, 'game_pk': log.mlb_game_pk,
         }
     return latest
 
@@ -188,6 +241,8 @@ def build_team_state_card_metrics(
     *,
     reference_date: date,
     availability_reference_date: Optional[date] = None,
+    publication_cutoff=None,
+    readiness_membership=None,
 ) -> dict:
     """Return ``{'readiness_summary': {...}, 'reliever_evidence': [...]}`` for a team.
 
@@ -213,21 +268,42 @@ def build_team_state_card_metrics(
     if availability_reference_date is None:
         _, availability_reference_date = trusted_slate_reference_dates(reference_date)
 
-    active_ids, authority_complete = _active_bullpen_membership(team_id, reference_date)
+    roster_observation_id = None
+    if readiness_membership is None:
+        active_ids, authority_complete = _active_bullpen_membership(team_id, reference_date)
+    else:
+        ids = readiness_membership.get('member_pitcher_ids')
+        if (not isinstance(ids, list) or any(type(pid) is not int for pid in ids)
+                or readiness_membership.get('missing_record_pitcher_ids')
+                or readiness_membership.get('team_id') != team_id
+                or readiness_membership.get('membership_reference_date') != reference_date.isoformat()
+                or readiness_membership.get('availability_reference_date') != availability_reference_date.isoformat()):
+            raise HistoricalEvidenceUnavailable('readiness_population_lineage_missing')
+        active_ids, authority_complete = set(ids), True
     active_ids = {pid for pid in active_ids if pid is not None}
+    if publication_cutoff is not None:
+        dated_ids, roster_observation_id = dated_bullpen(team_id, reference_date, publication_cutoff)
+        if not authority_complete or active_ids != dated_ids:
+            raise HistoricalEvidenceUnavailable('readiness_and_dated_roster_disagree')
+        active_ids = dated_ids
 
     # Classified availability for the team, anchored to the canonical availability
     # reference — the SAME authority and the SAME date the readiness verdict used,
     # so labels never contradict the read.
-    rows = latest_fatigue_rows(team_id=team_id)
+    if publication_cutoff:
+        rows = latest_fatigue_rows(pitcher_ids=active_ids, calculated_at_lte=publication_cutoff)
+    else:
+        rows = latest_fatigue_rows(team_id=team_id)
     records = classify_latest_fatigue_rows(
-        rows, reference_date=availability_reference_date,
+        rows, reference_date=availability_reference_date, game_through=reference_date,
     )
     record_by_pid = {
         r['pitcher_id']: r
         for r in records
         if r.get('pitcher_id') in active_ids
     }
+    if roster_observation_id and set(record_by_pid) != active_ids:
+        raise HistoricalEvidenceUnavailable('dated_availability_incomplete')
     active_records = list(record_by_pid.values())
 
     pitchers = {}
@@ -239,8 +315,13 @@ def build_team_state_card_metrics(
 
     games = _last_completed_team_games(team_id, reference_date)
     game_pks = [g.game_pk for g in games]
-    workload = _window_workload_by_pitcher(active_ids, game_pks)
-    last_appearances = _last_appearances(active_ids, reference_date)
+    if publication_cutoff and (len(games) != TEAM_GAME_WINDOW or any(
+        g.game_type not in {'R', 'F', 'D', 'L', 'W'} or g.game_date.year != reference_date.year
+        or g.resumed_game_date or g.resumed_from_game_pk or g.resumed_to_game_pk for g in games
+    )):
+        raise HistoricalEvidenceUnavailable('historical_competition_or_completion_unresolved')
+    workload = _window_workload_by_pitcher(active_ids, game_pks, team_id=team_id, cutoff=publication_cutoff)
+    last_appearances = _last_appearances(active_ids, reference_date, cutoff=publication_cutoff)
     # Rest is a CURRENT-availability statement, so it is measured to the same date
     # the availability labels were classified at (the availability classifier's own
     # ``days_rest <= 1`` trigger is measured there too).
@@ -333,6 +414,12 @@ def build_team_state_card_metrics(
         'evidence_window': {
             'team_games': games_in_window,
             'game_pks': list(game_pks),
+            'game_through': reference_date.isoformat(),
+            'roster_through': reference_date.isoformat() if roster_observation_id else None,
+            'active_roster_observation_id': roster_observation_id,
+            'member_pitcher_ids': sorted(active_ids) if roster_observation_id else None,
+            'source_publication_cutoff': to_utc_iso(publication_cutoff),
+            'availability_reference_date': availability_reference_date.isoformat(),
         },
     }
 

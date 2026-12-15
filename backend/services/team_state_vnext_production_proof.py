@@ -1496,6 +1496,8 @@ def frozen_team_state_artifact_generator(snapshot, generator=None):
                 # byte-for-byte; treating top-level keys as pitcher ids made every
                 # snapshot-3435 team fail on ``availability_reference_date``.
                 arm_reads_out.update(deepcopy(_mapping(inputs.get('arm_reads'))))
+                # A frozen readiness verdict without its population cannot authorize a dated card.
+                arm_reads_out.setdefault('member_pitcher_ids', None)
             return deepcopy(inputs['readiness'])
 
         return original_generator(
