@@ -102,13 +102,17 @@ def verify(worker,season,morning):
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures','retry','roster-witness'])
+    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures','offseason','retry','roster-witness'])
     p.add_argument('--seed',type=int,default=17);p.add_argument('--opening',type=date.fromisoformat,default=date(2026,6,1))
     p.add_argument('--days',type=int,default=14,help='History before the first morning (minimum 14)')
     p.add_argument('--morning',type=date.fromisoformat,help='Represented morning for read-only facts')
     args=p.parse_args()
     if args.morning and args.action!='facts': p.error('--morning applies only to read-only facts')
     if args.days<14: p.error('The workload demonstration requires at least fourteen completed days')
+    if args.action=='offseason':
+        from offseason import verify as verify_offseason
+        print(json.dumps(verify_offseason(Season(args.seed,args.opening)),indent=2))
+        return
     if args.action=='fixtures':
         from scenarios import check
         print(json.dumps(check(Season(args.seed,args.opening)),indent=2))

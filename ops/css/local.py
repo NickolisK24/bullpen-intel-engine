@@ -9,10 +9,11 @@ import subprocess
 
 import psycopg2
 
-REVISION = 'ad8da402df834a92ca8f6de10c3b9bf86326e6cd'
+REVISION = '857a3babf9682a2c8938899378cf9450508f8e46'
 ROOT = Path(os.environ['CSS_ROOT']).resolve()
 WRITER = Path(os.environ['CSS_WRITER']).resolve()
 STATE = Path('/tmp') / f'bos-css-{os.getuid()}-{hashlib.sha256(str(ROOT).encode()).hexdigest()[:10]}'
+HTTP_PORT = int(os.environ.get('CSS_HTTP_PORT', '5179'))
 PORT = 5432
 OWNER = 'postgres'
 DATABASE = 'postgres'  # The role installer checks this name, even on a disposable cluster.

@@ -6,7 +6,7 @@ const {chromium} = createRequire(require.resolve('../../frontend/package.json'))
   const browser = await chromium.launch({args:['--disable-background-networking']});
   try {
     const context = await browser.newContext({serviceWorkers:'block'});
-    const origin = 'http://127.0.0.1:5179';
+    const origin = `http://127.0.0.1:${Number(process.env.CSS_HTTP_PORT || 5179)}`;
     await context.route('**/*', route => {
       if (new URL(route.request().url()).origin === origin) return route.continue();
       return route.abort();

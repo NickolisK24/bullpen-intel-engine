@@ -78,7 +78,7 @@ if __name__=='__main__':
 
     def dispatch(env,respond):
         from werkzeug.wrappers import Response as Reply
-        if env.get('HTTP_HOST') not in ('127.0.0.1:5179','localhost:5179') or env['REQUEST_METHOD'] not in ('GET','HEAD'):
+        if env.get('HTTP_HOST') not in (f'127.0.0.1:{local.HTTP_PORT}',f'localhost:{local.HTTP_PORT}') or env['REQUEST_METHOD'] not in ('GET','HEAD'):
             return Reply(status=403)(env,respond)
         if env['PATH_INFO'].startswith('/api/'):
             handler=app
@@ -92,4 +92,4 @@ if __name__=='__main__':
 
     if not (dist/'index.html').exists():
         raise ValueError('Build the existing frontend first')
-    run_simple('127.0.0.1',5179,dispatch,threaded=False)
+    run_simple('127.0.0.1',local.HTTP_PORT,dispatch,threaded=False)

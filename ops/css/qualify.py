@@ -52,6 +52,9 @@ def run(args):
         summary['changes']=publication_changes(before,summary['next_day'])
         if not original_shares: raise AssertionError('No immutable share population was exercised')
         summary['immutable_share_readbacks']=len(original_shares)
+        from offseason import verify as verify_offseason
+        from universe import Season
+        summary['competitive_to_offseason']=verify_offseason(Season(args.seed,args.opening))
         backend=local.WRITER/'backend'
         step('fixture_correction_and_refusal',[sys.executable,'-m','pytest','-q','-p','no:cacheprovider',
             'tests/test_sync_v3_corrections.py','tests/test_sync_v3_deployment.py','tests/test_sync_v3_evidence.py',
@@ -69,14 +72,14 @@ def run(args):
         (local.STATE/'browser-input.json').write_text(json.dumps(browser_input))
         import socket
         with socket.socket() as sock:
-            sock.bind(('127.0.0.1',5179))
+            sock.bind(('127.0.0.1',local.HTTP_PORT))
         import signal
         server=subprocess.Popen(runner+['start'],start_new_session=True)
         try:
             for attempt in range(100):
                 if server.poll() is not None: raise RuntimeError('Simulator frontend exited')
                 try:
-                    with urllib.request.urlopen('http://127.0.0.1:5179/',timeout=1) as response:
+                    with urllib.request.urlopen(f'http://127.0.0.1:{local.HTTP_PORT}/',timeout=1) as response:
                         if b'LOCAL SIMULATION' in response.read(): break
                 except OSError: pass
                 time.sleep(.2)
