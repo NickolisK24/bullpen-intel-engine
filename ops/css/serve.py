@@ -6,7 +6,7 @@ import sys
 
 import local
 
-READER = 'd8db042bc9282ffc6dd16ff15467c5cd7ef6b3c2'
+READER = '2f5b175771eed4606221395edecc0a0b3cb7ec5d'
 
 
 def start(doc, verify=()):
