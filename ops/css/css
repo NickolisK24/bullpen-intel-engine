@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+: "${CSS_WRITER:?Set CSS_WRITER to the pinned local Sync V3 checkout}"
+root=$(cd "$(dirname "$0")/../.." && pwd -P)
+py=$(command -v "${CSS_PYTHON:-python3}")
+# Never forward developer service credentials, database URLs, proxies or dotenv settings.
+exec env -i HOME="$HOME" PATH="$PATH" LANG=en_US.UTF-8 CSS_MODE=local CSS_ROOT="$root" CSS_HTTP_PORT="${CSS_HTTP_PORT:-5179}" \
+  CSS_WRITER="$CSS_WRITER" CSS_READER="${CSS_READER:-}" CSS_PG_BIN="${CSS_PG_BIN:-}" PYTHONDONTWRITEBYTECODE=1 \
+  PYTHON_DOTENV_DISABLED=1 FLASK_SKIP_DOTENV=1 AUTO_SYNC=false APP_ENV=test \
+  "$py" "$root/ops/css/runner.py" "$@"

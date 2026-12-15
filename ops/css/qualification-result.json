@@ -1,0 +1,230 @@
+{
+  "seed": 17,
+  "opening": "2026-06-01",
+  "frontend_base": "77d35fe390ee43c624ae2a7c2a5932b0136f4651",
+  "reader": "a410653ddb2c6d0449426cc5beeb7958cf0602e2",
+  "writer": "ad8da402df834a92ca8f6de10c3b9bf86326e6cd",
+  "baseball_dates": [
+    "2026-06-15",
+    "2026-06-16"
+  ],
+  "default_suite_seconds": 548.7,
+  "default_suite_outcome": "failed",
+  "failure": "ValueError: Target roster differs from retained acquisition",
+  "fixture_and_guard_checks": {
+    "explicit_mode_guard": "passed",
+    "foreign_reset_destination_refused": "passed",
+    "external_dns_denied": "passed",
+    "deterministic_boxscores": "passed",
+    "unique_games": "passed",
+    "source_pitch_ownership_and_batter_counts": "passed",
+    "doubleheader_and_off_day": "passed",
+    "trade_membership": "passed",
+    "il_activation_recall": "passed"
+  },
+  "jun15": {
+    "status": "passed",
+    "population": {
+      "teams": 30,
+      "active_pitchers": 390,
+      "appearances": 1260,
+      "games": 210,
+      "roster_observations": 60
+    },
+    "splits": {
+      "expected": 420,
+      "matched": 420,
+      "fields_per_split": 7
+    },
+    "workloads": {
+      "active_pitchers": 390,
+      "window_comparisons": 1560,
+      "last_appearance_checks": 390
+    },
+    "team_state_counts": {
+      "fresh": 11,
+      "stretched": 19
+    },
+    "publication": {
+      "snapshot": 2,
+      "sync": 39,
+      "created": true,
+      "generation": "24c5681fd7151df4e9a2896eb4c599ad42c74604481b22a9f09ff72b6038b29e"
+    },
+    "public_readback": {
+      "snapshot": 2,
+      "sync": 39,
+      "data_through": "2026-06-14",
+      "availability": "2026-06-15",
+      "public_edition_sha256": "04921ccf4592f0cfecf662608674013a7f69c7da94278d9cac9ff1bd8758b1ac",
+      "tonight_sha256": "0e57eb2eeb722d1089cad523a60bc4f501e14fd01bd1d5710cdeaebfe1c7211e",
+      "product_day": "2026-06-15",
+      "clubs": 30,
+      "board_arms": {
+        "108": 8,
+        "109": 8,
+        "110": 8,
+        "111": 8,
+        "112": 8,
+        "113": 8,
+        "114": 8,
+        "115": 8,
+        "116": 8,
+        "117": 8,
+        "118": 8,
+        "119": 8,
+        "120": 8,
+        "121": 8,
+        "133": 8,
+        "134": 8,
+        "135": 8,
+        "136": 8,
+        "137": 8,
+        "138": 8,
+        "139": 8,
+        "140": 8,
+        "141": 8,
+        "142": 8,
+        "143": 8,
+        "144": 8,
+        "145": 8,
+        "146": 8,
+        "147": 8,
+        "158": 8
+      },
+      "games": 15,
+      "compared_generation": "24c5681fd7151df4e9a2896eb4c599ad42c74604481b22a9f09ff72b6038b29e",
+      "measured_at": "2026-12-15T03:33:08.704196+00:00",
+      "seconds": 1.08
+    },
+    "replay": {
+      "snapshot": 2,
+      "sync": 39,
+      "created": false,
+      "generation": "24c5681fd7151df4e9a2896eb4c599ad42c74604481b22a9f09ff72b6038b29e"
+    }
+  },
+  "jun16": {
+    "publication": "failed",
+    "population": {
+      "teams": 30,
+      "active_pitchers": 390,
+      "appearances": 1350,
+      "games": 225,
+      "roster_observations": 60
+    },
+    "splits": {
+      "expected": 450,
+      "matched": 450,
+      "fields_per_split": 7
+    },
+    "workloads": {
+      "active_pitchers": 390,
+      "window_comparisons": 1560,
+      "last_appearance_checks": 390
+    },
+    "retained_selected_snapshot": 2,
+    "roster_witness": {
+      "date": "2026-06-15",
+      "observations": 120,
+      "timestamp_only": 120,
+      "example": {
+        "team": 108,
+        "kind": "active",
+        "source_receipt": 9107,
+        "product_observation": 124,
+        "same_contents": true,
+        "authoritative": true,
+        "completeness": "complete",
+        "product_stamp": "2026-06-15 12:00:00.000019",
+        "source_stamp": "2026-06-15 23:59:00.000019"
+      }
+    }
+  },
+  "separate_targeted_tests": {
+    "source_correction_and_refusal": 6,
+    "acquisition_retry_and_postseason": 2,
+    "team_state_calibration": 18,
+    "restart_and_generation": 2,
+    "historical_attribution_nullable_arithmetic_and_split_correction": 3
+  },
+  "browser": {
+    "scope": "local navigation and synthetic indicator",
+    "rows": [
+      {
+        "path": "/",
+        "status": 200,
+        "title": "BaseballOS | Tonight in MLB Bullpens",
+        "banner": true
+      },
+      {
+        "path": "/tonight",
+        "status": 200,
+        "title": "BaseballOS | Tonight in MLB Bullpens",
+        "banner": true
+      },
+      {
+        "path": "/dashboard",
+        "status": 200,
+        "title": "MLB Bullpen League Board | BaseballOS",
+        "banner": true
+      },
+      {
+        "path": "/bullpen?team=PIT",
+        "status": 200,
+        "title": "MLB Team Bullpens | BaseballOS",
+        "banner": true
+      },
+      {
+        "path": "/bullpen?view=pitchers",
+        "status": 200,
+        "title": "MLB Team Bullpens | BaseballOS",
+        "banner": true
+      },
+      {
+        "path": "/history/team/PIT",
+        "status": 200,
+        "title": "MLB Bullpen History | BaseballOS",
+        "banner": true
+      },
+      {
+        "path": "/trust",
+        "status": 200,
+        "title": "BaseballOS Data & Trust",
+        "banner": true
+      },
+      {
+        "path": "/pitcher/412",
+        "status": 200,
+        "title": "MLB Reliever Detail | BaseballOS",
+        "banner": true
+      },
+      {
+        "path": "/matchup/9001401",
+        "status": 200,
+        "title": "MLB Bullpen Matchup | BaseballOS",
+        "banner": true
+      },
+      {
+        "path": "/share/86a3d04b026541c6b300278c5e64494c",
+        "status": 200,
+        "title": "Los Angeles Angels bullpen \u2014 Fresh (2026-06-14) \u00b7 BaseballOS",
+        "banner": true
+      },
+      {
+        "path": "/bullpen?view=compare&team_a=PIT&team_b=BOS",
+        "status": 200,
+        "title": "MLB Team Bullpens | BaseballOS",
+        "banner": true
+      }
+    ]
+  },
+  "not_exercised": [
+    "second competitive publication and cross-edition material-change readback",
+    "competitive-to-offseason transition in this 30-club universe",
+    "measured Statcast telemetry"
+  ],
+  "not_applicable": [
+    "production delivery"
+  ]
+}
