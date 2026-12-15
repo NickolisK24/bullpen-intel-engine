@@ -8,7 +8,7 @@ Use **separate, clean local checkouts** of the Sync V3 execution repository at t
 
 ```sh
 export CSS_WRITER=/path/to/writer-857a3bab
-export CSS_READER=/path/to/reader-a410653d
+export CSS_READER=/path/to/reader-d8db042b
 export CSS_PYTHON=/path/to/python-3.11-venv/bin/python
 export CSS_PG_BIN=/path/to/postgresql17/bin
 (cd frontend && npm ci --offline --no-audit && ./node_modules/.bin/vite build --mode css)
@@ -29,7 +29,7 @@ ops/css/css reset
 
 Use a fresh simulator for the full default qualification. The first morning represents day 15. Each successful advance introduces one more day's finals. A failed qualification exits nonzero. Read the JSON output for the first failed assertion. The private worktree-specific directory under the system temporary directory retains report.json, facts.json and qualification.json until reset. Snapshot IDs, receipt IDs and the database system identifier are runtime identifiers. Baseball identities and fixtures are seed/date bound.
 
-The private cluster has no TCP listener. The name postgres and the owner role postgres are required by the existing handoff contract. Each runtime role logs in over the private Unix socket. Reset compares the on-disk and live system identifiers before removing the CSS cluster. The actual writer is pinned to 857a3babf9682a2c8938899378cf9450508f8e46 and the reader to a410653ddb2c6d0449426cc5beeb7958cf0602e2.
+The private cluster has no TCP listener. The name postgres and the owner role postgres are required by the existing handoff contract. Each runtime role logs in over the private Unix socket. Reset compares the on-disk and live system identifiers before removing the CSS cluster. The actual writer is pinned to 857a3babf9682a2c8938899378cf9450508f8e46 and the reader to d8db042bc9282ffc6dd16ff15467c5cd7ef6b3c2.
 
 ## Verification scope
 
@@ -37,10 +37,10 @@ The independent checks compare ordered official box rows with canonical identiti
 
 Use `ops/css/css fixtures` to run transport determinism, pitching-event ownership, roster movement and isolation guards without starting PostgreSQL. Use `--days N` on initialization and full qualification to lengthen the default 14-day history. `ops/css/css retry` retries qualification of the currently represented morning using the retained local records. Full qualification writes a short summary.md and a machine-readable qualification.json in the private cluster directory. The frontend clock and simulation indicator are injected by the loopback wrapper.
 
-## Reproduce the June 16 delivery failure
+## Verify June 16 comparison delivery
 
 On the June 16 simulator, run `ops/css/css roster-witness --morning 2026-06-15` to compare the 120 authoritative views with the retained confirmations. The later confirmation qualifies a successor edition. The earlier writer failure is preserved in qualification-result.json.
 
-With the local frontend running, `ops/css/css delivery-check` checks each frozen team comparison against the identity-bound Team Board details API. It exits nonzero on a mismatch. On reader a410653d, the compact Team Board projection omits the publication comparison identity. The details endpoint withholds all 30 comparisons even though their frozen carriers contain 150 events. See the Arizona Team Board's What Changed section for a visible example.
+With the local frontend running, `ops/css/css delivery-check` checks each frozen team comparison against the identity-bound Team Board details API. It exits nonzero on a mismatch. The June 16 run delivered all 30 frozen comparisons with five events each. Open the Arizona Team Board to see Ellis Ashford-AZ11 move from Watch Arm to Limited Rest. The snapshot represents games through June 15 and compares against the previous edition through June 14.
 
 `ops/css/css offseason` exercises the four-win World Series transition in a separate disposable cluster. It checks the competition evidence for all clubs before and after the deciding game.
