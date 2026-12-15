@@ -48,6 +48,11 @@ def run(args):
             raise ValueError('Replay selected another snapshot')
         if summary['next_day']['population']['games']<=before['population']['games']:
             raise ValueError('No newly processed final games')
+        from roster_witness import compare as roster_witness
+        from datetime import date
+        summary['roster_confirmations']=roster_witness(date.fromisoformat(before['morning']))
+        if summary['roster_confirmations']['confirmed']!=120:
+            raise AssertionError('Expected 120 verified dated roster confirmations')
         from reconcile import publication_changes
         summary['changes']=publication_changes(before,summary['next_day'])
         if not original_shares: raise AssertionError('No immutable share population was exercised')
@@ -85,6 +90,12 @@ def run(args):
                 time.sleep(.2)
             else: raise RuntimeError('Local frontend startup timed out')
             step('browser_navigation',['node',str(local.ROOT/'ops/css/browser.cjs'),str(local.STATE/'browser-input.json')])
+            from reconcile import public_changes
+            checked=public_changes(last['publication']['snapshot'],f'http://127.0.0.1:{local.HTTP_PORT}')
+            summary['public_what_changed']=checked
+            summary['checks']['public_what_changed']='failed' if checked['failed'] else 'passed'
+            if checked['failed']:
+                raise AssertionError(f"What Changed delivery matched {checked['matched']}/{checked['clubs']} frozen comparisons")
         finally:
             if server.poll() is None: os.killpg(server.pid,signal.SIGTERM)
             server.wait()
@@ -101,7 +112,7 @@ def run(args):
         summary['seconds']=round(time.monotonic()-started,2)
         if local.STATE.exists():
             report.write_text(json.dumps(summary,indent=2)+'\n')
-            stages=['initialize','morning','replay','next_day','fixture_correction_and_refusal','browser_navigation']
+            stages=['initialize','morning','replay','next_day','fixture_correction_and_refusal','browser_navigation','public_what_changed']
             lines=['# Simulator qualification','',f"Seed {args.seed}, opening {args.opening}.",'']
             lines += [f"- {stage}: {summary['checks'].get(stage,'not exercised')}" for stage in stages]
             if 'failed_assertion' in summary: lines+=['',summary['failed_assertion']]

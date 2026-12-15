@@ -114,3 +114,29 @@ def publication_changes(previous,current):
             raise AssertionError(f'Team {team} material change differs from independently classified editions: {domain}')
         if different: changed.append(team)
     return dict(clubs=len(teams),changed=sorted(changed))
+
+
+def public_changes(snapshot, origin):
+    """Check the frozen comparisons independently through the identity-bound details API."""
+    import json
+    from urllib.parse import urlencode
+    from urllib.request import urlopen
+    with closing(local.connect('baseballos_product_api')) as c,c.cursor() as q:
+        q.execute("select payload::jsonb->'trusted_team_boards'->'by_team_id' from dashboard_snapshots where id=%s",(snapshot,))
+        boards=q.fetchone()[0]
+    matched=[]
+    failed=[]
+    missing=[]
+    for team,board in sorted(boards.items()):
+        root=f'{origin}/api/bullpen/teams/{team}/board-v2/'
+        with urlopen(root+'core',timeout=15) as response:
+            identity=json.load(response)['publication_identity']
+        if identity['snapshot_id']!=snapshot: raise AssertionError(f'Team {team}: selected snapshot changed')
+        with urlopen(root+'details?'+urlencode(identity),timeout=15) as response:
+            value=json.load(response).get('what_changed')
+        expected=board['frozen_what_changed']
+        if value is None: missing.append(team)
+        if value==expected: matched.append(team)
+        else: failed.append(team)
+    return dict(snapshot=snapshot,clubs=len(boards),matched=len(matched),failed=failed,missing=missing,
+                frozen_events=sum(len(b['frozen_what_changed']['events']) for b in boards.values()))

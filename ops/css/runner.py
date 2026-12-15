@@ -102,12 +102,12 @@ def verify(worker,season,morning):
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures','offseason','retry','roster-witness'])
+    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','delivery-check','facts','fixtures','offseason','retry','roster-witness'])
     p.add_argument('--seed',type=int,default=17);p.add_argument('--opening',type=date.fromisoformat,default=date(2026,6,1))
     p.add_argument('--days',type=int,default=14,help='History before the first morning (minimum 14)')
     p.add_argument('--morning',type=date.fromisoformat,help='Represented morning for read-only facts')
     args=p.parse_args()
-    if args.morning and args.action!='facts': p.error('--morning applies only to read-only facts')
+    if args.morning and args.action not in ('facts','roster-witness'): p.error('--morning applies only to read-only comparisons')
     if args.days<14: p.error('The workload demonstration requires at least fourteen completed days')
     if args.action=='offseason':
         from offseason import verify as verify_offseason
@@ -136,6 +136,14 @@ def main():
         shutil.rmtree(local.STATE)
         return
     os.environ.update(DATABASE_URL=local.url('baseballos_product_api'),TEST_DATABASE_URL=local.url('baseballos_product_api'))
+    if args.action=='delivery-check':
+        from reconcile import public_changes
+        run=json.loads((local.STATE/'report.json').read_text())
+        result=public_changes(run['publication']['snapshot'],f'http://127.0.0.1:{local.HTTP_PORT}')
+        print(json.dumps(result,indent=2))
+        (local.STATE/'public-what-changed.json').write_text(json.dumps(result,indent=2)+'\n')
+        if result['failed']: raise SystemExit(1)
+        return
     if args.action=='start':
         import serve
         return serve.start(doc)

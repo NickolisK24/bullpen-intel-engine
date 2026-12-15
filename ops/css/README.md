@@ -7,7 +7,7 @@ Work from the application feature worktree. CSS uses the existing Flask app, Vit
 Use **separate, clean local checkouts** of the Sync V3 execution repository at the writer and reader revisions below. The shell launcher drops ambient service settings. Use PostgreSQL 17 binaries, Node with the project's locked frontend dependencies and a Python 3.11 environment containing the writer's backend requirements and requirements-dev. Browser tests use the project's Playwright Chromium. Install dependencies ahead of offline operation.
 
 ```sh
-export CSS_WRITER=/path/to/writer-ad8da402
+export CSS_WRITER=/path/to/writer-857a3bab
 export CSS_READER=/path/to/reader-a410653d
 export CSS_PYTHON=/path/to/python-3.11-venv/bin/python
 export CSS_PG_BIN=/path/to/postgresql17/bin
@@ -29,7 +29,7 @@ ops/css/css reset
 
 Use a fresh simulator for the full default qualification. The first morning represents day 15. Each successful advance introduces one more day's finals. A failed qualification exits nonzero. Read the JSON output for the first failed assertion. The private worktree-specific directory under the system temporary directory retains report.json, facts.json and qualification.json until reset. Snapshot IDs, receipt IDs and the database system identifier are runtime identifiers. Baseball identities and fixtures are seed/date bound.
 
-The private cluster has no TCP listener. The name postgres and the owner role postgres are required by the existing handoff contract. Each runtime role logs in over the private Unix socket. Reset compares the on-disk and live system identifiers before removing the CSS cluster. The actual writer is pinned to ad8da402df834a92ca8f6de10c3b9bf86326e6cd and the reader to a410653ddb2c6d0449426cc5beeb7958cf0602e2.
+The private cluster has no TCP listener. The name postgres and the owner role postgres are required by the existing handoff contract. Each runtime role logs in over the private Unix socket. Reset compares the on-disk and live system identifiers before removing the CSS cluster. The actual writer is pinned to 857a3babf9682a2c8938899378cf9450508f8e46 and the reader to a410653ddb2c6d0449426cc5beeb7958cf0602e2.
 
 ## Verification scope
 
@@ -37,6 +37,10 @@ The independent checks compare ordered official box rows with canonical identiti
 
 Use `ops/css/css fixtures` to run transport determinism, pitching-event ownership, roster movement and isolation guards without starting PostgreSQL. Use `--days N` on initialization and full qualification to lengthen the default 14-day history. `ops/css/css retry` retries qualification of the currently represented morning using the retained local records. Full qualification writes a short summary.md and a machine-readable qualification.json in the private cluster directory. The frontend clock and simulation indicator are injected by the loopback wrapper.
 
-## Observed release blocker
+## Reproduce the June 16 delivery failure
 
-The default run qualified June 15 and replayed the same publication. June 16 independently reconciled its game facts and workload windows, then the projector refused the June 15 rosters re-observed after the first publication. All 120 retained roster views have the same normalized records as the authoritative product observations and later acquisition times. The publisher kept the prior selection. Use `ops/css/css roster-witness` after the failed advance to reproduce the comparison and `ops/css/css facts --morning 2026-06-16` to verify the new game facts separately. See qualification-result.json for the observed populations and outcomes.
+On the June 16 simulator, run `ops/css/css roster-witness --morning 2026-06-15` to compare the 120 authoritative views with the retained confirmations. The later confirmation qualifies a successor edition. The earlier writer failure is preserved in qualification-result.json.
+
+With the local frontend running, `ops/css/css delivery-check` checks each frozen team comparison against the identity-bound Team Board details API. It exits nonzero on a mismatch. On reader a410653d, the compact Team Board projection omits the publication comparison identity. The details endpoint withholds all 30 comparisons even though their frozen carriers contain 150 events. See the Arizona Team Board's What Changed section for a visible example.
+
+`ops/css/css offseason` exercises the four-win World Series transition in a separate disposable cluster. It checks the competition evidence for all clubs before and after the deciding game.
