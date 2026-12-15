@@ -72,7 +72,8 @@ def verify(worker,season,morning):
                         ordinal+1,ordinal==0,3*int(full)+int(part),*(line.get(k) for k in LINE_FIELDS.values()))
     with worker,worker.cursor() as q:
         q.execute("""select distinct on(identity) identity,facts from candidate.revisions
-                     where domain='final' order by identity,revision desc""")
+                     where domain='final' and (facts->0->>'game_date') between %s and %s
+                     order by identity,revision desc""",(str(season.opening),str(morning-timedelta(days=1))))
         actual={}
         for game,facts in q:
             for p in facts:
@@ -101,10 +102,12 @@ def verify(worker,season,morning):
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures','retry'])
+    p=argparse.ArgumentParser();p.add_argument('action',choices=['init','sync','next-day','test','reset','start','facts','fixtures','retry','roster-witness'])
     p.add_argument('--seed',type=int,default=17);p.add_argument('--opening',type=date.fromisoformat,default=date(2026,6,1))
     p.add_argument('--days',type=int,default=14,help='History before the first morning (minimum 14)')
+    p.add_argument('--morning',type=date.fromisoformat,help='Represented morning for read-only facts')
     args=p.parse_args()
+    if args.morning and args.action!='facts': p.error('--morning applies only to read-only facts')
     if args.days<14: p.error('The workload demonstration requires at least fourteen completed days')
     if args.action=='fixtures':
         from scenarios import check
@@ -136,6 +139,11 @@ def main():
     from sync_v3.discovery import calendar_requests
     clock=local.STATE/'morning'
     morning=date.fromisoformat(clock.read_text()) if clock.exists() else season.opening+timedelta(days=doc.get('days',14))
+    if args.morning: morning=args.morning
+    if args.action=='roster-witness':
+        from roster_witness import compare
+        print(json.dumps(compare(morning),indent=2))
+        return
     if args.action=='next-day': morning+=timedelta(days=1)
     start=elapsed.monotonic()
     report=dict(application=local.revision(local.ROOT),writer=local.REVISION,seed=doc['seed'],morning=str(morning),
