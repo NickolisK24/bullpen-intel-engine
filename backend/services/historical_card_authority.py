@@ -3,6 +3,9 @@ from collections import defaultdict
 from datetime import timedelta
 from types import SimpleNamespace
 
+from sqlalchemy import text
+from utils.db import db
+
 from models.game_log import GameLog
 from models.pitcher import Pitcher
 from models.source_observation import SourceObservation, SourceSubject
@@ -18,27 +21,47 @@ class HistoricalEvidenceUnavailable(ValueError):
     """The historical population cannot support a published claim."""
 
 
-def dated_bullpen(team_id, day, cutoff):
-    if cutoff is None or not role_authority_enabled():
-        raise HistoricalEvidenceUnavailable('historical_role_or_publication_boundary_missing')
+def _dated_roster(team_id, day, cutoff):
+    if db.engine.dialect.name == 'postgresql' and db.session.execute(
+        text("SELECT current_user = 'baseballos_v3_publisher'")
+    ).scalar_one():
+        return db.session.execute(text('''
+            SELECT id, is_authoritative, completeness, record_count, fingerprint, content_hash, payload_json
+            FROM sync_v3_control.historical_active_rosters
+            WHERE team_id=:team AND baseball_date=:day AND observed_at<=:cutoff
+            ORDER BY observed_at DESC, version_number DESC, id DESC LIMIT 1
+        '''), dict(team=team_id, day=day, cutoff=cutoff)).first()
     observation = (
         SourceObservation.query.join(SourceSubject)
         .filter(SourceSubject.provider == 'mlb_stats_api', SourceSubject.source_domain == 'roster',
                 SourceSubject.endpoint == f'/teams/{team_id}/roster',
                 SourceSubject.subject_key == f'primary:{team_id}:active',
                 SourceSubject.baseball_date == day, SourceObservation.observed_at <= cutoff)
-        .order_by(SourceObservation.observed_at.desc(), SourceObservation.version_number.desc())
+        .order_by(SourceObservation.observed_at.desc(), SourceObservation.version_number.desc(), SourceObservation.id.desc())
         .first()
     )
+    if observation is None:
+        return None
+    artifact = observation.payload_artifact
+    if observation.subject.request_parameters != {'rosterType': 'active', 'date': day.isoformat()}:
+        raise HistoricalEvidenceUnavailable('dated_active_roster_integrity')
+    return SimpleNamespace(id=observation.id, is_authoritative=observation.is_authoritative,
+                           completeness=observation.completeness, record_count=observation.record_count,
+                           fingerprint=observation.fingerprint, content_hash=artifact.content_hash if artifact else None,
+                           payload_json=artifact.payload_json if artifact else None)
+
+
+def dated_bullpen(team_id, day, cutoff):
+    if cutoff is None or not role_authority_enabled():
+        raise HistoricalEvidenceUnavailable('historical_role_or_publication_boundary_missing')
+    observation = _dated_roster(team_id, day, cutoff)
     if not observation or not observation.is_authoritative or observation.completeness != 'complete':
         raise HistoricalEvidenceUnavailable('dated_active_roster_incomplete')
-    artifact = observation.payload_artifact
-    payload = artifact.payload_json if artifact else {}
+    payload = observation.payload_json
     entries = payload.get('records') if isinstance(payload, dict) else None
-    if (observation.subject.request_parameters != {'rosterType': 'active', 'date': day.isoformat()}
-            or not isinstance(entries, list) or not entries or len(entries) != observation.record_count
+    if (not isinstance(entries, list) or not entries or len(entries) != observation.record_count
             or _digest(entries) != payload.get('roster_sha256')
-            or _digest(payload) != artifact.content_hash or artifact.content_hash != observation.fingerprint):
+            or _digest(payload) != observation.content_hash or observation.content_hash != observation.fingerprint):
         raise HistoricalEvidenceUnavailable('dated_active_roster_integrity')
     positions = {}
     for entry in entries:
