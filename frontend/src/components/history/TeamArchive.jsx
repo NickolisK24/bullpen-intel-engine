@@ -6,6 +6,7 @@ import { getTeamArchive } from '../../utils/api'
 import { buildPitcherHref, buildTeamBoardHref } from '../../utils/evidenceLinks'
 import { formatFreshnessDate } from '../UI/Freshness'
 import { Select } from '../bullpen/AppearanceFilters'
+import TeamWindowWorkload from './TeamWindowWorkload'
 import { GameContext, innings, PitchHistory } from './HistoryWorkload'
 
 const views = {
@@ -45,6 +46,7 @@ const muted = 'text-sm text-text-tertiary'
 const dateKeys = ['month', 'from', 'through']
 const fields = [
   'view',
+  'competition',
   'order',
   'category',
   'comparison',
@@ -444,7 +446,7 @@ export default function TeamArchive({ team, Details, Badge }) {
         )}
         {view === 'games' && (
           <p className={'mb-3 ' + muted}>
-            Recorded regular-season finals and verified off-days. Seven-day totals include all retained finals
+            Recorded competitive finals and verified off-days. Seven-day totals include all retained finals
             through each game date, even outside your filters. IP uses baseball innings notation.
           </p>
         )}
@@ -474,6 +476,7 @@ export default function TeamArchive({ team, Details, Badge }) {
                   )}
                 </div>
               )}
+              {view === 'games' && select('competition', 'Competition', [['regular','Regular season'],['postseason','Postseason'],['competitive','All competitive']], 'regular')}
               {view === 'games' &&
                 select('category', 'Records', Object.entries(games), 'all', (v) =>
                   change({ category: v, coverage: '' }),
@@ -597,6 +600,7 @@ export default function TeamArchive({ team, Details, Badge }) {
               </p>
               {pager()}
             </div>
+            {view === 'games' && <TeamWindowWorkload work={c.workload} />}
             <Records key={key + data.selection} {...{ team, data, category, Badge, Details, refresh }} />
             <div className="mt-4 flex justify-end">{pager()}</div>
           </>
