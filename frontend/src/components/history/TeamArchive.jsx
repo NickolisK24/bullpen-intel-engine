@@ -312,8 +312,11 @@ export default function TeamArchive({ team, Details, Badge }) {
   const [url, setURL] = useSearchParams()
   const { hash } = useLocation()
   const top = useRef(null)
-  const query = new URLSearchParams({ season: '2026' })
+  const season = url.get('season') || '2026'
+  const priorSeason = season !== '2026'
+  const query = new URLSearchParams({ season })
   fields.forEach((k) => url.getAll(k).forEach((v) => query.append(k, v)))
+  if (priorSeason && !url.has('view')) query.set('view', 'games')
   const legacy = hash.match(/^#history-month-(2026-\d\d)$/)
   if (legacy && !url.has('view') && !url.has('month')) {
     query.set('month', legacy[1])
@@ -326,11 +329,11 @@ export default function TeamArchive({ team, Details, Badge }) {
     async (opts) => {
       if (!Object.hasOwn(views, view)) throw new Error('Invalid view')
       const payload = await getTeamArchive(team, key, opts)
-      if (payload.contract !== 'team_archive_v1' || payload.view !== view || payload.season !== 2026)
+      if (payload.contract !== 'team_archive_v1' || payload.view !== view || payload.season !== Number(season))
         throw new Error('Invalid archive')
       return { payload, key }
     },
-    [team, key],
+    [team, key, season],
   )
   const data = result.data?.key === key && !result.error ? result.data.payload : null
   const name = result.data?.payload.team.team_name || team
@@ -338,7 +341,7 @@ export default function TeamArchive({ team, Details, Badge }) {
   const publications = ['timeline', 'editions'].includes(view)
   const category = get('category') || (view === 'timeline' ? 'milestones' : 'all')
   function change(patch, reset = false) {
-    const next = reset ? new URLSearchParams() : new URLSearchParams(query)
+    const next = reset ? new URLSearchParams({ season }) : new URLSearchParams(query)
     next.delete('selection')
     next.delete('page')
     for (const [k, v] of Object.entries(patch)) {
@@ -396,7 +399,7 @@ export default function TeamArchive({ team, Details, Badge }) {
     <div id="history-top" className="mx-auto min-w-0 max-w-6xl px-4 py-5 sm:px-6 lg:px-8">
       <header>
         <div className="flex flex-wrap items-center justify-between gap-1">
-          <p className="font-mono text-xs uppercase tracking-widest text-metadata-accent">History · 2026</p>
+          <p className="font-mono text-xs uppercase tracking-widest text-metadata-accent">History · {season}</p>
           <Link className={link} to={buildTeamBoardHref(team)}>
             Current Team Board →
           </Link>
@@ -405,15 +408,14 @@ export default function TeamArchive({ team, Details, Badge }) {
           {name} <span className="block text-xl text-text-secondary sm:text-2xl">Team State History</span>
         </h1>
         <p className={'mt-2 ' + muted}>
-          Partial 2026 archive. Published states describe their represented dates only. Missing dates carry no
-          state forward.
+          {priorSeason ? 'Explore game workload by date and competition. Each window shows its evidence coverage.' : 'Partial 2026 archive. Published states describe their represented dates only. Missing dates carry no state forward.'}
         </p>
       </header>
       <nav
         aria-label="Archive views"
         className="my-4 grid grid-cols-2 gap-1 border-b border-line-default sm:grid-cols-4"
       >
-        {Object.entries(views).map(([id, label]) => (
+        {Object.entries(views).filter(([id]) => !priorSeason || id === 'games').map(([id, label]) => (
           <button
             key={id}
             aria-pressed={id === view}
@@ -476,6 +478,7 @@ export default function TeamArchive({ team, Details, Badge }) {
                   )}
                 </div>
               )}
+              {view === 'games' && select('season', 'Season', ['2023','2024','2025','2026'].map(y => [y, y]), season, y => change({season: y, view: 'games', competition: get('competition')}, true))}
               {view === 'games' && select('competition', 'Competition', [['regular','Regular season'],['postseason','Postseason'],['competitive','All competitive']], 'regular')}
               {view === 'games' &&
                 select('category', 'Records', Object.entries(games), 'all', (v) =>
@@ -484,7 +487,7 @@ export default function TeamArchive({ team, Details, Badge }) {
               {select(
                 'month',
                 'Month',
-                [...(!arm(category) ? [['', 'All months']] : []), ...months],
+                [...(!arm(category) ? [['', 'All months']] : []), ...months.map(([month,label]) => [season + month.slice(4),label])],
                 '',
                 (month) => change({ month, from: '', through: '' }),
               )}
@@ -541,8 +544,8 @@ export default function TeamArchive({ team, Details, Badge }) {
                     <input
                       type="date"
                       name={k}
-                      min="2026-01-01"
-                      max="2026-12-31"
+                      min={season + '-01-01'}
+                      max={season + '-12-31'}
                       defaultValue={get(k)}
                       className="mt-1 block min-h-11 w-full min-w-0 rounded border border-line-default bg-field px-2 text-base [color-scheme:dark]"
                     />

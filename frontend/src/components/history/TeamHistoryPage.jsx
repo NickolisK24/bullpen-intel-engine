@@ -477,14 +477,14 @@ export default function TeamHistoryPage() {
   const teamAbbreviation = safeTeamAbbreviation(abbr)
   const [search] = useSearchParams()
   const seasons = search.getAll('season')
-  if (seasons.length && (seasons.length !== 1 || seasons[0] !== '2026')) {
+  if (seasons.length && (seasons.length !== 1 || !['2023', '2024', '2025', '2026'].includes(seasons[0]))) {
     const validYear = seasons.length === 1 && /^\d{4}$/.test(seasons[0])
     return (
       <section className="mx-auto max-w-5xl px-4 py-6">
         <h1 className="font-board text-2xl text-text-primary">
           {validYear ? `Team History is unavailable for ${seasons[0]}` : 'Invalid History season'}
         </h1>
-        <p className="mt-2">Team History covers retained 2026 records. Coverage varies by club and date.</p>
+        <p className="mt-2">Game research covers 2023 through 2026. Coverage varies by club and date.</p>
         {teamAbbreviation && (
           <Link to={buildTeamHistoryHref(teamAbbreviation)} className="inline-flex min-h-11 items-center text-brand-blue underline">
             Open 2026 {teamAbbreviation} History
