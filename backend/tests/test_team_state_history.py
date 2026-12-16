@@ -1,7 +1,7 @@
 """HIST-01 retained Team State timeline contract."""
 
 from copy import deepcopy
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from types import SimpleNamespace
 
 import pytest
@@ -23,6 +23,7 @@ from services.share_artifacts import (
 from services.team_state_history import build_team_state_history
 from services.transaction_rehab_assignment import AUTHORITY as REHAB_AUTHORITY
 from team_operations import TEAM_STATE_METHOD_VERSION
+from tests.historical_card_fixture import capture_active_roster, published_snapshot, seed_card_authorities
 from tests.db_config import configure_test_database, create_test_schema, drop_test_schema
 from utils.db import db
 
@@ -103,11 +104,25 @@ def _payload(represented_date, label='Stretched', code='stretched'):
 def _publish(represented_date, *, label='Stretched', code='stretched', snapshot_id=5000,
              render_version='team-state-1.2.0', sync_run_id=None):
     payload = _payload(represented_date, label, code)
-    payload['authority']['source_snapshot_id'] = snapshot_id
-    payload['card'] = {'evidence_window': {
-        'game_through': represented_date.isoformat(), 'roster_through': represented_date.isoformat(),
-        'active_roster_observation_id': 71, 'game_pks': [610, 609, 608], 'team_games': 3,
-    }}
+    from models.fatigue_score import FatigueScore
+    from services.team_state_card_metrics import build_team_state_card_metrics
+
+    pitcher = Pitcher.query.filter_by(team_id=TEAM_ID).one()
+    if not FatigueScore.query.filter_by(pitcher_id=pitcher.id).count():
+        seed_card_authorities([pitcher], date(2026, 6, 30))
+    capture_active_roster(TEAM_ID, represented_date)
+    cutoff = datetime.combine(represented_date, datetime.min.time()).replace(hour=12)
+    source = published_snapshot(snapshot_id, represented_date, cutoff, sync_run_id)
+    sync_run_id = source.sync_run_id
+    payload['authority'].update(source_snapshot_id=snapshot_id, source_sync_run_id=sync_run_id,
+                                published_at=source.published_at.isoformat())
+    if render_version == 'team-state-1.2.0':
+        availability = represented_date + timedelta(days=1)
+        payload['card'] = build_team_state_card_metrics(
+            TEAM_ID, reference_date=represented_date, publication_cutoff=source.published_at,
+            readiness_membership={'team_id': TEAM_ID, 'member_pitcher_ids': [pitcher.id],
+                                  'membership_reference_date': represented_date.isoformat(),
+                                  'availability_reference_date': availability.isoformat()})
     artifact = build_share_artifact_draft(
         artifact_type='team_state',
         team_id=TEAM_ID,
@@ -937,7 +952,7 @@ def test_history_reads_only_the_published_arm_sequence_for_its_exact_artifact_pa
         db.session.flush()
         snapshot = DashboardSnapshot(snapshot_type='bullpen_dashboard', status='ready',
             sync_run_id=run.id, data_through=date(2026, 7, day), payload_version=1,
-            published_at=datetime(2026, 7, day, 20), payload={})
+            published_at=datetime(2026, 7, day, 20), is_published=True, payload={})
         db.session.add(snapshot)
         db.session.flush()
         _publish(snapshot.data_through, snapshot_id=snapshot.id, sync_run_id=run.id)

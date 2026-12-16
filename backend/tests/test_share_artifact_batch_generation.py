@@ -260,6 +260,8 @@ def test_refusal_does_not_stop_other_teams(app, monkeypatch):
 # 12 — one unexpected exception does not silently skip later teams
 def test_unexpected_team_error_does_not_skip_later_teams(app, monkeypatch):
     _seed_teams()
+    db.session.add(SyncRun(id=84413, job_name='batch_error_fixture'))
+    db.session.flush()
     _install_snapshot(monkeypatch, sync_run_id=84413)
 
     def _gen(team_id, **kwargs):

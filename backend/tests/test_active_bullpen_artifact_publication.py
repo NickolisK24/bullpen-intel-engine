@@ -16,6 +16,7 @@ from datetime import date, datetime, timedelta
 
 import pytest
 from flask import Flask
+from freezegun import freeze_time
 
 from models.dashboard_snapshot import DashboardSnapshot
 from models.fatigue_score import FatigueScore
@@ -61,7 +62,7 @@ from utils.db import db
 
 
 SNAPSHOT_ID = 6001
-PRODUCT_DATE = date.today()
+PRODUCT_DATE = date(2026, 7, 24)
 SUPPORTED = {'operationally_stable', 'operationally_constrained', 'operationally_stressed'}
 
 
@@ -73,7 +74,8 @@ def app():
     with flask_app.app_context():
         create_test_schema(flask_app)
         try:
-            yield flask_app
+            with freeze_time('2026-07-24 19:00:00'):
+                yield flask_app
         finally:
             db.session.remove()
             drop_test_schema(flask_app)
@@ -118,7 +120,7 @@ def _add_reliever(team_id, seed, *, usable=True, hand='R', roster_status='ACTIVE
             _game(1, pitches=None)
     add_league_regular_season_game_ahead(PRODUCT_DATE)
     db.session.add(FatigueScore(
-        pitcher_id=pitcher.id, calculated_at=datetime(2026, 6, 3, 12, 0, seed % 60),
+        pitcher_id=pitcher.id, calculated_at=datetime(2026, 7, 24, 12, 0, seed % 60),
         raw_score=20.0, pitch_count_score=0.0, rest_days_score=0.0, appearances_score=0.0,
         innings_score=0.0, leverage_score=0.0, days_since_last_appearance=1,
         appearances_last_7=2, appearances_last_14=2, pitches_last_7_days=24,
@@ -130,11 +132,11 @@ def _add_reliever(team_id, seed, *, usable=True, hand='R', roster_status='ACTIVE
 
 def _sync_run():
     db.session.add(SyncRun(
-        started_at=datetime(2026, 6, 3, 7, 30, 0), completed_at=datetime(2026, 6, 3, 7, 44, 27),
-        status='success', source='scheduled', latest_game_date=date.today(),
-        latest_workload_date=date.today(), latest_fatigue_calculated_at=datetime(2026, 6, 3, 7, 44, 27),
+        started_at=datetime(2026, 7, 24, 7, 30, 0), completed_at=datetime(2026, 7, 24, 7, 44, 27),
+        status='success', source='scheduled', latest_game_date=PRODUCT_DATE,
+        latest_workload_date=PRODUCT_DATE, latest_fatigue_calculated_at=datetime(2026, 7, 24, 7, 44, 27),
         records_processed=12, new_logs_added=6, pitchers_updated=2, errors=0,
-        created_at=datetime(2026, 6, 3, 7, 30, 0),
+        created_at=datetime(2026, 7, 24, 7, 30, 0),
     ))
     db.session.commit()
 
