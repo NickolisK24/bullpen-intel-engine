@@ -17,7 +17,7 @@ export default function TeamWindowWorkload({ work }) {
     <p>{dates} · {work.competition} · Retrospective workload from the MLB schedule and credited pitching lines for the club represented in each game.</p>
     {totals ? <>
       <p>{totals.games} completed games · {totals.appearances} relief appearances by {totals.pitchers} pitchers · {totals.outs} outs ({innings(totals.outs)} IP) · {totals.pitches ?? 'Unverified'} relief pitches</p>
-      {top && <p>Top three by pitch count · {top.pitches} of {totals.pitches} pitches ({top.share}%)</p>}
+      {top && <p>{top.arm_count === 1 ? 'Sole pitch contributor' : top.arm_count === 2 ? 'Top two by pitch count' : 'Top three by pitch count'} · {top.pitches} of {totals.pitches} pitches ({top.share}%)</p>}
       <p>Share uses the selected club’s total relief pitches. Equal counts share a rank. Open a pitcher’s evidence for games and usage patterns.</p>
       {contributors.map(arm => <details className="border-t border-line-default" key={arm.id}>
         <summary className="min-h-11 cursor-pointer py-2">{arm.rank && '#' + arm.rank + ' · '}{arm.name} · {arm.pitches ?? 'Unverified'} pitches {arm.share != null && '(' + arm.share + '%)'} · {arm.appearances} {arm.appearances === 1 ? 'appearance' : 'appearances'} · {arm.outs} outs ({innings(arm.outs)} IP)</summary>
