@@ -23,7 +23,7 @@ export default function PitcherDetail({ pitcherId }) {
   const throughKey = { workload: 'workThrough', performance: 'perfThrough', arsenal: 'arsThrough', 'game-log': 'logThrough' }[tab]
   const ageOn = throughKey ? params.get(throughKey) : null
   const { data, loading, error, refetch } = useFetch(
-    options => getPitcherFatigue(pitcherId, options, ageOn), [pitcherId, ageOn],
+    options => getPitcherFatigue(pitcherId, options), [pitcherId],
   )
   if (loading) return <div className="card min-h-80"><h1 className="sr-only">Pitcher</h1><LoadingPane message="Loading pitcher..." /></div>
   if (error || !data?.pitcher) return <div className="card min-h-80"><h1 className="sr-only">Pitcher unavailable</h1>
@@ -54,7 +54,7 @@ export function PitcherDetailContent({ data, pitcherId, tab, ageOn, onSelect }) 
   const current = data.arm_context?.mode === 'current' && data.freshness?.is_current !== false
     && !data.freshness?.fail_closed && !data.freshness?.is_stale
   return <PitcherProfileShell data={data} current={current}
-    showAge={active.id === 'overview' || Boolean(ageOn && ageOn === data.pitcher?.age_as_of)}>
+    ageOn={active.id === 'overview' ? data.pitcher?.age_as_of : ageOn}>
     <div role="tablist" aria-label="Pitcher profile" className="flex flex-wrap border-b border-dirt">
       {published.map((module, index) => <button type="button" role="tab" key={module.id}
         id={`pitcher-tab-${module.id}`} aria-controls={`pitcher-panel-${module.id}`} aria-selected={module === active}

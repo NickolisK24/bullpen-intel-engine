@@ -214,9 +214,8 @@ test('represented roster day survives UTC midnight independently of baseball evi
 
 test('profile presents a dated age only for the represented identity or explicit research end', async ({ page }) => {
   await fixture(page, active, route => {
-    const day = new URL(route.request().url()).searchParams.get('age_on')
     return route.fulfill({ json: { ...active, pitcher: {
-      ...active.pitcher, age: day ? 30 : 32, age_as_of: day || '2026-12-16',
+      ...active.pitcher, age: 32, age_as_of: '2026-12-16', birth_date: '1994-10-10',
     } } })
   })
   await page.goto('/pitcher/101')

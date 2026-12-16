@@ -3,6 +3,17 @@ import { PITCHER_READ_LABELS, APPROVED_ROLE_LABELS } from '../../utils/pitcherLa
 import { DATA_THROUGH_LABEL } from '../../utils/bullpenConcepts'
 import { productCurrentDateFromFreshness, workloadAppearanceDetailLabel } from '../../utils/appearanceLanguage'
 
+function profileAge(pitcher, day, latest) {
+  if (!day) return null
+  if (day === pitcher?.age_as_of) return pitcher.age
+  const birth = pitcher?.birth_date
+  if (!birth || !latest || day < birth || day > latest || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return null
+  const parsed = new Date(day)
+  if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== day) return null
+  const yearDifference = Number(day.slice(0, 4)) - Number(birth.slice(0, 4))
+  return yearDifference - Number(day.slice(5) < birth.slice(5))
+}
+
 function Fact({ label, value, detail, tone, secondary = false }) {
   return <div className={secondary ? 'mt-1 flex flex-wrap items-baseline gap-x-1 text-xs' : 'min-w-0'}>
     <dt className={secondary ? 'text-chalk400' : 'text-xs font-medium text-chalk300'}>{label}</dt>
@@ -11,7 +22,7 @@ function Fact({ label, value, detail, tone, secondary = false }) {
   </div>
 }
 
-export default function PitcherProfileShell({ data, current, showAge, children }) {
+export default function PitcherProfileShell({ data, current, ageOn, children }) {
   const { pitcher, freshness, roster_status: roster, pitcher_labels: labels,
     current_fatigue: facts, arm_context: context } = data
   const rosterUnavailable = roster?.is_authoritative && roster.is_inactive_context && labels?.read?.key === 'unavailable'
@@ -20,6 +31,7 @@ export default function PitcherProfileShell({ data, current, showAge, children }
   const club = pitcher?.team_abbreviation || pitcher?.team_name
   const lastUsed = workloadAppearanceDetailLabel(data.last_workload_appearance,
     current ? productCurrentDateFromFreshness(freshness) : null)
+  const age = profileAge(pitcher, ageOn, freshness?.product_current_date)
   const through = freshness?.data_through
   const recorded = facts?.calculated_at?.slice(0, 10)
   const assigned = pitcher?.club_as_of === undefined ? pitcher?.team_assignment_updated_at?.slice(0, 10) : pitcher.club_as_of
@@ -43,7 +55,7 @@ export default function PitcherProfileShell({ data, current, showAge, children }
             <span>{roster?.current_assignment_unresolved ? 'Club assignment unresolved' : pitcher?.team_name || club || 'Club unavailable'}</span>
             {pitcher?.position && <span>{pitcher.position}</span>}
             {['R', 'L', 'S', 'B'].includes(pitcher?.throws) && <span>Throws {pitcher.throws}</span>}
-            {showAge && pitcher?.age != null && pitcher.age_as_of && <span>Age {pitcher.age} on {pitcher.age_as_of}</span>}
+            {age != null && <span>Age {age} on {ageOn}</span>}
           </div>
           <div className="mt-1 flex flex-wrap gap-x-3 font-mono text-[11px] text-chalk400">
             {pitcher?.mlb_id && <span>MLB ID {pitcher.mlb_id}</span>}
