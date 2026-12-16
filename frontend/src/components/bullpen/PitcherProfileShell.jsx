@@ -11,7 +11,7 @@ function Fact({ label, value, detail, tone, secondary = false }) {
   </div>
 }
 
-export default function PitcherProfileShell({ data, current, children }) {
+export default function PitcherProfileShell({ data, current, showAge, children }) {
   const { pitcher, freshness, roster_status: roster, pitcher_labels: labels,
     current_fatigue: facts, arm_context: context } = data
   const rosterUnavailable = roster?.is_authoritative && roster.is_inactive_context && labels?.read?.key === 'unavailable'
@@ -43,7 +43,7 @@ export default function PitcherProfileShell({ data, current, children }) {
             <span>{roster?.current_assignment_unresolved ? 'Club assignment unresolved' : pitcher?.team_name || club || 'Club unavailable'}</span>
             {pitcher?.position && <span>{pitcher.position}</span>}
             {['R', 'L', 'S', 'B'].includes(pitcher?.throws) && <span>Throws {pitcher.throws}</span>}
-            {pitcher?.age != null && <span>Age {pitcher.age}</span>}
+            {showAge && pitcher?.age != null && pitcher.age_as_of && <span>Age {pitcher.age} on {pitcher.age_as_of}</span>}
           </div>
           <div className="mt-1 flex flex-wrap gap-x-3 font-mono text-[11px] text-chalk400">
             {pitcher?.mlb_id && <span>MLB ID {pitcher.mlb_id}</span>}

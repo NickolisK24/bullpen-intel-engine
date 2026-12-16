@@ -22,7 +22,7 @@ six authorities below.
 | 3 | [Product Experience Standard](03_PRODUCT_EXPERIENCE_STANDARD.md) | What should a user understand and be able to do on every surface? | A page mission, navigation model, interaction contract, failure state, accessibility standard, or end-state experience changes. |
 | 4 | [Platform Architecture & Operations Manual](04_PLATFORM_ARCHITECTURE_OPERATIONS.md) | How does BaseballOS work, publish safely, and recover when something fails? | A system boundary, schema, service, sync mode, API, deployment process, security boundary, or operational contract changes. |
 | 5 | [Editorial & Distribution Standard](06_EDITORIAL_DISTRIBUTION_STANDARD.md) | How does BaseballOS communicate, package, distribute, correct, and measure its intelligence? | Voice, content pillars, channel behavior, artifact presentation, cadence, outreach, or editorial measurement changes. |
-| 6 | [Product Roadmap & Decision Ledger](05_PRODUCT_ROADMAP_DECISION_LEDGER.md) | What is BaseballOS building now, next, and later, and why? | Work merges, priorities change, a phase exits, a production incident changes sequence, a risk changes, or a durable decision is made. |
+| 6 | [Product Roadmap & Decision Ledger](05_PRODUCT_ROADMAP_DECISION_LEDGER.md) | Which durable product decisions and historical scopes were adopted? | Work merges, priorities change, a phase exits, a production incident changes sequence, a risk changes, or a durable decision is made. |
 
 ## Precedence
 
@@ -41,7 +41,7 @@ for navigation:
 9. Point-in-time audit or report
 10. Historical/archive material
 
-The Roadmap determines sequence. It does not authorize work that violates a
+The [Definitive Completion Program](../audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) determines completion sequence. It does not authorize work that violates a
 higher authority.
 
 The Architecture Manual determines technical delivery and operating contracts.
@@ -109,8 +109,7 @@ tracked by #645. The full boundary and its standing obligations live in
 [`../current/DEPENDENCY_SECURITY_CLOSEOUT_2026-08-13.md`](../current/DEPENDENCY_SECURITY_CLOSEOUT_2026-08-13.md);
 the durable rule lives in the Architecture Manual.
 
-The canonical Roadmap owns exact current sequence and production acceptance
-evidence.
+The [Definitive Completion Program](../audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) owns completion sequence and production acceptance evidence.
 
 ## Supporting Documentation
 

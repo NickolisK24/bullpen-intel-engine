@@ -4,18 +4,18 @@ BASEBALLOS / ACTIVE SUBSYSTEM SPECIFICATION
 
 Dark Product System · Responsive Density · Team Board · Tonight · Migration
 
-VERSION 2.1 · AUTHORITY-BOUND UX EDITION
+VERSION 2.2 · AUTHORITY-BOUND UX EDITION
 
 | Field | Value |
 | --- | --- |
 | Document | 07 BaseballOS Frontend Design & Migration Specification |
-| Version | 2.1 |
+| Version | 2.2 |
 | Status | Active subsystem specification — subordinate authority |
 | Owner | Nickolis Kacludis |
-| Effective date | August 17, 2026 |
+| Effective date | December 16, 2026 |
 | Product | BaseballOS - Public MLB Bullpen Intelligence |
 | Authority | Constitution Section 15 level 7; subordinate to all six canonical documents |
-| Sequence owner | Product Roadmap & Decision Ledger |
+| Sequence owner | [Definitive Completion Program](../audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) |
 | Semantic owners | Bullpen Intelligence Standard and Product Experience Standard |
 
 | DESIGN INTENT | The interface should feel like serious baseball operations software made approachable for fans: calm, dark, dense when useful, highly legible, and almost completely free of decorative dashboard chrome. |
@@ -27,7 +27,7 @@ This specification is not a seventh canonical product authority. It is an active
 
 It may define frontend composition, responsive behavior, visual tokens, component migration order, and replacement acceptance. It may not redefine product identity, public vocabulary, Team State, arm availability, pitcher reads, evidence requirements, source authority, publication authority, operational modes, editorial rules, or roadmap sequence.
 
-The Product Roadmap & Decision Ledger remains the execution authority. Nothing in this specification changes the current active objective, the current Next Approved Work order, D-051 through D-055, the legacy production writer, game-driven shadow posture, or any publication gate. The migration sequence below becomes executable only when the Roadmap advances work into the corresponding frontend package.
+The [Definitive Completion Program](../audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) governs sequence. Team Board presents the baseball answer first and connects to pitcher research in the same selected context. This specification confers no deployment or publication authority.
 
 When this document and a higher authority disagree, the higher authority wins and this document must be corrected.
 
@@ -167,7 +167,7 @@ Side-by-side on desktop, stacked on mobile. Align the same governed fields for b
 
 ## Part X - Migration Sequence Within an Authorized Frontend Package
 
-Once the Roadmap activates the relevant frontend initiative, implementation should proceed in this internal order:
+For reference, the earlier frontend migration used the following internal order:
 
 1. Visual foundation and shell tokens.
 2. Team Board answer block and summary.
@@ -183,7 +183,7 @@ Once the Roadmap activates the relevant frontend initiative, implementation shou
 12. Compare/search/history when separately authorized.
 13. Retire duplicated legacy summaries/cards/styles only after replacement proof.
 
-This is a dependency order inside authorized work, not a replacement for the canonical Next Approved Work table.
+Use the active completion package to determine the scope of any further frontend work.
 
 ## Part XI - Acceptance
 
@@ -202,3 +202,4 @@ This is a dependency order inside authorized work, not a replacement for the can
 | --- | --- | --- | --- |
 | 2.0 | August 17, 2026 | Nickolis Kacludis | Established the product-first visual target and responsive Team Board migration concept. |
 | 2.1 | August 17, 2026 | Nickolis Kacludis | Reclassified the document as a Constitution level-7 active subsystem specification, bound every target to the six canonical authorities and current Roadmap sequence, preserved existing semantic and operational contracts, and clarified that its migration order applies only inside work already activated by the canonical Roadmap. |
+| 2.2 | December 16, 2026 | Founder directive | Aligned frontend scope with the founder-approved completion sequence and Team Board hierarchy. |

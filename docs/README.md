@@ -15,7 +15,7 @@ decision record, point-in-time evidence, an implementation record, or history.
 | [Product Experience Standard](canonical/03_PRODUCT_EXPERIENCE_STANDARD.md) | Page missions, navigation, interaction hierarchy, mobile behavior, failure states, accessibility, and acceptance tests. |
 | [Platform Architecture & Operations Manual](canonical/04_PLATFORM_ARCHITECTURE_OPERATIONS.md) | System boundaries, persistence, sync/publication, APIs, security, deployment, monitoring, repair, and runbook governance. |
 | [Editorial & Distribution Standard](canonical/06_EDITORIAL_DISTRIBUTION_STANDARD.md) | Voice, public claim structure, distribution, cadence, corrections, and measurement. |
-| [Product Roadmap & Decision Ledger](canonical/05_PRODUCT_ROADMAP_DECISION_LEDGER.md) | Current state, active objective, priorities, phases, risks, completion evidence, and durable decisions. |
+| [Product Roadmap & Decision Ledger](canonical/05_PRODUCT_ROADMAP_DECISION_LEDGER.md) | Dated decisions, historical implementation evidence and prior scope. |
 
 For a repository-wide classification of documentation, including files that are
 historical despite living outside `archive/`, see
@@ -47,9 +47,7 @@ As of August 25, 2026, with audited `origin/main` at `c1e947b3`:
 - **H-1 and H-5 through H-12 are closed** across PRs #650-#659 and this documentation-authority reconciliation. They changed public copy ownership, language quality, hierarchy, vocabulary and freshness convergence, and documentation authority — no baseball logic, sync behavior, or publication authority.
 - The game `824487` source-revision checkpoint repair is terminally complete and its single-purpose mutation capability has been retired. It must not be reintroduced as a current operator path.
 
-The exact current execution order and decision state live in the
-[Product Roadmap & Decision Ledger](canonical/05_PRODUCT_ROADMAP_DECISION_LEDGER.md).
-GitHub issues remain the precise acceptance checklist for open remediation work.
+The [Definitive Completion Program](audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) owns the active objective and acceptance criteria. The decision ledger retains prior decisions.
 
 ## Authority Order
 
@@ -68,7 +66,7 @@ restated here for navigation:
 9. Point-in-time audit/report
 10. Historical/archive material
 
-The Roadmap controls **sequence**. It cannot weaken a higher product,
+The [Definitive Completion Program](audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) controls completion sequence. It cannot weaken a higher product,
 intelligence, experience, architecture, or editorial contract.
 
 ## Active Supporting Documentation

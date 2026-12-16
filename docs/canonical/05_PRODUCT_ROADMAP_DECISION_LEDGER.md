@@ -6,17 +6,17 @@ Product Roadmap & Decision Ledger
 
 Condensed Canonical Edition · Visual Audit Integrated
 
-No active implementation package. D-058 accepted; implementation pending.
+Completion sequence and active objective: [Definitive Completion Program](../audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md). Earlier package states below describe their recorded dates.
 
-VERSION 5.16  ·  PER-TEAM PUBLIC READ AUTHORITY · IMPLEMENTATION PENDING
+VERSION 5.17  ·  COMPLETION GOVERNANCE
 
 Owner: Nickolis Kacludis
 
-Effective September 4, 2026
+Effective December 16, 2026
 
 # Contents
 
-This edition keeps the Product Roadmap & Decision Ledger as the sole canonical execution authority, preserves the deployed History/Memory and platform core-loop closeout, and records D-058's bounded per-team public-read authority decision without claiming implementation.
+This ledger preserves dated product decisions, including D-058. The [Definitive Completion Program](../audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) alone governs completion work.
 
 01  Document Control
 
@@ -51,9 +51,9 @@ This edition keeps the Product Roadmap & Decision Ledger as the sole canonical e
 | Field | Value |
 | --- | --- |
 | Document | BaseballOS Product Roadmap and Decision Ledger |
-| Status | Canonical - current platform state, priority, sequence, decision, risk, and completion authority |
-| Version | 5.16 |
-| Effective date | September 4, 2026 |
+| Status | Canonical product decision and historical implementation ledger |
+| Version | 5.17 |
+| Effective date | December 16, 2026 |
 | Owner | Nickolis Kacludis |
 | Repository basis | Audited `origin/main` at `653d41450c2d09e42044c5848d2eb8ee7ef1b851`. D-058 is grounded in the existing D-007 team-progressive authority, D-051 trusted Dashboard boundary, immutable Team Board and What Changed carriers, and read-only production evidence from game 824424 / SyncRun 4127. |
 | Decision basis | Decision Ledger through D-058. D-058 accepts architecture only; implementation and production cutover remain pending. |
@@ -239,7 +239,7 @@ This is supply-chain hygiene. No baseball semantics, publication gate, source au
 | Runtime verification required | The screenshot captures a state that may be temporary or persistent. | Generated-content publication behaviour on the next naturally authorized scheduled export. |
 | Observation only | A potential correctness concern must remain read-only until canonical evidence confirms it. | Reliever eligibility or other source-authority questions. |
 
-## 6. Next Approved Work
+## 6. Historical sequence at September 4, 2026
 
 The platform core loop is complete. The ordered rows below are operational,
 strategic, blocked, dated, or backlogged categories; none selects an active
@@ -796,3 +796,4 @@ not a reason to reopen the completed Team Board packages.
 | 5.14 | August 26, 2026 | Nickolis Kacludis | Reconciled `origin/main` `a492dc04` after HIST-03 merged. Closed HIST-03 on exact-date qualified pitcher transactions, historical source/destination attribution, explicit source coverage, local failure isolation, and unchanged History request semantics. Activated HIST-04 Team State Comparison Carrier Repair as the sole objective after read-only production proof found canonical Team State 1.2 nested values frozen into an incompatible sidecar shape. HIST-04 is limited to correct future projection and exact read-only retained-shape compatibility; it may not mutate artifacts or sidecars, change comparison meaning, or add History depth. Portable Intelligence remains core-complete; D-001 through D-057 remain unchanged. |
 | 5.15 | August 26, 2026 | Nickolis Kacludis | Reconciled deployed `origin/main` `8450485c` after PR #757. Closed HIST-04 on the exact Team State 1.2 projection repair and immutable read-time compatibility path: 30 of 30 live History endpoints returned `team_state_history_v3`, 1,019 canonical rows yielded 180 comparable pairs, 95 change markers, 85 comparable unchanged pairs, zero known-defect `value_missing`, 808 legitimate `comparison_authority_missing`, and one explicit gap; qualified transactions, one-request composition, and mobile/desktop usability remained operational. Declared History/Memory core-complete and the platform core loop complete without selecting HIST-05 or another feature package. PI-02 natural production generation remains an operational proof follow-up and does not reopen Portable Intelligence. No durable decision was added or changed; D-001 through D-057 remain unchanged. |
 | 5.16 | September 4, 2026 | Nickolis Kacludis | Added D-058 after game 824424 / SyncRun 4127 proved that continuous canonical reconciliation can succeed while the complete-slate Dashboard correctly remains ineligible. Adopted one immutable per-team public-read authority family, one backend current pointer per team, exact lineage and comparison identities, common-boundary-only Compare, share-artifact convergence, staged cutover and rollback, while preserving league Dashboard completeness. Implementation remains pending; no model, migration, service, API, frontend, or production authority changed in this documentation package. |
+| 5.17 | December 16, 2026 | Founder directive | Transferred execution sequence to the Definitive Completion Program and retained the prior sequence as history. |

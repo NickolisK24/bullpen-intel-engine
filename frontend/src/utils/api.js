@@ -508,7 +508,7 @@ export const getRelieverFinder = (params = {}, options = {}) => {
     ...options,
   })
 }
-export const getPitcherFatigue = (id, options = {}) => request(`/bullpen/fatigue/${id}`, {
+export const getPitcherFatigue = (id, options = {}, ageOn) => request(`/bullpen/fatigue/${id}${buildQuery({ age_on: ageOn })}`, {
   timeoutMs: PUBLIC_SNAPSHOT_TIMEOUT_MS,
   ...options,
 })

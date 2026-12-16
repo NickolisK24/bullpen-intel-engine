@@ -19,8 +19,11 @@ const published = modules.filter(module => module.Component)
 
 export default function PitcherDetail({ pitcherId }) {
   const [params, setParams] = useSearchParams()
+  const tab = params.get('tab')
+  const throughKey = { workload: 'workThrough', performance: 'perfThrough', arsenal: 'arsThrough', 'game-log': 'logThrough' }[tab]
+  const ageOn = throughKey ? params.get(throughKey) : null
   const { data, loading, error, refetch } = useFetch(
-    options => getPitcherFatigue(pitcherId, options), [pitcherId],
+    options => getPitcherFatigue(pitcherId, options, ageOn), [pitcherId, ageOn],
   )
   if (loading) return <div className="card min-h-80"><h1 className="sr-only">Pitcher</h1><LoadingPane message="Loading pitcher..." /></div>
   if (error || !data?.pitcher) return <div className="card min-h-80"><h1 className="sr-only">Pitcher unavailable</h1>
@@ -33,10 +36,10 @@ export default function PitcherDetail({ pitcherId }) {
       return next
     }, { preventScrollReset: true })
   }
-  return <PitcherDetailContent data={data} pitcherId={pitcherId} tab={params.get('tab')} onSelect={selectTab} />
+  return <PitcherDetailContent data={data} pitcherId={pitcherId} tab={tab} ageOn={ageOn} onSelect={selectTab} />
 }
 
-export function PitcherDetailContent({ data, pitcherId, tab, onSelect }) {
+export function PitcherDetailContent({ data, pitcherId, tab, ageOn, onSelect }) {
   const active = published.find(module => module.id === tab) || published[0]
   const Content = active.Component
   function navigate(event, index) {
@@ -50,7 +53,8 @@ export function PitcherDetailContent({ data, pitcherId, tab, onSelect }) {
 
   const current = data.arm_context?.mode === 'current' && data.freshness?.is_current !== false
     && !data.freshness?.fail_closed && !data.freshness?.is_stale
-  return <PitcherProfileShell data={data} current={current}>
+  return <PitcherProfileShell data={data} current={current}
+    showAge={active.id === 'overview' || Boolean(ageOn && ageOn === data.pitcher?.age_as_of)}>
     <div role="tablist" aria-label="Pitcher profile" className="flex flex-wrap border-b border-dirt">
       {published.map((module, index) => <button type="button" role="tab" key={module.id}
         id={`pitcher-tab-${module.id}`} aria-controls={`pitcher-panel-${module.id}`} aria-selected={module === active}

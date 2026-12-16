@@ -211,3 +211,19 @@ test('represented roster day survives UTC midnight independently of baseball evi
   await expect(page.getByText('Roster as of 2026-12-13')).toBeVisible()
   await expect(page.getByText('Historical availability reference')).toBeVisible()
 })
+
+test('profile presents a dated age only for the represented identity or explicit research end', async ({ page }) => {
+  await fixture(page, active, route => {
+    const day = new URL(route.request().url()).searchParams.get('age_on')
+    return route.fulfill({ json: { ...active, pitcher: {
+      ...active.pitcher, age: day ? 30 : 32, age_as_of: day || '2026-12-16',
+    } } })
+  })
+  await page.goto('/pitcher/101')
+  await expect(page.getByText('Age 32 on 2026-12-16')).toBeVisible()
+  await page.goto('/pitcher/101?tab=workload&workThrough=2025-10-09')
+  await expect(page.getByText('Age 30 on 2025-10-09')).toBeVisible()
+  await page.goto('/pitcher/101?tab=performance&perfSeason=2025')
+  await expect(page.getByRole('heading', { name: 'Fixture Reliever' })).toBeVisible()
+  await expect(page.locator('article header')).not.toContainText('Age 32')
+})

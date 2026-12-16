@@ -3,8 +3,8 @@
 | Field | Value |
 |---|---|
 | Status | Canonical - public surface, navigation, interaction, accessibility, and end-state authority |
-| Version | 1.5 |
-| Effective date | August 14, 2026 |
+| Version | 1.6 |
+| Effective date | December 16, 2026 |
 | Owner | Nickolis Kacludis |
 | Supersedes | BaseballOS Product Vision Specification and overlapping surface descriptions in prior strategy documents |
 | Update rule | Revise when a page mission, navigation model, information hierarchy, primary user question, public route, failure behavior, or surface acceptance test changes |
@@ -18,13 +18,13 @@ This Standard defines what a person should understand, feel, inspect, and do on 
 
 It owns page missions, one-question contracts, surface hierarchy, navigation, mobile behavior, loading/empty/stale/error behavior, accessibility, and acceptance tests.
 
-It is not an implementation plan. The Roadmap controls sequence. The Architecture Manual controls technical delivery. The Bullpen Intelligence Standard controls what claims and evidence the experience may present.
+It is not an implementation plan. The [Definitive Completion Program](../audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) governs implementation sequence. The Architecture Manual controls technical delivery. The Bullpen Intelligence Standard controls what claims and evidence the experience may present.
 
 ## 2. Product Experience Promise
 
 A BaseballOS visit should produce one of two honest outcomes:
 
-1. The user learns one true, specific, non-obvious thing about a bullpen and can inspect why it is true.
+1. The user learns one evidence-backed baseball fact about the selected bullpen or reliever and can inspect why it is true.
 2. The user clearly understands why a trustworthy read is not currently available.
 
 The product must never make the user perform the final interpretation alone merely because data exists.
@@ -123,7 +123,7 @@ Every page has an obvious deeper evidence step and an obvious next baseball dest
 |---|---|---|---|
 | Today | `/` | Daily edition | What is the bullpen story today, and what deserves attention tonight? |
 | Dashboard | `/dashboard` | League | Across MLB, which bullpens are Fresh, Stretched, or Vulnerable, and where should I look closer? |
-| Team Board | current bullpen team view | Team | What is this bullpen's observable current state, which arms are carrying it, and why? |
+| Team Board | current bullpen team view | Team | What is happening with this bullpen in the selected period, who contributed, and why? |
 | Compare | current bullpen comparison view | Game / two teams | How do these two bullpen pictures differ right now? |
 | Reliever Finder | current bullpen pitcher finder | Arm utility | How do I find a reliever and inspect his current BaseballOS record? |
 | Pitcher Detail | current detail route/drawer | Arm | What has this reliever recently carried, what is his public read, and what supports it? |
@@ -435,7 +435,9 @@ Never on Dashboard: another league leaderboard in different vocabulary, sortable
 
 **One question:** What is this bullpen's observable current state, which arms are carrying it, and why?
 
-Above the fold:
+In the offseason, lead with dated organizational context and the last qualified competitive period. Keep roster membership separate from credited relief work. Across seasons, lead with the baseball answer; put contributors, analytical controls and underlying evidence in progressively deeper layers.
+
+Above the fold for a qualified current competitive read:
 
 1. full team identity;
 2. current Fresh/Stretched/Vulnerable state;
@@ -518,7 +520,7 @@ Never default sort by score, best/worst tables, giant workload tables that repla
 
 ## 18. Pitcher Detail
 
-**Mission:** give one reliever a complete evidence-first current workload record.
+**Mission:** explain one reliever’s workload, deployment and results in the represented team and period. Preserve the club, dates, competition and evidence when moving between Team Board and pitcher research.
 
 Above the fold: full identity/current team authority, public role, current read, one why sentence, latest appearance/recent workload, freshness and roster status.
 
@@ -637,3 +639,4 @@ Retire or merge a surface when it no longer owns a unique question, another page
 | 1.3 | August 10, 2026 | Nickolis Kacludis | Recorded the routed team preview surface (`/team/{ABBR}`) as a regenerating distribution entry representation rather than an immutable historical artifact, and fixed its authority and freshness contract: one trusted publication per representation, canonical Team State or the governed non-state, a named baseball point, a published data-through date kept distinct from generated and publication time, a snapshot receipt, an explicit current Team Board handoff, and no present-tense team claim when authority or data-through cannot be established. No page mission, vocabulary catalogue, or computation changes. |
 | 1.4 | August 11, 2026 | Nickolis Kacludis | Reconciled public vocabulary ownership after VOC-001: one semantic owner per public family, and backend-governed labels rendered verbatim by a presentation layer that owns layout, density, tone, icons, color, interaction, and accessibility treatment but never meaning. Separated the public families explicitly - Team State, Arm Availability, Pitcher Role, Pitcher Current Read, and Read Confidence - and recorded that Pitcher Role and Pitcher Current Read answer different questions, that Arm Availability and Pitcher Current Read are not interchangeable, and that Read Confidence is an evidence-quality family rather than a baseball conclusion. Recorded the board group headings as presentation labels for workload groups over unchanged engine statuses, and the bullpen supporting reads as single explanatory dimensions that never constitute a Team State. Recorded the Limited / Limited Rest / Limited Read / Role Unclear distinction with each term's family, retired `Trusted Arms` and `Healthy Rested Bullpen`, and clarified the freshness, Data Status, and provenance stamps as separate concepts. Named How to Read the canonical reader-facing semantic map. No model, threshold, classification, capability, authority, or prediction behavior changes. |
 | 1.5 | August 14, 2026 | Nickolis Kacludis | Recorded the public Workload Data field in Section 6 (H-12), completing the surface half of the family PR #659 shipped: its seven public values, its own field label beside Roster Status and Read Confidence, the rule that it is never rendered under the Data Status field label or used as a fallback for it, and the reason the family exists at all - `Fresh` is a canonical Team State and could not be reused to mean "this data is recent" one surface away from meaning "this bullpen is rested". Clarified that Data Status describes the published platform read rather than data in general, which is what distinguishes it from the per-arm family. Corrected the How to Read description in Section 24: the page still defines no vocabulary, but the claim that it "holds no vocabulary of its own" is now stated as the governing rule it was meant to express - public vocabulary is governed by the canonical standards and implemented through shared product catalogues, where a catalogue lives is an implementation choice, and the surface may never invent, rename, or reinterpret a semantic label. No page mission, navigation model, route, information hierarchy, failure behavior, or acceptance test changed. |
+| 1.6 | December 16, 2026 | Founder directive | Defined seasonal Team Board entry and the shared team-to-pitcher research context. |

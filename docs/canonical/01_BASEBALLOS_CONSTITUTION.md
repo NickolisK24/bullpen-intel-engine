@@ -3,8 +3,8 @@
 | Field | Value |
 |---|---|
 | Status | Canonical - highest product authority |
-| Version | 1.1 |
-| Effective date | August 14, 2026 |
+| Version | 1.2 |
+| Effective date | December 16, 2026 |
 | Owner | Nickolis Kacludis |
 | Product | BaseballOS - Public MLB Bullpen Intelligence |
 | Supersedes | BaseballOS Intelligence Operating System v2.0 as constitutional authority |
@@ -25,13 +25,13 @@ Build the most trusted bullpen intelligence platform in baseball.
 
 ## 3. Vision
 
-Become the first place baseball people check to understand what is happening in MLB bullpens today.
+Become the first place baseball people check to understand what is happening with their MLB bullpen and with each reliever, today or in a selected historical period.
 
 ## 4. Category
 
 BaseballOS is building **Bullpen Intelligence**: the practice of transforming public bullpen data into understandable, evidence-backed baseball context.
 
-Bullpen Intelligence explains the observable present. It does not pretend to know private health information, manager intent, or future outcomes.
+Bullpen Intelligence explains observed bullpen and reliever activity in its documented period. It does not pretend to know private health information, manager intent, or future outcomes.
 
 BaseballOS should answer:
 
@@ -44,9 +44,9 @@ BaseballOS should answer:
 
 ## 5. Product Promise
 
-> BaseballOS explains which MLB bullpens are fresh, stretched, or vulnerable - and why.
+> What is happening with my team’s bullpen? What is happening with this reliever?
 
-The complete promise is transparent, evidence-backed, freshness-stamped understanding of every MLB bullpen's current operating condition.
+BaseballOS brings relevant MLB Stats API and Baseball Savant evidence together to answer both questions. The Team Board is the starting point for understanding the staff and each contributor in the same represented context.
 
 No surface may quietly replace this promise with a broader general-baseball, betting, fantasy, prediction, or ranking promise.
 
@@ -75,7 +75,7 @@ BaseballOS may serve all four. It must not make the daily fan decode an analyst 
 
 The public product is bullpen-only.
 
-Rotation, roster, schedule, travel, lineup, pitch, park, performance, and organizational data may be used when they explain bullpen state. They are evidence domains, not separate product categories.
+Rotation, roster, schedule, travel, lineup, pitch, park, performance, and organizational data may be used when they explain the bullpen or an individual reliever. They are evidence domains, not separate product categories.
 
 Prospect rankings, draft coverage, trade evaluation, general player leaderboards, betting, fantasy optimization, and broad MLB analytics do not belong inside the BaseballOS product identity.
 
@@ -267,7 +267,7 @@ When two documents appear to conflict, the higher entry wins:
 9. Point-in-time audit or report
 10. Historical or archived material
 
-The Roadmap controls sequence. It cannot weaken a higher product, intelligence, experience, architecture, or editorial contract. A runbook may hold exact procedural detail; it may not create a new source authority, public vocabulary, product promise, or publication rule.
+The [Definitive Completion Program](../audits/2026-12-16-definitive/07_BaseballOS_Definitive_Completion_Program.md) is the sole execution register for the approved completion horizon. It cannot weaken a higher product, intelligence, experience, architecture, or editorial contract. A runbook may hold exact procedural detail; it may not create a new source authority, public vocabulary, product promise, or publication rule.
 
 `docs/README.md` and `docs/canonical/README.md` restate this order for navigation. They are navigation aids, not its home: this Section is where the order lives, and where an amendment to it is made.
 
@@ -305,3 +305,4 @@ This Constitution consolidates the durable identity and guardrails from the Inte
 |---|---|---|---|
 | 1.0 | July 29, 2026 | Nickolis Kacludis | Established the six-document canonical library and consolidated BaseballOS identity, category, permanent guardrails, ontology, competitive strategy, and documentation governance. |
 | 1.1 | August 14, 2026 | Nickolis Kacludis | Gave the authority order a constitutional home (H-12). The ten-level order was explicit and consistent, but it lived only in two navigation README files — both of which the order itself ranks below the six canonical documents, so the hierarchy had no canonical owner. Section 15 now states it, and the two READMEs are named as restatements rather than sources. The order is unchanged, level for level, from what those files already declared; nothing was added, removed, or reordered. |
+| 1.2 | December 16, 2026 | Founder directive | Made current and dated team and reliever understanding explicit and assigned completion sequence to Document 07. |
