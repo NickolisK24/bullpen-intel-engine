@@ -285,9 +285,10 @@ def build_share_artifact_draft(
     trust_metadata: Optional[Mapping[str, Any]] = None,
     assets: Sequence = (),
     source: str = DEFAULT_SOURCE,
+    reuse_published: bool = False,
     session=None,
 ) -> ShareArtifact:
-    """Build, stage, and flush a mutable draft share artifact (not published)."""
+    """Stage a draft, optionally returning the equivalent sealed publication first."""
     session = session or db.session
 
     _require_text(artifact_type, 'artifact_type')
@@ -326,6 +327,11 @@ def build_share_artifact_draft(
             schema_version=SHARE_ARTIFACT_SCHEMA_VERSION,
         )
     )
+
+    if reuse_published:
+        existing = find_published_equivalent(equivalence_key, session=session)
+        if existing is not None:
+            return existing
 
     artifact = ShareArtifact(
         public_id=uuid.uuid4().hex,

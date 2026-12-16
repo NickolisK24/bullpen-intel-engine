@@ -27,11 +27,11 @@ from dataclasses import dataclass, replace
 from datetime import date
 from typing import Any, Mapping, Optional
 
+from models.share_artifact import LIFECYCLE_PUBLISHED
 from models.share_artifact_generation_audit import ShareArtifactGenerationAudit
 from services.availability_reference_date import trusted_slate_reference_dates
 from services.share_artifacts import (
     build_share_artifact_draft,
-    find_published_equivalent,
     publish_share_artifact,
     verify_share_artifact_integrity,
 )
@@ -745,12 +745,12 @@ def generate_team_state_artifact(
         # legacy/league artifacts keep their exact prior identity and dedup behavior.
         kwargs['subject_type'] = source.snapshot.subject_type
         kwargs['subject_key'] = source.snapshot.subject_key
-        draft = build_share_artifact_draft(session=session, **kwargs)
-        existing = find_published_equivalent(draft.equivalence_key, session=session)
-        artifact = publish_share_artifact(draft, dedup=True, session=session)
-        verify_share_artifact_integrity(artifact)  # fail closed on tamper/mismatch
-        created_new = existing is None
-        reused_existing = existing is not None
+        candidate = build_share_artifact_draft(session=session, reuse_published=True, **kwargs)
+        was_published = candidate.lifecycle_state == LIFECYCLE_PUBLISHED
+        artifact = publish_share_artifact(candidate, dedup=True, session=session)
+        verify_share_artifact_integrity(artifact)
+        reused_existing = was_published or artifact.id != candidate.id
+        created_new = not reused_existing
         outcome = OUTCOME_REUSED if reused_existing else OUTCOME_PUBLISHED
         # TB-09A is prospective: capture comparison authority only beside a newly
         # created immutable artifact. Reused historical artifacts are deliberately
