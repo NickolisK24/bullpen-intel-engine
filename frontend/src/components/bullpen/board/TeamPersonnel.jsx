@@ -9,8 +9,9 @@ const scopeNames = { active: 'Active roster', '40Man': '40-man roster' }
 
 function RosterList({ scope, roster, day, team, links, club }) {
   const label = scopeNames[scope]
-  if (!roster || roster.quality === 'withheld') {
-    return <p className="py-2">{label} · Membership is unresolved for this date.</p>
+  if (!roster) return <p className="py-2">{label} · No observation is available for this date.</p>
+  if (roster.quality === 'withheld') {
+    return <p className="py-2">{label} · Conflicting organizational evidence prevents a complete list for this date.</p>
   }
   const partial = roster.quality !== 'qualified'
   return <details className="border-t border-dirt py-2">

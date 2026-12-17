@@ -11,6 +11,7 @@ export default function PitcherPage() {
   const day = params.get('orgDate') || ''
   const target = /^\/history\/team\/[A-Z]{2,3}(?:\?[^#\\]*)?$/.test(teamReturn) ? teamReturn :
     /^[A-Z]{2,3}$/.test(club) && /^\d{4}-\d{2}-\d{2}$/.test(day) ? '/bullpen?' + new URLSearchParams({team:club,orgDate:day}) : null
+  const represented = /^\/history\/team\/([A-Z]{2,3})(?:\?|$)/.exec(target || '')?.[1]
   const pitcherId = normalizePitcherId(id)
 
   if (pitcherId == null) {
@@ -34,6 +35,7 @@ export default function PitcherPage() {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+      {represented && <p className="text-sm text-chalk300">Selected team research · {represented} · {params.get('workFrom')} to {params.get('workThrough')} · {params.get('workCompetition')} relief. The profile can show a later club affiliation.</p>}
       {target && <Link className="inline-flex min-h-11 items-center text-brand-blue underline" to={target}>Return to selected team {club ? club + ' roster · ' + day : 'workload window'}</Link>}
       <PitcherDetail key={pitcherId} pitcherId={pitcherId} />
     </div>
