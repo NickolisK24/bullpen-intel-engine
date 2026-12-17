@@ -140,6 +140,7 @@ export default function Bullpen() {
     () => readBullpenLocation(location.search, location.hash),
     [location.hash, location.search],
   )
+  const orgDate = new URLSearchParams(location.search).get('orgDate')
   const viewMode = urlState.view
   // The Reliever Finder opens on a neutral name A–Z order so it never reads as a
   // workload leaderboard; the pitches and rest orderings stay user-selectable.
@@ -166,6 +167,7 @@ export default function Bullpen() {
     }
 
     let canonicalHref = buildCanonicalBullpenHref(resolvedState)
+    if (resolvedState.view === BULLPEN_VIEWS.BOARD && orgDate) canonicalHref += '&' + new URLSearchParams({orgDate})
     if (urlState.unsupportedHash) canonicalHref += `#${urlState.unsupportedHash}`
     const currentHref = `${location.pathname}${location.search}${location.hash}`
     if (canonicalHref !== currentHref) navigate(canonicalHref, { replace: true })
@@ -186,7 +188,7 @@ export default function Bullpen() {
     navigate(buildTeamBoardHref(team, {
       source: urlState.source,
       section: urlState.section,
-    }))
+    }) + (orgDate ? '&' + new URLSearchParams({orgDate}) : ''))
   }
 
   const handlePitcherSelect = (pitcherId, teamRef = activeTeamRef, source = urlState.source) => {
@@ -226,7 +228,7 @@ export default function Bullpen() {
       <SectionHeader
         as="h1"
         title={getBullpenPageIdentity(viewMode, teamList, urlState)}
-        subtitle="Team-specific bullpen analysis from latest completed data - current availability, recent workload, and role context"
+        subtitle="Team-specific bullpen analysis · Pitching staff, personnel moves and game workload"
         action={
           <div className="flex items-center gap-3 flex-wrap">
             <div className={viewMode === BULLPEN_VIEWS.BOARD
@@ -258,6 +260,7 @@ export default function Bullpen() {
         <>
           <TonightsBullpenBoard
             teams={teams}
+            historicalDate={orgDate}
             requestedTeam={urlState.team}
             requestedSection={urlState.section}
             onSelectTeam={handleTeamSelect}

@@ -243,7 +243,7 @@ export function ArtifactView({ artifact, superseded }) {
         ? <SinceYesterdayArtifactBody artifact={artifact} />
         : card ? <TeamStateArtifactCard card={card} /> : <LegacyArtifactBody artifact={artifact} />}
 
-      <ArtifactDestinations routes={artifact.routes || {}} team={artifact.team || {}} />
+      <ArtifactDestinations day={artifact.product_date} routes={artifact.routes || {}} team={artifact.team || {}} />
     </article>
   )
 }
@@ -425,7 +425,7 @@ function LegacyArtifactBody({ artifact }) {
 // G. Where to go next — historical page vs. live surface, clearly distinct. Shared
 // by every artifact version so the historical/live boundary and the methodology /
 // Data & Trust / current-bullpen destinations are always present.
-function ArtifactDestinations({ routes, team }) {
+function ArtifactDestinations({ routes, team, day }) {
   const teamName = team?.team_name || team?.team_abbreviation || 'team'
   return (
     <nav aria-label="Methodology and destinations" className="card p-5 sm:p-6">
@@ -434,6 +434,7 @@ function ArtifactDestinations({ routes, team }) {
         This published observation is historical. The Team Board below shows current context.
       </p>
       <ul className="mt-3 flex flex-col gap-2 text-sm">
+        {team.team_abbreviation && day && <li><a className="text-amber underline" href={'/bullpen?' + new URLSearchParams({team:team.team_abbreviation,orgDate:day})}>Research the {teamName} pitching staff on {day}</a></li>}
         {routes.methodology_url ? (
           <li>
             <a className="text-amber underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber/70" href={routes.methodology_url}>

@@ -83,7 +83,7 @@ function CurrentDataAnswer({ dashboard, historicalDate }) {
   const headline = provenance.isLive
     ? 'The public bullpen picture is current.'
     : provenance.state === 'none'
-      ? 'No public bullpen data is loaded right now.'
+      ? 'A current bullpen publication is unavailable. Historical games can be researched by team and season.'
       : 'The public bullpen picture is not current.'
 
   return (

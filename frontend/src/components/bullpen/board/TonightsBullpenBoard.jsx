@@ -9,6 +9,7 @@ import {
 import { getTeamBoardCore, getTeamBoardDetails, getTeamShareCard } from '../../../utils/api'
 import { TeamBoardSkeleton, ErrorState, EmptyState, SectionPair } from '../../UI'
 import { BullpenReadDisclosure } from '../BullpenOperatingStateCard'
+import TeamPersonnel from './TeamPersonnel'
 import TeamBoardAnswerBlock from './TeamBoardAnswerBlock'
 import TeamBoardActiveBullpen from './TeamBoardActiveBullpen'
 import TeamBoardRecentUsage from './TeamBoardRecentUsage'
@@ -45,6 +46,7 @@ const staticFetchState = (data) => ({
 export default function TonightsBullpenBoard({
   teams,
   requestedTeam = null,
+  historicalDate = null,
   requestedSection = null,
   initialSelectedTeam = null,
   onSelectTeam = () => {},
@@ -155,16 +157,16 @@ export default function TonightsBullpenBoard({
 
   return (
     <div>
-      {selectedTeam == null ? (
+      <div className="mb-4 max-w-xs">{teamSwitcher}</div>
+      {selectedTeamRecord?.team_abbreviation && <TeamPersonnel key={selectedTeam} team={selectedTeamRecord} />}
+      {historicalDate && selectedTeam != null ? null : selectedTeam == null ? (
         <>
-          <div className="mb-4 max-w-xs">{teamSwitcher}</div>
           <EmptyState title="Pick a team" subtitle="Select a team above to see its current bullpen board." />
         </>
       ) : teamBoardV2State.loading ? (
         <TeamBoardSkeleton message="Building current bullpen board..." />
       ) : !teamBoardV2State.error && teamBoardV2State.data?.status === 'snapshot_unavailable' ? (
         <>
-          {teamSwitcher}
           <EmptyState
             title="Current bullpen availability is unavailable"
             subtitle={(
@@ -193,7 +195,6 @@ export default function TonightsBullpenBoard({
                 loading={teamBoardV2State.loading}
                 error={teamBoardV2State.error}
                 onRetry={teamBoardV2State.refetch}
-                teamSwitcher={teamSwitcher}
                 historyHref={buildTeamHistoryHref(selectedTeamRecord || requestedTeam)}
                 evidenceDisclosure={(
                   <BullpenReadDisclosure

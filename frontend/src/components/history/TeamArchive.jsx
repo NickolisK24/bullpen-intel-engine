@@ -223,6 +223,7 @@ function Records({ data, category, team, Badge, Details, refresh }) {
                       <Link className={link} title={r.id} aria-label={'Open edition ' + r.id} to={r.href}>
                         {r.id.slice(0, 8)} ↗
                       </Link>
+                      <Link className={link} to={'/bullpen?' + new URLSearchParams({team:data.team.team_abbreviation,orgDate:r.date})}>Pitching staff on {r.date}</Link>
                     </td>
                     <td>{toggle(r)}</td>
                   </tr>
@@ -400,8 +401,8 @@ export default function TeamArchive({ team, Details, Badge }) {
       <header>
         <div className="flex flex-wrap items-center justify-between gap-1">
           <p className="font-mono text-xs uppercase tracking-widest text-metadata-accent">History · {season}</p>
-          <Link className={link} to={buildTeamBoardHref(team)}>
-            Current Team Board →
+          <Link className={link} to={get('through') ? '/bullpen?' + new URLSearchParams({team,orgDate:get('through')}) : buildTeamBoardHref(team)}>
+            {get('through') ? 'Pitching staff on ' + get('through') : 'Current Team Board'} →
           </Link>
         </div>
         <h1 className="font-display text-3xl tracking-wide text-text-primary sm:text-5xl">

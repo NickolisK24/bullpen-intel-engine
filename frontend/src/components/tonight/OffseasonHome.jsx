@@ -124,10 +124,10 @@ function Discovery({ inputRef }) {
     )
     .map((r) => ({
       name: r.primary_label,
-      type: r.entity_type === 'team' ? 'Team archive' : 'Pitcher',
+      type: r.entity_type === 'team' ? 'Team Board' : 'Pitcher',
       href:
         r.entity_type === 'team'
-          ? buildTeamHistoryHref(r.metadata?.team_abbreviation)
+          ? buildDiscoveryResultHref(r)
           : buildDiscoveryResultHref(r),
     }))
     .filter((r) => r.href && r.name)
@@ -214,19 +214,15 @@ function Discovery({ inputRef }) {
   )
 }
 
-export default function OffseasonHome() {
+export function TeamDirectory({compact = false}) {
   const [division, setDivision] = useState('AL East')
-  const input = useRef(null)
   return (
-    <>
-      <Discovery inputRef={input} />
-      <div className="mt-5 grid gap-4 md:grid-cols-2">
         <section className={card}>
-          <h2 className={title}>Team Board archive</h2>
+          <h2 className={title}>Team Board archive and pitching staff</h2>
           <p className="mt-1 text-sm text-chalk300">
-            Open a club’s dated editions. Each report reflects what was published then.
+            Choose a club for its pitching staff, historical games and dated editions.
           </p>
-          <div role="group" aria-label="Division" className="mt-4 grid grid-cols-3 gap-1">
+           {compact ? <label className="block mt-3">Division <select className="min-h-11 bg-field" value={division} onChange={event=>setDivision(event.target.value)}>{Object.keys(divisions).map(name=><option key={name}>{name}</option>)}</select></label> : <div role="group" aria-label="Division"  className="mt-4 grid grid-cols-3 gap-1">
             {Object.keys(divisions).map((name) => (
               <button
                 key={name}
@@ -237,13 +233,13 @@ export default function OffseasonHome() {
                 {name}
               </button>
             ))}
-          </div>
+          </div>}
           <ul aria-label={division} className="mt-3 divide-y divide-dirt">
             {Object.entries(divisions[division]).map(([code, name]) => (
-              <li key={code}>
+              <li key={code} className="flex items-center justify-between gap-2">
                 <Link
                   className="flex min-h-11 items-center gap-3 text-sm text-chalk100 hover:text-brand-blue"
-                  to={buildTeamHistoryHref(code)}
+                  to={'/bullpen?team='+code}
                 >
                   <span className="w-9 font-mono text-xs text-brand-blue">{code}</span>
                   {name}
@@ -251,10 +247,21 @@ export default function OffseasonHome() {
                     →
                   </span>
                 </Link>
+                <Link className={action} to={buildTeamHistoryHref(code)} aria-label={code+' archive'}>Archive</Link>
               </li>
             ))}
           </ul>
         </section>
+  )
+}
+
+export default function OffseasonHome() {
+  const input = useRef(null)
+  return (
+    <>
+      <Discovery inputRef={input} />
+      <div className="mt-5 grid gap-4 md:grid-cols-2">
+        <TeamDirectory />
         <section className={card}>
           <h2 className={title}>Pitcher profiles</h2>
           <p className="mt-1 text-sm text-chalk300">

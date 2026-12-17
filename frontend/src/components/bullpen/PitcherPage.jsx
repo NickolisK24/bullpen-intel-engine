@@ -1,10 +1,16 @@
-import { useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { ErrorState } from '../UI'
 import { buildAllPitchersHref, normalizePitcherId } from '../../utils/evidenceLinks'
 import PitcherDetail from './PitcherDetail'
 
 export default function PitcherPage() {
   const { id } = useParams()
+  const [params] = useSearchParams()
+  const teamReturn = params.get('teamReturn') || ''
+  const club = params.get('orgClub') || ''
+  const day = params.get('orgDate') || ''
+  const target = /^\/history\/team\/[A-Z]{2,3}(?:\?[^#\\]*)?$/.test(teamReturn) ? teamReturn :
+    /^[A-Z]{2,3}$/.test(club) && /^\d{4}-\d{2}-\d{2}$/.test(day) ? '/bullpen?' + new URLSearchParams({team:club,orgDate:day}) : null
   const pitcherId = normalizePitcherId(id)
 
   if (pitcherId == null) {
@@ -28,6 +34,7 @@ export default function PitcherPage() {
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+      {target && <Link className="inline-flex min-h-11 items-center text-brand-blue underline" to={target}>Return to selected team {club ? club + ' roster · ' + day : 'workload window'}</Link>}
       <PitcherDetail key={pitcherId} pitcherId={pitcherId} />
     </div>
   )

@@ -1283,3 +1283,7 @@ export const getTeamHistoryPitcher = (team, season, pitcherId, options = {}) => 
     ...options,
   })
 )
+
+export const getTeamOrganization = (id, date, options = {}) =>
+  request('/bullpen/teams/' + encodeURIComponent(id) + '/organization' +
+    (date ? '?' + new URLSearchParams({ date }) : ''), options)

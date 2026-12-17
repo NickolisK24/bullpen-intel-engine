@@ -1,3 +1,4 @@
+import { TeamDirectory } from './OffseasonHome'
 import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { SkeletonBlock } from '../UI'
@@ -50,7 +51,7 @@ export default function TonightEmptyState({ variant, unavailableHeading = TONIGH
   const retryStarted = useRef(false)
   const [retrying, setRetrying] = useState(false)
   if (variant === 'error') {
-    return (
+    return (<>
       <section
         className="mt-section border border-l-4 border-dirt border-l-amber bg-dugout p-4"
         role="alert"
@@ -73,10 +74,11 @@ export default function TonightEmptyState({ variant, unavailableHeading = TONIGH
           </button>
         )}
       </section>
+      <TeamDirectory compact /></>
     )
   }
   const title = variant === 'quiet' ? TONIGHT_COPY.quiet : unavailableHeading
-  return (
+  return (<>
     <section
       className="mt-section border border-dirt bg-dugout/60 px-4 py-5"
       role="status"
@@ -95,5 +97,6 @@ export default function TonightEmptyState({ variant, unavailableHeading = TONIGH
       )}
       {detail && <p className="mt-2 font-mono text-xs uppercase tracking-wider text-chalk300">{detail}</p>}
     </section>
+    <TeamDirectory compact /></>
   )
 }

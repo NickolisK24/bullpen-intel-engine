@@ -1,13 +1,14 @@
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { innings } from './HistoryWorkload'
 
 export default function TeamWindowWorkload({ work }) {
+  const location = useLocation()
   if (!work) return null
   const { totals, contributors, top_three: top, games } = work
   const dates = work.start + ' – ' + work.through
   function profile(id) {
     const params = new URLSearchParams({ tab: 'workload', workClub: work.team_id, workScope: 'relief',
-      workCompetition: work.competition, workFrom: work.start, workThrough: work.through })
+      teamReturn: location.pathname + location.search, workCompetition: work.competition, workFrom: work.start, workThrough: work.through })
     return '/pitcher/' + id + '?' + params
   }
   const gamesLink = row => <a className="underline" href={'https://www.mlb.com/gameday/' + row.game_pk}>
