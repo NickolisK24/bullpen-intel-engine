@@ -9,7 +9,7 @@ const scopeNames = { active: 'Active roster', '40Man': '40-man roster' }
 
 function RosterList({ scope, roster, day, team, links, club }) {
   const label = scopeNames[scope]
-  if (!roster) return <p className="py-2">{label} · No observation is available for this date.</p>
+  if (!roster) return <p className="py-2">{label} · No reviewed observation is available here for this date.</p>
   if (roster.quality === 'withheld') {
     return <p className="py-2">{label} · Conflicting organizational evidence prevents a complete list for this date.</p>
   }
@@ -19,7 +19,7 @@ function RosterList({ scope, roster, day, team, links, club }) {
     {partial && <p className="text-sm text-chalk300">{roster.quality === 'partial_position' ? 'Position evidence conflicts for other listed players. The full pitching population is unknown.' : 'The listed pitching identities agree. Conflicting status evidence prevents complete roster qualification.'}</p>}
     <ul className="divide-y divide-dirt">{roster.players.map(([mlb,name,position,status]) =>
       <li className="flex flex-wrap items-center justify-between gap-x-3 py-1" key={mlb}>
-        {links[mlb] ? <Link className={link} to={'/pitcher/'+links[mlb]+'?'+new URLSearchParams({orgClub:club,orgDate:day})}>{name}</Link> : <span>{name}</span>}
+        {links[mlb] ? <Link className={link} to={'/pitcher/'+links[mlb]+'?'+new URLSearchParams({orgClub:club,orgDate:day})}>{name}</Link> : <a className={link} href={'https://www.mlb.com/player/'+mlb}>{name} · MLB player record</a>}
         <span className="text-sm text-chalk300">{position} · {status ? (partial ? 'Reported status: ' : '') + status : 'Status unresolved'}</span>
       </li>)}</ul>
     <a className={link} href={'https://statsapi.mlb.com/api/v1/teams/'+team+'/roster?'+new URLSearchParams({date:day,rosterType:scope})}>MLB {label.toLowerCase()} observation · {day}</a>
