@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { BrowserRouter, Navigate, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, useLocation, Navigate, Routes, Route } from 'react-router-dom'
 import Sidebar from './components/Sidebar'
 import Footer from './components/layout/Footer'
 import Stories from './components/stories/Stories'
@@ -71,6 +71,9 @@ export function AppRoutes() {
 }
 
 export function ApplicationLayout({initialEvidence}) {
+  const location = useLocation()
+  const researchPage = location.pathname.startsWith('/pitcher/') || location.pathname.startsWith('/history/team/') ||
+    (location.pathname === '/bullpen' && new URLSearchParams(location.search).has('team'))
   useEffect(() => {
     cleanupLaunchPreferredTeamStorage()
   }, [])
@@ -88,7 +91,7 @@ export function ApplicationLayout({initialEvidence}) {
           Skip to main content
         </a>
         <Sidebar />
-        <main id="main-content" tabIndex={-1} className="flex-1 min-w-0 xl:ml-56">
+        <main id="main-content" tabIndex={-1} data-research={researchPage || undefined} className="flex-1 min-w-0 xl:ml-56">
           <AppRoutes />
           <Footer initialEvidence={initialEvidence} />
         </main>

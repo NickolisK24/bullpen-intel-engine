@@ -524,3 +524,12 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Keep the footer below the first viewport while a dated research panel loads. */
+#main-content[data-research] > :first-child {
+  min-height: calc(100svh - 4rem);
+}
+
+@media (min-width: 1280px) {
+  #main-content[data-research] > :first-child { min-height: 100svh; }
+}

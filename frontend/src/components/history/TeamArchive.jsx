@@ -434,6 +434,7 @@ export default function TeamArchive({ team, Details, Badge }) {
             Reset filters
           </button>
         </div>
+        {publications && !c && <p className="mb-3 min-h-10 text-sm text-text-secondary" role="status">Reading publication coverage…</p>}
         {publications && c && (
           <p className="mb-3 text-sm text-text-secondary">
             {c.start
