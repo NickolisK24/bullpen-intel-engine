@@ -31,8 +31,8 @@ from services.pitcher_public_labels import (
 REPO_ROOT = Path(__file__).resolve().parents[2]
 STANDARD_PATH = REPO_ROOT / 'docs' / 'canonical' / '03_PRODUCT_EXPERIENCE_STANDARD.md'
 
-EXPECTED_VERSION = '1.5'
-EXPECTED_EFFECTIVE_DATE = 'August 14, 2026'
+EXPECTED_VERSION = '1.6'
+EXPECTED_EFFECTIVE_DATE = 'December 16, 2026'
 
 # The VOC-001 edition, whose revision entry this file has pinned since #638.
 VOC_VERSION = '1.4'
@@ -105,7 +105,7 @@ def _limited_family_rows(text):
     return rows
 
 
-def test_document_control_declares_version_1_5():
+def test_document_control_declares_version_1_6():
     text = _standard_text()
 
     assert f'| Version | {EXPECTED_VERSION} |' in text

@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { useFetch } from '../../hooks/useFetch'
 import { getPitcherFatigue } from '../../utils/api'
+import { searchIdentity } from '../../utils/searchIdentity'
 import { LoadingPane, ErrorState } from '../UI'
 import PitcherProfileShell from './PitcherProfileShell'
 import PitcherOverview from './PitcherOverview'
@@ -25,7 +26,15 @@ export default function PitcherDetail({ pitcherId }) {
   const { data, loading, error, refetch } = useFetch(
     options => getPitcherFatigue(pitcherId, options), [pitcherId],
   )
-  if (loading) return <div className="card min-h-80"><h1 className="sr-only">Pitcher</h1><LoadingPane message="Loading pitcher..." /></div>
+  if (loading) {
+    const identity = searchIdentity('/pitcher/' + pitcherId)
+    return <div className="card min-h-80 px-3 py-4 sm:px-5">
+      <h1 className={identity ? 'break-words font-display text-3xl leading-none tracking-wide text-chalk100 sm:text-5xl' : 'sr-only'}>
+        {identity?.name || 'Pitcher'}
+      </h1>
+      <LoadingPane message="Loading pitcher..." />
+    </div>
+  }
   if (error || !data?.pitcher) return <div className="card min-h-80"><h1 className="sr-only">Pitcher unavailable</h1>
     <ErrorState message={error || 'Pitcher identity unavailable.'} onRetry={refetch} /></div>
 

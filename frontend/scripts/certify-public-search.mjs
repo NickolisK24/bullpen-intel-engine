@@ -98,6 +98,7 @@ try {
       record.status = res.status
       record.bytes = Buffer.byteLength(html)
       record.sha256 = createHash('sha256').update(html).digest('hex')
+      record.initial = {canonical:head.canonical, description:head.description, headings:head.h1, links:head.links.length, schema:head.schema}
       record.title = head.title
       record.robotsHeader = res.headers.get('x-robots-tag')
       const protectedPreview = new URL(origin).hostname.endsWith('.vercel.app') && record.robotsHeader === 'noindex'
@@ -118,8 +119,17 @@ try {
       record.rendered = await page.evaluate(() => ({path:location.pathname+location.search,title:document.title,
         canonical:[...document.querySelectorAll('link[rel=canonical]')].map(el=>el.href),
         description:document.querySelector('meta[name=description]')?.content,
-        og:document.querySelector('meta[property="og:url"]')?.content,robots:document.querySelector('meta[name=robots]')?.content}))
+        og:document.querySelector('meta[property="og:url"]')?.content,
+        socialTitle:document.querySelector('meta[property="og:title"]')?.content,
+        socialDescription:document.querySelector('meta[property="og:description"]')?.content,
+        twitterTitle:document.querySelector('meta[name="twitter:title"]')?.content,
+        twitterDescription:document.querySelector('meta[name="twitter:description"]')?.content,
+        schema:[...document.querySelectorAll('script[type="application/ld+json"]')].map(node=>JSON.parse(node.textContent)),robots:document.querySelector('meta[name=robots]')?.content}))
       const r = record.rendered
+      if (r.socialTitle !== head.ogTitle || r.socialDescription !== head.ogDescription ||
+        r.twitterTitle !== head.twitterTitle || r.twitterDescription !== head.twitterDescription) errors.push('rendered social metadata')
+      if (!r.schema.some(schema=>schema.url===url && schema.name===head.title && schema['@type']==='WebPage'))
+        errors.push('rendered structured data')
       if (r.path !== path || r.title !== head.title || r.description !== head.description || r.og !== url ||
         r.canonical.length !== 1 || r.canonical[0] !== url || /noindex/i.test(r.robots)) errors.push('rendered parity')
     } catch (error) { errors.push(String(error)) }

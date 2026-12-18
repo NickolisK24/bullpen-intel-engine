@@ -52,8 +52,8 @@ TODAY_SURFACE_PATH = (
 FRONTEND_API_PATH = REPO_ROOT / 'frontend' / 'src' / 'utils' / 'api.js'
 BULLPEN_API_PATH = REPO_ROOT / 'backend' / 'api' / 'bullpen.py'
 
-EXPECTED_VERSION = '5.16'
-EXPECTED_EFFECTIVE_DATE = 'September 4, 2026'
+EXPECTED_VERSION = '5.17'
+EXPECTED_EFFECTIVE_DATE = 'December 16, 2026'
 EXPECTED_MAIN = '8450485c7166c99ae65872a3d2aa2dcea41248b4'
 PRE_02B_COMMIT = '399692904e6abbf462b31dd9db92512e726bb045'
 TODAY_01_COMMIT = '77d77c56238844228bb07fcef9d173d3e1993e67'
@@ -185,9 +185,10 @@ def _ledger_row(text, decision_id):
     return rows[0]
 
 
-def _next_approved_execution(text):
-    """Return rank, state, and package from the Next Approved Work table."""
-    body = _section(text, '6. Next Approved Work')
+def _historical_execution(text):
+    """Return the recorded September order and confirm its current governance boundary."""
+    assert '07_BaseballOS_Definitive_Completion_Program.md) alone governs completion work.' in text
+    body = _section(text, '6. Historical sequence at September 4, 2026')
     execution = []
     for line in body.splitlines():
         line = line.strip()
@@ -233,7 +234,7 @@ def test_roadmap_declares_current_version():
     assert 'VERSION 3.9' not in text
 
 
-def test_effective_date_is_august_25_2026():
+def test_effective_date_matches_document_control():
     text = _roadmap_text()
 
     assert f'| Effective date | {EXPECTED_EFFECTIVE_DATE} |' in text
@@ -334,7 +335,7 @@ def test_platform_core_loop_is_complete_with_no_active_feature_package():
 
     # No current-state table may declare an active feature objective.
     assert '| ACTIVE OBJECTIVE |' not in text
-    assert all(state != 'ACTIVE' for _, state, _ in _next_approved_execution(text))
+    assert all(state != 'ACTIVE' for _, state, _ in _historical_execution(text))
 
 
 def test_history_closeout_pins_deployed_proof_and_expansion_boundary():
@@ -563,7 +564,7 @@ def test_phase_1b_is_complete_in_both_phase_tables():
 
 
 def test_approved_execution_order_and_states_are_preserved_exactly():
-    execution = _next_approved_execution(_roadmap_text())
+    execution = _historical_execution(_roadmap_text())
 
     assert execution == list(APPROVED_EXECUTION)
 
@@ -610,7 +611,7 @@ def test_recent_operations_reconciliation_is_current_without_moving_authority():
 
 
 def test_completed_packages_are_not_listed_as_future_work():
-    packages = [package for _, _, package in _next_approved_execution(_roadmap_text())]
+    packages = [package for _, _, package in _historical_execution(_roadmap_text())]
     joined = '\n'.join(packages)
 
     for completed in COMPLETED_PACKAGES:
@@ -618,7 +619,7 @@ def test_completed_packages_are_not_listed_as_future_work():
 
 
 def test_post_core_categories_do_not_select_an_active_feature_package():
-    execution = _next_approved_execution(_roadmap_text())
+    execution = _historical_execution(_roadmap_text())
 
     assert execution[0] == APPROVED_EXECUTION[0]
     assert all(state != 'ACTIVE' for _, state, _ in execution)
@@ -771,7 +772,7 @@ def test_revision_history_records_the_version_5_16_entry():
     text = _roadmap_text()
     rows = [
         line for line in text.splitlines()
-        if line.startswith(f'| {EXPECTED_VERSION} | {EXPECTED_EFFECTIVE_DATE} |')
+        if line.startswith('| 5.16 | September 4, 2026 |')
     ]
     assert len(rows) == 1, 'exactly one Version 5.16 revision-history row'
     entry = rows[0]

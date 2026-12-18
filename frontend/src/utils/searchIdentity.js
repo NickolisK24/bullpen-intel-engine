@@ -29,7 +29,7 @@ export function searchIdentity(pathname, search = '') {
     const id = pathname.slice('/pitcher/'.length)
     const name = pitchers.get(id)
     if (!name) return null
-    return { path: pathname, file: 'pitcher-' + id, title: name + ' Pitching Research | BaseballOS',
+    return { name, path: pathname, file: 'pitcher-' + id, title: name + ' Pitching Research | BaseballOS',
       description: 'Explore ' + name + '’s recorded pitching appearances, workload and dated relief evidence in BaseballOS.' }
   }
   return null
