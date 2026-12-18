@@ -54,3 +54,23 @@ node frontend/scripts/audit-public-seo.mjs https://baseballos.app > seo-audit.js
 ```
 
 The crawler returns nonzero for failed criteria. It checks sitemap rows and negative controls only; a full certification also needs independent eligible-inventory equality, built/served page parity, structured-data validation, mobile browser tests and preserved evidence-link workflows. It is intentionally not a complete certification runner.
+
+## Candidate test result and exact comparison
+
+- Local candidate content tree: `d2e803d73f243212ab1f8bee5d66a7c8d853d2af` (matches the first remote candidate commit `ecdc51cf2dc7c7d3574c8326d277aa531bc1b534`).
+- Full existing frontend Node suite: **1,343 passed, zero failed**. Vite production build passed (7.79s); existing main bundle size warning 793.85 kB minified / 221.64 kB gzip. This is not browser performance or CWV evidence.
+- Targeted crawler and metadata contract suite: 16 passed, including 5 new tests.
+- Live production Vercel deployment independently resolved by hostname: `dpl_EgdBD6JWAF3vanBBgpKLDD25r9zE`. No production promotion was performed. The Vercel deployment response did not expose a Git SHA.
+- Chromium install retry was blocked at the Playwright CDN. No mobile/browser test pass is claimed.
+
+| Check | Baseline | Candidate source/test behavior (not deployed) |
+|---|---|---|
+| Pitcher 716 rendered title | Generic MLB Reliever Detail | Fernando Cruz Pitching Research |
+| Invalid pitcher identity | Numeric URL self-canonicalized by client | Client withholds canonical unless ID/name/MLB ID match API |
+| SEA archive rendered title | Generic MLB Bullpen History | Seattle Mariners Bullpen History & Research |
+| Archive unsupported year | Generic self-canonical | noindex, no canonical |
+| Twitter metadata on SPA navigation | Not updated by RouteMetadata | Synchronized title and description |
+| Sitemap/initial HTML/HTTP status | Reproduced deficiencies | Unchanged; not certified |
+| Production | Existing deployment | Unchanged |
+
+A full after-release comparison is impossible until the complete remediation is staged and certified. Do not merge this branch yet.
