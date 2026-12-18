@@ -1,4 +1,6 @@
 import { defineConfig } from 'vite'
+import { buildSearchPages } from './scripts/build-search-pages.mjs'
+import { prerenderPublic } from './scripts/prerender-public.mjs'
 import react from '@vitejs/plugin-react'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -18,7 +20,14 @@ export default defineConfig(async ({ command }) => {
     await writeRouteEntryPages()
   }
   return {
-    plugins: [react()],
+    plugins: [react(), {
+      name: 'prerender-public-layout',
+      apply: 'build',
+      async writeBundle(options) {
+        await prerenderPublic(root, options.dir)
+        await buildSearchPages(root, options.dir)
+      },
+    }],
     ssr: { resolve: { externalConditions: ['node', 'module-sync'] } },
     build: {
       rollupOptions: {

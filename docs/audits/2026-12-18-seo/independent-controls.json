@@ -1,0 +1,44 @@
+[
+  {
+    "route": "/pitcher/716",
+    "status": 200,
+    "sha256": "7d49e73dd073314888f95543bc423018323cf7d53302cb5f05941b28a19dddb3",
+    "bytes": 1821
+  },
+  {
+    "route": "/pitcher/999999999",
+    "status": 200,
+    "sha256": "7d49e73dd073314888f95543bc423018323cf7d53302cb5f05941b28a19dddb3",
+    "bytes": 1821
+  },
+  {
+    "route": "/pitcher/716?tab=workload&workThrough=2026-08-25",
+    "status": 200,
+    "sha256": "7d49e73dd073314888f95543bc423018323cf7d53302cb5f05941b28a19dddb3",
+    "bytes": 1821
+  },
+  {
+    "route": "/history/team/SEA",
+    "status": 200,
+    "sha256": "3665087c3649a2f7a68c69bd94a6d71582e0f818b7dd174745c03854f766acfe",
+    "bytes": 1812
+  },
+  {
+    "route": "/history/team/SEA?season=2099",
+    "status": 200,
+    "sha256": "3665087c3649a2f7a68c69bd94a6d71582e0f818b7dd174745c03854f766acfe",
+    "bytes": 1812
+  },
+  {
+    "route": "/signin",
+    "status": 200,
+    "sha256": "2bf2b7eea15d0b0bfa4458dae5eca45293c0efd0ba0dfa96ef0a6d1df2698f79",
+    "bytes": 1632
+  },
+  {
+    "route": "/robots.txt",
+    "status": 200,
+    "sha256": "2037136cab1f87f4e5ab27bc5ffe1355a8c1ffcee4e7dd8ad4d6575da5edea98",
+    "bytes": 162
+  }
+]

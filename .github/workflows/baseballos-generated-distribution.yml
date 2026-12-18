@@ -166,6 +166,10 @@ jobs:
         working-directory: frontend
         run: npm ci --no-audit --no-fund
 
+      - name: Refresh search discovery from qualified research and delivered Team Board publications
+        working-directory: frontend
+        run: node scripts/refresh-search-inventory.mjs
+
       - name: Run frontend tests
         id: frontend-tests
         working-directory: frontend
@@ -206,15 +210,16 @@ jobs:
           diff -u "$GENERATED_EVIDENCE_DIR/share-digest.json" "$GENERATED_EVIDENCE_DIR/share-digest-postbuild.json"
 
           git add -- frontend/public/team frontend/public/share frontend/public/404.html
+          git add -- frontend/research/search-inventory.json frontend/src/generated/search-identities.json frontend/public/sitemap.xml
           if git diff --cached --quiet; then
             echo "No generated distribution changes to publish."
             echo "publish=false" >> "$GITHUB_OUTPUT"
             echo "staged_count=0" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          unexpected="$(git diff --cached --name-only | grep -Ev '^frontend/public/(team|share)/|^frontend/public/404\.html$' || true)"
+          unexpected="$(git diff --cached --name-only | grep -Ev '^frontend/public/(team|share)/|^frontend/public/404\.html$|^frontend/(research/search-inventory\.json|src/generated/search-identities\.json|public/sitemap\.xml)$' || true)"
           if [ -n "$unexpected" ]; then
-            echo "::error title=Generated Distribution::Refusing paths outside frontend/public/team/**, frontend/public/share/**, and frontend/public/404.html."
+            echo "::error title=Generated Distribution::Refusing paths outside the generated publication and search inventory."
             echo "$unexpected"
             exit 1
           fi

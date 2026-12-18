@@ -155,6 +155,7 @@ export default function Bullpen() {
   useEvidenceHashNavigation(viewMode)
 
   useEffect(() => {
+    if (!location.search && !location.hash) return
     const resolvedState = { ...urlState }
     if (teamsReady) {
       if (urlState.view === BULLPEN_VIEWS.COMPARE) {

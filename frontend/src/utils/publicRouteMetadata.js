@@ -1,3 +1,4 @@
+import { searchIdentity, archiveSeasonSupported, duplicateParameters } from './searchIdentity.js'
 export const PUBLIC_ORIGIN = 'https://baseballos.app'
 export const PUBLIC_TEAM_ABBREVIATIONS = Object.freeze([
   'ATH', 'ATL', 'AZ', 'BAL', 'BOS', 'CHC', 'CIN', 'CLE', 'COL', 'CWS',
@@ -22,7 +23,7 @@ export const ROUTE_ENTRY_METADATA = Object.freeze([
     path: '/bullpen',
     title: 'MLB Team Bullpens | BaseballOS',
     description: 'Open an MLB Team Board, compare two bullpens, or find a reliever from the BaseballOS bullpen workspace.',
-    canonical: null,
+    canonical: '/bullpen',
   },
   {
     key: 'search',
@@ -157,9 +158,17 @@ export function metadataForLocation(pathname = '/', search = '') {
     }
   }
 
+  const params = new URLSearchParams(search)
+  const identity = searchIdentity(pathname, search)
+  if (identity && archiveSeasonSupportedForPath(pathname, params)) {
+    return { ...identity, canonicalUrl: canonicalUrl(identity.path),
+      ...(duplicateParameters(params) ? { robots: 'noindex,follow' } : {}) }
+  }
   if (pathname === '/bullpen') {
     const entry = BY_PATH.get('/bullpen')
-    return { ...entry, canonicalUrl: canonicalUrl(canonicalBullpenPath(search)) }
+    const filtered = [...params.keys()].some(key => BULLPEN_IDENTITY_KEYS.includes(key) &&
+      !(key === 'view' && params.get(key) === 'board'))
+    return { ...entry, canonicalUrl: canonicalUrl('/bullpen'), ...(filtered ? { robots: 'noindex,follow' } : {}) }
   }
 
   const fixed = BY_PATH.get(pathname)
@@ -181,43 +190,18 @@ export function metadataForLocation(pathname = '/', search = '') {
   ].find(([pattern]) => pattern.test(pathname))
   if (dynamic) {
     const entry = BY_PATH.get(dynamic[1])
-    return { ...entry, canonicalUrl: dynamic[1] === '/pitcher/:id' ? null : canonicalUrl(pathname) }
+    return { ...entry, canonicalUrl: null, robots: 'noindex,follow' }
   }
 
   const historyMatch = pathname.match(/^\/history\/team\/([A-Z0-9-]+)$/)
   if (historyMatch && PUBLIC_TEAM_ABBREVIATIONS.includes(historyMatch[1])) {
     const entry = BY_PATH.get('/history/team/:abbr')
-    const seasons = new URLSearchParams(search).getAll('season')
-    const unsupported = seasons.length && (seasons.length !== 1 || seasons[0] !== '2026')
-    return { ...entry, canonicalUrl: null, ...(unsupported ? { robots: 'noindex,nofollow' } : {}) }
+    return { ...entry, canonicalUrl: null, robots: 'noindex,follow' }
   }
 
   return null
 }
 
-// Dynamic identity is not inferred from a syntactically valid URL. These
-// projections only use identity fields the existing public reader supplies.
-export function metadataForVerifiedPitcher(pathname, pitcher) {
-  const id = pathname.match(/^\/pitcher\/([1-9]\d*)$/)?.[1]
-  const name = typeof pitcher?.full_name === 'string' ? pitcher.full_name.trim() : ''
-  if (!id || String(pitcher?.id) !== id || !name || !Number.isSafeInteger(pitcher?.mlb_id) || pitcher.mlb_id <= 0) return null
-  return {
-    title: `${name} Pitching Research | BaseballOS`,
-    description: `Explore ${name}'s recorded pitching workload, deployment, performance, and available historical evidence in BaseballOS.`,
-    canonicalUrl: canonicalUrl(pathname),
-  }
-}
-
-export function metadataForVerifiedTeamHistory(pathname, search, payload) {
-  const abbr = pathname.match(/^\/history\/team\/([A-Z0-9-]+)$/)?.[1]
-  const name = typeof payload?.team?.team_name === 'string' ? payload.team.team_name.trim() : ''
-  const seasons = new URLSearchParams(search).getAll('season')
-  if (!PUBLIC_TEAM_ABBREVIATIONS.includes(abbr) || payload?.contract !== 'team_archive_v1'
-      || payload.season !== 2026 || payload.team?.team_abbreviation !== abbr || !name
-      || (seasons.length && (seasons.length !== 1 || seasons[0] !== '2026'))) return null
-  return {
-    title: `${name} Bullpen History & Research | BaseballOS`,
-    description: `Explore the ${name}' 2026 bullpen archive, retained publications, game context and pitcher research. Coverage varies by date.`,
-    canonicalUrl: canonicalUrl(pathname),
-  }
+function archiveSeasonSupportedForPath(pathname, params) {
+  return !pathname.startsWith('/history/team/') || archiveSeasonSupported(params)
 }

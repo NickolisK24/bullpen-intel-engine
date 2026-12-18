@@ -21,17 +21,35 @@ test('valid initial page passes crawler checks; sitemap rejects duplicates and f
   assert.throws(()=>parseSitemap('<urlset><loc>https://example.com/</loc></urlset>'))
 })
 
-import {metadataForLocation,metadataForVerifiedPitcher,metadataForVerifiedTeamHistory} from '../src/utils/publicRouteMetadata.js'
-test('unverified numeric identity cannot declare its own canonical', () => {
+import {metadataForLocation} from '../src/utils/publicRouteMetadata.js'
+import {qualifyPitcher} from '../scripts/collect-search-inventory.mjs'
+import {researchRequest} from '../middleware.js'
+
+test('thin, unknown and temporarily unavailable identities stay distinct at HTTP entry', async () => {
+  const request = new Request(origin + '/pitcher/999999999')
   assert.equal(metadataForLocation('/pitcher/999999999').canonicalUrl,null)
-  assert.equal(metadataForVerifiedPitcher('/pitcher/12',{id:13,mlb_id:10,full_name:'Wrong identity'}),null)
-  assert.equal(metadataForVerifiedPitcher('/pitcher/12',{id:12,mlb_id:10,full_name:'Verified Name'}).canonicalUrl, origin+'/pitcher/12')
-  assert.equal(metadataForVerifiedPitcher('/pitcher/12',{id:12,mlb_id:10,full_name:'Verified Name'}).title,'Verified Name Pitching Research | BaseballOS')
+  for (const [status,expected] of [[404,404],[429,503],[500,503]]) {
+    const result = await researchRequest(request,async () => new Response('',{status}))
+    assert.equal(result.status,expected)
+    assert.match(result.headers.get('x-robots-tag'),/noindex/)
+  }
+  const thin = await researchRequest(request,async () => Response.json({pitcher:{id:999999999,mlb_id:42,full_name:'Example'}}))
+  assert.match(thin.headers.get('x-robots-tag'),/noindex/)
+  assert.equal(thin.status,200)
 })
-test('history requires represented team identity and supported season', () => {
-  const payload={contract:'team_archive_v1',season:2026,team:{team_abbreviation:'SEA',team_name:'Seattle Mariners'}}
-  assert.equal(metadataForVerifiedTeamHistory('/history/team/SEA','?view=games',payload).canonicalUrl,origin+'/history/team/SEA')
-  assert.equal(metadataForVerifiedTeamHistory('/history/team/BOS','',payload),null)
-  assert.equal(metadataForVerifiedTeamHistory('/history/team/SEA','?season=2025',payload),null)
-  assert.match(metadataForLocation('/history/team/SEA','?season=2025').robots,/noindex/)
+test('archive season controls respect the historical games workflow', async () => {
+  for (const query of ['season=2099','season=2026&season=2026','season=2025']) {
+    assert.equal((await researchRequest(new Request(origin+'/history/team/SEA?'+query))).status,404)
+  }
+  assert.equal(metadataForLocation('/history/team/SEA','?view=games&season=2025').canonicalUrl,origin+'/history/team/SEA')
+})
+test('pitcher evidence requires multiple resolved and verified relief dates', () => {
+  const person = {id:12,name:'Example'}, clubs = new Map([[100,'SEA']])
+  const row = {pitcher_id:12,role:'relief',attribution:'resolved',finality:'final',processing_confirmed:true,
+    game_date:'2026-08-01',source_revision:'a'.repeat(64),game_pk:1,team_id:100}
+  const ledger = {contract:'recorded_appearances_v1',pitcher:{id:12,mlb_id:20},filters:{season:2026,scope:'relief'},appearances:[row]}
+  assert.equal(qualifyPitcher(person,ledger,clubs),null)
+  assert.equal(qualifyPitcher(person,{refused:'official_source_refused'},clubs),null)
+  assert.equal(qualifyPitcher(person,{...ledger,appearances:[row,{...row,game_date:'2026-08-02',game_pk:2}]},clubs).id,12)
+  assert.throws(()=>qualifyPitcher({id:13},ledger,clubs),/mismatch/)
 })

@@ -70,13 +70,13 @@ export function AppRoutes() {
   )
 }
 
-export default function App() {
+export function ApplicationLayout() {
   useEffect(() => {
     cleanupLaunchPreferredTeamStorage()
   }, [])
 
   return (
-    <BrowserRouter>
+    <>
       <TrafficRouteObserver />
       <RouteMetadata />
       <RouteAccessibility />
@@ -93,6 +93,10 @@ export default function App() {
           <Footer />
         </main>
       </div>
-    </BrowserRouter>
+    </>
   )
+}
+
+export default function App() {
+  return <BrowserRouter><ApplicationLayout /></BrowserRouter>
 }

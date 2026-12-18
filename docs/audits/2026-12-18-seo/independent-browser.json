@@ -1,0 +1,98 @@
+[
+  {
+    "width": 390,
+    "path": "/team/SEA",
+    "href": "https://baseballos.app/bullpen?view=board&team=SEA&source=share",
+    "title": "MLB Team Bullpens | BaseballOS",
+    "canonical": "https://baseballos.app/bullpen?view=board&team=SEA",
+    "h1": "Team Board",
+    "links": 69,
+    "structured": 0,
+    "cls": 0.2854670934256055,
+    "lcp": 948
+  },
+  {
+    "width": 390,
+    "path": "/pitcher/716?tab=workload&workThrough=2026-08-25",
+    "href": "https://baseballos.app/pitcher/716?tab=workload&workThrough=2026-08-25",
+    "title": "MLB Reliever Detail | BaseballOS",
+    "canonical": "https://baseballos.app/pitcher/716",
+    "h1": "Fernando Cruz",
+    "links": 20,
+    "structured": 0,
+    "cls": 0.22169204152249133,
+    "lcp": 220
+  },
+  {
+    "width": 390,
+    "path": "/history/team/SEA",
+    "href": "https://baseballos.app/history/team/SEA",
+    "title": "MLB Bullpen History | BaseballOS",
+    "canonical": "https://baseballos.app/history/team/SEA",
+    "h1": "Seattle Mariners\nTeam State History",
+    "links": 20,
+    "structured": 0,
+    "cls": 0.38118853695324284,
+    "lcp": 328
+  },
+  {
+    "width": 390,
+    "path": "/methodology",
+    "href": "https://baseballos.app/methodology",
+    "title": "BaseballOS Methodology",
+    "canonical": "https://baseballos.app/methodology",
+    "h1": "How BaseballOS reads a bullpen",
+    "links": 28,
+    "structured": 0,
+    "cls": 0,
+    "lcp": 276
+  },
+  {
+    "width": 1440,
+    "path": "/team/SEA",
+    "href": "https://baseballos.app/bullpen?view=board&team=SEA&source=share",
+    "title": "MLB Team Bullpens | BaseballOS",
+    "canonical": "https://baseballos.app/bullpen?view=board&team=SEA",
+    "h1": "Team Board",
+    "links": 69,
+    "structured": 0,
+    "cls": 0.5550828826217263,
+    "lcp": 548
+  },
+  {
+    "width": 1440,
+    "path": "/pitcher/716?tab=workload&workThrough=2026-08-25",
+    "href": "https://baseballos.app/pitcher/716?tab=workload&workThrough=2026-08-25",
+    "title": "MLB Reliever Detail | BaseballOS",
+    "canonical": "https://baseballos.app/pitcher/716",
+    "h1": "Fernando Cruz",
+    "links": 20,
+    "structured": 0,
+    "cls": 0.12680151133152914,
+    "lcp": 276
+  },
+  {
+    "width": 1440,
+    "path": "/history/team/SEA",
+    "href": "https://baseballos.app/history/team/SEA",
+    "title": "MLB Bullpen History | BaseballOS",
+    "canonical": "https://baseballos.app/history/team/SEA",
+    "h1": "Seattle Mariners\nTeam State History",
+    "links": 20,
+    "structured": 0,
+    "cls": 0.4941407419109137,
+    "lcp": 568
+  },
+  {
+    "width": 1440,
+    "path": "/methodology",
+    "href": "https://baseballos.app/methodology",
+    "title": "BaseballOS Methodology",
+    "canonical": "https://baseballos.app/methodology",
+    "h1": "How BaseballOS reads a bullpen",
+    "links": 28,
+    "structured": 0,
+    "cls": 0,
+    "lcp": 228
+  }
+]

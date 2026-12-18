@@ -1,5 +1,3 @@
-import { applyRouteMetadata } from '../RouteMetadata'
-import { metadataForVerifiedTeamHistory } from '../../utils/publicRouteMetadata'
 import { useEffect, Fragment, useRef, useState } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { readPublicTeamState } from '../../adapters/publicTeamState'
@@ -312,7 +310,7 @@ function Trends({ team, data, selected, change }) {
 
 export default function TeamArchive({ team, Details, Badge }) {
   const [url, setURL] = useSearchParams()
-  const { hash, pathname, search } = useLocation()
+  const { hash } = useLocation()
   const top = useRef(null)
   const query = new URLSearchParams({ season: '2026' })
   fields.forEach((k) => url.getAll(k).forEach((v) => query.append(k, v)))
@@ -335,10 +333,6 @@ export default function TeamArchive({ team, Details, Badge }) {
     [team, key],
   )
   const data = result.data?.key === key && !result.error ? result.data.payload : null
-  useEffect(() => {
-    const metadata = metadataForVerifiedTeamHistory(pathname, search, data)
-    if (metadata) applyRouteMetadata(metadata)
-  }, [pathname, search, data])
   const name = result.data?.payload.team.team_name || team
   const c = data?.coverage
   const publications = ['timeline', 'editions'].includes(view)

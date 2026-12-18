@@ -1112,6 +1112,10 @@ jobs:
         working-directory: frontend
         run: npm ci --no-audit --no-fund
 
+      - name: Refresh search discovery from qualified research and delivered Team Board publications
+        working-directory: frontend
+        run: node scripts/refresh-search-inventory.mjs
+
       - name: Run frontend tests
         id: frontend-tests
         working-directory: frontend
@@ -1182,6 +1186,7 @@ jobs:
           # (write_team_story_pages only emits team/**), so including it only
           # widened the commit's blast radius.
           git add -- frontend/public/team frontend/public/share frontend/public/404.html
+          git add -- frontend/research/search-inventory.json frontend/src/generated/search-identities.json frontend/public/sitemap.xml
 
           # Staged-diff detection, not worktree-diff detection. `git diff` is
           # blind to untracked files, so a newly generated page — a relocated
@@ -1194,7 +1199,7 @@ jobs:
             exit 0
           fi
 
-          unexpected="$(git diff --cached --name-only | grep -Ev '^frontend/public/(team|share)/|^frontend/public/404\.html$' || true)"
+          unexpected="$(git diff --cached --name-only | grep -Ev '^frontend/public/(team|share)/|^frontend/public/404\.html$|^frontend/(research/search-inventory\.json|src/generated/search-identities\.json|public/sitemap\.xml)$' || true)"
           if [ -n "$unexpected" ]; then
             echo "::error title=Generated Preview Publication::Refusing to publish: paths outside the generated delivery scope are staged:"
             echo "$unexpected"

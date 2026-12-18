@@ -1,3 +1,4 @@
+import searchIdentities from '../src/generated/search-identities.json' with { type: 'json' }
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
 import test from 'node:test'
@@ -47,15 +48,12 @@ test('crawler-critical resources are real static assets', () => {
     '/', '/dashboard', '/bullpen', '/search', '/stories', '/how-to-read',
     '/methodology', '/trust', '/about',
   ]
-  assert.equal(locations.length, stablePaths.length + PUBLIC_TEAM_ABBREVIATIONS.length)
-  assert.deepEqual(
-    locations.slice(0, stablePaths.length),
-    stablePaths.map(path => `${PUBLIC_ORIGIN}${path}`),
-  )
-  assert.deepEqual(
-    locations.slice(stablePaths.length),
-    PUBLIC_TEAM_ABBREVIATIONS.map(abbr => `${PUBLIC_ORIGIN}/team/${abbr}`),
-  )
+  const entityPaths = searchIdentities.teams.flatMap(team => [
+    ...(team.board ? ['/bullpen?view=board&team=' + team.abbr] : []),
+    '/history/team/' + team.abbr,
+  ]).concat(searchIdentities.pitchers.map(([id]) => '/pitcher/' + id))
+  assert.deepEqual(locations.map(url => url.replaceAll('&amp;', '&')),
+    [...stablePaths,...entityPaths].map(path => PUBLIC_ORIGIN + path))
   assert.doesNotMatch(sitemap, /\/admin\/|\/internal\/|\/auth\/verify|\/share\//)
   assert.doesNotMatch(sitemap, /<lastmod>/)
 
@@ -108,7 +106,7 @@ test('important static route entries identify themselves without mutable basebal
   }
 
   const bullpen = renderRouteEntryHtml(byKey.get('bullpen'))
-  assert.doesNotMatch(bullpen, /rel="canonical"|property="og:url"/)
+  assert.match(bullpen, /rel="canonical" href="https:\/\/baseballos\.app\/bullpen"/)
   assert.doesNotMatch(bullpen, /Fresh|Stretched|Vulnerable|Clean Option|Unavailable/)
 })
 
@@ -166,7 +164,7 @@ test('query-bearing Team Board identity is canonicalized without tracking parame
   )
   assert.equal(
     metadataForLocation('/bullpen', search)?.canonicalUrl,
-    `${PUBLIC_ORIGIN}/bullpen?view=compare&team=BOS&team_a=BOS&team_b=NYY`,
+    `${PUBLIC_ORIGIN}/bullpen`,
   )
 })
 

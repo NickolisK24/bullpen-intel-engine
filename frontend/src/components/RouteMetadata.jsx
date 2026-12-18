@@ -28,6 +28,12 @@ function setCanonical(url) {
 
 export function applyRouteMetadata(metadata) {
   if (metadata?.externallyManaged) return
+  const schema = document.head.querySelector('[data-route-schema]')
+  if (schema) {
+    if (!metadata?.canonicalUrl || metadata.robots?.includes('noindex')) schema.remove()
+    else schema.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage',
+      url: metadata.canonicalUrl, name: metadata.title })
+  }
   if (!metadata) {
     document.title = 'Page not found · BaseballOS'
     setCanonical(null)
