@@ -155,8 +155,11 @@ try {
   ]
   for (const [path,status,robots] of cases) {
     const res = await get(path), head = extract(await res.text())
-    const pass = res.status === status && (!robots || /noindex/i.test(head.robots+' '+res.headers.get('x-robots-tag')))
-    controls.push({path,status:res.status,location:res.headers.get('location'),pass})
+    const header = res.headers.get('x-robots-tag')
+    const previewDefault = new URL(origin).hostname.endsWith('.vercel.app') && header === 'noindex'
+    const applicationNoindex = /noindex/i.test(head.robots || '') || (!previewDefault && /noindex/i.test(header || ''))
+    const pass = res.status === status && (!robots || applicationNoindex)
+    controls.push({path,status:res.status,location:res.headers.get('location'),metaRobots:head.robots,headerRobots:header,pass})
   }
 } finally { await browser.close() }
 const pass = !findings.length && rows.length === expected.size && rows.every(r=>!r.errors.length) && controls.every(c=>c.pass)

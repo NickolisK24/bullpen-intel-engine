@@ -29,6 +29,7 @@ export async function researchRequest(request, read = fetch) {
     const internal = new URL('/search-entry/' + entity.file + '.html', url)
     return rewrite(internal, duplicateParameters(searchParams) ? {headers:hidden} : {})
   }
+  if (pathname.startsWith('/history/team/')) return next({headers:hidden})
   if (pathname === '/bullpen' && (searchParams.has('team') || (searchParams.has('view') && searchParams.get('view') !== 'board'))) return next({headers:hidden})
   if (!pathname.startsWith('/pitcher/')) return next()
   const id = pathname.slice(9)

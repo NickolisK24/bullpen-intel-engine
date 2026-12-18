@@ -27,9 +27,23 @@ try {
         })
         await page.addInitScript(() => {
           window.lab={lcp:null,cls:0}
+          const observeReady = () => {
+            if (!window.lab.identityPaint && document.querySelector('h1')?.textContent.trim()==='Fernando Cruz' &&
+              document.querySelector('h1').getBoundingClientRect().height>1) {
+              requestAnimationFrame(()=>{window.lab.identityPaint ??= performance.now()})
+            }
+            if (!window.lab.profileReady && document.querySelector('[role="tab"][aria-selected="true"]')) {
+              requestAnimationFrame(()=>{window.lab.profileReady ??= performance.now()})
+            }
+          }
+          new MutationObserver(observeReady).observe(document,{childList:true,subtree:true})
           let first=0,last=0,total=0
           new PerformanceObserver(list => {
-            for (const e of list.getEntries()) window.lab.lcp=e.startTime
+            for (const e of list.getEntries()) {
+              window.lab.lcp=e.startTime
+              window.lab.lcpElement=e.element?.tagName
+              window.lab.lcpText=e.element?.textContent?.trim().slice(0,100)
+            }
           }).observe({type:'largest-contentful-paint',buffered:true})
           new PerformanceObserver(list=>{
             for(const e of list.getEntries()) {
@@ -42,7 +56,7 @@ try {
         const row={repetition,width,path,errors}
         try {
           let landing = site + path
-          if (path.startsWith('/team/') && host !== site) {
+          if (path.startsWith('/team/') && host !== site && !process.env.SEO_INCUMBENT) {
             const handoff = await fetch(new URL(path,host),{redirect:'manual',headers:{cookie:process.env.SEO_PREVIEW_COOKIE}})
             if (handoff.status !== 308) throw new Error('Team handoff HTTP ' + handoff.status)
             const next = new URL(handoff.headers.get('location'),host)

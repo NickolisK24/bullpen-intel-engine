@@ -20,7 +20,9 @@ export function searchIdentity(pathname, search = '') {
   }
   if (pathname.startsWith('/history/team/')) {
     const team = teams.get(pathname.slice('/history/team/'.length))
-    if (!team) return null
+    // The retained publication evidence belongs to the 2026 archive. Earlier
+    // game selections use the existing season-neutral research entry.
+    if (!team || (params.has('season') && params.get('season') !== '2026')) return null
     return { path: pathname, file: 'archive-' + team.abbr,
       title: team.name + ' Bullpen History & Research | BaseballOS',
       description: 'Explore the ' + team.name + ' 2026 bullpen archive, dated publications and pitcher research. Coverage varies by date.' }

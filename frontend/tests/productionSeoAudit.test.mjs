@@ -42,8 +42,12 @@ test('archive season controls respect the historical games workflow', async () =
   for (const query of ['season=2099','season=2026&season=2026','season=2025&view=editions']) {
     assert.equal((await researchRequest(new Request(origin+'/history/team/SEA?'+query))).status,404)
   }
-  assert.equal((await researchRequest(new Request(origin+'/history/team/SEA?season=2025'))).status,200)
-  assert.equal(metadataForLocation('/history/team/SEA','?view=games&season=2025').canonicalUrl,origin+'/history/team/SEA')
+  const previous = await researchRequest(new Request(origin+'/history/team/SEA?season=2025'))
+  assert.equal(previous.status,200)
+  assert.match(previous.headers.get('x-robots-tag'),/noindex/)
+  const meta = metadataForLocation('/history/team/SEA','?view=games&season=2025')
+  assert.equal(meta.canonicalUrl,null)
+  assert.doesNotMatch(meta.description,/2026/)
 })
 test('pitcher evidence requires multiple resolved and verified relief dates', () => {
   const person = {id:12,name:'Example'}, clubs = new Map([[100,'SEA']])
