@@ -1,0 +1,20 @@
+{
+  "uniqueRetainedGameLinks": 985,
+  "sample": [
+    {
+      "path": "https://www.mlb.com/gameday/823976",
+      "status": 200,
+      "resolved": "https://www.mlb.com/gameday/twins-vs-angels/2026/09/19/823976"
+    },
+    {
+      "path": "https://www.mlb.com/gameday/823343",
+      "status": 200,
+      "resolved": "https://www.mlb.com/gameday/tigers-vs-pirates/2026/08/17/823343"
+    },
+    {
+      "path": "https://www.mlb.com/gameday/823543",
+      "status": 200,
+      "resolved": "https://www.mlb.com/gameday/rays-vs-yankees/2026/09/22/823543"
+    }
+  ]
+}

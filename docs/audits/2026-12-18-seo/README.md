@@ -1,3 +1,7 @@
+# BaseballOS technical SEO certification
+
+See the [independent release decision and reproduction instructions](CERTIFICATION.md). The historical handoff below records the preliminary candidate.
+
 # Technical SEO — initial audit and incomplete candidate
 
 **Verdict: NO-GO.** 2026-12-18. Production was not changed. Application baseline checked out at `fd6b61b4716314ea791393f06a8a33f121a9d195`. This branch is not a release candidate. It contains an independent regression crawler and a narrow rendered-metadata correction, not the complete SEO foundation.

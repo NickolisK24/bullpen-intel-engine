@@ -1,0 +1,12 @@
+{
+  "speedInsights": {
+    "enabledAt": 1783783388666,
+    "disabledAt": 1789516800000,
+    "hasData": false
+  },
+  "pageSpeedAPI": {
+    "status": 429,
+    "reason": "rateLimitExceeded"
+  },
+  "fieldINP": null
+}

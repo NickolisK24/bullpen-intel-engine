@@ -1,0 +1,24 @@
+{
+  "integratedFrontend": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76",
+  "privateVerification": "839a2d0248f8e3d774e8cb2b0d33c4af90bfca92",
+  "publicImplementation": "4b48ad492b0a6f22cb34296f26f2cd9e468dddff",
+  "frontend": {
+    "command": "npm test",
+    "tests": 1350,
+    "result": "\u2139 pass 1350",
+    "failures": "\u2139 fail 0"
+  },
+  "browser": {
+    "command": "CI=1 npm run test:browser -- --retries=0",
+    "result": "147 passed (4.0m)"
+  },
+  "privateReaderPostgres16": {
+    "result": "156 passed in 134.22s (0:02:14)"
+  },
+  "privateDistribution": {
+    "result": "6 passed in 1.20s"
+  },
+  "documentGovernance": {
+    "result": "85 passed in 1.75s"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "deployment": "dpl_328YC4or5MNPBLxDWUh5MJQ3FtcA",
+  "origin": "https://baseballos-36jd3xc3e-nickolisk24s-projects.vercel.app",
+  "readyState": "READY",
+  "source": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76",
+  "tests": 1350,
+  "passed": 1350,
+  "failed": 0,
+  "logEvidence": [
+    "2026-12-18T22:24:54.069Z  \u2139 tests 1350",
+    "2026-12-18T22:24:54.069Z  \u2139 pass 1350",
+    "2026-12-18T22:24:54.069Z  \u2139 fail 0",
+    "2026-12-18T22:25:10.790Z  Build Completed in /vercel/output [3m]"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "deployment": "dpl_6VhcmrFaRjCghr1cJaDjBJpyQB18",
+  "results": [
+    {
+      "path": "/pitcher/42",
+      "status": 200,
+      "expected": 200,
+      "retryAfter": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/pitcher/19000000",
+      "status": 503,
+      "expected": 503,
+      "retryAfter": "60",
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/pitcher/999999999",
+      "status": 503,
+      "expected": 503,
+      "retryAfter": "60",
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/pitcher/716",
+      "status": 200,
+      "expected": 200,
+      "retryAfter": null,
+      "robots": "noindex",
+      "passed": true
+    },
+    {
+      "path": "/pitcher/abc",
+      "status": 404,
+      "expected": 404,
+      "retryAfter": null,
+      "robots": "noindex, follow",
+      "passed": true
+    }
+  ]
+}

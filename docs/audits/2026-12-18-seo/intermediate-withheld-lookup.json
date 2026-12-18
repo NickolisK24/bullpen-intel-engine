@@ -1,0 +1,657 @@
+{
+  "origin": "https://baseballos-edktujp7j-nickolisk24s-projects.vercel.app",
+  "passed": false,
+  "excluded": [
+    {
+      "path": "/pitcher/42",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/55",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/57",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/72",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/82",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/87",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/88",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/89",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/101",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/104",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/123",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/147",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/181",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/182",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/212",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/246",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/257",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/273",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/290",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/348",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/377",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/391",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/436",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/506",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/516",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/517",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/534",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/553",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/583",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/596",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/612",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/614",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/639",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/648",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/675",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/685",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/689",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/690",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/693",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/713",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/737",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/750",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/765",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/766",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/768",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/772",
+      "status": 503,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": false
+    },
+    {
+      "path": "/pitcher/800",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/876",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/951",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/954",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/956",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/957",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/958",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/966",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/970",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/972",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/984",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/985",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/988",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/989",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/991",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/992",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/993",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/996",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/997",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/999",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1002",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1004",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1021",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1022",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1024",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1025",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1026",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1027",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1033",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1037",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1039",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1040",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1044",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1046",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1053",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1058",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1060",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1066",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1067",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1071",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1078",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1079",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1082",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1083",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1085",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1091",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1130",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    }
+  ]
+}
