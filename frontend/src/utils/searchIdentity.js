@@ -3,6 +3,8 @@ import identities from '../generated/search-identities.json' with { type: 'json'
 const teams = new Map(identities.teams.map(team => [team.abbr, team]))
 const teamIds = new Map(identities.teams.map(team => [String(team.id), team]))
 const pitchers = new Map(identities.pitchers.map(([id,name]) => [String(id), name]))
+const withheld = new Set((identities.withheld || []).map(String))
+export function verifiedWithheldPitcher(id) { return withheld.has(id) }
 export const storyEdition = identities.stories
 export const site = 'https://baseballos.app'
 

@@ -1,6 +1,6 @@
 import { PUBLIC_TEAM_ABBREVIATIONS } from './src/utils/publicRouteMetadata.js'
 import { next, rewrite } from '@vercel/edge'
-import { searchIdentity, archiveSeasonSupported, duplicateParameters } from './src/utils/searchIdentity.js'
+import { searchIdentity, verifiedWithheldPitcher, archiveSeasonSupported, duplicateParameters } from './src/utils/searchIdentity.js'
 
 const hidden = { 'X-Robots-Tag': 'noindex, follow', 'Cache-Control': 'private, no-store' }
 export function errorPage(status) {
@@ -34,20 +34,21 @@ export async function researchRequest(request, read = fetch) {
   if (!pathname.startsWith('/pitcher/')) return next()
   const id = pathname.slice(9)
   if (!/^[1-9]\d*$/.test(id) || Number(id) > 2147483647) return errorPage(404)
+  if (verifiedWithheldPitcher(id)) return next({headers:hidden})
   try {
-    const upstream = await read(new URL('/api/bullpen/fatigue/' + id, process.env.VITE_API_BASE_URL || 'https://baseballos-api.onrender.com'), {
+    // The ledger resolves identity before selecting any appearance. Only its
+    // typed absence is proof of a missing pitcher.
+    const upstream = await read(new URL('/api/bullpen/pitchers/' + id + '/appearances?season=2026&limit=1',
+      process.env.VITE_API_BASE_URL || 'https://baseballos-api.onrender.com'), {
       redirect: 'error', signal: AbortSignal.timeout(8000),
     })
-    if (upstream.status === 404) {
-      // The fatigue API uses a generic Flask 404. Confirm absence through the
-      // independent ledger's typed identity response before making it permanent.
-      const identity = await read(new URL('/api/bullpen/pitchers/' + id + '/appearances?season=2026&limit=1',
-        process.env.VITE_API_BASE_URL || 'https://baseballos-api.onrender.com'), {redirect:'error',signal:AbortSignal.timeout(8000)})
-      return errorPage(identity.status === 404 && (await identity.json()).error === 'pitcher_not_found' ? 404 : 503)
-    }
-    if (!upstream.ok) return errorPage(503)
-    const row = (await upstream.json()).pitcher
-    if (String(row?.id) !== id || !row.full_name || !(row.mlb_id > 0)) return errorPage(503)
+    if (!upstream.ok && upstream.status !== 404 && upstream.status !== 409) return errorPage(503)
+    const payload = await upstream.json()
+    if (upstream.status === 404) return errorPage(payload.error === 'pitcher_not_found' ? 404 : 503)
+    if (upstream.status === 409) return ['official_source_refused','incomplete_appearance_population'].includes(payload.error)
+      ? next({headers:hidden}) : errorPage(503)
+    if (payload.contract !== 'recorded_appearances_v1' || String(payload.pitcher?.id) !== id ||
+      !(payload.pitcher?.mlb_id > 0)) return errorPage(503)
     return next({headers:hidden})
   } catch { return errorPage(503) }
 }

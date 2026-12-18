@@ -28,7 +28,8 @@ export async function compactRegistry(root, inventory) {
     } else if (read('representation') !== 'withheld') throw new Error('Unknown representation ' + abbr)
     teams.push({id,abbr,name,board})
   }
-  return {stories:inventory.stories || null,teams,pitchers:inventory.pitchers.map(({id,name}) => [id,name])}
+  return {stories:inventory.stories || null,teams,pitchers:inventory.pitchers.map(({id,name}) => [id,name]),
+    withheld:inventory.excluded.filter(row=>row.reason==='insufficient_qualified_dated_evidence').map(row=>row.id)}
 }
 
 export function sitemapXml(registry) {

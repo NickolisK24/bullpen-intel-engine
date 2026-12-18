@@ -29,14 +29,17 @@ test('thin, unknown and temporarily unavailable identities stay distinct at HTTP
   const request = new Request(origin + '/pitcher/999999999')
   assert.equal(metadataForLocation('/pitcher/999999999').canonicalUrl,null)
   for (const [status,expected] of [[404,404],[429,503],[500,503]]) {
-    const result = await researchRequest(request,async req => req.pathname.includes('/appearances') ? Response.json({error:'pitcher_not_found'},{status:404}) : new Response('',{status}))
+    const result = await researchRequest(request,async () => status===404 ? Response.json({error:'pitcher_not_found'},{status}) : new Response('',{status}))
     assert.equal(result.status,expected)
     assert.match(result.headers.get('x-robots-tag'),/noindex/)
   }
   assert.equal((await researchRequest(request,async () => new Response('Route unavailable',{status:404}))).status,503)
-  const thin = await researchRequest(request,async () => Response.json({pitcher:{id:999999999,mlb_id:42,full_name:'Example'}}))
+  const thin = await researchRequest(request,async () => Response.json({contract:'recorded_appearances_v1',pitcher:{id:999999999,mlb_id:42}}))
   assert.match(thin.headers.get('x-robots-tag'),/noindex/)
   assert.equal(thin.status,200)
+  const retained = await researchRequest(new Request(origin+'/pitcher/42'),() => assert.fail('unnecessary identity lookup'))
+  assert.equal(retained.status,200)
+  assert.match(retained.headers.get('x-robots-tag'),/noindex/)
 })
 test('archive season controls respect the historical games workflow', async () => {
   for (const query of ['season=2099','season=2026&season=2026','season=2025&view=editions']) {
