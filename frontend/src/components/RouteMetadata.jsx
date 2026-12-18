@@ -26,36 +26,38 @@ function setCanonical(url) {
   if (!existing) document.head.appendChild(link)
 }
 
+export function applyRouteMetadata(metadata) {
+  if (metadata?.externallyManaged) return
+  if (!metadata) {
+    document.title = 'Page not found · BaseballOS'
+    setCanonical(null)
+    upsertMeta('meta[name="robots"]', { name: 'robots', content: 'noindex,nofollow' })
+    document.head.querySelector('meta[property="og:url"]')?.remove()
+    return
+  }
+  document.title = metadata.title
+  upsertMeta('meta[name="description"]', { name: 'description', content: metadata.description })
+  setCanonical(metadata.canonicalUrl)
+  upsertMeta('meta[property="og:title"]', { property: 'og:title', content: metadata.title })
+  upsertMeta('meta[property="og:description"]', { property: 'og:description', content: metadata.description })
+  upsertMeta('meta[name="twitter:title"]', { name: 'twitter:title', content: metadata.title })
+  upsertMeta('meta[name="twitter:description"]', { name: 'twitter:description', content: metadata.description })
+  if (metadata.canonicalUrl) {
+    upsertMeta('meta[property="og:url"]', { property: 'og:url', content: metadata.canonicalUrl })
+  } else {
+    document.head.querySelector('meta[property="og:url"]')?.remove()
+  }
+  if (metadata.robots) {
+    upsertMeta('meta[name="robots"]', { name: 'robots', content: metadata.robots })
+  } else {
+    document.head.querySelector('meta[name="robots"]')?.remove()
+  }
+}
+
 export default function RouteMetadata() {
   const location = useLocation()
-
   useEffect(() => {
-    const metadata = metadataForLocation(location.pathname, location.search)
-    if (metadata?.externallyManaged) return
-    if (!metadata) {
-      document.title = 'Page not found · BaseballOS'
-      setCanonical(null)
-      upsertMeta('meta[name="robots"]', { name: 'robots', content: 'noindex,nofollow' })
-      document.head.querySelector('meta[property="og:url"]')?.remove()
-      return
-    }
-
-    document.title = metadata.title
-    upsertMeta('meta[name="description"]', { name: 'description', content: metadata.description })
-    setCanonical(metadata.canonicalUrl)
-    upsertMeta('meta[property="og:title"]', { property: 'og:title', content: metadata.title })
-    upsertMeta('meta[property="og:description"]', { property: 'og:description', content: metadata.description })
-    if (metadata.canonicalUrl) {
-      upsertMeta('meta[property="og:url"]', { property: 'og:url', content: metadata.canonicalUrl })
-    } else {
-      document.head.querySelector('meta[property="og:url"]')?.remove()
-    }
-    if (metadata.robots) {
-      upsertMeta('meta[name="robots"]', { name: 'robots', content: metadata.robots })
-    } else {
-      document.head.querySelector('meta[name="robots"]')?.remove()
-    }
+    applyRouteMetadata(metadataForLocation(location.pathname, location.search))
   }, [location.pathname, location.search])
-
   return null
 }

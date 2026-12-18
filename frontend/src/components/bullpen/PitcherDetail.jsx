@@ -1,10 +1,12 @@
-import { lazy, Suspense } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { lazy, Suspense, useEffect } from 'react'
+import { useLocation, useSearchParams } from 'react-router-dom'
 import { useFetch } from '../../hooks/useFetch'
 import { getPitcherFatigue } from '../../utils/api'
 import { LoadingPane, ErrorState } from '../UI'
 import PitcherProfileShell from './PitcherProfileShell'
 import PitcherOverview from './PitcherOverview'
+import { applyRouteMetadata } from '../RouteMetadata'
+import { metadataForVerifiedPitcher } from '../../utils/publicRouteMetadata'
 
 // Register a component (React.lazy for optional modules) when its bounded reader ships.
 const modules = [
@@ -19,12 +21,17 @@ const published = modules.filter(module => module.Component)
 
 export default function PitcherDetail({ pitcherId }) {
   const [params, setParams] = useSearchParams()
+  const location = useLocation()
   const tab = params.get('tab')
   const throughKey = { workload: 'workThrough', performance: 'perfThrough', arsenal: 'arsThrough', 'game-log': 'logThrough' }[tab]
   const ageOn = throughKey ? params.get(throughKey) : null
   const { data, loading, error, refetch } = useFetch(
     options => getPitcherFatigue(pitcherId, options), [pitcherId],
   )
+  useEffect(() => {
+    const metadata = !error && metadataForVerifiedPitcher(location.pathname, data?.pitcher)
+    if (metadata) applyRouteMetadata(metadata)
+  }, [location.pathname, location.search, data, error])
   if (loading) return <div className="card min-h-80"><h1 className="sr-only">Pitcher</h1><LoadingPane message="Loading pitcher..." /></div>
   if (error || !data?.pitcher) return <div className="card min-h-80"><h1 className="sr-only">Pitcher unavailable</h1>
     <ErrorState message={error || 'Pitcher identity unavailable.'} onRetry={refetch} /></div>

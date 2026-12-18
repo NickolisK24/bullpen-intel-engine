@@ -1,0 +1,888 @@
+{
+  "origin": "https://baseballos.app",
+  "checkedAt": "2026-12-18T21:05:39.729Z",
+  "sitemapCount": 39,
+  "pages": [
+    {
+      "url": "https://baseballos.app/",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "BaseballOS | Tonight in MLB Bullpens",
+      "description": "See how every MLB bullpen enters tonight’s games: published Team State, rest, recent usage, and what changed, with the data date always shown.",
+      "canonical": [
+        "https://baseballos.app/"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/dashboard",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "MLB Bullpen League Board | BaseballOS",
+      "description": "Scan the current published Team State for every MLB bullpen, then open the teams that need a closer look.",
+      "canonical": [
+        "https://baseballos.app/dashboard"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/dashboard",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/bullpen",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "MLB Team Bullpens | BaseballOS",
+      "description": "Open an MLB Team Board, compare two bullpens, or find a reliever from the BaseballOS bullpen workspace.",
+      "canonical": [],
+      "robots": "",
+      "socialUrl": "",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "canonical-mismatch",
+        "social-url-mismatch",
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/search",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Search MLB Bullpens & Relievers | BaseballOS",
+      "description": "Search BaseballOS for an MLB team or reliever and continue to the canonical bullpen view.",
+      "canonical": [
+        "https://baseballos.app/search"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/search",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/stories",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "MLB Bullpen Stories | BaseballOS",
+      "description": "Read the current published BaseballOS bullpen observations and follow each item to its team context.",
+      "canonical": [
+        "https://baseballos.app/stories"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/stories",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/how-to-read",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "How to Read BaseballOS",
+      "description": "Learn how to read Team State, Arm Reads, workload, rest, and currentness across BaseballOS.",
+      "canonical": [
+        "https://baseballos.app/how-to-read"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/how-to-read",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/methodology",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "BaseballOS Methodology",
+      "description": "Review the governed definitions, windows, and descriptive boundaries behind BaseballOS bullpen intelligence.",
+      "canonical": [
+        "https://baseballos.app/methodology"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/methodology",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/trust",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "BaseballOS Data & Trust",
+      "description": "Review BaseballOS data sources, currentness, limitations, and the evidence boundaries behind public bullpen reads.",
+      "canonical": [
+        "https://baseballos.app/trust"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/trust",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/about",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "About BaseballOS",
+      "description": "BaseballOS organizes public MLB bullpen usage, rest, roles, and context into a descriptive daily operating view.",
+      "canonical": [
+        "https://baseballos.app/about"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/about",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "empty-initial-html",
+        "no-initial-links"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/ATH",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Athletics Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/ATH"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/ATH",
+      "bodyTextLength": 409,
+      "anchors": [
+        "/bullpen?view=board&team=ATH&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/ATL",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Atlanta Braves Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/ATL"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/ATL",
+      "bodyTextLength": 419,
+      "anchors": [
+        "/bullpen?view=board&team=ATL&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/AZ",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Arizona Diamondbacks Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/AZ"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/AZ",
+      "bodyTextLength": 431,
+      "anchors": [
+        "/bullpen?view=board&team=AZ&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/BAL",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Baltimore Orioles Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/BAL"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/BAL",
+      "bodyTextLength": 425,
+      "anchors": [
+        "/bullpen?view=board&team=BAL&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/BOS",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Boston Red Sox Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/BOS"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/BOS",
+      "bodyTextLength": 419,
+      "anchors": [
+        "/bullpen?view=board&team=BOS&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/CHC",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Chicago Cubs Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/CHC"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/CHC",
+      "bodyTextLength": 415,
+      "anchors": [
+        "/bullpen?view=board&team=CHC&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/CIN",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Cincinnati Reds Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/CIN"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/CIN",
+      "bodyTextLength": 421,
+      "anchors": [
+        "/bullpen?view=board&team=CIN&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/CLE",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Cleveland Guardians Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/CLE"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/CLE",
+      "bodyTextLength": 429,
+      "anchors": [
+        "/bullpen?view=board&team=CLE&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/COL",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Colorado Rockies Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/COL"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/COL",
+      "bodyTextLength": 423,
+      "anchors": [
+        "/bullpen?view=board&team=COL&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/CWS",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Chicago White Sox Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/CWS"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/CWS",
+      "bodyTextLength": 425,
+      "anchors": [
+        "/bullpen?view=board&team=CWS&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/DET",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Detroit Tigers Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/DET"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/DET",
+      "bodyTextLength": 419,
+      "anchors": [
+        "/bullpen?view=board&team=DET&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/HOU",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Houston Astros Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/HOU"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/HOU",
+      "bodyTextLength": 419,
+      "anchors": [
+        "/bullpen?view=board&team=HOU&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/KC",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Kansas City Royals Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/KC"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/KC",
+      "bodyTextLength": 427,
+      "anchors": [
+        "/bullpen?view=board&team=KC&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/LAA",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Los Angeles Angels Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/LAA"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/LAA",
+      "bodyTextLength": 427,
+      "anchors": [
+        "/bullpen?view=board&team=LAA&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/LAD",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Los Angeles Dodgers Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/LAD"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/LAD",
+      "bodyTextLength": 429,
+      "anchors": [
+        "/bullpen?view=board&team=LAD&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/MIA",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Miami Marlins Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/MIA"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/MIA",
+      "bodyTextLength": 417,
+      "anchors": [
+        "/bullpen?view=board&team=MIA&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/MIL",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Milwaukee Brewers Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/MIL"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/MIL",
+      "bodyTextLength": 425,
+      "anchors": [
+        "/bullpen?view=board&team=MIL&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/MIN",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Minnesota Twins Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/MIN"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/MIN",
+      "bodyTextLength": 421,
+      "anchors": [
+        "/bullpen?view=board&team=MIN&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/NYM",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "New York Mets Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/NYM"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/NYM",
+      "bodyTextLength": 417,
+      "anchors": [
+        "/bullpen?view=board&team=NYM&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/NYY",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "New York Yankees Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/NYY"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/NYY",
+      "bodyTextLength": 423,
+      "anchors": [
+        "/bullpen?view=board&team=NYY&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/PHI",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Philadelphia Phillies Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/PHI"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/PHI",
+      "bodyTextLength": 433,
+      "anchors": [
+        "/bullpen?view=board&team=PHI&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/PIT",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Pittsburgh Pirates Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/PIT"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/PIT",
+      "bodyTextLength": 427,
+      "anchors": [
+        "/bullpen?view=board&team=PIT&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/SD",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "San Diego Padres Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/SD"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/SD",
+      "bodyTextLength": 423,
+      "anchors": [
+        "/bullpen?view=board&team=SD&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/SEA",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Seattle Mariners Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/SEA"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/SEA",
+      "bodyTextLength": 423,
+      "anchors": [
+        "/bullpen?view=board&team=SEA&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/SF",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "San Francisco Giants Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/SF"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/SF",
+      "bodyTextLength": 431,
+      "anchors": [
+        "/bullpen?view=board&team=SF&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/STL",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "St. Louis Cardinals Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/STL"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/STL",
+      "bodyTextLength": 429,
+      "anchors": [
+        "/bullpen?view=board&team=STL&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/TB",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Tampa Bay Rays Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/TB"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/TB",
+      "bodyTextLength": 419,
+      "anchors": [
+        "/bullpen?view=board&team=TB&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/TEX",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Texas Rangers Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/TEX"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/TEX",
+      "bodyTextLength": 417,
+      "anchors": [
+        "/bullpen?view=board&team=TEX&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/TOR",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Toronto Blue Jays Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/TOR"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/TOR",
+      "bodyTextLength": 425,
+      "anchors": [
+        "/bullpen?view=board&team=TOR&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    },
+    {
+      "url": "https://baseballos.app/team/WSH",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "Washington Nationals Bullpen Read",
+      "description": "This club&#x27;s season is complete, so there is no current Team State read. Reliever workload shown for this club is historical context, not a current pregame read. Earlier published reads remain available as dated history. Data through 2026-10-28.",
+      "canonical": [
+        "https://baseballos.app/team/WSH"
+      ],
+      "robots": "",
+      "socialUrl": "https://baseballos.app/team/WSH",
+      "bodyTextLength": 431,
+      "anchors": [
+        "/bullpen?view=board&team=WSH&source=share"
+      ],
+      "clientRedirect": true,
+      "findings": [
+        "client-redirect"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "path": "/pitcher/999999999",
+      "status": 200,
+      "location": null,
+      "headerRobots": "",
+      "title": "MLB Reliever Detail | BaseballOS",
+      "description": "Review one MLB reliever’s recent workload, rest, and observed bullpen role in BaseballOS.",
+      "canonical": [],
+      "robots": "",
+      "socialUrl": "",
+      "bodyTextLength": 0,
+      "anchors": [],
+      "clientRedirect": false,
+      "findings": [
+        "invalid-destination-not-404"
+      ]
+    },
+    {
+      "path": "/team/ZZZ",
+      "status": 404,
+      "location": null,
+      "headerRobots": "",
+      "title": "Page not found · BaseballOS",
+      "description": "This address does not match a current BaseballOS page.",
+      "canonical": [],
+      "robots": "noindex,nofollow",
+      "socialUrl": "",
+      "bodyTextLength": 103,
+      "anchors": [
+        "/"
+      ],
+      "clientRedirect": false,
+      "findings": []
+    },
+    {
+      "path": "/history/team/ZZZ",
+      "status": 404,
+      "location": null,
+      "headerRobots": "",
+      "title": "Page not found · BaseballOS",
+      "description": "This address does not match a current BaseballOS page.",
+      "canonical": [],
+      "robots": "noindex,nofollow",
+      "socialUrl": "",
+      "bodyTextLength": 103,
+      "anchors": [
+        "/"
+      ],
+      "clientRedirect": false,
+      "findings": []
+    },
+    {
+      "path": "/seo-nonexistent-route",
+      "status": 404,
+      "location": null,
+      "headerRobots": "",
+      "title": "Page not found · BaseballOS",
+      "description": "This address does not match a current BaseballOS page.",
+      "canonical": [],
+      "robots": "noindex,nofollow",
+      "socialUrl": "",
+      "bodyTextLength": 103,
+      "anchors": [
+        "/"
+      ],
+      "clientRedirect": false,
+      "findings": []
+    }
+  ],
+  "pass": false
+}
