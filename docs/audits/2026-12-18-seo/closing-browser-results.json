@@ -1,0 +1,23 @@
+{
+  "source": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76",
+  "command": "CI=1 npm run test:browser -- --retries=0",
+  "runs": [
+    {
+      "passed": 146,
+      "failed": 1,
+      "minutes": 5.7,
+      "failedTest": "Finder keyboard search, semantic sort, pagination, and native result link work",
+      "assertion": "Timed out waiting 5000 ms for page=2",
+      "observations": [
+        "Sorted page=1 request was pending when Enter was sent on pagination.",
+        "No page=2 request was observed."
+      ]
+    },
+    {
+      "passed": 147,
+      "failed": 0,
+      "minutes": 3.2,
+      "retries": 0
+    }
+  ]
+}

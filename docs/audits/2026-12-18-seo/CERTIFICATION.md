@@ -1,5 +1,8 @@
 # BaseballOS technical SEO release decision · December 18, 2026
 
+The [release gate follow-up](RELEASE-GATES.md) records the controlled performance comparison, publication refresh, repeated staged certification and latest private CI decision.
+
+
 **NO-GO for production promotion.** The incumbent was independently recrawled after staging. Production still serves 39 sitemap URLs. The candidate serves 716. All production observations below describe the incumbent. The staged deployment has no baseballos.app alias. On December 18 at 22:32:53 UTC its final full census passed 716/716 URL checks and 13/13 negative controls with zero findings. The required private CI workflow could not start. Performance evidence and the release decision are detailed below.
 
 ## Release gates
@@ -15,7 +18,7 @@
 | Automated verification | Public GitHub CI passed all nine jobs. The integrated hosted frontend passed 1,350/1,350. Private GitHub CI failed before any of its nine jobs started, blocking release and end-to-end publication verification. [Public CI](public-ci.json) · [Hosted frontend](hosted-integrated-frontend.json) · [Private CI](private-ci.json) |
 | Production promotion and verification | Withheld. baseballos.app continues to serve the incumbent. Its live sitemap has 39 URLs and all 39 fail at least one acceptance criterion. No production observation represents the staged candidate. [Domain recheck](production-recheck.json) · [Production deployment](production-alias-recheck.json) |
 
-GitHub run [50400759137](https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50400759137) records the private failure. Public run [50398724903](https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50398724903) records the passing public checkout. The account owner must restore private GitHub Actions billing or spending capacity. Rerun the private workflow on the exact tested frontend tree, verify its publication refresh, and resolve the open performance gate before assigning the production alias. Repeat the complete HTTP and browser census on baseballos.app after any future promotion.
+GitHub run [50400759137](https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50400759137) records the private failure. Public run [50398724903](https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50398724903) records the passing public checkout. The account owner must restore private GitHub Actions billing or spending capacity. At the time of this first decision, publication refresh and the performance comparison were also outstanding. The follow-up completed the refresh rehearsal and controlled performance checks. Private hosted verification remains blocked. Repeat the complete HTTP and browser census on baseballos.app after any future promotion.
 
 ## Chain of custody
 

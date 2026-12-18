@@ -1,5 +1,8 @@
 # BaseballOS technical SEO certification
 
+The [release gate follow-up](RELEASE-GATES.md) records the controlled performance comparison, publication refresh, repeated staged certification and latest private CI decision.
+
+
 See the [independent release decision and reproduction instructions](CERTIFICATION.md). The historical handoff below records the preliminary candidate.
 
 # Technical SEO — initial audit and incomplete candidate

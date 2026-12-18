@@ -1,0 +1,317 @@
+[
+  {
+    "pair": 1,
+    "path": "/api/bullpen/fatigue/716",
+    "status": 200,
+    "bytes": 59404,
+    "sha256": "6a4f231843022a2e3438a0bba4a6c8f3ac7b4dbc63028dd3e6900c4ecdfa7fcf",
+    "ttfbMs": 1070.964,
+    "totalMs": 1071.9399999999998
+  },
+  {
+    "pair": 1,
+    "path": "/api/bullpen/pitchers/716/appearance-filters?competition=competitive&scope=all",
+    "status": 200,
+    "bytes": 698,
+    "sha256": "f49bd1d0f9838dc5b163005a0a02b0c42110c02168d6f62209aef0e8541259a1",
+    "ttfbMs": 423.589,
+    "totalMs": 423.94300000000004
+  },
+  {
+    "pair": 1,
+    "path": "/api/bullpen/pitchers/716/workload?window=14&competition=competitive&scope=all&through=2026-08-25",
+    "status": 200,
+    "bytes": 3268,
+    "sha256": "ef3122e2520a66fdde0c4d277d9de5b138b0e99dbfcff466ebf02df423a625e4",
+    "ttfbMs": 310.14399999999995,
+    "totalMs": 310.649
+  },
+  {
+    "pair": 1,
+    "path": "/api/bullpen/teams",
+    "status": 200,
+    "bytes": 2761,
+    "sha256": "8bf89a2cc4d009c45101053a7e4f082156c847b385946dea21ca78d608fc1c6d",
+    "ttfbMs": 188.031,
+    "totalMs": 188.404
+  },
+  {
+    "pair": 1,
+    "path": "/api/bullpen/teams/136/board-v2/core",
+    "status": 503,
+    "bytes": 396,
+    "sha256": "70a90b8204f97d36a2130cd6c5ce073b557191eb58da8b4096afe0cc2c8b707f",
+    "ttfbMs": 179.267,
+    "totalMs": 179.931
+  },
+  {
+    "pair": 1,
+    "path": "/api/bullpen/teams/136/organization",
+    "status": 200,
+    "bytes": 4122,
+    "sha256": "9a60bc19bc0f3b6008680533fe25156f46c84b543ade201c349014c0b940f407",
+    "ttfbMs": 206.464,
+    "totalMs": 206.80499999999998
+  },
+  {
+    "pair": 1,
+    "path": "/api/bullpen/teams/SEA/history/collective?from=2026-09-21&through=2026-09-27&competition=regular&detail=summary",
+    "status": 200,
+    "bytes": 2463,
+    "sha256": "5c7ca0390beecfb7dbc39abb90f187cf83cf11178eeb0714294fc463d901f911",
+    "ttfbMs": 348.001,
+    "totalMs": 348.94
+  },
+  {
+    "pair": 2,
+    "path": "/api/bullpen/teams/SEA/history/collective?from=2026-09-21&through=2026-09-27&competition=regular&detail=summary",
+    "status": 200,
+    "bytes": 2463,
+    "sha256": "5c7ca0390beecfb7dbc39abb90f187cf83cf11178eeb0714294fc463d901f911",
+    "ttfbMs": 346.066,
+    "totalMs": 346.69
+  },
+  {
+    "pair": 2,
+    "path": "/api/bullpen/teams/136/organization",
+    "status": 200,
+    "bytes": 4122,
+    "sha256": "9a60bc19bc0f3b6008680533fe25156f46c84b543ade201c349014c0b940f407",
+    "ttfbMs": 226.56,
+    "totalMs": 227.18099999999998
+  },
+  {
+    "pair": 2,
+    "path": "/api/bullpen/teams/136/board-v2/core",
+    "status": 503,
+    "bytes": 396,
+    "sha256": "70a90b8204f97d36a2130cd6c5ce073b557191eb58da8b4096afe0cc2c8b707f",
+    "ttfbMs": 146.422,
+    "totalMs": 146.672
+  },
+  {
+    "pair": 2,
+    "path": "/api/bullpen/teams",
+    "status": 200,
+    "bytes": 2761,
+    "sha256": "8bf89a2cc4d009c45101053a7e4f082156c847b385946dea21ca78d608fc1c6d",
+    "ttfbMs": 173.72099999999998,
+    "totalMs": 174.109
+  },
+  {
+    "pair": 2,
+    "path": "/api/bullpen/pitchers/716/workload?window=14&competition=competitive&scope=all&through=2026-08-25",
+    "status": 200,
+    "bytes": 3268,
+    "sha256": "ef3122e2520a66fdde0c4d277d9de5b138b0e99dbfcff466ebf02df423a625e4",
+    "ttfbMs": 366.315,
+    "totalMs": 366.721
+  },
+  {
+    "pair": 2,
+    "path": "/api/bullpen/pitchers/716/appearance-filters?competition=competitive&scope=all",
+    "status": 200,
+    "bytes": 698,
+    "sha256": "f49bd1d0f9838dc5b163005a0a02b0c42110c02168d6f62209aef0e8541259a1",
+    "ttfbMs": 615.038,
+    "totalMs": 615.3729999999999
+  },
+  {
+    "pair": 2,
+    "path": "/api/bullpen/fatigue/716",
+    "status": 200,
+    "bytes": 59404,
+    "sha256": "6a4f231843022a2e3438a0bba4a6c8f3ac7b4dbc63028dd3e6900c4ecdfa7fcf",
+    "ttfbMs": 999.481,
+    "totalMs": 1000.179
+  },
+  {
+    "pair": 3,
+    "path": "/api/bullpen/fatigue/716",
+    "status": 200,
+    "bytes": 59404,
+    "sha256": "6a4f231843022a2e3438a0bba4a6c8f3ac7b4dbc63028dd3e6900c4ecdfa7fcf",
+    "ttfbMs": 992.451,
+    "totalMs": 993.1419999999999
+  },
+  {
+    "pair": 3,
+    "path": "/api/bullpen/pitchers/716/appearance-filters?competition=competitive&scope=all",
+    "status": 200,
+    "bytes": 698,
+    "sha256": "f49bd1d0f9838dc5b163005a0a02b0c42110c02168d6f62209aef0e8541259a1",
+    "ttfbMs": 431.23699999999997,
+    "totalMs": 431.561
+  },
+  {
+    "pair": 3,
+    "path": "/api/bullpen/pitchers/716/workload?window=14&competition=competitive&scope=all&through=2026-08-25",
+    "status": 200,
+    "bytes": 3268,
+    "sha256": "ef3122e2520a66fdde0c4d277d9de5b138b0e99dbfcff466ebf02df423a625e4",
+    "ttfbMs": 465.83599999999996,
+    "totalMs": 466.229
+  },
+  {
+    "pair": 3,
+    "path": "/api/bullpen/teams",
+    "status": 200,
+    "bytes": 2761,
+    "sha256": "8bf89a2cc4d009c45101053a7e4f082156c847b385946dea21ca78d608fc1c6d",
+    "ttfbMs": 174.10500000000002,
+    "totalMs": 174.52300000000002
+  },
+  {
+    "pair": 3,
+    "path": "/api/bullpen/teams/136/board-v2/core",
+    "status": 503,
+    "bytes": 396,
+    "sha256": "70a90b8204f97d36a2130cd6c5ce073b557191eb58da8b4096afe0cc2c8b707f",
+    "ttfbMs": 300.618,
+    "totalMs": 300.89700000000005
+  },
+  {
+    "pair": 3,
+    "path": "/api/bullpen/teams/136/organization",
+    "status": 200,
+    "bytes": 4122,
+    "sha256": "9a60bc19bc0f3b6008680533fe25156f46c84b543ade201c349014c0b940f407",
+    "ttfbMs": 236.176,
+    "totalMs": 237.238
+  },
+  {
+    "pair": 3,
+    "path": "/api/bullpen/teams/SEA/history/collective?from=2026-09-21&through=2026-09-27&competition=regular&detail=summary",
+    "status": 200,
+    "bytes": 2463,
+    "sha256": "5c7ca0390beecfb7dbc39abb90f187cf83cf11178eeb0714294fc463d901f911",
+    "ttfbMs": 234.41600000000003,
+    "totalMs": 234.721
+  },
+  {
+    "pair": 4,
+    "path": "/api/bullpen/teams/SEA/history/collective?from=2026-09-21&through=2026-09-27&competition=regular&detail=summary",
+    "status": 200,
+    "bytes": 2463,
+    "sha256": "5c7ca0390beecfb7dbc39abb90f187cf83cf11178eeb0714294fc463d901f911",
+    "ttfbMs": 263.746,
+    "totalMs": 264.048
+  },
+  {
+    "pair": 4,
+    "path": "/api/bullpen/teams/136/organization",
+    "status": 200,
+    "bytes": 4122,
+    "sha256": "9a60bc19bc0f3b6008680533fe25156f46c84b543ade201c349014c0b940f407",
+    "ttfbMs": 241.13899999999998,
+    "totalMs": 241.499
+  },
+  {
+    "pair": 4,
+    "path": "/api/bullpen/teams/136/board-v2/core",
+    "status": 503,
+    "bytes": 396,
+    "sha256": "70a90b8204f97d36a2130cd6c5ce073b557191eb58da8b4096afe0cc2c8b707f",
+    "ttfbMs": 180.71599999999998,
+    "totalMs": 180.928
+  },
+  {
+    "pair": 4,
+    "path": "/api/bullpen/teams",
+    "status": 200,
+    "bytes": 2761,
+    "sha256": "8bf89a2cc4d009c45101053a7e4f082156c847b385946dea21ca78d608fc1c6d",
+    "ttfbMs": 166.066,
+    "totalMs": 166.48
+  },
+  {
+    "pair": 4,
+    "path": "/api/bullpen/pitchers/716/workload?window=14&competition=competitive&scope=all&through=2026-08-25",
+    "status": 200,
+    "bytes": 3268,
+    "sha256": "ef3122e2520a66fdde0c4d277d9de5b138b0e99dbfcff466ebf02df423a625e4",
+    "ttfbMs": 308.519,
+    "totalMs": 308.855
+  },
+  {
+    "pair": 4,
+    "path": "/api/bullpen/pitchers/716/appearance-filters?competition=competitive&scope=all",
+    "status": 200,
+    "bytes": 698,
+    "sha256": "f49bd1d0f9838dc5b163005a0a02b0c42110c02168d6f62209aef0e8541259a1",
+    "ttfbMs": 405.30899999999997,
+    "totalMs": 405.59099999999995
+  },
+  {
+    "pair": 4,
+    "path": "/api/bullpen/fatigue/716",
+    "status": 200,
+    "bytes": 59404,
+    "sha256": "6a4f231843022a2e3438a0bba4a6c8f3ac7b4dbc63028dd3e6900c4ecdfa7fcf",
+    "ttfbMs": 1027.776,
+    "totalMs": 1028.662
+  },
+  {
+    "pair": 5,
+    "path": "/api/bullpen/fatigue/716",
+    "status": 200,
+    "bytes": 59404,
+    "sha256": "6a4f231843022a2e3438a0bba4a6c8f3ac7b4dbc63028dd3e6900c4ecdfa7fcf",
+    "ttfbMs": 1001.9530000000001,
+    "totalMs": 1007.8620000000001
+  },
+  {
+    "pair": 5,
+    "path": "/api/bullpen/pitchers/716/appearance-filters?competition=competitive&scope=all",
+    "status": 200,
+    "bytes": 698,
+    "sha256": "f49bd1d0f9838dc5b163005a0a02b0c42110c02168d6f62209aef0e8541259a1",
+    "ttfbMs": 550.249,
+    "totalMs": 550.685
+  },
+  {
+    "pair": 5,
+    "path": "/api/bullpen/pitchers/716/workload?window=14&competition=competitive&scope=all&through=2026-08-25",
+    "status": 200,
+    "bytes": 3268,
+    "sha256": "ef3122e2520a66fdde0c4d277d9de5b138b0e99dbfcff466ebf02df423a625e4",
+    "ttfbMs": 322.65700000000004,
+    "totalMs": 323.029
+  },
+  {
+    "pair": 5,
+    "path": "/api/bullpen/teams",
+    "status": 200,
+    "bytes": 2761,
+    "sha256": "8bf89a2cc4d009c45101053a7e4f082156c847b385946dea21ca78d608fc1c6d",
+    "ttfbMs": 177.928,
+    "totalMs": 178.332
+  },
+  {
+    "pair": 5,
+    "path": "/api/bullpen/teams/136/board-v2/core",
+    "status": 503,
+    "bytes": 396,
+    "sha256": "70a90b8204f97d36a2130cd6c5ce073b557191eb58da8b4096afe0cc2c8b707f",
+    "ttfbMs": 163.61999999999998,
+    "totalMs": 163.844
+  },
+  {
+    "pair": 5,
+    "path": "/api/bullpen/teams/136/organization",
+    "status": 200,
+    "bytes": 4122,
+    "sha256": "9a60bc19bc0f3b6008680533fe25156f46c84b543ade201c349014c0b940f407",
+    "ttfbMs": 208.80599999999998,
+    "totalMs": 209.18200000000002
+  },
+  {
+    "pair": 5,
+    "path": "/api/bullpen/teams/SEA/history/collective?from=2026-09-21&through=2026-09-27&competition=regular&detail=summary",
+    "status": 200,
+    "bytes": 2463,
+    "sha256": "5c7ca0390beecfb7dbc39abb90f187cf83cf11178eeb0714294fc463d901f911",
+    "ttfbMs": 250.83899999999997,
+    "totalMs": 251.26399999999998
+  }
+]

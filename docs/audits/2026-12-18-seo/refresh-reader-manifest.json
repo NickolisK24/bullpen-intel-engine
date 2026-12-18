@@ -1,0 +1,4016 @@
+{
+  "origin": "https://baseballos-api.onrender.com",
+  "responses": [
+    {
+      "path": "/api/bullpen/pitchers/1/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "446a393bdd604dfe27bbc8a2f69668c858db0a41ead28f0ae6097dfd496f0955"
+    },
+    {
+      "path": "/api/bullpen/pitchers/100/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fde4bd0a4521effe7bb8df34a4cb82b0b93d1ea515cdc0771fc83260d6e4d492"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1000/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fb4bcc194e1f57df652631c3f36fab3be68ad5e0250cf6e15a99cd29e34b601f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1001/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6ee524ec3688f5101e0929cf507b9b7879589ea0aa03ef459d715fd8ae870009"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1002/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d60fcbaee4e68adc1b85f33140ae861cf8a6c473dda6036eb786d7953823df75"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1003/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f388c2ae9448fb9eaed23642639112c194bc489a489faf2a9ce8bfe8a4865aef"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1004/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "58f32c45d316c2c784ab1dbcc908365b381e281fbaac5fa181e4124a1359de29"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1005/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cf74257098fe7e176df3cbb273c52789fa01a1e85476af12cc3257b734121e4a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1006/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7f6a20cef4e0be04f74f440c16bc3608c78bf5c4564afd8268a8c972850673ab"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1007/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2f268fbb08b2c30fa2c23a09e69bf2a6ec8f906cc628ff3f4de928740462c16f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1008/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ebd73421a828077fc91065f55506ebfb1d9cf4fe4a26e433fbc9a7e167da1d12"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1009/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "71ab962ca2cdd1a59196f6e3970341c5aba6bb7d49308452dd52c30b20e04210"
+    },
+    {
+      "path": "/api/bullpen/pitchers/101/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c16fe7719cfc0877c223ef397f8c13791032b97326d17e550aaf70d3e54f76b4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1010/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bcedd26aad2836d01c6c73586c6c9d890caf3cefef7e65b3b9e778da4f3ebb9e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1011/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c29f2cc8f50315ce6db8dab5ea778dc34b97e5cc20309156d49fdc7b113a0eb4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1012/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0239799bf4302f74cee5e811cda600d751068d168e1a858c96af4d092276367a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1013/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "dcabf3f1c33e780a986c30e70c77928b5991ca95699b30b29ea0e228638b61aa"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1014/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "affe07baa3b076ad81822c1f4bde8984e1e776260d09ca58950c6a25c3a16562"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1015/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d7cd347f0961fa23e65717bfdf44d3a334a6397a045697b5fe9fec6eb3e27c52"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1016/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "66187a6720c3afd4b616fcad11358f39a284cc33a241bf99d85cbc2dec1d99b5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1017/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6c48fc3d508dd4a169dcdaee4902bd2cdd396489d065fe90beb3fff0b7d3c4b9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1019/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "42b681700d073f24f3210cf64030b4d1101de2d30a735020703fc398537cadd4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/102/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "34d57b90c60111532c9b7126ad91a816e2f64ff50f441c081db11e7534d1e9a8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1020/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "859a5989244b69b87e3c71453cb3ac36940e1e4d3de08749afd244a0b009f1e1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1021/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "26901da35d598859961620f80701dfd4b67ad27c0b1625aca97f3b30718dda8e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1022/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6a3ed3f72e2f587ccab6c6cc381c38ed9c104fc1eec319116a93a606e1ef52c7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1024/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c85bd22fa7861deeeead7e3fb2320261ee9f493703f776a4b30ed9e93d7ed0ac"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1025/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ba7264b56a5c1f4986e0f1963944a5a27572d4a0c7cab5fa81a6489ad1ff936f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1026/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "79cc627177919125bda527d1bc8ad4bceeece88e866bcd2697fc9bcd9a4a0c75"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1027/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d3997fdb7082f1b63e93b78a05678f81ae2b7b307252cde01d440b1ec0cb1337"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1029/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3bf3ff9d607640f7c1f2eb56a68f74aa897d459169286dc03c84e97e939c0692"
+    },
+    {
+      "path": "/api/bullpen/pitchers/103/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1e8d0f66c5837fe25e8871fc170acb959113820a10147f04c35b51a6c1e0b722"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1030/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cc60a94bb97af614a5b38195f36d0f6f8593bf308d8e9e14fa78a3557392c0f2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1031/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "25b929bcc57bb1a435525ebce134fe3b4072e5f944a37d90c3478cba5de4de86"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1032/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cabe1bf1c29d22ad6834df7aaa991f5b51d7baacacbf12f180ff0c345bcc37ff"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1033/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "318b71ef301cd010a872c69c27bb57e3faceee2db9a0238b93d93eb2b1124aee"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1034/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f2b78a503f52cafbc5911dfb025542774cb8739ed43b7d9673a075a128d6ba46"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1035/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e02ff613d501184ec5261673fbc05fec6aff83a9bf72beea28fb2775b240ecf4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1036/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7199d7deb3b85a8ebdac12fc6f428faed3cdcd09164b2ecfbfcb716d87251e34"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1037/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9581e95c7ea87e4e83a4417599e1056d96b9036db8d330da02224ade596f6a21"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1038/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "35decd955b9ffd09610c82d0e171a308e953e6e440c1157997a6c2cba9cbc465"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1039/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4cfb0484a89d9bfb0a3afe324aef8b5506ef5d8d69590369282b803b207ce913"
+    },
+    {
+      "path": "/api/bullpen/pitchers/104/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5014b887837d44c04dad42ece5e676562a5887d456ca9cdf0066557487b5c464"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1040/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a4b99e92dfd966ba7b6cf1128d29fe48c8220477b1eeb61e61c625b625c415c3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1041/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1532e7dfa416fc3f1bb419e867e52e0afa2d3ff9e777698f6a92398e5eb211e5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1042/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fe15b09e58441d5a16338ab4cf1c2972c34618b2442b2e2d2a23f3ce12619952"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1043/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cf2573035946ef62c8d620e2769afff50ceb16a62570b0ecb30fc62fb9700e50"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1044/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f8cc13b9f1b6ee8a411e05e97e51db23cb42f38933ad547ed8ade556fc67ad3a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1045/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "63945f945a39c9703c9be1c7b98ea49b9a535a5a58ae25cf78b7b36173ad2e61"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1046/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "edb65c3ef82b2ff2ce501d52e627e4f721821c72a797199d899fd03e65d00a95"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1047/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d0da29c839bf9cd725dcfa1f28ec661aeccfe57d3e4514b51c1bed853bb1417e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1048/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c69816ed52594f589c3339de5f4d66c22aaeabbb99a31e166246d74dcae54c4a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1049/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "59f8680f18f051721f538b4740b868ac941da388d5f3dbd67eafa9089440799f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/105/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "999427ce6116bbf9cf4b98732697ec80f344de667daa5e1cd55a31b3afd434e0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1051/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "41421c974b34d9599a293d8784330834022db73e54d4a0fc40937e98a4d53548"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1052/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "15c29a44246b54e919a31236eb775a1b8a80e8bd918ae9fb1b79afdd2c69e190"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1053/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "87ffc4c634ae5a956a9d2b80a17acd53380bca7bfbcd050ea556af98cf20ceb7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1054/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1930732de5291a0dcda3a0a14fc5ceac92c06cda0d41e59c68aec5860438984b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1055/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "19f912525266c1565b85241f083a18fb722be96a26ac5e510d145c777b95f626"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1056/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "db5a3b6746f3ef064a4c5f4ff87d463052da7ad03b34801f1cd2fe3c203c0284"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1057/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8174b63329e981d9aa629c590d6e4990cd8c321b96765d7d79a183bb62da6f17"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1058/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "72ea23a3b1eb9af7de3560511b43cb81ccce3d3beec4a4c018e0995569f11f4b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1059/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1ae32dbbfa3bd4c733526db7d142775e1882b21457de4e1de0963883158b0015"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1060/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "688b77389a328b7fe9a7f49a83342dd85b25250b9b96a38072f985cf7a4fffae"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1062/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "056b3b6b1bb0fd58c596f60efa652146d071919aafd047efd6e72bfd1aa8e2a8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1065/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "399e880e40368d301e9bf389f2e7e031e8165f59973c3bdf504e0d1aa561d0f6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1066/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5494523499ee17f52d91e16402fb40381f4c5cdf1b3d37f6eca9241c24d70cd9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1067/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d2b49fbb45fafe1738f750bf5ecf4d1f7d910562deedbf11bf4fbf2b57224230"
+    },
+    {
+      "path": "/api/bullpen/pitchers/107/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7e41d4b6ff9e7b5bd8d5a25057669c58d604a2eb2e3f9b3e46bd86b961b11971"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1071/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e2f07587778b79e4d92c55267a1db1717447d08644d3e919f1f6e1627629c90c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1072/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cae8912cf79a3eb0cbb9bd87603ffef1dc5d0de9e1cb6f7c4e4fb6ed5a9f3feb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1073/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7f74f90c2037e71aec89efacd10a70dc386f5fe68ede24224cbda9ed87daf863"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1074/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ee34e4e9e1552bd8c70d8bfff045abb3eb4fcfe534798eaf478089a548a070d4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1075/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a6e88a7614f10c5f689b4e06f1e5b8ff81b6557943a00ae90db4add2f82e83c9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1076/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8a4c958db3748011224fced07f7c2ccd98ce744724eeb73eff7b1fe833b816a2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1077/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ecd80095b4fdef4ee2b1911bdcb39ff4004acbe5e23d693b8f2ef401f45478d2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1078/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ace4447e71a17e96867d491be39595ca184893de468f08642ef2b46432550a9b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1079/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "607fcbe9e6836b884fc5559f41c57d43f0af89527c53c9375aec63662c2e8421"
+    },
+    {
+      "path": "/api/bullpen/pitchers/108/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "63c9aaac05b99956f2dd07c8036fe81377f9594923ea27ad8322e262a589caa4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1081/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b7b25f4650162c719a236fd3733ca68891c8cdd01ba5a615045819da53e403c5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1082/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2761baa39bee6093b2a69f7abba6639a872939742206c0e11e36365d23d3754f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1083/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4d71deb3d7b3dc1658f621f281e161c72da1b059d5300604dde2b727ac7dcdf2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1084/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "eea55c68b1b526871b69e516ee2ab316a5c14c00efd39f32bdc5c22134fbccc8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1085/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3cbf7192ef9bd8e51671a210de8732de867e90fd09abb077e23b65b014f98493"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1087/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "73346a96fb7a1d942ff9f228cdaa6f22465cb7ca8693036078e45f8782bde925"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1088/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5ed4d11072ce02c01e6b4cc3ff271cb121dea93b4ac03180318e6e600883a937"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1089/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1ce13ccd09d6bf46691af685cbe0e00909790a5a7772d2bc7632eb4646f26fe6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/109/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b1dc0150aed747857aeb27f8cdbf17a63e849094863eca27d461a0c38c19aea7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1091/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f2ccc000cd871fab1b1e9ad4423b87997cceff239c881e42fdf2f54f0fb6e8ea"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1093/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5de8f9740218c68eb8506e9c91f4be3d86ea3bdbe639aa584ba1e4daba401753"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1094/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8c6fc5e146c5743a0ca900c0a1de7ff3af5f7a28546f0b124da0f14b1d3a7e86"
+    },
+    {
+      "path": "/api/bullpen/pitchers/11/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "02dca6579abeac2e8c410991291dac1150924bef8cbb64f85c5386e3fe5b8f15"
+    },
+    {
+      "path": "/api/bullpen/pitchers/110/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0148aa51a58ecf4d1f24ed366d9bdafa24269c188084031b4e202b74e1aa3eaf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/112/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ab6d3590944f34926679fb651877e7dc8ba3b66607012b9a42eb3b05f413afbd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/113/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5a9152df5a59a4f5d4ab731e28db7e7e4504354df9fccbd6463ca7faedfb9dac"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1130/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0e9844aad2ca926f669a2d153a4729154e945908f6a643d82763e1db9661b7ea"
+    },
+    {
+      "path": "/api/bullpen/pitchers/114/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0c920217a29a0a04d37c6b8fbac0e560c5b3aa543525f77c02badb3a82338abc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/115/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4cf2823df2f7a2d9a1a61a39fac87913b7e949b94a36cbdd7a84806134c00c7b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/116/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "95e3c47fa3c45b6e9a64da275e5f67a9fbac5fa7fec008a825bd6c4402a3b3b6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/117/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "feb75432a87a1d78b82c00690e419699a0ebb33dd94b01cd29c006150ba20745"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1175/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a67479e603bb895bebda9118056bb6d777279c8ae47793c5a865ea51629602cd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1181/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "84509c0620fd9df107bb446dd3b9ca75d285faf84246c3472e6c554be8367802"
+    },
+    {
+      "path": "/api/bullpen/pitchers/1183/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e614c1f412f14431b34971d80220b4831741dddf5fe3de574e4116191cf0b74d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/119/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0fb5722d546d64cb4e15ef0498a32a6631ea7f10adf9bbc92e57686da27f23b3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/12/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6dfbefa85a721953513b217cc4862cd09752cf6e8a762e7c76199807fefd9100"
+    },
+    {
+      "path": "/api/bullpen/pitchers/120/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ce05354bbd28e19e7a81e35b47c466ec450f962fa1b4dc000aed39bfd56bc27c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/123/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ecc5a4a1c851c1d91277b614c871fe6866c0bdd1b39a8326d74c6ba43977c497"
+    },
+    {
+      "path": "/api/bullpen/pitchers/125/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ff61547d118cce8358bd8662a53f8f10b576f6899cc0e68a5ac69d836fa4723a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/127/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fbc1e72aa4f62c62c95181e8227ae9f8cbdf2ec8e3b77c6ce7357e70dfa769b0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/128/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3964767fb0b3bb8d35fe41eb8298adfdd0394ee8c01880a1dfc9c87bda6c838e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/131/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "79aa80fb0606b64f9614c87aa3129f13ec3b9808c8ebff65155c1cca7f36d823"
+    },
+    {
+      "path": "/api/bullpen/pitchers/132/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ff8b0e4eae31e5ac3c4b7f738578213337b85470bee86da1fdd08701066f62eb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/136/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "81640d43c9e883a48519a309fa188a59f56749e7a079613d501d74d955cc7f49"
+    },
+    {
+      "path": "/api/bullpen/pitchers/137/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "dc3f3e9ca8830ee3546febfe83cfcbb71a8f072e673afdfb5149e9ae1192059f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/138/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "97554156b38742e3ec403d33d887cc3b5b0b7a31786d78cb1f3f09a85a1bf1d8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/140/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "00a258a45f9ee728569243c3123e0addb6e09cbecc5946be0b736d7abb9fad8e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/141/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d3e67f66ba088ec11d381754822332961c4e7e1e784b4ae59adf045e50f908a9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/142/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b8c947812dfe1e7ee3329a871c6289f70bece871f078af87a06d59079ada04d9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/143/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "61472059c638b2aabf50cad1c940bf02437b8b72e5f972691d2c76a927d316f6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/144/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ba389756fd920aed8abee5206fa56130c7b872963982dfc414b6b96a7e51f9ac"
+    },
+    {
+      "path": "/api/bullpen/pitchers/146/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bf36ccd011553a12147b66f4e058bef8dbd5534c7bd6440245ed09f713d745eb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/147/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ed87b7b8d67537a75cff6c044e8c803d376c7bb1c52a17494043e98040c9de42"
+    },
+    {
+      "path": "/api/bullpen/pitchers/148/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "10af8b66d3abda2ef27f640945a3214516e8be209b51c5c335623c07dfd759ea"
+    },
+    {
+      "path": "/api/bullpen/pitchers/15/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "40a70ada369e6fc6b287d0025be11b5bfe70d072a2773e4f1abc77012b071d8d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/150/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c4fd4659b827b7d27f40b09d6b8cca3fdc446e3215c0095e3e88bc4cdb1f7d17"
+    },
+    {
+      "path": "/api/bullpen/pitchers/151/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f4dab26d7cba6f1d631050dd8a6d6a10a118b71d8f6e2279984a9262bfa519ec"
+    },
+    {
+      "path": "/api/bullpen/pitchers/152/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0540cbf1e4e30a9e01d851b3f6bf8176c3c2fcb192bf1649741a7fdc65251ac3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/153/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9b8ccfdad3bc24e537bf30beca805aa67eda5a949e12d5f4a08327809b115da2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/154/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fdbb8a150e47cdad0c70faa91a20238b8d40195bd80b69db25aa0bf17abcc7a6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/155/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1c9bb0d0cc745493707b69d0b5468aecd63c1834e8818379e26d624b4c6a2b7c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/156/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "771c01a1cc90786da0d65fe79bcb0168b65df5f78a9b807a6ece06a2edc413c4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/158/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0519756db950cd49bf29751e7e6eb09872c8f1361fba535f62ea51d85a6f7e10"
+    },
+    {
+      "path": "/api/bullpen/pitchers/159/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b24978417e7d33c5e150b20961ab5196e7f992f226c6817ec5c202b8f76f4f76"
+    },
+    {
+      "path": "/api/bullpen/pitchers/16/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "40653793920bb1e7e611eacc7a53d8d3db163c415aceae097ed3248baaa79f75"
+    },
+    {
+      "path": "/api/bullpen/pitchers/160/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "07f75e271ec63b583196ead88c9a85601ecc4b4caec35b384c8b56baa829aeaa"
+    },
+    {
+      "path": "/api/bullpen/pitchers/161/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "682878f67b986374870e97991b1dbc7a3fd08539c76fc1a621f6066aa543a996"
+    },
+    {
+      "path": "/api/bullpen/pitchers/162/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1b01e6dd84f43a231bb0cf045c908d0b8d41d313441dc18d642c7dc4ac600a0d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/163/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "53e4fdecd481ed97165cf116152880cf5264fecc63b3e25bfa55e6df69c1e997"
+    },
+    {
+      "path": "/api/bullpen/pitchers/164/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "62d4b2cb5643702e6b91d52adff592e026c94b27a99fc2f287b17256cd2cfd18"
+    },
+    {
+      "path": "/api/bullpen/pitchers/166/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e721da144e94137211e1615e54ec5223cece1e2d2b93076ad2e389d9ae69f8fb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/167/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3ad7958df0c8acf58fdd36d4cbc5503188e574765962916c543dfd2568e61389"
+    },
+    {
+      "path": "/api/bullpen/pitchers/168/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "90ac4808c6b1ef11bed7e759cbfc2228ce09d47aff20ed88f28fda651a5a9127"
+    },
+    {
+      "path": "/api/bullpen/pitchers/169/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d5622066b78a89e254e3a04680c09e3239ae64038a4bf5dbf8104f02f0b4e26e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/17/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1bb75ae454340568a42683c224cfdd6d100cc39c80fb2f36866ee8f1defcde5d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/171/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ee2894215e19fb5584ddad6bded688fcf8187c431b1502e1e0641d380d8f226e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/172/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6b60a4d006dd5d158ef5ab0db783641ac9bde8b7a5a9c4ab710bf5dcc43743a5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/174/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9baef0cf69af7fc6d7ee0a52360f45c527d82acec2a6ed188b650be009decb60"
+    },
+    {
+      "path": "/api/bullpen/pitchers/175/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e61cddbe070d1800d721fc81857c6c9230a4167f8373c6bd42a716f83ec705b4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/177/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c8ac25f474502f2a2ec470f516d09d44ddd9094d38c3b68cca7ae9168dc0d3fd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/178/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0055fc2857714b8c0ba477a6f5d306b60b788e01423afd904b5762e055f331f5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/179/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fd820cba17997a63977e69391426d5be71b7d2808f269f5afd36a34a0c9bc633"
+    },
+    {
+      "path": "/api/bullpen/pitchers/18/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a5ce4e340135a3a1b99cd6593ac634afb1d5b81d1775918a0020538383b33392"
+    },
+    {
+      "path": "/api/bullpen/pitchers/180/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7167401e094a8f9bc8f08567df043eb6a68e8f8dae136487f8e5f6e5c9c38b73"
+    },
+    {
+      "path": "/api/bullpen/pitchers/181/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7441ca5ef319f6cffbac513c8653206b492050abfc359fde7262178f548d987b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/182/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "25ce087fbeb724ce4107c7186ead8ed654066bfcb33a8b5d04d5b86557f76efd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/183/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8697442009be118b1334673218a264e20e678460f6d410a91448beed5e1071bc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/184/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a62bd4c45f3802da1c1d81b39c1ad49a936e1f947fddfd36681526c969054703"
+    },
+    {
+      "path": "/api/bullpen/pitchers/185/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "28fb02ca7dae39d7a2f9fa48bd89f10e69b4860401af1953e40a2e8476fbad82"
+    },
+    {
+      "path": "/api/bullpen/pitchers/187/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c181d305fa9cedabf03dbafb0a34f680589394b7632fb2b7aa35f204e458413e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/19/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d4a12b8b60f2f6f6a0387137213a4d4c914abe8a5d575647ee2151c6e1f09a0d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/190/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ea3656b5415e75f48e1d830e25ab2965f7597779b4e06305b943167e66ea3d8d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/192/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "19687b0b43f647a44e4e507b19a4f25f94917035c3e8bcb146392039621f1e41"
+    },
+    {
+      "path": "/api/bullpen/pitchers/193/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9c9120a7d46e18e63eccf77b7f49acb76e522cea5e54fedbd306ff1baf59fa70"
+    },
+    {
+      "path": "/api/bullpen/pitchers/195/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b28313f696d23486e732171b320a97b2189a84b0a19f883ab659a9b533640794"
+    },
+    {
+      "path": "/api/bullpen/pitchers/196/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f2253557fae96657080d5cc15dbc2d0e886f7efb3cf9190cff318ea8c3b8afda"
+    },
+    {
+      "path": "/api/bullpen/pitchers/197/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4f791d409c7cc913b5224faa2f3b32cff5a89c94e5b48856e07bf39be55e7c4f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/199/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1c851a997fa30a03cddb294c1eeba51564ae7f3aa55109bcd097a2a84e24fa55"
+    },
+    {
+      "path": "/api/bullpen/pitchers/2/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a75d94ed462f5e7cfd70c8eac9160cb2279645e4dddb3525281609590fc89b35"
+    },
+    {
+      "path": "/api/bullpen/pitchers/20/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ccc92fe5caf3ef8701c4c4b1fff3c3b63cb2ab652dd8fbfe3da822a802ff8bf4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/200/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7d2f174cfccb510c3c1a47459be66bdef94297b79994996bd4bc01cde2103bdb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/201/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8c90f9f633f98a23b7be8a8f46af573fe292c8ca6915ed871076fa958a866ef5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/203/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "116ac0ae01b1bd0cc62ed2940170163503849fa13aacfd8572904d124f0badeb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/204/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "194fc81034dc36a7b42a47ba2f941b70f44aaa8b20f42ae11b63bde72533999f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/205/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "37e21d657f057ed56a7bf5d4bb590da8441e17ec38368d5e28fba050469c558d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/206/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f725753cafc3f44666807f4ac19f3e4c3930912e3748553d029b398b73e3609c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/208/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e053049f040ca1823d9fc7d7c96764f7ac1fdb04f8a944924e84df2aaf125369"
+    },
+    {
+      "path": "/api/bullpen/pitchers/209/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4505e4a53ef2015081b2a00a025348a260de77933ccdbf4fc7a6f5f99c80a369"
+    },
+    {
+      "path": "/api/bullpen/pitchers/21/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "183cd981be428b061708bca092e1a2a51103f4b23fbd3665b4c9d42a6e031fa6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/210/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "023579e06b36329bf86e98a4cc0a9fb50ced6014ac0091a0715ee10c14296871"
+    },
+    {
+      "path": "/api/bullpen/pitchers/212/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "38f1ea42dfeda590de1feca326af7c773168d72b2054332633abea3575c8b175"
+    },
+    {
+      "path": "/api/bullpen/pitchers/214/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cfc43754f9d2b1ccb19b5a53b6b204dd661055f9501b555c6878b2a02e7daa7a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/217/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "22000841ceb676005a561e10a95e17a6d1a6dac09d9ace34b357413c21d243a6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/218/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8c83093394e53cb6bd7898b0c55b0f8dc79298d6042a6c0e861781ccc9906ab1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/219/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "dc9033fa056d91aecf05f1122a2fffad64aa2d8cea50caca74ecf46eb284b7aa"
+    },
+    {
+      "path": "/api/bullpen/pitchers/221/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ddd8d9074631560b9cd1fae2b2da1d753f003f340df8130cde9a4560a7ecaed9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/225/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d97e31856d1842186a9c83c5a2a4cf76a7e744f37e6c69fbe4517ef2234a2243"
+    },
+    {
+      "path": "/api/bullpen/pitchers/226/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1c69db730a8cfd1a84efe501d3b44f328c9d7f89a9cc91a05b02175276307ce6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/227/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "45ee9e8b17ace2ea5f6a793e72ee183cd2b76e3625995771745ec294bef0a94f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/228/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "66e79e618302276c08d0c548cf6627696c404066a8d1de97aa0c85c22e3e7223"
+    },
+    {
+      "path": "/api/bullpen/pitchers/229/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "689111222557cd8ad8353ec256be346b33b09df6363ce0e5f37855cd937906c6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/230/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "49e590e87f5d4b6ed958eafa74ed1aaaf10023b151b9256a02542e6b7746b87f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/232/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4fc3344f9613927cafc681b70c34dbc1427a09bc01685152e710bb01064e18cc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/233/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f7fc4f9bc84eac4ece89b4cf76cca5b8a9a5f6aaab5b083003f06bff22a80d34"
+    },
+    {
+      "path": "/api/bullpen/pitchers/234/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "15d2ffb847791c551c3867721764cde3a97e6fa872d79d073f7531f31cdde249"
+    },
+    {
+      "path": "/api/bullpen/pitchers/235/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ebbf0d7f74fa242c559ed51a21a1fcb72a87e23b60f25b3cd9d1927ae91f01b1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/236/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2ae32102888add3ea023fa02632e51c01ecb20caad4d74fb0f76c1b4c1912a6f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/239/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "49c396e4c515afe90726f1cca4e7ed90bb8cc1099ce7e150de22f87beb0b769a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/24/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0a04ee11fd0c1a345dff9e0c3c6898de9e1f2b1a9c5a656bf382907b44e5b532"
+    },
+    {
+      "path": "/api/bullpen/pitchers/240/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0f26826285601ab88476825b298dcbb40584e9c72f14d5d6f66b734d293dab68"
+    },
+    {
+      "path": "/api/bullpen/pitchers/241/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5409fc2b2f6177b1eab98d6d60d6f4e4e11b320dff49911aaf670abe4b0e7fa5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/242/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "92b0ab0a95c3deff2b71ce4697e5c35cb0ea3eaa097176370b284695d56835c5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/243/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7eb56a62ff0ccb672b63bbf92a41000c192a7f5c4354be249448c871158e89fd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/244/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a92769afe9eb3b65cd9e02632268b8c6fdef5f3ecad90c1e545edb6db10b6259"
+    },
+    {
+      "path": "/api/bullpen/pitchers/245/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a237878d038935be8f1809f1101d98a086719b61d86e85d1555181d30ff481d6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/246/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "78171cdfb97742bf74e558f93d828d8c5d9ee64282d119c1fe610cb3ba53dbb6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/247/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2b55e2613b6b58bffc702e12c6d733326042c29021db65b0fe96255ab0849911"
+    },
+    {
+      "path": "/api/bullpen/pitchers/249/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "119508d1738052618aea8041e1b70e5e413da3b791b6e9391d1664b1f549a56f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/250/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7d11e25105dedf6decf536835cccf0639f947967b2b57df84416e396317a15fc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/251/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d0e6fe8beff05b75ae5a200806509bb6aa87947df621fa66c8c503cd46722a45"
+    },
+    {
+      "path": "/api/bullpen/pitchers/252/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f9af6ac2ef314bbb66fa630c3d799d7bb32bd7822c6d22bb6eb9a47fb971e236"
+    },
+    {
+      "path": "/api/bullpen/pitchers/254/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4b7c555c3ed7cb5f72ec9f9dfdc1d68cb9ad8e36c932b0c6985646c3ce20fa0e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/255/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "59c776fe3e4588a67b30fed9fe332f0aa8b81cf3d719856cd89ea6a53b40e956"
+    },
+    {
+      "path": "/api/bullpen/pitchers/257/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2910580104d494dd48728e3c6109a95b5712ac5c451c1adf05b8dcf06b05b1b4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/259/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "db9fd2fb63183a002c1c8f7028fa4847dbe2d81c21cde7ec165212e4e079f8e6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/26/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7fbaa74222701e98c3e3af4fd51892bb393fda56b90b69bd0ed1aad522874eed"
+    },
+    {
+      "path": "/api/bullpen/pitchers/260/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "69affa1e888b27fc73a54501b58ae8641e4cc2711fd7d1d3136d9bc391e65ed5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/261/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "21b9d7aa436038db6ac0ccc5ea8a1432df6ca7ff832a6e88de6716588366ceac"
+    },
+    {
+      "path": "/api/bullpen/pitchers/262/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "837a7abac85790e10683e975305dae8d13f750aeaad2d04cb697c9cd3cb56c56"
+    },
+    {
+      "path": "/api/bullpen/pitchers/264/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "20a53cbf0c5b9199f09700228c310c0b049758fe99af3e7503da4fdfbe5d8f8e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/265/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5ea68f742ec1b7604365c5bc3528daa57875a3d84106f9ddefcb34ffada40b5c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/266/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "387f68a24fbf4dd20934f33c36638595e16a4df8ce88c56e3ab338007a273662"
+    },
+    {
+      "path": "/api/bullpen/pitchers/267/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b9e4a3e288d06394d8e26e56780fee80834d0107ae907fe91ae55a18e1b46222"
+    },
+    {
+      "path": "/api/bullpen/pitchers/268/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c43c5c1f429556b64685258a2cc3a45e9c7d7497558088da05d4da17efc3e05e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/269/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9cba610a1ba5e8f96eb54e0d4a4255d4bcd286a6a1fdea6abd4a836e099e9068"
+    },
+    {
+      "path": "/api/bullpen/pitchers/27/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4b348b221903a2019c730cb54f466e3439ff30b8a8b4da4ae03e6c531510ce17"
+    },
+    {
+      "path": "/api/bullpen/pitchers/271/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fd672f81b0662409de473c7b58a73f2f032020316a3746a63e3fd621f2d0ff90"
+    },
+    {
+      "path": "/api/bullpen/pitchers/272/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "57a4cb3559e8d6d0cd86175f1a00cec9c83435b563ef393405d5f5c1397696fd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/273/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "af346ab70d56879929d44fc5ec8c243d8f9b489665e370370d0773eb488ad9c8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/277/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "15d6bbb2ba24458ccf3ea02520eee9bb300bdf582324411dd3d1b391b845593f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/279/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6fc02db3becf163ea024f1625064bbe642f8ca305a4237dddb42f5079054ca39"
+    },
+    {
+      "path": "/api/bullpen/pitchers/28/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4db833681e5f7f993162a84819572076741d9008aa7bda4e08f0b221a011571d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/280/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "21a3d82961bc263cdbf01fd03efc366fd4a16403d9fe93362c0751f700138ad3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/282/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b049dc44439c03ccf8273a987d5f1b95ab4c69f7173d7da8f5b04c9985a5abf0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/283/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ef823274a37fafed1036e577e1ead3451b1dcd60a0934279a3f3120f2eb9d9a1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/284/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "333d383ac0ed050d2cf7acf57bad8b6e4c1d8e196ad5773a08b41a9098d33435"
+    },
+    {
+      "path": "/api/bullpen/pitchers/286/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9844e4021e26d9ff87426b303bb1207354873532b896e9f8d9ccf00afad59672"
+    },
+    {
+      "path": "/api/bullpen/pitchers/287/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ca6ce37a44675a004e1d6550c2f9773a671ea53195a098462284af6ee611054d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/288/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ecd7351a7d442b76b69b8bbc74820cf611e7b372fbf15b5e82f491c272c97dba"
+    },
+    {
+      "path": "/api/bullpen/pitchers/289/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "323b26c430540c9e05f6afe0b06a4c28a1ebcb94df96542a279297fddef39af3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/290/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bf9649f273793bf086466031898b8166b2fabfdf88e8cc1d0a44b4078f7a3eef"
+    },
+    {
+      "path": "/api/bullpen/pitchers/291/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5264b618d43b9bcfb47218df26cae86285a7391ff7eea37a2bc891e37b2b96c5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/292/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0b967f9f48bafdd1af0a06e16e73ef1087da46b8f01441c245ff06420e7f10f7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/294/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4767295006d68195f1d4c3fa5019c6b59520a2575f64143d34924e612826c503"
+    },
+    {
+      "path": "/api/bullpen/pitchers/296/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e4a77d136500e4b3bacd1c52acff0c00c9794a239a1dad237c8fbb3748d8192d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/297/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "dcb0a4c83355cc1938fda640dac7738c46ede0bf90d5454b4c6199a4890c8022"
+    },
+    {
+      "path": "/api/bullpen/pitchers/298/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "647681cd20a2e506cad94e9b25c58a5025d905fd330db60208c180e5451e10e3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/299/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6a29133b5c39fcd6a0ac209f938c601cff61a54ec0676871484f5782cfb50b56"
+    },
+    {
+      "path": "/api/bullpen/pitchers/300/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2e6bec723dbb6b40b9204fb266d7f49cb46f346d6badc50bea891b85c10e2b5b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/301/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2ca5a28c8173ccad020ca1e5ff3d4ec904355ec930958d72afb92234feb411ca"
+    },
+    {
+      "path": "/api/bullpen/pitchers/302/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a313250afc9741d61492fe5e439c5e95bcb7c5681b56f5afb7b863614b3328f5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/304/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c67fb166619a1309af6b62df56d0ef9b71cf40b3069e85ab9fe432ec8a53d2b3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/306/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "29ba331b455f9c9b56c2dee0d7df06fe21df19f9ba7e579f2f90ae1d43508b4e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/308/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "23b494f8e2ed20237e4c7970ae8f431a3aa639076bdcc88d36819f00151f2cce"
+    },
+    {
+      "path": "/api/bullpen/pitchers/309/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "558612097535ea58d00476f65cab03702add55feaa645592c32b384b70811ad5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/31/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "678ad2165a5fb419b809426d68d67479df3b292a07d3ddb4a44cee2fda257792"
+    },
+    {
+      "path": "/api/bullpen/pitchers/311/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "732e5a129759aa2850a6ee1b1fb212d798bc7b9cd9f22dfc12556ba295ff864d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/312/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bde943daba278d4303cfd2cc98308c995e82ac9ad60bb976e60d337b8a5bc9ad"
+    },
+    {
+      "path": "/api/bullpen/pitchers/313/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "376dc05bd1aad4e865915784a957793503bf74b7fbb37f5496e4cd6bd479ae94"
+    },
+    {
+      "path": "/api/bullpen/pitchers/315/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f692d606c0905a24253ade1f129b7cbd67fc037ee388cd0402c854cfc1bfef38"
+    },
+    {
+      "path": "/api/bullpen/pitchers/316/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "95ca4be99d0765aa4ec3fda6497c6615fd89e8395e63116dcb2f89cd5af143dc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/317/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6e6ee9fc09a54257eb0452799b1d801b855931beecad3a03bd305334ac72fd37"
+    },
+    {
+      "path": "/api/bullpen/pitchers/320/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9eba3075d333ac4d58852e3369424bd58d5a460856a2b59eb384d69e02a361c3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/321/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3c50292944093f07fa9270ab178ae0e40d07f963ac15f02a9d610c3f72b3058c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/323/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "97600f1f07d61e87527c79c0fe872c6402b6bd2a363a6912a843ade3c5a51648"
+    },
+    {
+      "path": "/api/bullpen/pitchers/324/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "38c76ca3f4f46f09654b27edb3c46ae8873510f7ce0f50772e9df43b54e09f37"
+    },
+    {
+      "path": "/api/bullpen/pitchers/325/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cc97d987f2b832e25022cb684312f9f30c3d672c74547e7911215fb9cc415ee6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/326/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8a5e6b6ae2dfb8f436ee419f605c01b25f590bcc6e0ba78186c73e8606bdf007"
+    },
+    {
+      "path": "/api/bullpen/pitchers/327/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6383336d4fb04cdf6037845b6e1f5b90eaa40d1852dcd63ec9132f9b99362048"
+    },
+    {
+      "path": "/api/bullpen/pitchers/328/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "520e97945d34dd8ed485a511d9ff2af9b973df0a9521f68f0d6b7118991ae82e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/329/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f0ccfbf55a2a69a357c2d884623e5fdb5052b7fe9203ba21a141568cbd72f583"
+    },
+    {
+      "path": "/api/bullpen/pitchers/330/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "504ae6936176fc9a2e33ebe79e3971fcbf9e51d233c79f9d60f4a5d299591aa0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/331/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "46da0c1b0f89a1c672aa344417b5b4cd73fbe1f0492c7885cba3ffe10f70866e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/332/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d246c19c3ad8beeaad9d264d04e45a22ccb2399c7988854d24aa5d3dd11976c1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/333/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b92f82e82e72d511938febcc066892bf1c6f3ee2caabfcb05db540f056f59093"
+    },
+    {
+      "path": "/api/bullpen/pitchers/334/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "73aca7cf85a2655a6f24b5b765e89d57ee877442dc7722b317573afe01b7e1c0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/335/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0e9bd95859c5ba5d63a1e73debc788888e4f728d17b301fa7fc4e4ae60e76325"
+    },
+    {
+      "path": "/api/bullpen/pitchers/336/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6ed811944070878df185ae3cf4ed1a380182e103523af4daa216703e04bae3bf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/337/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4deee94b17bd7695bd4402b21ea4d511bbc729799b17477c58f0e6fe57aac8b1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/339/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ad9b29e8cf5c9fb71176df20e0bd44d748ec8e572706420ffb411fd3ff285ae9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/34/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1fbac3a52c32650749f147d5ca10c03573b46582938516412331b7de7ede129b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/340/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ef025988476d04d85ae1f5601bc25b07da8416378f0f5e0ff5e195d55d635cbe"
+    },
+    {
+      "path": "/api/bullpen/pitchers/342/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bff90594b31c1d2941cce2910d1291e3ac7b6bb994d7a40d1ae93b2531efd199"
+    },
+    {
+      "path": "/api/bullpen/pitchers/344/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6669ddd90f1841ed94c7a78691ef29a5d497c7d410d2a57c232185f5c3e81302"
+    },
+    {
+      "path": "/api/bullpen/pitchers/345/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3a490d247cb7ad98e3e367534c541a0d9de9e3913db9e2df03220453f7f21941"
+    },
+    {
+      "path": "/api/bullpen/pitchers/346/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "01b9ab0c11e648926b9f8c8dbae25c3c31d0c0a011ea3b9aa8b02e5bd2f8ea6a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/347/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "de0787549862473f23ded2cc3a64a6e5cf02d08a12cc8fca904a0d6fb5145e26"
+    },
+    {
+      "path": "/api/bullpen/pitchers/348/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "43a535abccca70d5da3e0e374c0f568459ced0c76b1f75bf084ed44e492364a2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/35/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9c48c6a15e421fa537f02821d5179bc67118c20af91288fe1d77c1fb8aa20b03"
+    },
+    {
+      "path": "/api/bullpen/pitchers/350/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "99c86061a696123c5cae922466ff09ddfb4b4e1edc1f78884572e3fb952d5d60"
+    },
+    {
+      "path": "/api/bullpen/pitchers/351/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9c682daca3495814f8c5c39cddc71e9555526e02fab958ec0f7edcf9d2b162bd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/352/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ee3540e83950ea0eb5dafdbbb0ae6345dfd9bd38b0c977f58f7b8c7ac526f29d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/353/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3ba6559fd74826b421afacbe08f152d5ddc469df46f6ef6c761757c25825c3d1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/354/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "520cdf73f9da236ebb4e2da7e7f74291c0dda3e7085ec453eb2657dd163d265d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/355/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0dc5649611af6e7634a2a840b908c4edda5c7819795c0d27dfc4db8602299493"
+    },
+    {
+      "path": "/api/bullpen/pitchers/356/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2c5f7d076554fb6a9627e5931dfdeb3c1d69853f1b096ddce63a46993145e0d0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/359/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3b8162490750071ebd7b4689b615485fcebc57b381ce1fd0c995a373bd0c37b0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/36/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b0824086691d642993ffb6919495604673755f115e1f1af4bb4c07697a6b9272"
+    },
+    {
+      "path": "/api/bullpen/pitchers/360/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "602ece684323f7584a1f8e2afd0b474b4de2288b6c394185c2bc358ed9356d8d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/363/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bdac76502b49a96158517754c2a1b3905e050cf0875f05d184d62dca7fb7f90c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/365/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b6120c2d7d1fc3d679a78b5c76021401afa62f0207f92a042df787f48ed190fb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/366/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2abb83e347e5747f6d06ff495ff7640ff135977171a37ae58f69d2038117d217"
+    },
+    {
+      "path": "/api/bullpen/pitchers/368/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "04a9713419b1f167f549f6c545a20e6e7fe1eb77c4693ccbca7a3a43de9ee4ac"
+    },
+    {
+      "path": "/api/bullpen/pitchers/37/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "332df2e2c31d24009dec0269928e7a7a1b6a59b9dd5e93782211f3c2dff3429e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/372/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "433b53f22a407b451b1b621f9e874cc18d0a56953e7cd0a241575bf056dc1fbe"
+    },
+    {
+      "path": "/api/bullpen/pitchers/373/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f93351e30c40ccabe0d56266b0ad5c216af18d6969c91ba42d25ee4c176b3a98"
+    },
+    {
+      "path": "/api/bullpen/pitchers/374/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f5d536fc33b75bd822a2bea9a467fd773421074bfd7b630d3e08a0bb98df121e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/375/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2a53ccf906fb4a3db43ba6523d62cb60bdc9c685f664dd0fc810b5a13f85373e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/377/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "841375fcd382b6659d2b10c6861c2decf77f07c347348a97819f28f7e077a9b2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/378/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1ff6f505b7101ade96b56ffc401862e0321093d4123a23b7bd51cdd905c2b9ed"
+    },
+    {
+      "path": "/api/bullpen/pitchers/379/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "58de08fb981145839c7aba1282a0f01a2b29276d4de1296c3c0e17c6c3986753"
+    },
+    {
+      "path": "/api/bullpen/pitchers/38/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8a22d0c8bed26fd8e2cde369ccebcf926e1a58de9ea95089d903ad76523ffc3c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/380/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "54aa8d4a4819d3e6b43aca770e72043da377b6edfdddd0b6c06bdc8a668dfc42"
+    },
+    {
+      "path": "/api/bullpen/pitchers/381/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "38cdaf0284ded28e1abb2fc195db9df7bed9001c24e7c7468e818c135e0bfb65"
+    },
+    {
+      "path": "/api/bullpen/pitchers/382/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "efbca08ae8384f5c1ea3974a8eb483b2be7f274977c082c16d09070dc27e5970"
+    },
+    {
+      "path": "/api/bullpen/pitchers/384/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "19d6db8c09f499bcbf06a8d88f45d350280af6e0f8d66dbc98e924ffc84567bc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/385/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "75d77e206c962410e4f8ad8d363c9bfa4c86b05cb618d22c79dc638fe6217aa3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/386/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b64f34dce770b2effda9c3730c583157e7174852a07950e94809c3a399056294"
+    },
+    {
+      "path": "/api/bullpen/pitchers/387/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "187d976fc1342dc6f7aecd5f53a9951aa75581dd214a5b3f218d4e9ea0abceda"
+    },
+    {
+      "path": "/api/bullpen/pitchers/388/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "466eab36f25a0d41c6a600de81d28273c2f062256aaeb0a51f5d944f2597c39e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/389/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b144efaa8b15d93ef86ee1bfbefc2c2e397103ef56b65d928f5fb19e655f5ba0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/39/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "833d5fb9093db2df8c47181a890e60535d9bf7c5ee676f3f6b589d6ce181fad0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/391/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4161ace16365d9bf37c78a832e46aeaecb9aa27913b1223970a0cc6c10bb8069"
+    },
+    {
+      "path": "/api/bullpen/pitchers/392/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ae666cd9029e4ac7b90b79d59a18748a8621d5eaab6db5132bc56f7cf2f2cd9e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/393/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2bc002de7cd45339377f1df71852851641d6e0f6fd276e495828c05cd59a4b5f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/394/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2a513a91a61693a51ba35e0b527fe77b55c75d49108c7dd86c2ad62f21c62f62"
+    },
+    {
+      "path": "/api/bullpen/pitchers/395/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2fb63a9bccc514512c4a5e4c69e742abbe4d466480678838f41eceebb8504913"
+    },
+    {
+      "path": "/api/bullpen/pitchers/396/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0a01a6fcadaf298c8b343e1dcf5f071df0dc45aedc802784b9c88d737bc6b35d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/397/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e2a32d35d90f7e625a074c7df36729843dae6784ecccae666e683f956e4e8457"
+    },
+    {
+      "path": "/api/bullpen/pitchers/398/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2a445fed35e0c66a9df88f68ea2d7feee649150e8fe6fccb541994fca75086bd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/399/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ade752abbcdb0695a72b6a2a1c924cc03250fa99f03ceea49a747c02da9bcea5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/4/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "99a95b20f21a7763dcbbba33a1762059c57308b00e71759d608390d656f36b98"
+    },
+    {
+      "path": "/api/bullpen/pitchers/401/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2dccc403306badcebc6cf8af4e95e6fdb7994b0550f7b32b40e4829f6b87df9a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/402/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "589a3774497ad1e9e963d1a4d16edad05213802798c64f940063bed93154070f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/406/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "76053698f90f342ecc55dec1c59be541b46410db1d5f30a8184a36c7907ec029"
+    },
+    {
+      "path": "/api/bullpen/pitchers/407/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b71932d9321e7f133c1e525dcf9bb709ecb979dacdf196b6335f9119de18a3d0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/408/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c98b55ea4c7ed5fded1ce76ad9b7376a35c42f49a85b165fd23af979b0438648"
+    },
+    {
+      "path": "/api/bullpen/pitchers/409/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2a9c21624358aae72cb788deff35ff4011dc311a4540bba5a4c3015da0bf1a26"
+    },
+    {
+      "path": "/api/bullpen/pitchers/410/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "319f4e72fab751e6453ee068f96cc942c9f42decaa8b74a866f011e5b0df71e6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/412/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "793c524fcd9a16ca42de511b8b76249cd12508d3e4e3c2f29dc27b6fcf7e28a5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/414/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c596a6b9e3063fbfb20b9ce768ed357586d3b2ceaebe40b7c2d46c11da74bc9a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/415/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f7b1d334e87beaa9f565ae728b0c42ea0e53f5b33a530b7d5fd3750ed736822d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/416/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "031f2e731c1384faf7eb9f148640e101b21f4802e589d04f1996e3d3f4e5bde8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/417/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7909f8db6ec619075d30d0e270a8dcbd7a69630fbd974aaead283161f25c5e96"
+    },
+    {
+      "path": "/api/bullpen/pitchers/418/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ba459fd1ffe21b6ce0f19df4121d8f56efab180cd408178ce22b966b3974258f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/419/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "654f10b9a4f648451fcaec977eddd4ee458828a58a2b40007a55434e89cf1853"
+    },
+    {
+      "path": "/api/bullpen/pitchers/42/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4d7bdceb58fb900b3d2474fb74634e76c23d128d4fb6053c7b921f38c91e736a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/421/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "45788eefe06070573992e83b51d28bc23bfabcbd1e2b08b82c5a89b79bd7fa47"
+    },
+    {
+      "path": "/api/bullpen/pitchers/422/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9bf26089334cadaa9a1e9a53d12f6c958f61339708e9aa70aec879861bae5a00"
+    },
+    {
+      "path": "/api/bullpen/pitchers/423/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b367ff25d222fe537c64076ef1188126746e546f863cd20f8ae7b3b2d1bb6e13"
+    },
+    {
+      "path": "/api/bullpen/pitchers/424/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "29c275218434bb2dbb34e21a99b3e3e68974ff331c690177ff6be63103387514"
+    },
+    {
+      "path": "/api/bullpen/pitchers/428/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c7ccc3b5783d6840b175d1e72ffb243cbd19559af9726185d5de426e97eab1a7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/429/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "52f2145ad89cca41e8970280eade418c9d56550c69e11929fcea164f64a3c0af"
+    },
+    {
+      "path": "/api/bullpen/pitchers/431/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c3784d28e039052a8a7447dd5fa40d3d61fb74ec9ebfcbd2ad1b5c85b0aa591b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/432/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "65ed00c2a9f8a156a98c285aa074ee5609bbc0c18278aab17ca65adadcc7dd2d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/433/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8c0097e2f0293b495840bdfaaeac7c481ca9c03bb878a21cc8fdf8dac056fa33"
+    },
+    {
+      "path": "/api/bullpen/pitchers/434/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4f09c0ac6cf4291f61cc8e247e0b2c028d831cdf7510632a76df65b4190775dc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/436/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e05a551ab936978ec03f28dd08e15399d8210a3153b419ba9cbe685cce27b4d2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/437/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b44ed2b91cc47b847a0fb76c66ec121bbaef706ffb922bc2ce525fbb730400a8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/438/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b2c555cda80c6b33218ff24d36b5aa7a920d865a3b9bd117e62209aab8436558"
+    },
+    {
+      "path": "/api/bullpen/pitchers/439/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "50c00e762ebb8961922e526620aff4cc8e513200805fe2284883476b7c243db5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/44/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "25c39bd71dffe2d344681275a0c0da5e07601fe1a80171267376c153a3e7efff"
+    },
+    {
+      "path": "/api/bullpen/pitchers/440/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e200cc23f1e53f75faa386d9092d04628cad5fe5436daf4b5ee4ba01381d6655"
+    },
+    {
+      "path": "/api/bullpen/pitchers/442/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a1e277e8574741079fdd8ffc56d2a77b2a4bd56064e3a36647392d9896adab5d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/444/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "25f9167a3337bb872e526472bc512af5899c4eff4392f478a8dfa0a8df481ec9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/445/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "baec7bd6afcaa2ac22a7feb23438e23f6d51babfa503f3c42c7c669e41b61fc9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/448/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "88efe200f4551dddb0ccf45376112eb064592e94dc87e9c621f35886d9f5e9c6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/449/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0928526442b007bdddf58e918a0ac13918eb60db268fd978cd95b2bfdda4f52d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/45/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3ed780a6dbbe96bb81f9a01ff65720947287c0f335d08336e048819371643a37"
+    },
+    {
+      "path": "/api/bullpen/pitchers/450/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "569b4167258c705b9312ab277f8ad32b36849a915bb597d83dfc6770376b3cbd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/451/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "79db056ee41cdea9838ba63e62ead66a6ed155cbe6cd3bb84f0b6c6eb6586813"
+    },
+    {
+      "path": "/api/bullpen/pitchers/453/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cff2a08983bf436ff9670b623eb91f152d70c78f6629859b1e69c4325a4de310"
+    },
+    {
+      "path": "/api/bullpen/pitchers/454/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6896835c42cf43bfb168bfbc7813d024aeb81884212180d0bf37ee7c6f2d9b4c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/455/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f8ab14cb2bdc8ed136d3994ef31fd168eaaa196336a2f4e5e396248957e15319"
+    },
+    {
+      "path": "/api/bullpen/pitchers/456/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4744508f8f810017b28a6bd7e1d9fdc2c020d314a067c2ef606e6a6fcef48fb8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/457/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fd4151210aaf510955d7aaa3c2cdb2207e33801502a91e401004f83d599752cc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/459/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "237f43f5bccfa89325c159a6b0ed344419d45bbd51b0c0d980ca62a28e355747"
+    },
+    {
+      "path": "/api/bullpen/pitchers/46/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8b89e3db5d6a0a458213d5d40bde9df0c38d52cb1c4d60c7aec89740d57d5876"
+    },
+    {
+      "path": "/api/bullpen/pitchers/460/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4f0692f05e4ee0695d5ba170f61df6c5423f053a58927d43d873ccae7309ba0d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/461/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "54ae2493391c78ed350a8d5a10234310a768cd8ccdcf8f11482ad6b825d27b91"
+    },
+    {
+      "path": "/api/bullpen/pitchers/463/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "89f6d51f091592800967f88390c7ac497eb61a49583e694fb99072f93972729c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/464/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4a5d3468a42d41753f86feb592a2914f76cdf8c4dac9d33882a0ac1e20aba55c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/465/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "591777e316d926ad8bc9ccedc78b9e53ecf4293ac72784927411f55f22218e16"
+    },
+    {
+      "path": "/api/bullpen/pitchers/466/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ba2d54e72e0987e65b4b72a29cce029ec6e84a895609c9a11db72deac930eae0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/467/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "11e3190399a8087e737e7f04cb43e1b63d6798d388c4a864e49666ddcf4db9dd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/47/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bbf1525095182750975d765c41a8be810fe72d974df3e19ef8b944a7e55a4b01"
+    },
+    {
+      "path": "/api/bullpen/pitchers/470/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f94727eb6096afd6e632e0218d8b67fa7188f4ab892bd0159bc06f8eb96a4faf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/472/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5337a8e374ba4a9331020ce35f1e816a4cad15f12cdc192da03fd5d585b4e29c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/473/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e25533949e643cde8e806c6909dc8d40f5a116fd885f559fdba130c4baf91626"
+    },
+    {
+      "path": "/api/bullpen/pitchers/475/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f3f5d63b2acfab9e0aafed53d720469036c8e8f6228fb1055546cb22f8123d54"
+    },
+    {
+      "path": "/api/bullpen/pitchers/476/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9e96c6d2237ede545a972f6aa9d6c3d6af5d432ff3e2caa8085b65de3671aa53"
+    },
+    {
+      "path": "/api/bullpen/pitchers/477/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4d7bd55da7a8374cfc935bf8aea45a67c589d7f4daa92c5bfaca4a97b05a6890"
+    },
+    {
+      "path": "/api/bullpen/pitchers/479/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "247dfe87834868a3b6fedd26d84985fcf7e5d67871a4ffab67c028a6169efbb2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/48/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fdf4beddd5ad353e34d75d0632118b755d3664584439ff5946bade016caa0035"
+    },
+    {
+      "path": "/api/bullpen/pitchers/481/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4f933567de747d30e585e4c7d99c737ab46f8909e21899cf412007c2d8aa0166"
+    },
+    {
+      "path": "/api/bullpen/pitchers/483/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f67f24616d93e331734e6f6447e44c3a8b3977959d63c79e60141b9ac4895c91"
+    },
+    {
+      "path": "/api/bullpen/pitchers/484/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "df261ed6c11d14540a0b89e51b1f86765e8c3c42ae64e8c3b520461d599f4935"
+    },
+    {
+      "path": "/api/bullpen/pitchers/485/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c0e351d808cd7db0e1e41d2d606ef8ccff9c59702305a6792d2d09bf3926a648"
+    },
+    {
+      "path": "/api/bullpen/pitchers/487/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bd5726913a9209dc101650030a908635af55ef96b7357a8a502c9e5f8ec90127"
+    },
+    {
+      "path": "/api/bullpen/pitchers/488/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7f51106e699319966c034cfe63a2f9d01f76e252063a45c29ded18380c678fe1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/489/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "907f559ab037019481b5205e812530e6ffb60085b899b53870395b7715536c19"
+    },
+    {
+      "path": "/api/bullpen/pitchers/49/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bb269774b07342c564db7e41359349ceecc760b67622640abd00aaa97736d254"
+    },
+    {
+      "path": "/api/bullpen/pitchers/490/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "02eb01113cf2c75c3b3c63b99aa218aebe6bb683eefc53db7aeed2caecf45eaa"
+    },
+    {
+      "path": "/api/bullpen/pitchers/491/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "094b59f918528f7b2f813848124f256e042cd2a67538dd5e0ac1e0e300dc9f4d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/493/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b0d0d2156f9477706b1109be8c208dd0c5ac4642c848ae63a8a8b14ecee4ded2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/497/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d675fe624e99aa45bc22d0ffcd5e0571d9572dd5a435b6890b36442c70e25937"
+    },
+    {
+      "path": "/api/bullpen/pitchers/498/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8887c70b6ede74ed8a3ad259692f266a0697c64ef07ffc96b450e777cb5f1174"
+    },
+    {
+      "path": "/api/bullpen/pitchers/499/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ee5080e7f89c03ca5b6888a372b873958ad0c1cd4ff3c27562e49df8268f67e8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/5/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f84a03aae534af0f7e8e31a2ed5d594ed7d4fb2d40252b4c961e1d5a1047687b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/50/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0c24fdf5875c4be59ae48b011860706f46499feaf547a65ff072bb70747636d5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/502/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "33ec9a58abf5302b667603deb39f92ee3162342d41fdbe30e5a1189d569d6793"
+    },
+    {
+      "path": "/api/bullpen/pitchers/503/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b5a264d8035cd57c2336b22d7aee3db3beff3994b5390276ff76b82f7349884b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/504/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4edfb7bb369a3d1e7026a0a1e4bce3cb3f93f70fa71bf6a596fd1f01b0c6e086"
+    },
+    {
+      "path": "/api/bullpen/pitchers/505/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2cf8554720580398650c4e0d1ee4b8ea8b038836a27d9d290f16cf3567bd20fa"
+    },
+    {
+      "path": "/api/bullpen/pitchers/506/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "374d8eb545b43622b675924db4d6e9449f90d6a1e0b4e853ca8c732d95da4319"
+    },
+    {
+      "path": "/api/bullpen/pitchers/507/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "aebef2b32ab4a1470bc152e5845e29e5092bc69d0d14f441c05e5fcd455fcc31"
+    },
+    {
+      "path": "/api/bullpen/pitchers/508/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "edb88e6d4ad147607254e436414dc39fa6efd9dfdaeaf3cbaf94ef2149b50869"
+    },
+    {
+      "path": "/api/bullpen/pitchers/51/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "013f75e92b0220352c51d1bfe49bb4c9a05fbde68d40bc7a307c10f2d4fed9ee"
+    },
+    {
+      "path": "/api/bullpen/pitchers/511/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c2b8c8929f6d1401565eec7077da2e5bd1e4febf639b7532b156a63b95ae491f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/512/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f73e7a23e69b671eedb0f1a7b6e1901702e109aa448c00df04788949a4ee7006"
+    },
+    {
+      "path": "/api/bullpen/pitchers/513/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "127b3d79867e507f100db0c702e1fcdad462dfe7f0c0f5f283eea503430871d3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/514/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fe7ed0b899ebccf10f86a38a98b25601000dd9ce1e2a514211a6c91769961f47"
+    },
+    {
+      "path": "/api/bullpen/pitchers/515/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "39f29198275e767653fa3d65270c2fee18cc15d7a0452adad9065400bb78f82f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/516/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3a3c60fa3cfb370d1392f9e6784b2170f22885d76dc4ca4a9fe880d4ff9bbf4a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/517/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5e70309c259d5f7c1f58c2c8d4a142427650169a66af6a9b8d033964819fbc17"
+    },
+    {
+      "path": "/api/bullpen/pitchers/518/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "afd1f1a52f2dde9575972f6ef4a7a2605457d9c360180fdaf027301b7abc6dfb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/519/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "35aaf8322be66edaa1f556ce5fa0a2769b57c8ace4e3bff1736cc28cfe6e8c29"
+    },
+    {
+      "path": "/api/bullpen/pitchers/52/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "78ae8a44ca0ecb3979f05b70a234d5cdfa0e6136c4ca8213b655bdbf855e447e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/520/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "917a9b8b9cd9cb971dfc2057bbbe55b88352e69b061e40860804912f907a594f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/521/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "31b9fecce7fae8932f78df45f78390f6271940ee80719e70e52f6e40a3e53b7a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/525/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7baa063a18b2df461e4fdba68e0e6d7f06ef9b1f29dbe06f7b9ee0caa41ea801"
+    },
+    {
+      "path": "/api/bullpen/pitchers/527/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9f8793ecb7b4fdf59bae685b30548ccc7b23e3173731c3272367cab2d29bd4b7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/528/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2d67ba69b2762ca250b8a6f3ddb3c05ab766ed7e3aabe5c308f9b127fe33ded2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/529/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f58599207b663f5ea3b3bdf9815fd055dd52c2fdd98af805da987eb7a66ec841"
+    },
+    {
+      "path": "/api/bullpen/pitchers/53/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4c3d72a4b235c10b3946fea9bf05a2c43db0ce1fcbe85d43ace18b37aee8afe6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/530/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3a183f538bf3f364352307ea0c760e80ff62621158968f75b0a0f96d77eb90cf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/531/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c1443ce555f720599070fd3d7e55a245bf37fa20f1ac71e881a6bcb5a6118443"
+    },
+    {
+      "path": "/api/bullpen/pitchers/532/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c72042ff9f11672c94d7385e23573c75565e56c94912750260b44f611d89c7bf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/534/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b71749e25c808b6018484716c03615fa9bd377fc20f3cdcfa3fcc1ca50fb2088"
+    },
+    {
+      "path": "/api/bullpen/pitchers/535/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "05692a28eb2ddaa4d6c8747c4c582511d7512e0fdc15b9a90a57d58cccbc8c44"
+    },
+    {
+      "path": "/api/bullpen/pitchers/537/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "31441a2e07be401b39032ca76a18ff51367cae7f71b342af4af770720f99dc75"
+    },
+    {
+      "path": "/api/bullpen/pitchers/539/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9340f6767aabf658ceef42268091789a42b0ad06d78c1a1960c647530d7b694a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/540/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a124e2de2eeff91a72476454baadf22b25359a3a0fc741b7f91bd70f5ff40486"
+    },
+    {
+      "path": "/api/bullpen/pitchers/541/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "07627d28806d7f1609267ad2f9902968ad61dda9835152c511ee0bc94bbfb2b4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/542/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cd210206e1ed83cbd7688d492099811113ff3ae8354b07fe0e07494ec1737080"
+    },
+    {
+      "path": "/api/bullpen/pitchers/543/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6db7e2204d9afe9b822267a84a7b24796465b75c7044ef790d165562eef1d896"
+    },
+    {
+      "path": "/api/bullpen/pitchers/544/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cf52d532b4b461b6af47ab23bb8852913c81436e0e1aeaf4786e89e0ff919757"
+    },
+    {
+      "path": "/api/bullpen/pitchers/546/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2b6b5cba929c707d0745a37e093ae6dc5ef5057a6489b62d9688bf3f54e47a74"
+    },
+    {
+      "path": "/api/bullpen/pitchers/548/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e374c88253f2741b8353a4d68baf1f296dcac218b68220e20d484959d4c1d14d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/549/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4bb1e92dd258e06d7db77423c78c80a32f78bb8400951489957d2be2dbc9c34d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/55/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "27c16e9ac704c6ba72e28662eaf5c95f3ab80d614a6862eeb61ab8285fbb01f6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/550/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8a6d3e2958fad969e3ea86330a5fe98edc77b9b5152ebc881878cf21aa050e77"
+    },
+    {
+      "path": "/api/bullpen/pitchers/551/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "94bbd58391f3aa0436528f10cd0fdf7c00f70b77d74b342f6c191f7528b49c0b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/552/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7c0035b12b70620fc48723c56f9a7547c17bda594b462486b1952aef2d458cac"
+    },
+    {
+      "path": "/api/bullpen/pitchers/553/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0af2ff1b8952738db6cf3a28838c1b8f4cb03d12ef67f79f238450d28c742136"
+    },
+    {
+      "path": "/api/bullpen/pitchers/554/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a3c03ef5dc15dc68e4a98f5ff342f10c33dc08c4fe2f69daa2d9bf13cfe9f342"
+    },
+    {
+      "path": "/api/bullpen/pitchers/556/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "28b276cf7b771cd849db7bbec860e33d8b2c53cfbb0c7dbe1080cef3f2c398f0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/557/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "160c57821390c99812fea8a2e15de715f466fa6f6d1836f15729d4566d4509a5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/558/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3438b6bf4ec5966d2f4e028ba450dd8c97aebe5e2b935bb5b98e69110a58e413"
+    },
+    {
+      "path": "/api/bullpen/pitchers/559/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "434bbd7075079629c5700b6eaf8f2b7497366b44ff6984bebb5095fccd6e3153"
+    },
+    {
+      "path": "/api/bullpen/pitchers/56/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5d5189b4d3796d99a465cbcdac1b8797239d9066fdf685c1d252f2634d78981e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/562/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0bfeb9ca3c36a23245c82cc3b121a5277bbbfe52792c4d1f22e9586657ca5780"
+    },
+    {
+      "path": "/api/bullpen/pitchers/564/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6c4d4648e70756fb9b9156485225f4c192cacbc7ba5e3dd2de3212f47b3b5ffe"
+    },
+    {
+      "path": "/api/bullpen/pitchers/565/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "45eb702da7badbea2b008414e27eb7d0a5f3e911b51e5aab6b15d30b4a7a721d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/568/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b634dad9d35ee028ef601df9b12cd8495aa8522fcb737e50e201eff9f1c120da"
+    },
+    {
+      "path": "/api/bullpen/pitchers/569/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2511a8181d5bdd042118439cb38a9f080cf1848e44cfdabecca3ae8c16a319aa"
+    },
+    {
+      "path": "/api/bullpen/pitchers/57/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e5a2f7d0913e078863b56128cd7e75eeae1e5cca42c84ceb08cb5b027aede475"
+    },
+    {
+      "path": "/api/bullpen/pitchers/570/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d149e31d3dc51fde845fab40ef4f225b05492d0f90ba764324270407fdae1220"
+    },
+    {
+      "path": "/api/bullpen/pitchers/572/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b208ebbfc40724bf59ba258f4d3d4c081025a13a5634985d5ac5f58745b9eaf9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/573/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f09f04d48c5a9e00bce6ce5a3f3095b63e5686f382ce08934a0099f455bfcc96"
+    },
+    {
+      "path": "/api/bullpen/pitchers/575/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "88c7166ab89d14cf3c103a30024a60760fbcc19c272b7bc4e37ea70260c113d7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/576/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8f52e20629e1888094b1171177987a4aad8a6281fd80f4f7165b497d108be9e9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/577/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3f5ab1236976e1c9610d33d8f258d7eafb797f3e30f4cfd6a8d52b2f324b48eb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/579/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "30e3f8ae3f0fdeefd5d49055e0afc9f53ed8a4ac5dce3f572cbc8820fd196255"
+    },
+    {
+      "path": "/api/bullpen/pitchers/58/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ca7880e4f2fe00637792205d60ecb46c907caeaec0fbcbb21d0535fca6a28226"
+    },
+    {
+      "path": "/api/bullpen/pitchers/581/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e2dcee309bd22c7acd94c4f9f40eba7588cd07eee5d74e9d747b25e848255417"
+    },
+    {
+      "path": "/api/bullpen/pitchers/582/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f102f26957784eb6549b45e9b5aa9df59f059ca932470712539ea26131b89538"
+    },
+    {
+      "path": "/api/bullpen/pitchers/583/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f81d660ea9d50776f5723aee3563ce813ed7070d39220d34e6259d3765b28932"
+    },
+    {
+      "path": "/api/bullpen/pitchers/584/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c8c5283d88709ed7fc78ee517f875afa84a0002f8338c4f69016947e18cc83e1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/585/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9e9147e3f9588622edecb704a708ff83e43db7960239ccac3a1f505aaf50f083"
+    },
+    {
+      "path": "/api/bullpen/pitchers/586/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ee2da025dbd9c49ee3c9fc50f11be0d733374853d9d5f33c16b86b2fdbc5e041"
+    },
+    {
+      "path": "/api/bullpen/pitchers/588/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2f726cfa789db1fdcb7346fc8263bc4ad0eecd2ac9dd2ca1abb1680823c41e4f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/589/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0c73e2c2f014392cfadfe12ae2cfb30381038568a9f76e06470dc3645ec243b6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/591/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f93d085c9f2b1a938d54c392d916b49066051da82cd2e7eb6be5c48b56f234c3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/592/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "acb06c977f22cceb868f3d135f8414d16d521858aa2c3e51668369059b83fb0f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/593/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0b7bf3a636fed25fe4dda8179e3dbb9365eb126aaf354eeda981da4f2ee12cd1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/594/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "679bca4b87e57c03bb65a1bacc5ede9f5d906cde8c61cec7f455ca97a0f9660c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/595/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "05f4c0baf479644ec1b40192f088ac3b43eb23586cc067d3022e95ff0116a705"
+    },
+    {
+      "path": "/api/bullpen/pitchers/596/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6a3d7f5c21a9c7752a9117c0b4b9d0c4438aea23285228d376e383004d9c47a2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/597/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a694fa93b7fa2e08f8b384e441d51a901cf1378f72fb69b095462d1c5f01b78f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/600/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "14789676bff0a8e7f79edbb445b55b296db4fe5df43b246bdba14d05293facc7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/601/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6a39642b263215ca9f579b11aefc70f6c28bc687185869cb7b427a367ddf5f4e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/602/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "07ab2bc9c4453a64699ac905948cb74966550b081d6770b8dcc384fedef86e83"
+    },
+    {
+      "path": "/api/bullpen/pitchers/603/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7ba74eeba2dee4d1146bec4fe472b13a9b8a6cb2abd139b1f88d401525a1c906"
+    },
+    {
+      "path": "/api/bullpen/pitchers/606/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "55d3ff030698824ea3dcbdccfd20fc9acb97b9282272c7b4bbe344d4a6f8007b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/607/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fc17a3179f25b272b6b2e874d228e8aa0981e97574022fcb92384a895ef28d5c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/608/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1978481033db309cc26a2302299883b6c7aaed2f1825ebdaa8870b3b196c6db5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/609/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a043e8f0cf756748c155e805659baaf576f1af105e90db4c88c7b6a5ca1b6570"
+    },
+    {
+      "path": "/api/bullpen/pitchers/61/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0ffb76d7c15087f1b6662eefee0689f3b6c65db1088c8e5ef529b3d50dce571b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/610/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "79e04d5e5ff58dbf9b659f8ee31cc10ea28bbea6ed8cd63d11f0dfa05dace23c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/612/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "68be7c605477d6fe1974208034c086dd71097ed352ebb9f0668a9c3a38f5b4c7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/614/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "135e2092fab93cf3c1c6f1855517b0f34f02eb091ff95c11e8d43c7c83bfe728"
+    },
+    {
+      "path": "/api/bullpen/pitchers/615/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e59f7d95cad1992b610f1d135a7e86d9430d059d22ba1797777b94796f5a35ef"
+    },
+    {
+      "path": "/api/bullpen/pitchers/616/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cbeae295c227edf84138c8a3552c705a5fefafbde420591235b878244969af20"
+    },
+    {
+      "path": "/api/bullpen/pitchers/617/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bb9d737f5da8f3273c292448b0087bf2f86665eddeacb512371567d9621cd0ba"
+    },
+    {
+      "path": "/api/bullpen/pitchers/618/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4890734df531b612be804a826e269a7b0c1d6eb380ec15f4ba13ddc9619adbf2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/619/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0b5ccde1869ab46bcf7ea139b511642807ab0bae1dbc521fe2abb934a2435f2d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/62/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ae00cb1f7c7cece51ae56abc492ae9a47d9287fe482eea03f8542fb0bee5578b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/621/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d1adc093ccdb24eb260b01fe5e7cc4c012efcd300544c6c796d36ea2acedd57e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/622/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "80919da90a76a8f59fd9b85a2c62a7414e34b4b15cb5fcae851a1cfa1f62e1f4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/623/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "120d9abb73758746c594b0cc2d5df739f43f7ed6ad1eb6464b62a1bff19a1819"
+    },
+    {
+      "path": "/api/bullpen/pitchers/624/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f37140a7a68487e04b5642f789a4e3f5142a5d5c941f95367c85a19173f10914"
+    },
+    {
+      "path": "/api/bullpen/pitchers/625/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "220ff6fb103e1beb8df44ffacd7269eef78fe68507a1f813997cdaabfa1166ae"
+    },
+    {
+      "path": "/api/bullpen/pitchers/627/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "104abcc771e04b8184fae42fb33857ded09f45e25f532889f5cca2a9e4fa381c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/628/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4e066b8ef74110a73ba86395e946c614db03b4b68cd877a6f982facfc3e39897"
+    },
+    {
+      "path": "/api/bullpen/pitchers/63/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2209983a7103a24d9ac4a10e404efebe84986e417197f7e5f2eb367b30c6566c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/631/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "68a5e4323ced762ec049ee6f657fa8489e869bfc232a59f2b4b442ef578aea32"
+    },
+    {
+      "path": "/api/bullpen/pitchers/633/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0d41acad548be04d175cfd2e561e47ca2188e20a3cad48dcc34788bd42c71739"
+    },
+    {
+      "path": "/api/bullpen/pitchers/634/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "624f1617b00c800fa80630984ef80347aca3844efc32ec3cf3d459cc6cc0c0d0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/635/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0f732b0c8f46d6222c883a40793631c5e174ed6b5b86297d6e92de61f42792ba"
+    },
+    {
+      "path": "/api/bullpen/pitchers/636/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a2b8b84f8ca804fd03887c4fa934cefbfa01de1479b4248ba67bdb27dc9b7ead"
+    },
+    {
+      "path": "/api/bullpen/pitchers/638/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "74827b2fb10ae7c62baf77ebd89d82a6e9544e9145cf3de1f7b8c2e6d882e277"
+    },
+    {
+      "path": "/api/bullpen/pitchers/639/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "078badc519adb37814803d27024669e494b19055957b7829c28d85118da6b437"
+    },
+    {
+      "path": "/api/bullpen/pitchers/64/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c7b3a191c6f63fa6f8bf2981604f6bfdd2aec904639ac14ef59dee4a8ff8ef0e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/640/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ed6acb06a90d313ea56002fed5659ea57aaf87638ce563330aeba2ff03cfca99"
+    },
+    {
+      "path": "/api/bullpen/pitchers/641/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fd2b74fbbf68df996f1bc5af022470ecff781705cc9f7b5c47ee362a83f31fe6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/644/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7c866c757bf7f9eab101c1301586d2702bf70afde413bdcc6f7b0aef9cad009a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/645/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "43ed019f101bcb862ba10745ad59c3492032425dc86a9f5b8f2050dc02efb125"
+    },
+    {
+      "path": "/api/bullpen/pitchers/646/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ff0c2568079737491345cc6c0c7045087b1e5b11964a8a58147c709794b07f7a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/647/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7528e1565c33dba34d630dcf93bf314550a4e99170fc4539b0ec71c50b9915d2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/648/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0dcaa5fc289a3360fb7b58382e77a40a10d2b87f039f2cf95668c9cff6f93846"
+    },
+    {
+      "path": "/api/bullpen/pitchers/651/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "974ecadb6422d4ce38ff3a5f8c78ae06b0f2309e587859591a4d9fe5352d909d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/652/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "41709fa9d61755231cc73e3cefda66253d91fec262f1483596661cb9f7b64594"
+    },
+    {
+      "path": "/api/bullpen/pitchers/653/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1339dceba040dde4ca80cf17d128bca2982d59f7012a68ad9b7e3ce2f1bbf2cb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/654/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6f6395ee73e5ea58b460fd3aff89e003c0671796a5a53ae19346cf76bc2b24ea"
+    },
+    {
+      "path": "/api/bullpen/pitchers/655/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c3535e71a44f269e035b959ac97c9965824bafc87f31f1b0ee71f2073f2fdbb9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/656/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1b62311e8552a712159928e3be712ec23bd7487b62f3a55cad3a6d8d0fabb394"
+    },
+    {
+      "path": "/api/bullpen/pitchers/657/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a54785cfc5535ba5b0fcad607d987d15e5589139f1420ee6d568b111f1bdea0c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/658/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a9477b36e4c9e5177ac729428d1f18f288cfd55c9c842274c2fd9b80e594b914"
+    },
+    {
+      "path": "/api/bullpen/pitchers/66/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "af9a20491686bc44b37a6841f628ebd237650c226eb99322fefbb6ed24be05a1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/660/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b86a4438ddd1d8fb2675ad093ce2a2e7ab41b8563122d4d8c83159aec32575ba"
+    },
+    {
+      "path": "/api/bullpen/pitchers/661/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9c551b5683611ce04b61cf884a3ca71e2896ba86f6baefab4030404a04f97362"
+    },
+    {
+      "path": "/api/bullpen/pitchers/662/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "67a91668009afab6eea830491187f6a29cfb5f13dee4cf8a741a19d9accb1e3c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/663/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8e4025e48b38fc39212f22a5d75ac859a0213361f7fc15619b1ed8f7ae012c47"
+    },
+    {
+      "path": "/api/bullpen/pitchers/664/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "75a3cd057a090906b56f48ccff0ef83227c6958b2bf72a3d00fc3d6a4d4f25bd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/665/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6d6a46201c6d85407073a0e65f063e9f3de0f45d7a14e8fa26c9c06986402102"
+    },
+    {
+      "path": "/api/bullpen/pitchers/666/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "36bdd66123f4f76de211936752337d7e7f57140ae3acca6b0f76c116267bdb3a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/669/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "71bb711951b8adbbc0b5c76fd527d7a976ab23015071b1d3d7c8b99aa6a6b789"
+    },
+    {
+      "path": "/api/bullpen/pitchers/67/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c103f21ea5497fe45f98d41019ed599e5cd996eb652287a81808c5748a13b39f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/671/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "90ddd042e083fe23ea5f64e3ea09becefae7542c9f0c9ac1f9aa36fc513b9bfb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/672/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d085566f3ba0c6f9d57052c7e4b8dc0e7ceb3e4dc1c11f75b29b7f34e8ab6580"
+    },
+    {
+      "path": "/api/bullpen/pitchers/673/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ac520c16fd93a08e8f6e27373c277433277ec890bc3ff6b8f9d4e1af5c360047"
+    },
+    {
+      "path": "/api/bullpen/pitchers/675/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e0b871fb9474a14aab7b37373c4cc02762efec4e25f02344e3cf7f7fe23b6c2f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/676/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "beb020245f9e59af0983ceb8a36184613452ffb20e56654474a195c5257c304c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/677/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "42cf299e08159b79850d4578a841e0a0b9dc7f984080c5ca21a7987f96adb01b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/678/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "453cbf39427c8906290555f97326fdd039b6b39ae3f4ef03935ab613c7b9e33e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/679/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "75fcd0c514d7af6246a0bd793f22235a579c92c7a11c0f76a5d76c95c454986f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/68/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ec6b28989458ec4ab98173e7333b74be0d33bce150e0c30ad46e0ec0cfbc2582"
+    },
+    {
+      "path": "/api/bullpen/pitchers/682/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "da29087ab5d470dbc1835bdaa08d755065a402ba7e2072c0bce05357ef74d005"
+    },
+    {
+      "path": "/api/bullpen/pitchers/683/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ddbf5192fb0ed55b8839e00bb258ba0f23a1b7f4fb8e3d36e801df265cc31180"
+    },
+    {
+      "path": "/api/bullpen/pitchers/684/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d6b663f47efffa7b908427345c2e8abacb74d5cf28facd5cf702aadaa34c1721"
+    },
+    {
+      "path": "/api/bullpen/pitchers/685/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "729dc43ea99f150d9a449f20705df5b0a953b48dddacce5be9c3179941d70af2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/686/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c9ac18d9411376e01f0b91f40ce899b02d39a6934a3cdc19c840a195cae7527f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/687/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "71cc6c5f4bf45371469d0936ce91e51316c829cdacd6d222974b1d7726b64fb4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/688/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "185960735b1d937c73eef4d8185dd7f1516c01966f3fdb48371a9b6964bf2880"
+    },
+    {
+      "path": "/api/bullpen/pitchers/689/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b15b4442a2b633855292667f3c48ffadfca579d20d14f48f08bd3c59c717dd72"
+    },
+    {
+      "path": "/api/bullpen/pitchers/69/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b1f4e58d625794c10705afd0cd9dd2accd9a0befdf092f17468e37c5ae721cf5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/690/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9c7683a700f6ead00127e34c37605224899e1d5c76b958ab9b77b07413b88e10"
+    },
+    {
+      "path": "/api/bullpen/pitchers/691/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8badd0154d182f53b7f82fb94f906d9f3a1ee40aa599566c6a957d7144c7e9be"
+    },
+    {
+      "path": "/api/bullpen/pitchers/692/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9898a26e22c09756ef6958650e40c2552fd1aabb33f76223d159ad0b5e21210d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/693/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "eb1b115540e006b58159ebc2707d1a331be24df8dbb10f8ae776b580798561e4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/694/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "89f6e43c4fe685740c60c64bbcc00fd91d43f7f04275f9b039749c7474c4bd07"
+    },
+    {
+      "path": "/api/bullpen/pitchers/696/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2f995049089e9404d9c65f9a039985ed74413e2892abfdf03e77e8dd90a23027"
+    },
+    {
+      "path": "/api/bullpen/pitchers/697/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c3f1048b13d4e7c080242f20f153dcfed3e79449aa467e73d6cea80c0048e103"
+    },
+    {
+      "path": "/api/bullpen/pitchers/700/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2d380404f482c3ec1512dfeae9ddf664b4a4a8d24b7560246d40b7afa00f2fb1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/701/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1479d6cfbdc45a06d8c1e4888ccf3cf6cfbf6e6aab288d14df3485f1163c35a8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/702/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9ba4f1b6dbba6c24df73508d0001d6f19680f91bf9a3b0d9571f25c3f2fbddaf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/703/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2d4df32f78dda2c8b73e8a563832c2a7e0bae3ea11d05f37792d106b48e26d2f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/704/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9eaacca7af9bb1a03b44be43d57ccbf8f1d409e2366405ccf50ec680083b546f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/705/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a4af5a1a541d39f009da37acc9f72f79da3712c4a08663e3bc4728132503769d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/706/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "28dedfd4efb56614377d9b22e96f88d422f4290a50a2ca103a65ab02a699eecb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/707/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e0ad2a4eb403d00298976233697f65301c98d247bbd9e486ee2f03bb95952f26"
+    },
+    {
+      "path": "/api/bullpen/pitchers/708/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5370ff9bf92a85461179962a001afe91955e028254904d86bfdab625ff479f8f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/710/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "980ba886189e39497cf6fd35dbe5668cb0444aea9db9afb71a26aae759a149bd"
+    },
+    {
+      "path": "/api/bullpen/pitchers/713/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1525942fd3222c48a16aa512d82f9fb2783db841da1bec0354d58d811ca55d3d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/714/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "601e91cd509f4bd2cb5edfa8fd95390fa9c914612430a6555c7a575647852a53"
+    },
+    {
+      "path": "/api/bullpen/pitchers/716/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3ad8c2c34551a58f8d433d2c9959824ef85238424e826d2995178bc6f0f5f7ea"
+    },
+    {
+      "path": "/api/bullpen/pitchers/718/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c670ff9d10bdebe62b6f84833fe1db422fb95cce8872e560865b6af9ae13ec8e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/719/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f6a8eee74f151f9fb150fe36cc10ce1c55d9347641880fd749edb4e2487b3037"
+    },
+    {
+      "path": "/api/bullpen/pitchers/72/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "006611de0c1fec11d32b9b09761221b724dde9ab110fb637a7c1b8af6e5348ef"
+    },
+    {
+      "path": "/api/bullpen/pitchers/720/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "07ffbd65ea429018e55fdceeb5bdefa74849586387d035e43c918cb78827125c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/722/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5ea714c78e9f270945948e261fca155689ce8d49b545870e7bc44663ab876e07"
+    },
+    {
+      "path": "/api/bullpen/pitchers/724/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "afc8a824e36849a75e13d0b957fdabb23fd68a8f9bc9d4db046c89e3a6dbde9e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/725/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a08b0c908a14cdf88c6ebbb59f9688570a9588a6f527b6bfc4108e0d1fbf99ae"
+    },
+    {
+      "path": "/api/bullpen/pitchers/726/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0f2b0452a2aedb93ff8b6034ba16e928316c7789e982f14868a6d49a7b660fda"
+    },
+    {
+      "path": "/api/bullpen/pitchers/727/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9f7d80395e02113824a4eece025e939bcab8f09ec27b6d9e0ed8b664571b5fa3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/728/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "47c583dfbbfe0af094bab4271fe4d27b1ebd5e21dc180084c82a7f5a93675e0a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/729/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b56bef209ff19fd1fda3c83a4b45481255caa22d01ca8dd2bac6cc2e31020688"
+    },
+    {
+      "path": "/api/bullpen/pitchers/73/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6c91160a40d0cd69e7d0dd302ebe7d6171f6d16dfb4e3439cf99e80592b4f8eb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/730/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6fd23e3a90381e0ed5b1ef5948ac2e8bd3d53e021eb4eca11d98e3893ec76530"
+    },
+    {
+      "path": "/api/bullpen/pitchers/731/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "507d68ecf3f59c3d23855fd92edcd35e42a61067dd5f8723d6a2b78a0b618aea"
+    },
+    {
+      "path": "/api/bullpen/pitchers/732/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a05080e055c0ae79e919d57aefca6c28b607a6b6aa4d99d3e12597fa33378c96"
+    },
+    {
+      "path": "/api/bullpen/pitchers/734/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9bccda796b3292a46cb6f7edd5363e2251648bed9963d41ef46aacae11e3173a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/735/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d7250ef5b5f8b3384bbdbe9552e04e9d14fe6d9efc07c12b02d2910be25aef9a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/736/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "27ed4f2af1ccff48c82ac5485b29b0299b86de114f3516d994fded85d7ed03cb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/737/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "14f7a696fa5e9b8e1f5c9f0ef026b62d9aee1c156156026d5cd6182e4e9b52e8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/738/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d23c0de3e827cb355d217e468434eec24a44870dd52578917c29b01627497901"
+    },
+    {
+      "path": "/api/bullpen/pitchers/739/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bfd792255ab916c2a8e65d33b77b245c98af4c4da0b44eba04d66df4a9f92c20"
+    },
+    {
+      "path": "/api/bullpen/pitchers/74/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3afc8e89f84e2d360265b231d095134ebd13f9c479a51a958769d44d75609761"
+    },
+    {
+      "path": "/api/bullpen/pitchers/740/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ddf5412679f44face9f890ba2133577179cfb1e09ecbeffbfd5c2b00467a9fd3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/741/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "18a44e1da8fc1d9f644aeaf665fbce78f05d09fe7180543f9b0b80526a1102b6"
+    },
+    {
+      "path": "/api/bullpen/pitchers/742/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9d81a590bce0dbb792208cba4988dcbf84bd51bc48b09e58caa46b1d3c79b4de"
+    },
+    {
+      "path": "/api/bullpen/pitchers/744/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "8ed5d9fd90c743b34904eed5910945e5b695b9e1384066206fcece03cf249b5a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/745/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c6bb180fa593dada1434f5e4a46fc506c9f0514f9843b397f5145d98a058b59e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/746/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1bef34afb406eae4f7e0b7abd80d06c543af333031dbf3a858d8dbd4921651aa"
+    },
+    {
+      "path": "/api/bullpen/pitchers/75/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0103c4c1184857ccba3921db39b12612f1b092aab9de65a6200f489f42bdab16"
+    },
+    {
+      "path": "/api/bullpen/pitchers/750/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4465aebb06599df182ecfb9d3529458bbc261f635ff832682bf16f1a662b1cae"
+    },
+    {
+      "path": "/api/bullpen/pitchers/751/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3fbe98e6fb1a222b34c1fda10c61930a98b818dcca790791eb22e8da777fa238"
+    },
+    {
+      "path": "/api/bullpen/pitchers/752/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "77153fdd0890a4cd40008e4496e8f334a45fe840b018ef347d9ac090faa78ad2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/753/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e5e3b50124e864e776b90465c5efe379dac6b6b2386c6a5ab1cc4507d3d86d53"
+    },
+    {
+      "path": "/api/bullpen/pitchers/755/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "eb9c32e7bb2d5e2efe3b049fde5e57ac46f1d08e96f7057a93fdcf06b594584f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/756/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0062e81477d39eb1057f0c67efad026da9fe6bc9b30afbb56a21f8bf764b62fb"
+    },
+    {
+      "path": "/api/bullpen/pitchers/757/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bcd670ea3488f4681e2a71e8a01069f1c6cba440dff8a99db71ca597f1e2e7d4"
+    },
+    {
+      "path": "/api/bullpen/pitchers/758/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3dac0f8b872bfc6e258055a1c56a68b4bad651b93e23462aa3c2031a5b986ce9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/759/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9f6c22b09e8f2c6e0427043e8c2391124a72d26f27c461008fd08b7ca6af929d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/760/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9e8f0f2aecc6cd852168c9b1106a361f65626739c7e61b43711b75d220de5ec8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/761/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6da147c74b28376a916b9bdc440bb72aad80c7661ef2f43896c199856eb859be"
+    },
+    {
+      "path": "/api/bullpen/pitchers/762/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "db3682b3bcfbe216b49a7bf91ac1a3b26c9a97460ffba8c8caf3f749948ed4a0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/763/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "19c143e9f6b6ecc06409f51cb17d8d3aec5321add6c502523938a47b38ba1bf8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/764/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7dd13d671c5a7454a5d95b7a4883cd70ca149d033b512c89beb15b9ef3c4c585"
+    },
+    {
+      "path": "/api/bullpen/pitchers/765/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f339d58784c5e24a1e2de606ad5979bcbf0a2b88f441a959278050012366f648"
+    },
+    {
+      "path": "/api/bullpen/pitchers/766/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "dea774a1e03b6941c60066130d85ca1273ddb69cfe798deee9057b5d91f0c73b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/767/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "eb072cbb18a8f6a534bde2c42a11d0912beb5927dc435f9e6fc56948dae7e9a2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/768/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "50aad5864c64f76fa35f7bbbdef79dc8f8913907781938a628c8e6b6554afda0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/769/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "246398ac1ce30498efd94b816bad62c9d1686cf50d451940540b85733dd219d8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/77/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "da6a3ae856a92f720f68c803b06543dc7a66eb564bec092de307914d02c786e5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/770/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e09f09601a98955578ba975d253e79c04474f8850ab24f01d727bcb6ef7aa367"
+    },
+    {
+      "path": "/api/bullpen/pitchers/771/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "cdd4efe247e2612f8a6b1f383b1ac54e25819d97654d89ffe7b1bc1cbb9e6fa5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/772/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ad0d7f21d7653b02f533dfa81b05f3f11160136217b97205deffdaec72f6a36f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/773/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "383f76de781eab4370cf476810f5e9b8edbc40e976ba4cb21e2ad70a125ff1a5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/774/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9044600a7a62d35aeb82d40b8324cb28f29056d2017a084694f3af91f3f1f693"
+    },
+    {
+      "path": "/api/bullpen/pitchers/775/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "6d3d8d3384d78b9e481a8b43ed6b8292b325aa8056de4fed4337b01555b954f8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/776/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "dcf2d3d4257f269115ab8492532f2d9679612df0378e30e8120dde0b6622e4c2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/777/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b3ea5e4baeaa5bd2de485f4c72835cf90422c742efe23c28a827ad962b19c86d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/778/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "41f19af613ab89f859ba1cb0d82027e5c38f35d5e9243824ceb352ba332c4e2e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/779/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bb8a9d0d71893539e6baf2c68424371a8fb88678fe99b0e6dd676e541278677a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/78/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7c53dc40337454f0fd6eef6213ea1dbb86cda44a529791a87db6bab32fbd9cfa"
+    },
+    {
+      "path": "/api/bullpen/pitchers/780/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2449f654a5db0cb86ed434806e575a818a69cf0b06fd5eec04859588f1611132"
+    },
+    {
+      "path": "/api/bullpen/pitchers/781/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "57627eaabb529d203cee45e461330e28ee7507292cc5b29c9aa45b8b0cd4272a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/782/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "116f2c354e6f164c6e2f223944f01af4f8f0a72d4bef16461268e6af2eba13fe"
+    },
+    {
+      "path": "/api/bullpen/pitchers/783/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "13286e43b7d482f4621b77a6a3a7b3b7d03d9b9c7247ce6bece6d17f8d568c27"
+    },
+    {
+      "path": "/api/bullpen/pitchers/784/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "659bb484126cc2b7e660411369e946b3b5a808496f24c500c7a3f9ec44b7e952"
+    },
+    {
+      "path": "/api/bullpen/pitchers/785/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c5f078b269bcdeea45179eb0f8061fd18c0fbf497d83288847442bd421e2738a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/786/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a14184e28580c2d9d8219dc16e91eee837a958f70358e6813abcbb406606cfe7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/787/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "66ebfe6b7d898bcebb13dd196afca86ba41aefcd3337cac3a3cf262e48bc8094"
+    },
+    {
+      "path": "/api/bullpen/pitchers/788/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4c3a6e30c91f3444b55240a90f79db57b4c50b9aba70b3e2cefabe9f1110328e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/789/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "888e0073e598ec67380ede09041123dce26007921b1051665b32c56941f131f3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/79/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0b3b0c011e23bc5e07a0b273108cdb13301063563f2a6bc558b293eca3e6f57b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/790/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d9f7edeb464a2b28f104e4f267935f4e71eb6c86240cb1c0de4552cf1d94ebfc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/791/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9df466f39754bed5e0740aa879381525b9e9f05cdb8380b20ed017d119e1b407"
+    },
+    {
+      "path": "/api/bullpen/pitchers/792/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "158df9399d75d190a342b6e740e9dce3eea839f5156afd65a8acfb1353a03e9d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/793/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "95cef1882781a6bc1175365d4ab6070b5542862481a1b56c217a8a5e59056878"
+    },
+    {
+      "path": "/api/bullpen/pitchers/794/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ecf2cd923b8f73fd7d6d5ac6bb67fe653c1b7038e9c8e36ef015c731aa4d0f54"
+    },
+    {
+      "path": "/api/bullpen/pitchers/795/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3e0a773c108ffda6ccf981f133c6800c7a8cc295b018917e41d67c92db05d65c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/796/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7a408429063e377eff096f7635d5227101b5fed671c684767c6bc3f90026b571"
+    },
+    {
+      "path": "/api/bullpen/pitchers/797/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "85bf71802c026e04b77054480f0fd236127b2caef93dee1df83e93ed16b9bbb0"
+    },
+    {
+      "path": "/api/bullpen/pitchers/798/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ec6b522ad1d9f26a6cce136cb35f06d841217d7d6460321bfcd6e80cdc6e528e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/799/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f4e24c5cab9bb5dbd9c8c51faacec1337846ad9fd2b2fd2192f2521937c81001"
+    },
+    {
+      "path": "/api/bullpen/pitchers/800/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3239e1757e04ea2753079c1dd2178750481dd577742fe3c10dadd23940b4688e"
+    },
+    {
+      "path": "/api/bullpen/pitchers/801/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "40929e4db0471383307ab57a836e39e8439eccee684a38c3e8c2ff2ae1a2cc52"
+    },
+    {
+      "path": "/api/bullpen/pitchers/802/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "56e5f582d2fbec733cd81478efed343b2c24b4993639646eb39153fb15edbe56"
+    },
+    {
+      "path": "/api/bullpen/pitchers/803/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "39ff15df0de50fb669d8e0a1dd5ba75a7ad2f976b85fb318cdbee0cb14f8bf77"
+    },
+    {
+      "path": "/api/bullpen/pitchers/804/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "45a460ba76dc78ab3eeef734fb3361247e0a0ce7412c75e65543b4bf6f5161d7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/805/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "3861e99a462a4a0c5caa83fa93c4306952376030ae067bf380d78857d50eb068"
+    },
+    {
+      "path": "/api/bullpen/pitchers/81/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4d3c81bae2684f4dad69b1a100814ca81269af84e2ab71f62a3c2ef0927e2af3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/82/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a7b80fb0f79ea161bfbd996c4b48a8ed4cb66ad1edf86ebfb5aff31ab4f02932"
+    },
+    {
+      "path": "/api/bullpen/pitchers/84/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "0e7fbc95213036685458134d37696b020cb8821474623a92a1bc021bc9bb61b3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/85/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bb18e537b99822712f7ceee79a8136741d393934c23ebe23423b1e694432cecf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/86/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f7d30a2eaf5f9e702406512d62a9eeeb8954aa7e5cf0b43a285f821fef3e2743"
+    },
+    {
+      "path": "/api/bullpen/pitchers/87/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9b89f806a89ba3db74f28e2826b0fc69ef4317c68e66da524db6e32bc8d85851"
+    },
+    {
+      "path": "/api/bullpen/pitchers/876/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ad73871632b9482d21a14609b85412430bda6d6f615a475ab7195e44dc7a7e78"
+    },
+    {
+      "path": "/api/bullpen/pitchers/88/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "12a49325a049a2e385dd1ad190f5b5c5dde435d068a6a0e265be3417a131cc80"
+    },
+    {
+      "path": "/api/bullpen/pitchers/89/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e5f272a6fabc582ab3a8bad786956b6052c0bb4fb4e4b4c9e3384c02f2001caf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/9/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f73f6432876b23733325ef2607bc9293d6dfe2b9613fab105dcf20ec236d5ac3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/90/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a8bc802fe302e8b5de603c395126c2bdb806e3fed4c80cd1014d6a7d539ed6bc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/91/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9ed39222257dee516e092d325f73871b7e300fe2c12513dbd5d066fa74eee43d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/93/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "92014388b031f7b5ed528517055c56cfd1988d4ff482ca40b2253c4f1033e4a8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/947/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e05814de55e10573460837b00534e0bf19da85f873df656369636bab214929a9"
+    },
+    {
+      "path": "/api/bullpen/pitchers/948/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "77c6142fa8d278264400ba03a6c73c158d58d07084846cf75a6ed940e063f2cc"
+    },
+    {
+      "path": "/api/bullpen/pitchers/949/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "18bb3dcdcb456dc96d0f13f55d01d5556dc405c68e39b06bb0cccf94c84eff28"
+    },
+    {
+      "path": "/api/bullpen/pitchers/950/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bbe48f3c5a8a576d1a5aa86a7d040773ad53344956a1e8912f5db2fd5c191052"
+    },
+    {
+      "path": "/api/bullpen/pitchers/951/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "eb487fd3a65db5d68956097c74c2ab09edf6d7dd1fa934e59bd0d13637501d6c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/952/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f4d5cd384e4ecc731dc7fbc1b5a810b589cd2b4b2dfc1f319614130acd2052b1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/953/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "384642046e592f5c2ec73866b12a41f3c236cb1f2931c8ee8e6f585f54d7e160"
+    },
+    {
+      "path": "/api/bullpen/pitchers/954/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "bd6a84031d6e40a4392b3b4809727a489285ed53bad95b065a2cd98fdf6bc955"
+    },
+    {
+      "path": "/api/bullpen/pitchers/955/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4fde9d7c4fda2164d6d1f6b5ae474e0dbda354b11bf913d25a91763bc706560a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/956/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "373f42b2bd840004917b0a23ee116d95ecb831979b12a92058e9ae96ec3b838f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/957/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9a5fecc411db3465b0e3437da2d903e933eb3d561a4e9ae76f22137a4393f3e3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/958/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "77b96e5ef232bd4d90bb063c9bab77236b38a1a50473239ea1f3ab34a44af916"
+    },
+    {
+      "path": "/api/bullpen/pitchers/959/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c709488e2f044943b018ef06768434af98404877230f7774ed237d85e0dc708c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/96/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "749c2f597f16bacd57a690c6c930b99742d6f4d291e08538824e42850924e1b5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/960/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "efe87780f68142e82d21d0a18f288c15c379ef46e4d673e867e9aaa5188ffd6f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/961/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c024422fbf888da099c0960de24b53e357023de9ac07507b5a614d99b9beebda"
+    },
+    {
+      "path": "/api/bullpen/pitchers/962/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "f9abfc7321337665fc1129c9cca9d4c6c664149e4c4506160536147f2e0b2234"
+    },
+    {
+      "path": "/api/bullpen/pitchers/963/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2137d940edff0c36463d38cd14f5c3c807db8598b40cc88cd33524e01908df32"
+    },
+    {
+      "path": "/api/bullpen/pitchers/964/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "87a4efd3de8df4b32296fbc7d57060b155d01818d1c6b0dd4afd72f07713bbba"
+    },
+    {
+      "path": "/api/bullpen/pitchers/965/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "05b592b818d7349853a6bb7352cb17582199a0a3d19a47d13a72f542a786a0e2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/966/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "df8688d3ebd98cabd60537470dd34634118bd794cadeb923ac1f535bf06a4aa8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/967/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "99bebf5c4992e39baa3b70d2e5681344e62d329e9e7172d1cf5bf5cee1a38f9c"
+    },
+    {
+      "path": "/api/bullpen/pitchers/968/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "af3e2e7e10bda0cce626bbf14b1190b877a934c6549221590517906a8f0bf349"
+    },
+    {
+      "path": "/api/bullpen/pitchers/969/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a0f9458424619f98855943284bad625c5ae98872d3ff290eb81b23b3290f259d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/970/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2f2b8d35aed47dbed4a9df30915531aeff38177cca9eb96d21e97af7cbed46fe"
+    },
+    {
+      "path": "/api/bullpen/pitchers/971/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "1fbf84aac26bf6319090ea6d9a516e0f016fe3de267004023621faf4c91e00f1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/972/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "7cc62d1f16ee03f113fbf127454e4c340e88d7ea0f1e09f60140b7f8e391618a"
+    },
+    {
+      "path": "/api/bullpen/pitchers/973/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "4bca470957795af6c518cb0e830e5f2a8942aeebc040bd89b9943ac11c8a5b09"
+    },
+    {
+      "path": "/api/bullpen/pitchers/974/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "af493aaffff4b3f884aa095a501aaef0e0c7e9448ab4408e37949b1289044619"
+    },
+    {
+      "path": "/api/bullpen/pitchers/975/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "292202dd97ac025b683bd399f6dc5d29a3773b65fdcc14417c8e8b16236f6908"
+    },
+    {
+      "path": "/api/bullpen/pitchers/976/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "2331793d236c8abaf7f9e6de1b4b0642b6d604d59bfac96efaf7f4262fb6f31f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/977/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "fb93d439227a42b7b8f340c777af43ebdec453011822e50a659de663a8ff3bb5"
+    },
+    {
+      "path": "/api/bullpen/pitchers/978/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b2271dd5175e10e63b0542ed78b08a61dfd11d7f3012b6e8650d468a020120ef"
+    },
+    {
+      "path": "/api/bullpen/pitchers/979/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "ef84218236daf18e55d6e1436c0263dad866c8e7e9a6165db59d76be3c68203b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/980/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "01c48809721666a3836f719134059e6d51ff0a4b73bd411f3e0fcf2200189df2"
+    },
+    {
+      "path": "/api/bullpen/pitchers/981/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "c0769f928c722ca7fa0e20d3e234fde2966156dda9d5daa830cc3b3fc836ae2d"
+    },
+    {
+      "path": "/api/bullpen/pitchers/982/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "adebbf8d584969493b319ab940a95ac4c0d31ca316c89393c37c4bc9291c32b1"
+    },
+    {
+      "path": "/api/bullpen/pitchers/983/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "478b3eefa735af58fb85f601abe8c1c761b7a990d383bed567be148248040734"
+    },
+    {
+      "path": "/api/bullpen/pitchers/984/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "9a7e6e7efbb381fe26e77d9638edf2fec854b821ba2f8f73e717f1c4faeecbbf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/985/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "5a2e516c887955786a97e420eae6ba07e4c86b7a8f4931774be0911f664841ca"
+    },
+    {
+      "path": "/api/bullpen/pitchers/986/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "99d2ed64e7bddf615f6eccf820dab82c02d5ef2e1f097b74cc908b754ae5fe20"
+    },
+    {
+      "path": "/api/bullpen/pitchers/987/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "058a4bb932850c51781199455111b483669ad2de33ba985ea08d556655b6c4f7"
+    },
+    {
+      "path": "/api/bullpen/pitchers/988/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "19ab44fc125cf2138f6c4703a88df91dca9f0595481004f10276ce6d64921f47"
+    },
+    {
+      "path": "/api/bullpen/pitchers/989/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "a7099746eedf53f3f2fb5e230a578f483ee6e90d5f7468f3753fbd9d1e58e672"
+    },
+    {
+      "path": "/api/bullpen/pitchers/99/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "b96ff31a920480cb5f458fb66c01a8c4945faf6c13b9545c9306c64c68221586"
+    },
+    {
+      "path": "/api/bullpen/pitchers/990/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "49ee351278bf7a30495edaa2070523b72cc5d133b870715b50da29c4277bf21b"
+    },
+    {
+      "path": "/api/bullpen/pitchers/991/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "849eb0e3ebc9f8ecff03362d4a5512e7fa6232a328f419f07d5e04690c564374"
+    },
+    {
+      "path": "/api/bullpen/pitchers/992/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e1bce42eafcb6091351f9863806bae489acc082fbf7790073ef05867e01be10f"
+    },
+    {
+      "path": "/api/bullpen/pitchers/993/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "04006069008b3432a81a6af08e6e7dceaafeefb1023c93ac1d6c7403320353f3"
+    },
+    {
+      "path": "/api/bullpen/pitchers/994/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "75860c70fdf9405418ff312de071e3a7784c712cd87f5817b20f9357dbf52a21"
+    },
+    {
+      "path": "/api/bullpen/pitchers/995/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "02e5de754a9933e64c491156e089c1094f64c040eab9158f24dc9355933a93b8"
+    },
+    {
+      "path": "/api/bullpen/pitchers/996/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "83a5b7c8238771cddad1ca97e7111e426837e85f5ab28d639bec85dccd56cadf"
+    },
+    {
+      "path": "/api/bullpen/pitchers/997/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "e9af450a1100ecc2df99746021febc198313adb9917a4829a2e00f6d390b3939"
+    },
+    {
+      "path": "/api/bullpen/pitchers/998/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "d30199bf6085d34a409e31ace8661047eb7f999dce5f56c59105d7956fd579ce"
+    },
+    {
+      "path": "/api/bullpen/pitchers/999/appearances?season=2026&scope=relief&limit=5",
+      "status": 200,
+      "wire_sha256": "39b10861d65779de28be7680d02aecd779c34231e26554adb96e3398636e65f8"
+    },
+    {
+      "path": "/api/bullpen/stories",
+      "status": 200,
+      "wire_sha256": "33edc4a8ff1676cf0dccbb0f842a1bdae3a9beb23c821847a59cf3ada529bc4f"
+    },
+    {
+      "path": "/api/bullpen/teams/ATH/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "aa7e4f09ff09a55684bb03d8d0fe432bd39b0c338dd9b4128b6423534ae216e6"
+    },
+    {
+      "path": "/api/bullpen/teams/ATH/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "9712b81dfe495ff71e5738bb7a82d132b0189a4257d5101f7359a9a1936c06e2"
+    },
+    {
+      "path": "/api/bullpen/teams/ATL/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "3aa60607ec304aa26259f2e8f1a2a6dfccb1680d3d6b3b82af588fa51e941081"
+    },
+    {
+      "path": "/api/bullpen/teams/ATL/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "12ef91258b6bbd1bfa69ff45eb3224c43e507831f247df2d9151a382b4be3af2"
+    },
+    {
+      "path": "/api/bullpen/teams/AZ/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "77c82cbc2cf738feca6db5c89e19589bd3c098316139e1a5b1a1a936c2f1f9e9"
+    },
+    {
+      "path": "/api/bullpen/teams/AZ/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "d210ef07602627c034405ecf85a647d41b9c93f25d556aac638d8ddc89bd105c"
+    },
+    {
+      "path": "/api/bullpen/teams/BAL/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "422aaa831702b90713221b26238714bc95d6a04b1480777b7c2bcb09da85f990"
+    },
+    {
+      "path": "/api/bullpen/teams/BAL/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "dd32d83df804d85e671e94f2d67067b5b1d89618d3972278e6d36c9b53c9bdd0"
+    },
+    {
+      "path": "/api/bullpen/teams/BOS/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "02d6c53a464900705b8a76c83806511644e9beddcfc561ae24e4a90b75e193bc"
+    },
+    {
+      "path": "/api/bullpen/teams/BOS/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "29e1c9dfa3a00a0d6fbc48cd70282b0f79ac456abe7de1e21e0b316a77c7fd60"
+    },
+    {
+      "path": "/api/bullpen/teams/CHC/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "80ff3469c87f0c3c43470c0e23a6e80d5280c1d5884a1895409caccc6e50ca7b"
+    },
+    {
+      "path": "/api/bullpen/teams/CHC/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "0569d168994a1976ee7624e8fd819cbb849249211c6164503fd2fc6c5b5e68f7"
+    },
+    {
+      "path": "/api/bullpen/teams/CIN/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "c11ee4cb9201e21e563df4b6a79bf49b338f86ef6d13b5965ccd6dfe54829d07"
+    },
+    {
+      "path": "/api/bullpen/teams/CIN/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "96bc12296e27cd2b0c156afb4a7ea74a4383b3b5c55dccc1f8c85a4dd0837719"
+    },
+    {
+      "path": "/api/bullpen/teams/CLE/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "6b1528f6011d9f1b292e4234a2fd38872f5c170e2f8b0cf3a10acd4580d9d13e"
+    },
+    {
+      "path": "/api/bullpen/teams/CLE/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "0761370322c9d9d7075f9e57da9fe8115b2bd267b9a498400d8124b989476564"
+    },
+    {
+      "path": "/api/bullpen/teams/COL/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "d761bd0ac5e2ecc24efbb8e3d53dd45cdd513e0404d7afa3d4a6bb9550ce662a"
+    },
+    {
+      "path": "/api/bullpen/teams/COL/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "a361db229c9891df5b7167c3c809b9cee203710d45e49e8e1585899c1d865290"
+    },
+    {
+      "path": "/api/bullpen/teams/CWS/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "b4e9292f267fef55d2c4cd949a2b4ac0aac4626ab56b555c03a94a894d243c60"
+    },
+    {
+      "path": "/api/bullpen/teams/CWS/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "195f0718624e454cf3ff331b6b8e05e0306170d234e913d30e674a15b7e39432"
+    },
+    {
+      "path": "/api/bullpen/teams/DET/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "f74f27440d7e25766188a08944c4465fcaef0f7c8c53fd2f459bdfd6ca608ac9"
+    },
+    {
+      "path": "/api/bullpen/teams/DET/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "ef254cc9d6ee50bec124d9c349bec803b96ef7e71c2695ae9c94cab2f3317003"
+    },
+    {
+      "path": "/api/bullpen/teams/HOU/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "e5cf878a5062a6a9717646740c9afc5a07b9c7a54fe9ca5f449e1891cf1bbefb"
+    },
+    {
+      "path": "/api/bullpen/teams/HOU/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "acc60d6e1ea628daf363aa15367ab8c0666fe75bab98bec56fc917f8612b108a"
+    },
+    {
+      "path": "/api/bullpen/teams/KC/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "f0fb8da0cfb0331d4bb072a0d8139e838e68a90b3c03bad3871ccf2fdbd137bb"
+    },
+    {
+      "path": "/api/bullpen/teams/KC/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "961282464bee687468c5a17f7d264f63f746794ddba11052ce80cbe64b8e279a"
+    },
+    {
+      "path": "/api/bullpen/teams/LAA/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "325f2d6772b0185039d1cbbd332e1280e246d4972f1f70428e750aa777f72840"
+    },
+    {
+      "path": "/api/bullpen/teams/LAA/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "9d3022ceada2151aaf544b56d93062257e27eef577f76d0b60735c03ddc8a805"
+    },
+    {
+      "path": "/api/bullpen/teams/LAD/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "f073d3cd38da86dacfc90ddb5a2b01c40484ea0252e701e50220a2ec9b234f6f"
+    },
+    {
+      "path": "/api/bullpen/teams/LAD/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "45250c6523935f5ac39f9370f48865450335afb7aa23b74a850fb4c5b326def0"
+    },
+    {
+      "path": "/api/bullpen/teams/MIA/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "13ea0920571d31ddca034c2843fa023e4c9cae036b17b7e03d94a27b5068eaf4"
+    },
+    {
+      "path": "/api/bullpen/teams/MIA/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "86e97d66d1c9c3da8164b8cd3534b49f2468dd1a8303d573eff45b9ede484e13"
+    },
+    {
+      "path": "/api/bullpen/teams/MIL/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "22e6b3dbe68281a3ad5c14f5477bac38a18fcd4a1d77ccabc6810d7976192939"
+    },
+    {
+      "path": "/api/bullpen/teams/MIL/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "b969a16956e20b1ecd4ea68ddbda7c2195f177b2058d5f3e6d636d0cfdfc5e45"
+    },
+    {
+      "path": "/api/bullpen/teams/MIN/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "f5ffd34b285ef56da619d57881542e053fb3c6f80ab4e119dbfb785e39ecb6aa"
+    },
+    {
+      "path": "/api/bullpen/teams/MIN/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "991dee0ab7a94b0bf7cad1e327d338c22ed20105577bcd88695f99f331d8dd9c"
+    },
+    {
+      "path": "/api/bullpen/teams/NYM/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "8e1031002ba180e788a5b6346a35e0cee668946a10fba2a0247647261bcebd66"
+    },
+    {
+      "path": "/api/bullpen/teams/NYM/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "08ad5ad4e119af0207731407935df570a3aef07bfe210a2414a6ad9937c1268f"
+    },
+    {
+      "path": "/api/bullpen/teams/NYY/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "aebf5d1edd6c3baff65417a3c987dcc633502d14b0c8e69e122196b83e9430f5"
+    },
+    {
+      "path": "/api/bullpen/teams/NYY/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "4c80654fee4b1eb3133ab1a70c51fe1a8191d275bbfa654b4338a5c215ca17dd"
+    },
+    {
+      "path": "/api/bullpen/teams/PHI/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "b3a870f69da42a2ee5f8e2c69216cbfe9a4e155b7dada5e47fc9b999119ca111"
+    },
+    {
+      "path": "/api/bullpen/teams/PHI/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "1982dce9f8183f0da31185aac64e60af633316e2717aaa6b03436bffec9a0cfb"
+    },
+    {
+      "path": "/api/bullpen/teams/PIT/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "b4e859970a49f8b498acce1ba3a025f756cb0ae21060136dc56021e8e5a28582"
+    },
+    {
+      "path": "/api/bullpen/teams/PIT/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "46da50182e4df6cf897061db2b064be777caaa308e52aa297b5cede1ef9a9557"
+    },
+    {
+      "path": "/api/bullpen/teams/SD/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "3355a2d5f4157d23aee8e65e6a79acfb33d38124d5429b106318a9373c7d7fef"
+    },
+    {
+      "path": "/api/bullpen/teams/SD/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "6280c0f027f95c3ea6ca655c28e6fd19b30a66fef0e02507cac8f30640a5a018"
+    },
+    {
+      "path": "/api/bullpen/teams/SEA/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "ccf5a7828c9437406e207314942e30a6f28939c7518ab389f6738c48d8522c47"
+    },
+    {
+      "path": "/api/bullpen/teams/SEA/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "999f0d34ab0e9ad01a8d50e406789f6a9cbcebff80de953f493dc5dfdd8289fe"
+    },
+    {
+      "path": "/api/bullpen/teams/SF/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "39e91bf4c283328776d4fe338fb4e529b41ecd0954ae27c52214c8786c4f9778"
+    },
+    {
+      "path": "/api/bullpen/teams/SF/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "2fe3707efba8f630c4b72f1fcaf35b0cf3430d465f26e1ea01be857284cd2336"
+    },
+    {
+      "path": "/api/bullpen/teams/STL/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "bbfd556d6e69fd16a877ecac9dd1c5ad98899933a96bd545241deb305a0beada"
+    },
+    {
+      "path": "/api/bullpen/teams/STL/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "c099baa6fb2ed7a276100d352261fed31d09c4e4a49a3d4ff5564a5328049f6d"
+    },
+    {
+      "path": "/api/bullpen/teams/TB/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "0181cde4ce8f7a93b372adf4e8e2d48d24fee0658553ffa6e1911887db38ba0e"
+    },
+    {
+      "path": "/api/bullpen/teams/TB/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "69500dc84c8abcc33c9f8cd0770ad9f48ed9d3610a11e12deb8bb27484bd17f5"
+    },
+    {
+      "path": "/api/bullpen/teams/TEX/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "0a55ac1b63e10261e4f3d7c08b1989063725cee00dced369d31638800200503b"
+    },
+    {
+      "path": "/api/bullpen/teams/TEX/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "ea0246810cad1a3a88ee93b215fa943357a3b6599c5edcd9bc06163a3b95e0c1"
+    },
+    {
+      "path": "/api/bullpen/teams/TOR/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "9f14b60f2b58a8d772534d7119b31eab670c83a5d569da9a520e72ffb1237778"
+    },
+    {
+      "path": "/api/bullpen/teams/TOR/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "5946961869904c6ccbd90e9b34543be59717cdfcba39e6a845e19567df9a6824"
+    },
+    {
+      "path": "/api/bullpen/teams/WSH/history/research?season=2026",
+      "status": 200,
+      "wire_sha256": "a86e0a0bca17f5dd7d8a8a5ecfb47fca5f94d69309463d7180b3b950a3e9deae"
+    },
+    {
+      "path": "/api/bullpen/teams/WSH/history/research?season=2026&view=trends",
+      "status": 200,
+      "wire_sha256": "d8e795b8c32302d5d50ffd9fe010dee4f6e1330a73f60c52089bd072d6de4c8f"
+    }
+  ],
+  "captureSha256": "0fe112c91f9c7123b503996c9b50e49a3b94fc91aa1779b0810d893430a1adf0"
+}

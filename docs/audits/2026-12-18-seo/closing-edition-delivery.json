@@ -1,0 +1,1589 @@
+{
+  "origin": "https://baseballos-de0xycmvj-nickolisk24s-projects.vercel.app",
+  "editions": [
+    {
+      "path": "/share/01c917b8c619400caf0845e470c56b7e",
+      "status": 200,
+      "served": "18a6077832711317a196875a76b0f57668bd7a84e41ffda5d02bf867227f9e0c",
+      "published": "18a6077832711317a196875a76b0f57668bd7a84e41ffda5d02bf867227f9e0c",
+      "passed": true
+    },
+    {
+      "path": "/share/04e535d7d9604f429536db83a8c8ca7c",
+      "status": 200,
+      "served": "e103fa38ad054c7a9620ab3c1c3f398ba3de1f001378ba3203a527ed070e4bbd",
+      "published": "e103fa38ad054c7a9620ab3c1c3f398ba3de1f001378ba3203a527ed070e4bbd",
+      "passed": true
+    },
+    {
+      "path": "/share/0671687e31ae465ba16263030c987b86",
+      "status": 200,
+      "served": "f43a1513ab2786f2007f80ac014361fe14efa45fb3194f094f3fdb693edc0d06",
+      "published": "f43a1513ab2786f2007f80ac014361fe14efa45fb3194f094f3fdb693edc0d06",
+      "passed": true
+    },
+    {
+      "path": "/share/0a4137be45034325a91f76fa64818693",
+      "status": 200,
+      "served": "8370eef9e176893b64c71bde11539bb810774eb10c056665f64227f4f1ef1ef4",
+      "published": "8370eef9e176893b64c71bde11539bb810774eb10c056665f64227f4f1ef1ef4",
+      "passed": true
+    },
+    {
+      "path": "/share/0cc82a1d54a144c09684159113f0b87c",
+      "status": 200,
+      "served": "bae1d7fb5d76bcd9df1ed798e3c8be4ea26005ffa4d1640941c2c1988e29668b",
+      "published": "bae1d7fb5d76bcd9df1ed798e3c8be4ea26005ffa4d1640941c2c1988e29668b",
+      "passed": true
+    },
+    {
+      "path": "/share/0d36f8b28d214399a28865b7e77b1b5c",
+      "status": 200,
+      "served": "1f38a1b6cf2372ac86f1702e0d3611f484e27a78bbb80528cc78c1dbe33f05f4",
+      "published": "1f38a1b6cf2372ac86f1702e0d3611f484e27a78bbb80528cc78c1dbe33f05f4",
+      "passed": true
+    },
+    {
+      "path": "/share/125b8f1948f649ad97d2a7d8f17cfef6",
+      "status": 200,
+      "served": "48db71b88453dfe9d1f11b0ff7303a1415184c0921122350c5e01bd81dde23c1",
+      "published": "48db71b88453dfe9d1f11b0ff7303a1415184c0921122350c5e01bd81dde23c1",
+      "passed": true
+    },
+    {
+      "path": "/share/12a328a5517f4e61849750976742f419",
+      "status": 200,
+      "served": "d36293cb7a2538ab9581c0b13378a419ab9edddf654f926cbf0f43b89e29dd52",
+      "published": "d36293cb7a2538ab9581c0b13378a419ab9edddf654f926cbf0f43b89e29dd52",
+      "passed": true
+    },
+    {
+      "path": "/share/172996137cf44f499900ffdd0da120c9",
+      "status": 200,
+      "served": "a83b575bb1fe0fec7427eb9b5c20dfd2f0e6f53a93ced7d327a958dbfc46d56d",
+      "published": "a83b575bb1fe0fec7427eb9b5c20dfd2f0e6f53a93ced7d327a958dbfc46d56d",
+      "passed": true
+    },
+    {
+      "path": "/share/1e5493f19c5c4eb5a681af04f1e8d61a",
+      "status": 200,
+      "served": "8ebaf945e4bf7d36da34c9a5981c54cbbebee8ecc6b26c072c4a56d5b6f0ae13",
+      "published": "8ebaf945e4bf7d36da34c9a5981c54cbbebee8ecc6b26c072c4a56d5b6f0ae13",
+      "passed": true
+    },
+    {
+      "path": "/share/21489ed5f52b478ba28bdb0bfb3e9143",
+      "status": 200,
+      "served": "8a14ae4d1efa53a21e2f2eed9e3a971d2fe119b9634d1894dc82aa7d0631171c",
+      "published": "8a14ae4d1efa53a21e2f2eed9e3a971d2fe119b9634d1894dc82aa7d0631171c",
+      "passed": true
+    },
+    {
+      "path": "/share/25b5e8c8b7434a51b9f332ba88e48a9d",
+      "status": 200,
+      "served": "6e94baa7562252e2bb7603b749c03a62a5c9bc5af286dca6176446ca3ab3480e",
+      "published": "6e94baa7562252e2bb7603b749c03a62a5c9bc5af286dca6176446ca3ab3480e",
+      "passed": true
+    },
+    {
+      "path": "/share/25e2310b9f334ce2ab85a64889b52db7",
+      "status": 200,
+      "served": "d0b3403a756b5ce3a0b2a773b82033e1b3c7a5c93189d15ec82ad8df5cb4ad56",
+      "published": "d0b3403a756b5ce3a0b2a773b82033e1b3c7a5c93189d15ec82ad8df5cb4ad56",
+      "passed": true
+    },
+    {
+      "path": "/share/2af601ccd5374556a563cc176e2ece19",
+      "status": 200,
+      "served": "c681568d1fe581ad9c8aa147d6190978eb6ef43b99af5cf71090fc82dc2e0344",
+      "published": "c681568d1fe581ad9c8aa147d6190978eb6ef43b99af5cf71090fc82dc2e0344",
+      "passed": true
+    },
+    {
+      "path": "/share/2ec1f7d9a5e3430492c0acc6051dbac0",
+      "status": 200,
+      "served": "06fb62e253267dcafd239cb2e35145c8936b304e9210af596584262279100c0d",
+      "published": "06fb62e253267dcafd239cb2e35145c8936b304e9210af596584262279100c0d",
+      "passed": true
+    },
+    {
+      "path": "/share/34fe54d3611e4d97958e1ccb305b944c",
+      "status": 200,
+      "served": "cea629a438965499f7d5a11afb5a3dcd46a47c0b7ab68147b604b9bcd4ac3578",
+      "published": "cea629a438965499f7d5a11afb5a3dcd46a47c0b7ab68147b604b9bcd4ac3578",
+      "passed": true
+    },
+    {
+      "path": "/share/35550b8ed03a427d8ff90a28838cc292",
+      "status": 200,
+      "served": "e1f9247756d2d290a0aab00bf63c3a7d5c8a5b7a7ae20a07a8ec03cf8137edcf",
+      "published": "e1f9247756d2d290a0aab00bf63c3a7d5c8a5b7a7ae20a07a8ec03cf8137edcf",
+      "passed": true
+    },
+    {
+      "path": "/share/364f69e9d7bf483cb9e4c486cd107eff",
+      "status": 200,
+      "served": "69adef941366d853e23f660713b062d5a3f23c84d2c4eb59b97543ecb0a98c55",
+      "published": "69adef941366d853e23f660713b062d5a3f23c84d2c4eb59b97543ecb0a98c55",
+      "passed": true
+    },
+    {
+      "path": "/share/38c26b6d47364fa99f718c630e55cefd",
+      "status": 200,
+      "served": "e87b2968c786920b474010bb2a5bc1072147d134ece3c0d94953e98fc7a94320",
+      "published": "e87b2968c786920b474010bb2a5bc1072147d134ece3c0d94953e98fc7a94320",
+      "passed": true
+    },
+    {
+      "path": "/share/3aef3e8a9a7143c7adb78bc4c5790c78",
+      "status": 200,
+      "served": "0d36602df483cec64b39697799d213e2b7a3fb075460daaed61cb7478630bf0b",
+      "published": "0d36602df483cec64b39697799d213e2b7a3fb075460daaed61cb7478630bf0b",
+      "passed": true
+    },
+    {
+      "path": "/share/3cf3a5033197448294e145598d75d8b1",
+      "status": 200,
+      "served": "d9a570567b7065b52e902947c1566cff88ba9d894f801c3c3c4fed2d47da0a1c",
+      "published": "d9a570567b7065b52e902947c1566cff88ba9d894f801c3c3c4fed2d47da0a1c",
+      "passed": true
+    },
+    {
+      "path": "/share/3e61dfa3a5084774a1492f9be3f8ccfc",
+      "status": 200,
+      "served": "3cafc0a0f620385896d93480ab0a433c7fbaeea2337fe05df7321f5e886e0827",
+      "published": "3cafc0a0f620385896d93480ab0a433c7fbaeea2337fe05df7321f5e886e0827",
+      "passed": true
+    },
+    {
+      "path": "/share/3e79dfc95df74c00b8c2cc5c3bbb3e01",
+      "status": 200,
+      "served": "e91bf07f3c63ecfcc397c0593de6af9f32b5e804db60092c95da188b5d64aec9",
+      "published": "e91bf07f3c63ecfcc397c0593de6af9f32b5e804db60092c95da188b5d64aec9",
+      "passed": true
+    },
+    {
+      "path": "/share/49466a3dc2774f63969eaa5cdf663a4c",
+      "status": 200,
+      "served": "5b415b7609670697def17a197f85a4cadead6c8e78079a9357b80483501f8deb",
+      "published": "5b415b7609670697def17a197f85a4cadead6c8e78079a9357b80483501f8deb",
+      "passed": true
+    },
+    {
+      "path": "/share/49c3fd7afdfc4f6499fc875a51c594e5",
+      "status": 200,
+      "served": "f43e73d2547d22419330c213930a2005f8c85b4926377f61ed859f90d066b7e9",
+      "published": "f43e73d2547d22419330c213930a2005f8c85b4926377f61ed859f90d066b7e9",
+      "passed": true
+    },
+    {
+      "path": "/share/4cb5535d0c1b45c1abc709265ca851e2",
+      "status": 200,
+      "served": "b5d162407deeacdd19c87be50c7b6383cc3895983e1bbb9b0146fd15c7484dea",
+      "published": "b5d162407deeacdd19c87be50c7b6383cc3895983e1bbb9b0146fd15c7484dea",
+      "passed": true
+    },
+    {
+      "path": "/share/4f6f6ba58c81482db16ca87292de2b51",
+      "status": 200,
+      "served": "a1acb9354cfc7b23d882af8690e6c83ecf3fd41ccdb5a31eeb57d51c350a67b5",
+      "published": "a1acb9354cfc7b23d882af8690e6c83ecf3fd41ccdb5a31eeb57d51c350a67b5",
+      "passed": true
+    },
+    {
+      "path": "/share/50cc00d55f9e44dd869790519a05e893",
+      "status": 200,
+      "served": "5f6673e22b4a47982a9be9e54f1d93425af66cd4726b3d46a0d25e1944c18af6",
+      "published": "5f6673e22b4a47982a9be9e54f1d93425af66cd4726b3d46a0d25e1944c18af6",
+      "passed": true
+    },
+    {
+      "path": "/share/50ec79a878df4a7291a249909fe9239e",
+      "status": 200,
+      "served": "8f2478b08b413dbee8da63e5e52062649878edf18aa8feb1a5efc155362ff220",
+      "published": "8f2478b08b413dbee8da63e5e52062649878edf18aa8feb1a5efc155362ff220",
+      "passed": true
+    },
+    {
+      "path": "/share/5138660f12404e63a568c53676e911b7",
+      "status": 200,
+      "served": "1f6d268a4111aa68eea76529817ad32ea49c18be248d2ef8be53fd9d84ec6da1",
+      "published": "1f6d268a4111aa68eea76529817ad32ea49c18be248d2ef8be53fd9d84ec6da1",
+      "passed": true
+    },
+    {
+      "path": "/share/5775e04b61614841879b6fd14f800c35",
+      "status": 200,
+      "served": "3d3148439786d02f336722c669f8bf85d04b188a5d897046b51e09fd4b4f9fac",
+      "published": "3d3148439786d02f336722c669f8bf85d04b188a5d897046b51e09fd4b4f9fac",
+      "passed": true
+    },
+    {
+      "path": "/share/595d0aa5d3744579a9c24939ffaf0467",
+      "status": 200,
+      "served": "31025332cad1fd5c2024c7380c9c8146480e99740913c3bf2193c979c3207d09",
+      "published": "31025332cad1fd5c2024c7380c9c8146480e99740913c3bf2193c979c3207d09",
+      "passed": true
+    },
+    {
+      "path": "/share/5bc51cd87fc44e8c963395152cd60e72",
+      "status": 200,
+      "served": "2f145b1bd207e29086b53765df5c101ff6f7196c40b52c33451e350edaffad53",
+      "published": "2f145b1bd207e29086b53765df5c101ff6f7196c40b52c33451e350edaffad53",
+      "passed": true
+    },
+    {
+      "path": "/share/5c4ff88d10114a23b28b198be3754641",
+      "status": 200,
+      "served": "fe8711d311a4ca56b68c3289466353f6f7cc74311fd7c85f539d9cf094bc6ff5",
+      "published": "fe8711d311a4ca56b68c3289466353f6f7cc74311fd7c85f539d9cf094bc6ff5",
+      "passed": true
+    },
+    {
+      "path": "/share/5c7b982025e448babb1c5f56dc48f1f2",
+      "status": 200,
+      "served": "6ebe31a74188835a0bd0fa2eb07d708718faa41a8e8890bf4a8a6168f821cc29",
+      "published": "6ebe31a74188835a0bd0fa2eb07d708718faa41a8e8890bf4a8a6168f821cc29",
+      "passed": true
+    },
+    {
+      "path": "/share/5da41d688b494da2a6e028eff4842b25",
+      "status": 200,
+      "served": "6153fd0555cec6730969319344e962e6f923d14fa85182c9639136292e396f29",
+      "published": "6153fd0555cec6730969319344e962e6f923d14fa85182c9639136292e396f29",
+      "passed": true
+    },
+    {
+      "path": "/share/61cb552a45454b86b7b10a2f57046619",
+      "status": 200,
+      "served": "ab5f9fa5da0bbb7174bb43b255a2cd5314b33b9c3ae77afb7f73f948b3500e66",
+      "published": "ab5f9fa5da0bbb7174bb43b255a2cd5314b33b9c3ae77afb7f73f948b3500e66",
+      "passed": true
+    },
+    {
+      "path": "/share/62eb0791b06f42e8a6566615b265801c",
+      "status": 200,
+      "served": "415ad96739d71ff2e9931e8bd5603ec4107808dbd72a9f47e6c516f092a86a7b",
+      "published": "415ad96739d71ff2e9931e8bd5603ec4107808dbd72a9f47e6c516f092a86a7b",
+      "passed": true
+    },
+    {
+      "path": "/share/648a39e75c354abcb86dc738c85214d5",
+      "status": 200,
+      "served": "885f046cc13dc25ba71c327dd69e07ec114f9d4e838e9948825b83b4339472f1",
+      "published": "885f046cc13dc25ba71c327dd69e07ec114f9d4e838e9948825b83b4339472f1",
+      "passed": true
+    },
+    {
+      "path": "/share/67faffdf723545ec81bea7c10becde9d",
+      "status": 200,
+      "served": "cea2b5d7b75fc7d218de6d31831f0a9915d84fc766095f36f0aff585636c2d12",
+      "published": "cea2b5d7b75fc7d218de6d31831f0a9915d84fc766095f36f0aff585636c2d12",
+      "passed": true
+    },
+    {
+      "path": "/share/697a0d0b03bb469aabd506957929780c",
+      "status": 200,
+      "served": "702433f2206e8c90b52239481fa3ef7f1719db404cc7f80815bbdf4c365c0f63",
+      "published": "702433f2206e8c90b52239481fa3ef7f1719db404cc7f80815bbdf4c365c0f63",
+      "passed": true
+    },
+    {
+      "path": "/share/69d2bc96db124ff88612c0008d6092e2",
+      "status": 200,
+      "served": "737be4d64584559bf40634565cd7e1320d292ccc545f6b1c6fe780469b77d361",
+      "published": "737be4d64584559bf40634565cd7e1320d292ccc545f6b1c6fe780469b77d361",
+      "passed": true
+    },
+    {
+      "path": "/share/6c3ba509f28a49aab5c806953da7a858",
+      "status": 200,
+      "served": "4c360e4838865eab00bf1a00e1e119aca05c5b7ae0490e73807c5e42f240c5f8",
+      "published": "4c360e4838865eab00bf1a00e1e119aca05c5b7ae0490e73807c5e42f240c5f8",
+      "passed": true
+    },
+    {
+      "path": "/share/72400d0a7e264f208a324ad82955ee83",
+      "status": 200,
+      "served": "374e90b1c2b3f52c41e96cee0cca8a65e3b41eaf020643d9135b8dfbec982f0f",
+      "published": "374e90b1c2b3f52c41e96cee0cca8a65e3b41eaf020643d9135b8dfbec982f0f",
+      "passed": true
+    },
+    {
+      "path": "/share/72f0e12481924e05a3436f17c8c89c01",
+      "status": 200,
+      "served": "eee7c2628ad36652190acc9437872833adf818a8c875c646523b2b099087c3d1",
+      "published": "eee7c2628ad36652190acc9437872833adf818a8c875c646523b2b099087c3d1",
+      "passed": true
+    },
+    {
+      "path": "/share/7c4ab250f4fb44c2af7b2faf5a4c0082",
+      "status": 200,
+      "served": "b17f3ba103b08d15e83befe9150582a76919edfc5d13490cd882f4081e3195e9",
+      "published": "b17f3ba103b08d15e83befe9150582a76919edfc5d13490cd882f4081e3195e9",
+      "passed": true
+    },
+    {
+      "path": "/share/84e2cb8c00f042e487d8b96b0b5ab1d5",
+      "status": 200,
+      "served": "4c6b218ec0519e5083630b89c61f6ce301134f230967fcfee1fb9f4da985ff33",
+      "published": "4c6b218ec0519e5083630b89c61f6ce301134f230967fcfee1fb9f4da985ff33",
+      "passed": true
+    },
+    {
+      "path": "/share/85d88afba4754d95997e91f2a2430484",
+      "status": 200,
+      "served": "9767d9c561f41f73b52d177cab4307c845a17969dd6ba7904e2d027b192ab647",
+      "published": "9767d9c561f41f73b52d177cab4307c845a17969dd6ba7904e2d027b192ab647",
+      "passed": true
+    },
+    {
+      "path": "/share/8aff8af4cc324f84a4115c4e3f591601",
+      "status": 200,
+      "served": "dccccab15bf6b78febf3dc72c2f59e23276863369c95df437238e588365238d0",
+      "published": "dccccab15bf6b78febf3dc72c2f59e23276863369c95df437238e588365238d0",
+      "passed": true
+    },
+    {
+      "path": "/share/8bac0081f1444073bef3ab1f4bf94ca3",
+      "status": 200,
+      "served": "7f42942398efab271eb7b12494b7a6e259b213852255806bac7accd0566070c3",
+      "published": "7f42942398efab271eb7b12494b7a6e259b213852255806bac7accd0566070c3",
+      "passed": true
+    },
+    {
+      "path": "/share/8db53254df064ad5a6383766bc486508",
+      "status": 200,
+      "served": "b6c122fc4375f3d36ff9d397fa7ced2854c63f60e7581753943d6058242d755a",
+      "published": "b6c122fc4375f3d36ff9d397fa7ced2854c63f60e7581753943d6058242d755a",
+      "passed": true
+    },
+    {
+      "path": "/share/8f34e8dfaed04277a5ae5052e614d5c5",
+      "status": 200,
+      "served": "6a3dde18c465da03fb7a104d5a45eb899600f87cde02f29d2a7d3578e1c12deb",
+      "published": "6a3dde18c465da03fb7a104d5a45eb899600f87cde02f29d2a7d3578e1c12deb",
+      "passed": true
+    },
+    {
+      "path": "/share/8f786100b133441b946a200a7bed7d74",
+      "status": 200,
+      "served": "744c44c31ed37f75e72950a99091d605071ccc72d95a2c6d942f86106b9deb32",
+      "published": "744c44c31ed37f75e72950a99091d605071ccc72d95a2c6d942f86106b9deb32",
+      "passed": true
+    },
+    {
+      "path": "/share/910ca13e27c04bcc96212194b78add29",
+      "status": 200,
+      "served": "32dea9ebc95c20f463bfaa0a351fe461ca9ddfed18af1f3e8385b30e76c815ba",
+      "published": "32dea9ebc95c20f463bfaa0a351fe461ca9ddfed18af1f3e8385b30e76c815ba",
+      "passed": true
+    },
+    {
+      "path": "/share/968f4170de244dffb59a99d1cc2e1753",
+      "status": 200,
+      "served": "224c012387042351351e0e70ffd8d6d9a8d7a956cd0ed97c6d8904aeeb9a2012",
+      "published": "224c012387042351351e0e70ffd8d6d9a8d7a956cd0ed97c6d8904aeeb9a2012",
+      "passed": true
+    },
+    {
+      "path": "/share/96d04b9be1874c32914d90f117960a9f",
+      "status": 200,
+      "served": "6cb151f7fdd3e5d08b0e32ce96b90c09cd7c833697793af77114b75b015e39ea",
+      "published": "6cb151f7fdd3e5d08b0e32ce96b90c09cd7c833697793af77114b75b015e39ea",
+      "passed": true
+    },
+    {
+      "path": "/share/a00e763afee64eaa9bbe575117458d31",
+      "status": 200,
+      "served": "d5580b723b4c78cf6fce45560deb4d4a8f963abe2f7428d03e345fdf790b92ea",
+      "published": "d5580b723b4c78cf6fce45560deb4d4a8f963abe2f7428d03e345fdf790b92ea",
+      "passed": true
+    },
+    {
+      "path": "/share/a176e6966e784caf913a567eb9770f5b",
+      "status": 200,
+      "served": "2be76bbbbe2c7139b593263cd329df641bb69d62030ef674c0b160ae4e3dcd58",
+      "published": "2be76bbbbe2c7139b593263cd329df641bb69d62030ef674c0b160ae4e3dcd58",
+      "passed": true
+    },
+    {
+      "path": "/share/a35907613d424d7d97054d14b1057eee",
+      "status": 200,
+      "served": "046250ac6437b04bc1575ec0b72f6eb6301304cea3ff2c4ddc8d8989fb681d78",
+      "published": "046250ac6437b04bc1575ec0b72f6eb6301304cea3ff2c4ddc8d8989fb681d78",
+      "passed": true
+    },
+    {
+      "path": "/share/a4cd24735a2f417b989cdf227b709156",
+      "status": 200,
+      "served": "4fd07a89d3538ad07de4e58f88b52849c4b7e22068f0814e4ec77dc2537bb175",
+      "published": "4fd07a89d3538ad07de4e58f88b52849c4b7e22068f0814e4ec77dc2537bb175",
+      "passed": true
+    },
+    {
+      "path": "/share/ab4d8086a59f430494940316563ff037",
+      "status": 200,
+      "served": "c70c55fc6979955245268f61f0542097dd9051ef868fae4ced623e33275a3eb9",
+      "published": "c70c55fc6979955245268f61f0542097dd9051ef868fae4ced623e33275a3eb9",
+      "passed": true
+    },
+    {
+      "path": "/share/ae589e11352947c69decf156306fa737",
+      "status": 200,
+      "served": "8724ecd30c88aa81b14e10fd5f99546dc972a4569ce7ca78aa044c1e4228be42",
+      "published": "8724ecd30c88aa81b14e10fd5f99546dc972a4569ce7ca78aa044c1e4228be42",
+      "passed": true
+    },
+    {
+      "path": "/share/ae768926e63e4ef4901d1d7ef5e8a799",
+      "status": 200,
+      "served": "48cc74a7e0a81b225e25f42b4a3018b2dfd43f2523f12312ebfb58593753d259",
+      "published": "48cc74a7e0a81b225e25f42b4a3018b2dfd43f2523f12312ebfb58593753d259",
+      "passed": true
+    },
+    {
+      "path": "/share/b006b65d3b66437f89d56431fd289610",
+      "status": 200,
+      "served": "c7a7d52ff0b51173deff90123b079f5c82e85e993a7c313004db678ffa2897c0",
+      "published": "c7a7d52ff0b51173deff90123b079f5c82e85e993a7c313004db678ffa2897c0",
+      "passed": true
+    },
+    {
+      "path": "/share/b502e94c204144dd898fbb7a477d1082",
+      "status": 200,
+      "served": "a3640cf141d5a16257ce60461bc4d0f09d23f58b256e93443db10c756ffdd186",
+      "published": "a3640cf141d5a16257ce60461bc4d0f09d23f58b256e93443db10c756ffdd186",
+      "passed": true
+    },
+    {
+      "path": "/share/b592d2d7d8e0465892037812cc858d2f",
+      "status": 200,
+      "served": "8559a686a548a9f0d67d05050bd1af4920bfdef675f3a91c87840bd17f5b6dca",
+      "published": "8559a686a548a9f0d67d05050bd1af4920bfdef675f3a91c87840bd17f5b6dca",
+      "passed": true
+    },
+    {
+      "path": "/share/b5d72ea72f1b41eaadf794c72718ed07",
+      "status": 200,
+      "served": "c37f625ee21fadae2b11ab85c0a40d7cc40e55c647d332a0fe4aacad66f65cf2",
+      "published": "c37f625ee21fadae2b11ab85c0a40d7cc40e55c647d332a0fe4aacad66f65cf2",
+      "passed": true
+    },
+    {
+      "path": "/share/b6c1b802f6f745c4a0d3e72cd4c429dc",
+      "status": 200,
+      "served": "c495645d2efd43c7d455e8b325a084435504d2c519e1a601f6b6d8e5d85c4c57",
+      "published": "c495645d2efd43c7d455e8b325a084435504d2c519e1a601f6b6d8e5d85c4c57",
+      "passed": true
+    },
+    {
+      "path": "/share/b7c66ac5f4db4e2f874cf26b83511633",
+      "status": 200,
+      "served": "b53c4975d6a6fa0a566934664af7b96bd8c7d9a8a8941af1721d265d79a5e18f",
+      "published": "b53c4975d6a6fa0a566934664af7b96bd8c7d9a8a8941af1721d265d79a5e18f",
+      "passed": true
+    },
+    {
+      "path": "/share/b8264f43bb0f4684a13e8c2f03d0e911",
+      "status": 200,
+      "served": "0a240843a6202a9af68fc9434938524f19c3c214da58d933364af5e504edd9bf",
+      "published": "0a240843a6202a9af68fc9434938524f19c3c214da58d933364af5e504edd9bf",
+      "passed": true
+    },
+    {
+      "path": "/share/b913088bd486464eb72f16d767028697",
+      "status": 200,
+      "served": "bd8dcf4de3f85731c8d4ba9bb81173b03487f93710945a8d5fec4a621e765af1",
+      "published": "bd8dcf4de3f85731c8d4ba9bb81173b03487f93710945a8d5fec4a621e765af1",
+      "passed": true
+    },
+    {
+      "path": "/share/b9f60d77229d4824a00d2b7916fbecf0",
+      "status": 200,
+      "served": "e28838543bd267c8fe79f4ced9e9ba60ae7f6bbb5aa1a8658d625a9f4b620361",
+      "published": "e28838543bd267c8fe79f4ced9e9ba60ae7f6bbb5aa1a8658d625a9f4b620361",
+      "passed": true
+    },
+    {
+      "path": "/share/be7ccf6f37904aba993dcb1dca24e343",
+      "status": 200,
+      "served": "67b373ef7e0db33520b4c8e911e1ee89755835fd18d3a463394a3e61ceba05e6",
+      "published": "67b373ef7e0db33520b4c8e911e1ee89755835fd18d3a463394a3e61ceba05e6",
+      "passed": true
+    },
+    {
+      "path": "/share/c095a3f996dc41b1a3b9f2b29298ab2c",
+      "status": 200,
+      "served": "cda19c52275f39cf97f1792809232befc45e0ff967763a8e8b6c75ad6d7fefd0",
+      "published": "cda19c52275f39cf97f1792809232befc45e0ff967763a8e8b6c75ad6d7fefd0",
+      "passed": true
+    },
+    {
+      "path": "/share/c6a75c87f6a6432cb5cef72f3174ee35",
+      "status": 200,
+      "served": "c302296a8a08325d215de78ccd6c7ef465555d55a83069da20fb9914529832e1",
+      "published": "c302296a8a08325d215de78ccd6c7ef465555d55a83069da20fb9914529832e1",
+      "passed": true
+    },
+    {
+      "path": "/share/c90dd43b881a42efa114709d4bd39737",
+      "status": 200,
+      "served": "6d071d7e38791d97cfa4aaa1d2c0320c874b2330736d420f09c1d3de1f604a02",
+      "published": "6d071d7e38791d97cfa4aaa1d2c0320c874b2330736d420f09c1d3de1f604a02",
+      "passed": true
+    },
+    {
+      "path": "/share/cb9dba2a316e41b292a468a7048fb7b0",
+      "status": 200,
+      "served": "1d469b5aa6b87d33eab8510f9272b6054951a366350cf2c1fe7cf740ba25a8ea",
+      "published": "1d469b5aa6b87d33eab8510f9272b6054951a366350cf2c1fe7cf740ba25a8ea",
+      "passed": true
+    },
+    {
+      "path": "/share/ce89420fc25f47f8a33f31a727aa8d0b",
+      "status": 200,
+      "served": "8d99cde0b3d87e820b81e80d30a3ae4ae07a9295d9a956fc4e5bb054b335dc04",
+      "published": "8d99cde0b3d87e820b81e80d30a3ae4ae07a9295d9a956fc4e5bb054b335dc04",
+      "passed": true
+    },
+    {
+      "path": "/share/d0d615d911954d2cbfae36f0af485d0d",
+      "status": 200,
+      "served": "083302a08602d661beb3b9059b0790524620db82c2dd56129d212ba0aa33ab12",
+      "published": "083302a08602d661beb3b9059b0790524620db82c2dd56129d212ba0aa33ab12",
+      "passed": true
+    },
+    {
+      "path": "/share/da4d27dc98a94f13bba9dd14fbe7cb10",
+      "status": 200,
+      "served": "db6c3c9aaef4df5e06ec83cf6372fa0959545f3d8c08821419bdfa08b5571921",
+      "published": "db6c3c9aaef4df5e06ec83cf6372fa0959545f3d8c08821419bdfa08b5571921",
+      "passed": true
+    },
+    {
+      "path": "/share/dc6c8880aa814e4eb54a7e51ca2ce09b",
+      "status": 200,
+      "served": "ed52654b05de70ba33c475da13320ca505be3ffe863a157280ce2b0a8cde1a0d",
+      "published": "ed52654b05de70ba33c475da13320ca505be3ffe863a157280ce2b0a8cde1a0d",
+      "passed": true
+    },
+    {
+      "path": "/share/ded31cfe9824409898e29e9b5ede248a",
+      "status": 200,
+      "served": "ef5e567ceea36f2774a0ec0733700aada25de127b460a39ab21f2c1b614459c6",
+      "published": "ef5e567ceea36f2774a0ec0733700aada25de127b460a39ab21f2c1b614459c6",
+      "passed": true
+    },
+    {
+      "path": "/share/dfb432efa5d349bdaf43ddb0a323ead7",
+      "status": 200,
+      "served": "ac7347b82469881399588cf93ffd87a37e5e0b5588db260779053f6fe7302bfd",
+      "published": "ac7347b82469881399588cf93ffd87a37e5e0b5588db260779053f6fe7302bfd",
+      "passed": true
+    },
+    {
+      "path": "/share/e05a5ca2e739487fa926ca63beb4f1b1",
+      "status": 200,
+      "served": "719b462debff89130c65e017181b5479aa6970e34ae5d96d611cd96e797d534c",
+      "published": "719b462debff89130c65e017181b5479aa6970e34ae5d96d611cd96e797d534c",
+      "passed": true
+    },
+    {
+      "path": "/share/e4d0d894dead4480a8751d883187fab7",
+      "status": 200,
+      "served": "7270e4a50bd858265d888cad080f233d14d891c1cc7b3982bca4c9248f89a3c8",
+      "published": "7270e4a50bd858265d888cad080f233d14d891c1cc7b3982bca4c9248f89a3c8",
+      "passed": true
+    },
+    {
+      "path": "/share/e51063f5d54f487488d568c8bcd57225",
+      "status": 200,
+      "served": "f1373f1eca68a4c8acfa8f11fe0f922301fd5c76806aa7f4c784628d71697109",
+      "published": "f1373f1eca68a4c8acfa8f11fe0f922301fd5c76806aa7f4c784628d71697109",
+      "passed": true
+    },
+    {
+      "path": "/share/ec5e0107f377459da10fbf6ee0be83d8",
+      "status": 200,
+      "served": "7f70220fd314c3dfe2cf60fd634ff328c1d4c6da57b160b56de919a76d6221fa",
+      "published": "7f70220fd314c3dfe2cf60fd634ff328c1d4c6da57b160b56de919a76d6221fa",
+      "passed": true
+    },
+    {
+      "path": "/share/f41646dc1c5542f7b22a87dd10fe8287",
+      "status": 200,
+      "served": "a26a5f3ee1c92f03a038ade74cea9847a3c8f3c5a0f250374c10ffe79b1e3431",
+      "published": "a26a5f3ee1c92f03a038ade74cea9847a3c8f3c5a0f250374c10ffe79b1e3431",
+      "passed": true
+    },
+    {
+      "path": "/share/f61cd0eba92f48849f6d6b29ac61387f",
+      "status": 200,
+      "served": "54f1ce4e44a0fcea7190cdfe54ede83736f4f06ce12fadff70ddc1be08e18f93",
+      "published": "54f1ce4e44a0fcea7190cdfe54ede83736f4f06ce12fadff70ddc1be08e18f93",
+      "passed": true
+    },
+    {
+      "path": "/share/ffd3162c8054421eadb01176cd07d91c",
+      "status": 200,
+      "served": "da98eb14c5b1588dc6bbb2307e8d97aaf3e454e91fbfe3e0c449d26ae61026d4",
+      "published": "da98eb14c5b1588dc6bbb2307e8d97aaf3e454e91fbfe3e0c449d26ae61026d4",
+      "passed": true
+    }
+  ],
+  "controls": [
+    {
+      "path": "/team/SEA?utm_source=edition",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&view=board&team=SEA&source=share",
+      "canonical": [],
+      "robots": null,
+      "robotsHeader": "noindex",
+      "passed": true
+    },
+    {
+      "path": "/history/team/SEA?season=2025",
+      "status": 200,
+      "location": null,
+      "canonical": [],
+      "robots": null,
+      "robotsHeader": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/pitcher/716?tab=workload&workThrough=2026-08-25",
+      "status": 200,
+      "location": null,
+      "canonical": [
+        "https://baseballos.app/pitcher/716"
+      ],
+      "robots": null,
+      "robotsHeader": "noindex",
+      "passed": true
+    },
+    {
+      "path": "/pitcher/123/malformed",
+      "status": 404,
+      "location": null,
+      "canonical": [],
+      "robots": "noindex,nofollow",
+      "robotsHeader": "noindex",
+      "passed": true
+    },
+    {
+      "path": "/history/team/SEA?season=unknown",
+      "status": 404,
+      "location": null,
+      "canonical": [],
+      "robots": null,
+      "robotsHeader": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/pitcher/42",
+      "status": 200,
+      "location": null,
+      "canonical": [],
+      "robots": null,
+      "robotsHeader": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/stories",
+      "status": 200,
+      "location": null,
+      "canonical": [
+        "https://baseballos.app/stories"
+      ],
+      "robots": "noindex,follow",
+      "robotsHeader": "noindex",
+      "passed": true
+    },
+    {
+      "path": "/signin",
+      "status": 200,
+      "location": null,
+      "canonical": [],
+      "robots": "noindex,nofollow",
+      "robotsHeader": "noindex",
+      "passed": true
+    },
+    {
+      "path": "/admin/product-intelligence",
+      "status": 200,
+      "location": null,
+      "canonical": [],
+      "robots": "noindex,nofollow,noarchive",
+      "robotsHeader": "noindex",
+      "passed": true
+    },
+    {
+      "path": "/bullpen?view=board&team=SEA&team=SEA",
+      "status": 200,
+      "location": null,
+      "canonical": [
+        "https://baseballos.app/bullpen?view=board&team=SEA"
+      ],
+      "robots": null,
+      "robotsHeader": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/bullpen?view=board&team=SEA",
+      "status": 200,
+      "location": null,
+      "canonical": [
+        "https://baseballos.app/bullpen?view=board&team=SEA"
+      ],
+      "robots": null,
+      "robotsHeader": "noindex",
+      "passed": true
+    },
+    {
+      "path": "/og/baseballos-card.png",
+      "status": 200,
+      "location": null,
+      "canonical": [],
+      "robots": null,
+      "robotsHeader": "noindex",
+      "passed": true
+    }
+  ],
+  "excluded": [
+    {
+      "path": "/pitcher/42",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/55",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/57",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/72",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/82",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/87",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/88",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/89",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/101",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/104",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/123",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/147",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/181",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/182",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/212",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/246",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/257",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/273",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/290",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/348",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/377",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/391",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/436",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/506",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/516",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/517",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/534",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/553",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/583",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/596",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/612",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/614",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/639",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/648",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/675",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/685",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/689",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/690",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/693",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/713",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/737",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/750",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/765",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/766",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/768",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/772",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/800",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/876",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/951",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/954",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/956",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/957",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/958",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/966",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/970",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/972",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/984",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/985",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/988",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/989",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/991",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/992",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/993",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/996",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/997",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/999",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1002",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1004",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1021",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1022",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1024",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1025",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1026",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1027",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1033",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1037",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1039",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1040",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1044",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1046",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1053",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1058",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1060",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1066",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1067",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1071",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1078",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1079",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1082",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1083",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1085",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1091",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    },
+    {
+      "path": "/pitcher/1130",
+      "status": 200,
+      "robotsHeader": "noindex, follow",
+      "canonical": [],
+      "passed": true
+    }
+  ],
+  "aliases": [
+    {
+      "path": "/team/ATH?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=ATH",
+      "passed": true
+    },
+    {
+      "path": "/team/ATL?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=ATL",
+      "passed": true
+    },
+    {
+      "path": "/team/AZ?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=AZ",
+      "passed": true
+    },
+    {
+      "path": "/team/BAL?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=BAL",
+      "passed": true
+    },
+    {
+      "path": "/team/BOS?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=BOS",
+      "passed": true
+    },
+    {
+      "path": "/team/CHC?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=CHC",
+      "passed": true
+    },
+    {
+      "path": "/team/CIN?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=CIN",
+      "passed": true
+    },
+    {
+      "path": "/team/CLE?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=CLE",
+      "passed": true
+    },
+    {
+      "path": "/team/COL?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=COL",
+      "passed": true
+    },
+    {
+      "path": "/team/CWS?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=CWS",
+      "passed": true
+    },
+    {
+      "path": "/team/DET?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=DET",
+      "passed": true
+    },
+    {
+      "path": "/team/HOU?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=HOU",
+      "passed": true
+    },
+    {
+      "path": "/team/KC?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=KC",
+      "passed": true
+    },
+    {
+      "path": "/team/LAA?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=LAA",
+      "passed": true
+    },
+    {
+      "path": "/team/LAD?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=LAD",
+      "passed": true
+    },
+    {
+      "path": "/team/MIA?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=MIA",
+      "passed": true
+    },
+    {
+      "path": "/team/MIL?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=MIL",
+      "passed": true
+    },
+    {
+      "path": "/team/MIN?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=MIN",
+      "passed": true
+    },
+    {
+      "path": "/team/NYM?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=NYM",
+      "passed": true
+    },
+    {
+      "path": "/team/NYY?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=NYY",
+      "passed": true
+    },
+    {
+      "path": "/team/PHI?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=PHI",
+      "passed": true
+    },
+    {
+      "path": "/team/PIT?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=PIT",
+      "passed": true
+    },
+    {
+      "path": "/team/SD?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=SD",
+      "passed": true
+    },
+    {
+      "path": "/team/SEA?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=SEA",
+      "passed": true
+    },
+    {
+      "path": "/team/SF?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=SF",
+      "passed": true
+    },
+    {
+      "path": "/team/STL?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=STL",
+      "passed": true
+    },
+    {
+      "path": "/team/TB?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=TB",
+      "passed": true
+    },
+    {
+      "path": "/team/TEX?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=TEX",
+      "passed": true
+    },
+    {
+      "path": "/team/TOR?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=TOR",
+      "passed": true
+    },
+    {
+      "path": "/team/WSH?utm_source=edition&source=share",
+      "status": 308,
+      "location": "/bullpen?utm_source=edition&source=share&view=board&team=WSH",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

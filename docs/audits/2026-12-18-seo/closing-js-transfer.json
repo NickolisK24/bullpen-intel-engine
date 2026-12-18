@@ -1,0 +1,52 @@
+{
+  "candidate-pitcher": {
+    "files": [
+      {
+        "path": "/assets/PitcherWorkload-iY0VBK9F.js",
+        "contentEncoding": "br",
+        "encodedBodyBytes": 5676
+      },
+      {
+        "path": "/assets/main-ybU_L7kB.js",
+        "contentEncoding": "br",
+        "encodedBodyBytes": 242288
+      }
+    ],
+    "totalEncodedBodyBytes": 247964
+  },
+  "incumbent-pitcher": {
+    "files": [
+      {
+        "path": "/assets/PitcherWorkload-DJiTktv6.js",
+        "contentEncoding": "br",
+        "encodedBodyBytes": 5677
+      },
+      {
+        "path": "/assets/main-CNKN5bv8.js",
+        "contentEncoding": "br",
+        "encodedBodyBytes": 232070
+      }
+    ],
+    "totalEncodedBodyBytes": 237747
+  },
+  "candidate-board": {
+    "files": [
+      {
+        "path": "/assets/main-ybU_L7kB.js",
+        "contentEncoding": "br",
+        "encodedBodyBytes": 242288
+      }
+    ],
+    "totalEncodedBodyBytes": 242288
+  },
+  "incumbent-board": {
+    "files": [
+      {
+        "path": "/assets/main-CNKN5bv8.js",
+        "contentEncoding": "br",
+        "encodedBodyBytes": 232070
+      }
+    ],
+    "totalEncodedBodyBytes": 232070
+  }
+}

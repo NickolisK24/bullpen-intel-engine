@@ -1,0 +1,99 @@
+{
+  "attempt": 2,
+  "conclusion": "failure",
+  "headSha": "839a2d0248f8e3d774e8cb2b0d33c4af90bfca92",
+  "jobs": [
+    {
+      "name": "dependency-audit",
+      "conclusion": "failure",
+      "databaseId": 155519816896,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:04Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    },
+    {
+      "name": "backend-postgres-tests (shard 4/4)",
+      "conclusion": "failure",
+      "databaseId": 155519817345,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:05Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    },
+    {
+      "name": "postgres-migrations",
+      "conclusion": "failure",
+      "databaseId": 155519817346,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:05Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    },
+    {
+      "name": "backend-postgres-tests (shard 3/4)",
+      "conclusion": "failure",
+      "databaseId": 155519817389,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:05Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    },
+    {
+      "name": "browser-quality",
+      "conclusion": "failure",
+      "databaseId": 155519817440,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:05Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    },
+    {
+      "name": "frontend-tests",
+      "conclusion": "failure",
+      "databaseId": 155519817444,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:05Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    },
+    {
+      "name": "backend-postgres-tests (shard 2/4)",
+      "conclusion": "failure",
+      "databaseId": 155519817530,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:04Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    },
+    {
+      "name": "backend-collection-accounting",
+      "conclusion": "failure",
+      "databaseId": 155519817645,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:06Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    },
+    {
+      "name": "backend-postgres-tests (shard 1/4)",
+      "conclusion": "failure",
+      "databaseId": 155519817723,
+      "startedAt": "2026-12-18T22:55:58Z",
+      "completedAt": "2026-12-18T22:56:05Z",
+      "annotations": [
+        "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings"
+      ]
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50400759137"
+}

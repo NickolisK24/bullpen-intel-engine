@@ -1,0 +1,71 @@
+{
+  "source": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76",
+  "results": [
+    {
+      "scenario": "baseline",
+      "readerRequests": 802,
+      "frontendTestsPassed": 1350,
+      "urls": 716,
+      "checkedHtml": 716,
+      "pitchers": 648,
+      "archives": 30,
+      "generatedFiles": 1416,
+      "hashes": {
+        "research/search-inventory.json": "6df5143b846f8b0c4efa828b85a9ab8c8861624586bdd9fee83a694fcce28eb5",
+        "src/generated/search-identities.json": "0f7b1eab12fe39d5788dbe8f99831b865288acaca0d58956b60a2324b07109d7",
+        "public/sitemap.xml": "4675350bbcc2ba139bc44d8ac9c786b58e170dde9f2bf5d21dff841351d69d75"
+      }
+    },
+    {
+      "scenario": "withdrawn",
+      "readerRequests": 802,
+      "frontendTestsPassed": 1350,
+      "urls": 714,
+      "checkedHtml": 714,
+      "pitchers": 647,
+      "archives": 30,
+      "generatedFiles": 1412,
+      "hashes": {
+        "research/search-inventory.json": "859f3e789be14de555bed37a6567943ae01c1fb528c9f709439848df5f677537",
+        "src/generated/search-identities.json": "275784ab005a46399a3bb6c2df48e25cfd0d7b0cfd7b00dbbfe1c4cd07ebaa8e",
+        "public/sitemap.xml": "716f9f1eea1864daa543f90458d4e3b6f56119b64fe0035e0730f562d498c5e6"
+      }
+    },
+    {
+      "scenario": "corrected",
+      "readerRequests": 802,
+      "frontendTestsPassed": 1350,
+      "urls": 716,
+      "checkedHtml": 716,
+      "pitchers": 648,
+      "archives": 30,
+      "generatedFiles": 1416,
+      "hashes": {
+        "research/search-inventory.json": "2d1b3b17d23fa135bfcdd0e2741d579215f36edbd649fcbe3cb3c8437772815e",
+        "src/generated/search-identities.json": "0f7b1eab12fe39d5788dbe8f99831b865288acaca0d58956b60a2324b07109d7",
+        "public/sitemap.xml": "4675350bbcc2ba139bc44d8ac9c786b58e170dde9f2bf5d21dff841351d69d75"
+      }
+    },
+    {
+      "scenario": "unavailable",
+      "readerRequests": 582,
+      "refreshExit": 1,
+      "previousInputsAndHtmlPreserved": true
+    },
+    {
+      "scenario": "restored",
+      "readerRequests": 802,
+      "frontendTestsPassed": 1350,
+      "urls": 716,
+      "checkedHtml": 716,
+      "pitchers": 648,
+      "archives": 30,
+      "generatedFiles": 1416,
+      "hashes": {
+        "research/search-inventory.json": "6df5143b846f8b0c4efa828b85a9ab8c8861624586bdd9fee83a694fcce28eb5",
+        "src/generated/search-identities.json": "0f7b1eab12fe39d5788dbe8f99831b865288acaca0d58956b60a2324b07109d7",
+        "public/sitemap.xml": "4675350bbcc2ba139bc44d8ac9c786b58e170dde9f2bf5d21dff841351d69d75"
+      }
+    }
+  ]
+}
