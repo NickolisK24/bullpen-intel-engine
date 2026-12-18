@@ -59,4 +59,11 @@ excluded = [pid for pid,record in results.items() if not record]
 assert set(teams) == {row['abbr'] for row in inventory['teams']}
 assert qualified == inventory['pitchers']
 assert excluded == [row['id'] for row in inventory['excluded']]
+if len(sys.argv) == 2:
+    # The independent browser verifier only needs identities, exclusions and
+    # publication eligibility; never feed it a copy of the generated sitemap.
+    report = dict(teams=[dict(abbr=abbr, name=next(t['name'] for t in inventory['teams'] if t['abbr'] == abbr))
+                         for abbr in teams], pitchers=qualified,
+                  excluded=[dict(id=pid) for pid in excluded], stories=inventory['stories'])
+    Path(sys.argv[1]).write_text(json.dumps(report) + '\n')
 print(json.dumps(dict(teams=len(teams),candidates=len(people),qualified=len(qualified),excluded=len(excluded),pass_inventory=True)))

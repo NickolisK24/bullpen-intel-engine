@@ -237,14 +237,21 @@ class TestCanonicalVersionIntegrity:
         (EXPERIENCE_DOC, '1.5', 'August 14, 2026'),
     )
 
+    DECEMBER_REVISIONS = (
+        (CANONICAL / '01_BASEBALLOS_CONSTITUTION.md', '1.2', 'December 16, 2026'),
+        (EXPERIENCE_DOC, '1.6', 'December 16, 2026'),
+    )
+
     def test_touched_canonical_documents_declare_their_version_and_date(self):
-        for path, version, effective in self.TOUCHED:
+        current = {path: (version, effective)
+                   for path, version, effective in self.TOUCHED + self.DECEMBER_REVISIONS}
+        for path, (version, effective) in current.items():
             doc = read(path)
             assert f'| Version | {version} |' in doc, path.name
             assert f'| Effective date | {effective} |' in doc, path.name
 
     def test_touched_canonical_documents_record_the_revision(self):
-        for path, version, effective in self.TOUCHED:
+        for path, version, effective in self.TOUCHED + self.DECEMBER_REVISIONS:
             doc = read(path)
             history = doc.split('## Revision History', 1)[1]
             assert f'| {version} | {effective} |' in history, path.name

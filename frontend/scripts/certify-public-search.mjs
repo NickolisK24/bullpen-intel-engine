@@ -37,7 +37,18 @@ function extract(html) {
 }
 const protectedHeaders = process.env.SEO_PREVIEW_COOKIE ? {cookie:process.env.SEO_PREVIEW_COOKIE} : {}
 if (Object.keys(protectedHeaders).length && !new URL(origin).hostname.endsWith('.vercel.app')) throw new Error('Unexpected preview host')
-const get = path => fetch(new URL(path,origin),{redirect:'manual',headers:protectedHeaders,signal:AbortSignal.timeout(30000)})
+async function get(path) {
+  const target = new URL(path,origin)
+  if (target.origin !== new URL(origin).origin) throw new Error('Cross-origin certification request')
+  for (let attempt=0; ; attempt++) {
+    const response = await fetch(target,{redirect:'manual',headers:protectedHeaders,signal:AbortSignal.timeout(30000)})
+    const location = response.headers.get('location')
+    if (!Object.keys(protectedHeaders).length || response.status !== 302 || !location?.startsWith('https://vercel.com/sso-api') || attempt === 3)
+      return response
+    await response.body?.cancel()
+    await new Promise(resolve => setTimeout(resolve,2000))
+  }
+}
 const sitemap = await get('/sitemap.xml')
 if (sitemap.status !== 200) throw new Error('Sitemap HTTP ' + sitemap.status)
 const xml = await sitemap.text()
@@ -128,6 +139,7 @@ try {
     ['/pitcher/999999999',404],['/pitcher/abc',404],['/pitcher/0',404],['/history/team/ZZZ',404],
     ['/history/team/SEA?season=2099',404],['/history/team/SEA?season=2026&season=2026',404],
     ['/team/SEA',308],['/signin',200,'noindex'],['/admin/product-intelligence',200,'noindex'],
+    ...(!inventory.stories ? [['/stories',200,'noindex']] : []),
     ['/share/unknown-publication-control',404],['/pitcher/'+inventory.excluded[0].id,200,'noindex'],
     ['/bullpen?view=board&team=SEA&team=SEA',200,'noindex'],
   ]
