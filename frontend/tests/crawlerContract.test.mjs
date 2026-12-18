@@ -160,7 +160,7 @@ test('query-bearing Team Board identity is canonicalized without tracking parame
   const search = '?source=email&team_b=NYY&view=compare&team=BOS&team_a=BOS'
   assert.equal(
     canonicalBullpenPath(search),
-    '/bullpen?view=compare&team=BOS&team_a=BOS&team_b=NYY',
+    '/bullpen',
   )
   assert.equal(
     metadataForLocation('/bullpen', search)?.canonicalUrl,

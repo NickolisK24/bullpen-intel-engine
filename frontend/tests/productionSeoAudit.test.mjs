@@ -29,18 +29,20 @@ test('thin, unknown and temporarily unavailable identities stay distinct at HTTP
   const request = new Request(origin + '/pitcher/999999999')
   assert.equal(metadataForLocation('/pitcher/999999999').canonicalUrl,null)
   for (const [status,expected] of [[404,404],[429,503],[500,503]]) {
-    const result = await researchRequest(request,async () => new Response('',{status}))
+    const result = await researchRequest(request,async req => req.pathname.includes('/appearances') ? Response.json({error:'pitcher_not_found'},{status:404}) : new Response('',{status}))
     assert.equal(result.status,expected)
     assert.match(result.headers.get('x-robots-tag'),/noindex/)
   }
+  assert.equal((await researchRequest(request,async () => new Response('Route unavailable',{status:404}))).status,503)
   const thin = await researchRequest(request,async () => Response.json({pitcher:{id:999999999,mlb_id:42,full_name:'Example'}}))
   assert.match(thin.headers.get('x-robots-tag'),/noindex/)
   assert.equal(thin.status,200)
 })
 test('archive season controls respect the historical games workflow', async () => {
-  for (const query of ['season=2099','season=2026&season=2026','season=2025']) {
+  for (const query of ['season=2099','season=2026&season=2026','season=2025&view=editions']) {
     assert.equal((await researchRequest(new Request(origin+'/history/team/SEA?'+query))).status,404)
   }
+  assert.equal((await researchRequest(new Request(origin+'/history/team/SEA?season=2025'))).status,200)
   assert.equal(metadataForLocation('/history/team/SEA','?view=games&season=2025').canonicalUrl,origin+'/history/team/SEA')
 })
 test('pitcher evidence requires multiple resolved and verified relief dates', () => {

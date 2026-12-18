@@ -24,7 +24,7 @@ export default function PublishedResearch({initial}) {
   }, [file,data?.file])
   if (!entity || data?.file !== file) return null
   return <section className="mx-auto max-w-6xl px-6 py-4" aria-label="Dated research">
-    <h2 className="text-lg font-semibold">{entity.title.split(' | ')[0]}</h2>
+    <h2 className="text-lg font-semibold">Dated research evidence</h2>
     <p>{entity.description}</p>
     {data.groups.map(group => <details key={group.heading} className="mt-2">
       <summary className="cursor-pointer">{group.heading}</summary>

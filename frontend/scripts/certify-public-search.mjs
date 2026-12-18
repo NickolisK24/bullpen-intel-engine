@@ -55,10 +55,25 @@ if (process.env.SEO_PREVIEW_COOKIE) {
     return {name:pair.slice(0,equals),value:pair.slice(equals+1),url:origin,httpOnly:true,secure:true}
   }))
 }
-await context.route('**/*',route => {
-  const req = route.request()
+// The private reader deliberately allows the production UI origin. For protected
+// builds, serve the actual staged bytes under that browser origin. Raw HTTP
+// checks below still contact the unmodified deployment directly.
+const browserOrigin = Object.keys(protectedHeaders).length ? production : origin
+const assets = new Map()
+await context.route('**/*', async route => {
+  const req = route.request(), url = new URL(req.url())
   if (req.method() !== 'GET' && req.method() !== 'HEAD') return route.abort()
-  return route.continue()
+  if (url.origin !== browserOrigin || browserOrigin === origin) return route.continue()
+  const key = url.pathname + url.search
+  let response = assets.get(key)
+  if (!response) {
+    const remote = await get(key), headers = Object.fromEntries(remote.headers)
+    for (const key of ['content-encoding','content-length','transfer-encoding','set-cookie']) delete headers[key]
+    if (headers.location?.startsWith(origin)) headers.location = browserOrigin + headers.location.slice(origin.length)
+    response = {status:remote.status,headers,body:Buffer.from(await remote.arrayBuffer())}
+    if (remote.ok && url.pathname.startsWith('/assets/')) assets.set(key,response)
+  }
+  return route.fulfill(response)
 })
 const rows = [], controls = [], seenTitles = new Set(), seenDescriptions = new Set()
 const graph = new Map()
@@ -86,8 +101,8 @@ try {
         head.description !== head.ogDescription) errors.push('social metadata')
       if (!head.schema.some(s => s.url === url && s.name === head.title && s['@type'] === 'WebPage')) errors.push('structured data')
       graph.set(url,head.links.map(href => new URL(href,url).href.split('#')[0]))
-      await page.goto(new URL(path,origin).href,{waitUntil:'domcontentloaded',timeout:30000})
-      await page.waitForFunction(() => document.querySelector('#root .app-shell'),{},{timeout:20000})
+      await page.goto(new URL(path,browserOrigin).href,{waitUntil:'domcontentloaded',timeout:30000})
+      await page.waitForFunction(() => Object.keys(document.querySelector('#root') || {}).some(key => key.startsWith('__reactContainer')) && document.querySelector('#root .app-shell'),{},{timeout:20000})
       await page.waitForTimeout(200)
       record.rendered = await page.evaluate(() => ({path:location.pathname+location.search,title:document.title,
         canonical:[...document.querySelectorAll('link[rel=canonical]')].map(el=>el.href),
@@ -99,6 +114,7 @@ try {
     } catch (error) { errors.push(String(error)) }
     await page.close()
     rows.push(record)
+    if (rows.length % 25 === 0 || errors.length) console.log(rows.length,path,errors.join(', '))
   }
   const reachable = new Set(), queue = [production+'/']
   while (queue.length) {

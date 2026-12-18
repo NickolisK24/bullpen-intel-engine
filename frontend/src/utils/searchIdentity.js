@@ -38,7 +38,7 @@ export function searchIdentity(pathname, search = '') {
 export function archiveSeasonSupported(params) {
   const seasons = params.getAll('season')
   return !seasons.length || (seasons.length === 1 && (seasons[0] === '2026' ||
-    (params.get('view') === 'games' && ['2023','2024','2025'].includes(seasons[0]))))
+    ((!params.has('view') || params.get('view') === 'games') && ['2023','2024','2025'].includes(seasons[0]))))
 }
 
 export function duplicateParameters(params) {

@@ -58,6 +58,7 @@
     }
   ],
   "routes": [
+    { "src": "^/search-entry/[^/]+\\.html$", "dest": "/404.html", "status": 404 },
     {
       "src": "^/share/([A-Za-z0-9._-]{1,64})/$",
       "headers": {

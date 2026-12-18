@@ -1,0 +1,67 @@
+import { chromium } from 'playwright'
+import { writeFile } from 'node:fs/promises'
+const [host,output] = process.argv.slice(2)
+const site = 'https://baseballos.app'
+if (!host || !output) throw new Error('Expected deployment origin and results file')
+if (host !== site && !new URL(host).hostname.endsWith('.vercel.app')) throw new Error('Unexpected deployment origin')
+const browser = await chromium.launch(process.env.CHROME_BIN ? {executablePath:process.env.CHROME_BIN} : {})
+const results = []
+try {
+  for (let repetition=1; repetition<=3; repetition++) {
+    for (const width of [390,1440]) {
+      for (const path of ['/team/SEA','/pitcher/716?tab=workload&workThrough=2026-08-25','/history/team/SEA','/methodology']) {
+        const context = await browser.newContext({viewport:{width,height:850},isMobile:width===390})
+        const page = await context.newPage()
+        const errors = []
+        page.on('pageerror',e=>errors.push(e.message))
+        await page.route('**/*',async route => {
+          const req=route.request(), url=new URL(req.url())
+          if (req.method() !== 'GET' && req.method() !== 'HEAD') return route.abort()
+          if (url.origin !== site) return route.continue()
+          const response=await fetch(new URL(url.pathname+url.search,host),{redirect:'manual',
+            headers:host===site?{}:{cookie:process.env.SEO_PREVIEW_COOKIE}})
+          const headers=Object.fromEntries(response.headers)
+          for (const key of ['content-encoding','content-length','transfer-encoding','set-cookie']) delete headers[key]
+          if (headers.location?.startsWith(host)) headers.location=site+headers.location.slice(host.length)
+          await route.fulfill({status:response.status,headers,body:Buffer.from(await response.arrayBuffer())})
+        })
+        await page.addInitScript(() => {
+          window.lab={lcp:null,cls:0}
+          let first=0,last=0,total=0
+          new PerformanceObserver(list => {
+            for (const e of list.getEntries()) window.lab.lcp=e.startTime
+          }).observe({type:'largest-contentful-paint',buffered:true})
+          new PerformanceObserver(list=>{
+            for(const e of list.getEntries()) {
+              if(e.hadRecentInput) continue
+              if (!last || e.startTime-last>=1000 || e.startTime-first>=5000) {first=e.startTime;total=0}
+              total+=e.value;last=e.startTime;window.lab.cls=Math.max(window.lab.cls,total)
+            }
+          }).observe({type:'layout-shift',buffered:true})
+        })
+        const row={repetition,width,path,errors}
+        try {
+          await page.goto(site+path,{waitUntil:'domcontentloaded'})
+          await page.waitForTimeout(4500)
+          Object.assign(row,await page.evaluate(()=>({path:location.pathname+location.search,title:document.title,
+            h1:document.querySelector('h1')?.innerText,alert:document.querySelector('[role=alert]')?.innerText,
+            ttfb:performance.getEntriesByType('navigation')[0].responseStart,
+            overflow:document.documentElement.scrollWidth>innerWidth,...window.lab})))
+          row.entry=path
+          if (path.includes('/pitcher/')) {
+            const active=page.getByRole('tab',{selected:true})
+            row.selectedTab=await active.textContent({timeout:8000})
+            await page.getByRole('tab',{name:'Game Log',exact:true}).click()
+            row.afterTab=await page.getByRole('tab',{selected:true}).textContent()
+          }
+          if (path.includes('/history/')) {
+            row.publicationLinks=await page.locator('a[href^="/share/"]').count()
+          }
+        } catch(e) {errors.push(e.message.split('\n')[0])}
+        results.push(row)
+        await context.close()
+        await writeFile(output,JSON.stringify(results,null,2)+'\n')
+      }
+    }
+  }
+} finally { await browser.close() }

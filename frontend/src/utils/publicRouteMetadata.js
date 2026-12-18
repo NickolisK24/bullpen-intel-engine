@@ -136,14 +136,7 @@ function canonicalUrl(path) {
 }
 
 export function canonicalBullpenPath(search = '') {
-  const incoming = new URLSearchParams(search)
-  const governed = new URLSearchParams()
-  for (const key of BULLPEN_IDENTITY_KEYS) {
-    const value = incoming.get(key)
-    if (value) governed.set(key, value)
-  }
-  const query = governed.toString()
-  return `/bullpen${query ? `?${query}` : ''}`
+  return searchIdentity('/bullpen', search)?.path || '/bullpen'
 }
 
 export function metadataForLocation(pathname = '/', search = '') {

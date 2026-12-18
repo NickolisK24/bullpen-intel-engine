@@ -1,3 +1,4 @@
+import { PUBLIC_TEAM_ABBREVIATIONS } from './src/utils/publicRouteMetadata.js'
 import { next, rewrite } from '@vercel/edge'
 import { searchIdentity, archiveSeasonSupported, duplicateParameters } from './src/utils/searchIdentity.js'
 
@@ -15,7 +16,7 @@ export async function researchRequest(request, read = fetch) {
   if (pathname.endsWith('/')) return next()
   if (pathname.startsWith('/team/')) {
     const abbr = pathname.slice(6)
-    if (!searchIdentity('/bullpen','view=board&team=' + encodeURIComponent(abbr)) || !/^[A-Z]+$/.test(abbr)) return next()
+    if (!PUBLIC_TEAM_ABBREVIATIONS.includes(abbr)) return errorPage(404)
     url.pathname = '/bullpen'
     searchParams.set('view','board')
     searchParams.set('team',abbr)
@@ -28,6 +29,7 @@ export async function researchRequest(request, read = fetch) {
     const internal = new URL('/search-entry/' + entity.file + '.html', url)
     return rewrite(internal, duplicateParameters(searchParams) ? {headers:hidden} : {})
   }
+  if (pathname === '/bullpen' && (searchParams.has('team') || (searchParams.has('view') && searchParams.get('view') !== 'board'))) return next({headers:hidden})
   if (!pathname.startsWith('/pitcher/')) return next()
   const id = pathname.slice(9)
   if (!/^[1-9]\d*$/.test(id) || Number(id) > 2147483647) return errorPage(404)
@@ -35,7 +37,13 @@ export async function researchRequest(request, read = fetch) {
     const upstream = await read(new URL('/api/bullpen/fatigue/' + id, process.env.VITE_API_BASE_URL || 'https://baseballos-api.onrender.com'), {
       redirect: 'error', signal: AbortSignal.timeout(8000),
     })
-    if (upstream.status === 404) return errorPage(404)
+    if (upstream.status === 404) {
+      // The fatigue API uses a generic Flask 404. Confirm absence through the
+      // independent ledger's typed identity response before making it permanent.
+      const identity = await read(new URL('/api/bullpen/pitchers/' + id + '/appearances?season=2026&limit=1',
+        process.env.VITE_API_BASE_URL || 'https://baseballos-api.onrender.com'), {redirect:'error',signal:AbortSignal.timeout(8000)})
+      return errorPage(identity.status === 404 && (await identity.json()).error === 'pitcher_not_found' ? 404 : 503)
+    }
     if (!upstream.ok) return errorPage(503)
     const row = (await upstream.json()).pitcher
     if (String(row?.id) !== id || !row.full_name || !(row.mlb_id > 0)) return errorPage(503)
