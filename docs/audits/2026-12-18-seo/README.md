@@ -1,5 +1,7 @@
 # BaseballOS technical SEO certification
 
+[Current production decision after private CI executed](PRODUCTION-DECISION.md)
+
 The [release gate follow-up](RELEASE-GATES.md) records the controlled performance comparison, publication refresh, repeated staged certification and latest private CI decision.
 
 

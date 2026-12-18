@@ -1,0 +1,36 @@
+{
+  "privateSha": "839a2d0248f8e3d774e8cb2b0d33c4af90bfca92",
+  "frontendTree": "e72eee926e58f8b86559e034632acd07a4c5ca60",
+  "publicSha": "4b48ad492b0a6f22cb34296f26f2cd9e468dddff",
+  "publicJobsPassed": 9,
+  "liveQualifiedInventory": {
+    "teams": 30,
+    "candidates": 741,
+    "qualified": 648,
+    "excluded": 93,
+    "pass_inventory": true
+  },
+  "independentInventorySha256": "5600be25bb05c9122e0eb6ebf62ca9d32ec5e5f7a4eb396f2800e42afaedf310",
+  "inventoryIdenticalToStaged": true,
+  "staged": {
+    "id": "dpl_CqX4mPaLek1zAGa8t6XC2bsDNgAH",
+    "url": "baseballos-de0xycmvj-nickolisk24s-projects.vercel.app",
+    "target": "production",
+    "readyState": "READY",
+    "sourceRevision": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76"
+  },
+  "production": {
+    "id": "dpl_EgdBD6JWAF3vanBBgpKLDD25r9zE",
+    "url": "baseballos-ez0rvtfnn-nickolisk24s-projects.vercel.app",
+    "target": "production",
+    "readyState": "READY",
+    "revision": "c81ebf71ec1804eba90f0b8a8fafa950a27360a0"
+  },
+  "reader": {
+    "service": "srv-d7qp8na8qa3s73d149sg",
+    "deployment": "dep-dcij5jmgekts73f7mvk0",
+    "status": "live",
+    "revision": "67260234b70f0209f55b45437262867a776a6ec4",
+    "finished": "2026-12-18T13:20:07.725792Z"
+  }
+}

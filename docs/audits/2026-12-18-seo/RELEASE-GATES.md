@@ -1,19 +1,19 @@
 # BaseballOS release gate verification
 
-**Production verdict: NO-GO.** GitHub refused to start the required private workflow on its second attempt. The production alias remains on the incumbent. All release measurements in this addendum use the frozen frontend tree. No application, reader, publisher or historical artifact changed during this follow-up.
+**Current production verdict: NO-GO.** Private Actions capacity was restored. On attempt 3 all nine jobs executed on the frozen revision. Six passed and three failed. Production promotion was withheld. [Production release decision and failed checks](PRODUCTION-DECISION.md)
 
 | Component | Exact revision | Deployment or run |
 | --- | --- | --- |
 | Staged integrated app | `6cc08ad94cdb9ee0dbd2059294a54da7970e4a76` | Vercel `dpl_CqX4mPaLek1zAGa8t6XC2bsDNgAH` |
 | Production application | `c81ebf71ec1804eba90f0b8a8fafa950a27360a0` | Vercel `dpl_EgdBD6JWAF3vanBBgpKLDD25r9zE` |
 | Production reader | `67260234b70f0209f55b45437262867a776a6ec4` | Render `dep-dcij5jmgekts73f7mvk0` on `srv-d7qp8na8qa3s73d149sg` |
-| Private CI integration | `839a2d0248f8e3d774e8cb2b0d33c4af90bfca92` | [Workflow 50400759137, attempt 2](https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50400759137/attempts/2) |
+| Private CI integration | `839a2d0248f8e3d774e8cb2b0d33c4af90bfca92` | [Workflow 50400759137, attempt 3](https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50400759137/attempts/3) |
 | App frontend tree in both candidate checkouts | `e72eee926e58f8b86559e034632acd07a4c5ca60` | [Hosted test of the integrated frontend](hosted-integrated-frontend.json) |
 | Public implementation | `4b48ad492b0a6f22cb34296f26f2cd9e468dddff` | [All nine hosted jobs passed](public-ci.json) |
 
 ## Private CI and production
 
-All nine jobs received the account payment or Actions spending-limit annotation before execution. GitHub recorded zero executed private jobs. The required owner action is to restore private Actions billing or spending capacity. Rerun the exact SHA, check every job, and repeat staged checks if either the evidence or the deployable tree changes. Production promotion and post-promotion certification remain outstanding. [Nine job annotations](private-ci-retry.json) · [Production alias lookup](closing-production-alias.json) · [Production reader](production-reader.json)
+On the earlier second attempt all nine jobs received the account payment or Actions spending-limit annotation before execution. GitHub recorded zero executed private jobs. The capacity issue was subsequently resolved. Rerun the exact SHA, check every job, and repeat staged checks if either the evidence or the deployable tree changes. Production promotion and post-promotion certification remain outstanding. [Nine job annotations](private-ci-retry.json) · [Production alias lookup](closing-production-alias.json) · [Production reader](production-reader.json)
 
 ## Controlled performance decision
 
