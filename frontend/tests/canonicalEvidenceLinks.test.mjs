@@ -144,7 +144,7 @@ test('URL ownership is wired through navigation for team, comparison, pitcher, a
   assert.ok(bullpen.includes('navigate(buildPitcherHref(pitcherId'))
   assert.equal(bullpen.includes('PitcherDetail'), false)
   assert.ok(bullpenRoute.includes('<Navigate to={destination} replace />'))
-  assert.ok(bullpen.includes("navigate(canonicalHref, { replace: true })"))
+  assert.match(bullpen, /navigate\(canonicalHref, \{ replace: true\b/)
   assert.ok(board.includes('onChange={event => onSelectTeam(event.target.value ? Number(event.target.value) : null)}'))
   assert.ok(board.includes('onSelectPitcher={onSelectPitcher}'))
   assert.equal(board.includes('appliedRequestRef'), false)

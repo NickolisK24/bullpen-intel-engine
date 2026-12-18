@@ -1,4 +1,4 @@
-import { useEffect, Fragment, useRef, useState } from 'react'
+import { Fragment, useRef, useState } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { readPublicTeamState } from '../../adapters/publicTeamState'
 import { useFetch } from '../../hooks/useFetch'
