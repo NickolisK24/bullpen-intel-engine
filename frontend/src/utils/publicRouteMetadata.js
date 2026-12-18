@@ -1,4 +1,4 @@
-import { searchIdentity, archiveSeasonSupported, duplicateParameters } from './searchIdentity.js'
+import { storyEdition, searchIdentity, archiveSeasonSupported, duplicateParameters } from './searchIdentity.js'
 export const PUBLIC_ORIGIN = 'https://baseballos.app'
 export const PUBLIC_TEAM_ABBREVIATIONS = Object.freeze([
   'ATH', 'ATL', 'AZ', 'BAL', 'BOS', 'CHC', 'CIN', 'CLE', 'COL', 'CWS',
@@ -38,6 +38,7 @@ export const ROUTE_ENTRY_METADATA = Object.freeze([
     title: 'MLB Bullpen Stories | BaseballOS',
     description: 'Read the current published BaseballOS bullpen observations and follow each item to its team context.',
     canonical: '/stories',
+    ...(!storyEdition ? {robots:'noindex,follow'} : {}),
   },
   {
     key: 'tonight',

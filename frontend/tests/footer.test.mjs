@@ -86,5 +86,5 @@ test('site footer keeps icon-only connect links and shell wiring intact', () => 
   assert.ok(htmlIncludes(html, 'target="_blank"'))
   assert.ok(htmlIncludes(html, 'rel="noopener noreferrer"'))
   assert.ok(appSource.includes("import Footer from './components/layout/Footer'"))
-  assert.ok(/<AppRoutes\s*\/>\s*<Footer\s*\/>/.test(appSource))
+  assert.ok(/<AppRoutes\s*\/>\s*<Footer initialEvidence=\{initialEvidence\} \/>/.test(appSource))
 })

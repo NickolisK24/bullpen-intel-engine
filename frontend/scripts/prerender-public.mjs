@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { createServer } from 'vite'
+import { buildSearchPages } from './build-search-pages.mjs'
 import react from '@vitejs/plugin-react'
 import { PUBLIC_ORIGIN, ROUTE_ENTRY_METADATA, ROOT_TITLE, ROOT_DESCRIPTION } from '../src/utils/publicRouteMetadata.js'
 
@@ -29,6 +30,7 @@ export async function prerenderPublic(root, output) {
       await writeFile(file, html.replace('<div id="root"></div>', () => '<div id="root">' + body + '</div>')
         .replace('</head>', () => structured + '</head>'))
     }
+    await buildSearchPages(root,output,render)
   } finally {
     await server.close()
   }

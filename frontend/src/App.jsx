@@ -70,7 +70,7 @@ export function AppRoutes() {
   )
 }
 
-export function ApplicationLayout() {
+export function ApplicationLayout({initialEvidence}) {
   useEffect(() => {
     cleanupLaunchPreferredTeamStorage()
   }, [])
@@ -90,7 +90,7 @@ export function ApplicationLayout() {
         <Sidebar />
         <main id="main-content" tabIndex={-1} className="flex-1 min-w-0 xl:ml-56">
           <AppRoutes />
-          <Footer />
+          <Footer initialEvidence={initialEvidence} />
         </main>
       </div>
     </>

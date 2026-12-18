@@ -335,8 +335,8 @@ test('Vercel serves canonical team preview files before the invalid-team 404', (
     dest: '/404.html',
     status: 404,
   })
-  assert.equal(routes.indexOf(canonicalTeam) < routes.indexOf(filesystem), true)
-  assert.equal(routes.indexOf(filesystem) < routes.indexOf(invalidTeam), true)
+  assert.equal(routes.indexOf(filesystem) < routes.indexOf(canonicalTeam), true)
+  assert.equal(routes.indexOf(canonicalTeam) < routes.indexOf(invalidTeam), true)
   assert.equal(routes.indexOf(invalidTeam) < routes.indexOf(unknown), true)
 
   const canonicalTeamPattern = new RegExp(canonicalTeamSource)

@@ -1,3 +1,4 @@
+import { getCanonicalStoryFeed } from '../src/components/stories/storiesCanonicalFeedView.js'
 import { writeFile, rename } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
 import { PUBLIC_TEAM_ABBREVIATIONS } from '../src/utils/publicRouteMetadata.js'
@@ -47,6 +48,17 @@ export function qualifyPitcher(person, ledger, clubIds) {
   })) }
 }
 
+export function publishedStories(payload) {
+  if (payload.capability !== 'public_stories_projection_v1') throw new Error('Unexpected stories projection')
+  if (payload.freshness?.fail_closed || !payload.publication_authority || !payload.snapshot?.published_at ||
+    !payload.freshness?.data_through || !Array.isArray(payload.stories?.items)) return null
+  const items = payload.stories.items.filter(row => row.quality_status === 'published' && row.story_available)
+  const feed = getCanonicalStoryFeed({...payload,stories:{...payload.stories,items,league_context:null}})
+  const cards = feed.items.filter(card => card.href && card.narrative && card.title)
+  if (!cards.length) return null
+  return {date:payload.freshness.data_through, cards:cards.map(({title,href}) => ({title,href}))}
+}
+
 export async function collect(origin) {
   const teams = [], people = new Map(), clubIds = new Map(), pitchers = [], excluded = []
   for (const abbr of PUBLIC_TEAM_ABBREVIATIONS) {
@@ -72,7 +84,7 @@ export async function collect(origin) {
     if (person) pitchers.push(person)
     else excluded.push({id, reason: ledger.refused || 'insufficient_qualified_dated_evidence'})
   }
-  return { year, teams, pitchers, excluded }
+  return { year, teams, pitchers, excluded, stories:publishedStories(await read(origin,'stories')) }
 }
 
 if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {

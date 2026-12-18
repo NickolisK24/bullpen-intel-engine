@@ -8,7 +8,8 @@ const [origin, report, inventoryFile] = process.argv.slice(2)
 if (!origin || !report || !inventoryFile) throw new Error('Expected origin, JSON report path and independently collected inventory JSON')
 const production = 'https://baseballos.app'
 const inventory = JSON.parse(await readFile(inventoryFile,'utf8'))
-const expected = new Map(['/','/dashboard','/bullpen','/search','/stories','/how-to-read','/methodology','/trust','/about'].map(path => [path,null]))
+const expected = new Map(['/','/dashboard','/bullpen','/search','/how-to-read','/methodology','/trust','/about'].map(path => [path,null]))
+if (inventory.stories) expected.set('/stories',null)
 for (const team of inventory.teams) {
   const preview = await readFile(new URL('../public/team/' + team.abbr + '/index.html',import.meta.url),'utf8')
   if (/name="baseballos:representation" content="dated_team_read"/.test(preview))
@@ -48,11 +49,15 @@ for (const path of expected.keys()) if (!actual.has(production+path)) findings.p
 for (const url of actual) if (!url.startsWith(production+'/') || !expected.has(url.slice(production.length))) findings.push('unexpected '+url)
 const browser = await chromium.launch(process.env.CHROME_BIN ? {executablePath:process.env.CHROME_BIN} : {})
 const context = await browser.newContext()
+if (process.env.SEO_PREVIEW_COOKIE) {
+  await context.addCookies(process.env.SEO_PREVIEW_COOKIE.split('; ').map(pair => {
+    const equals = pair.indexOf('=')
+    return {name:pair.slice(0,equals),value:pair.slice(equals+1),url:origin,httpOnly:true,secure:true}
+  }))
+}
 await context.route('**/*',route => {
   const req = route.request()
   if (req.method() !== 'GET' && req.method() !== 'HEAD') return route.abort()
-  if (new URL(req.url()).origin === new URL(origin).origin && Object.keys(protectedHeaders).length)
-    return route.continue({headers:{...req.headers(),...protectedHeaders}})
   return route.continue()
 })
 const rows = [], controls = [], seenTitles = new Set(), seenDescriptions = new Set()
@@ -68,7 +73,10 @@ try {
       record.bytes = Buffer.byteLength(html)
       record.sha256 = createHash('sha256').update(html).digest('hex')
       record.title = head.title
-      if (res.status !== 200 || res.headers.get('location') || /noindex/i.test(res.headers.get('x-robots-tag')+' '+head.robots)) errors.push('HTTP/indexability')
+      record.robotsHeader = res.headers.get('x-robots-tag')
+      const protectedPreview = new URL(origin).hostname.endsWith('.vercel.app') && record.robotsHeader === 'noindex'
+      if (res.status !== 200 || res.headers.get('location') || /noindex/i.test(head.robots) ||
+        (!protectedPreview && /noindex/i.test(record.robotsHeader))) errors.push('HTTP/indexability')
       if (head.canonical.length !== 1 || head.canonical[0] !== url || head.og !== url) errors.push('URL identity')
       if (!head.h1.length || !head.links.length) errors.push('missing heading/discovery links')
       if (expected.get(path) && !head.title.includes(expected.get(path))) errors.push('entity identity')

@@ -45,7 +45,7 @@ test('crawler-critical resources are real static assets', () => {
   assert.match(sitemap, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/)
   const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1])
   const stablePaths = [
-    '/', '/dashboard', '/bullpen', '/search', '/stories', '/how-to-read',
+    '/', '/dashboard', '/bullpen', '/search', ...(searchIdentities.stories ? ['/stories'] : []), '/how-to-read',
     '/methodology', '/trust', '/about',
   ]
   const entityPaths = searchIdentities.teams.flatMap(team => [

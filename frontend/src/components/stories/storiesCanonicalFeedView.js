@@ -9,7 +9,7 @@
 // canonical payload; only short status labels and the league card framing are
 // derived from structured fields.
 
-import { buildTeamBoardHref } from '../../utils/evidenceLinks'
+import { buildTeamBoardHref } from '../../utils/evidenceLinks.js'
 
 export const CANONICAL_STORIES_FALLBACK =
   'No bullpen story has enough movement yet today.'

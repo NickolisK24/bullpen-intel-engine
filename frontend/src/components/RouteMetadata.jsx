@@ -28,10 +28,16 @@ function setCanonical(url) {
 
 export function applyRouteMetadata(metadata) {
   if (metadata?.externallyManaged) return
-  const schema = document.head.querySelector('[data-route-schema]')
-  if (schema) {
-    if (!metadata?.canonicalUrl || metadata.robots?.includes('noindex')) schema.remove()
-    else schema.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage',
+  let schema = document.head.querySelector('[data-route-schema]')
+  if (!metadata?.canonicalUrl || metadata.robots?.includes('noindex')) schema?.remove()
+  else {
+    if (!schema) {
+      schema = document.createElement('script')
+      schema.type = 'application/ld+json'
+      schema.setAttribute('data-route-schema','')
+      document.head.appendChild(schema)
+    }
+    schema.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage',
       url: metadata.canonicalUrl, name: metadata.title })
   }
   if (!metadata) {
