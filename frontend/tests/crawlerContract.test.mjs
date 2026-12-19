@@ -206,13 +206,19 @@ test('React owns a scoped not-found view rather than redirecting unknown routes 
 })
 
 test('press PDFs preserve the supplied documents and keep indexing on the media page', () => {
-  const pdfHeaders = config.headers.find(rule => rule.source === '/media/:filename.pdf').headers
-  assert.equal(pdfHeaders.find(h => h.key === 'Content-Type').value, 'application/pdf')
-  assert.equal(pdfHeaders.find(h => h.key === 'X-Robots-Tag').value, 'noindex')
+  const filesystem = config.routes.findIndex(rule => rule.handle === 'filesystem')
+  const pdfRule = config.routes.slice(0, filesystem).find(rule =>
+    rule.src && new RegExp(rule.src).test('/media/baseballos-media-kit.pdf'))
+  assert.equal(pdfRule.continue, true)
+  assert.equal(pdfRule.headers['Content-Type'], 'application/pdf')
+  assert.equal(pdfRule.headers['X-Robots-Tag'], 'noindex, follow')
+  assert.equal(pdfRule.headers['X-Content-Type-Options'], 'nosniff')
+  assert.equal(new RegExp(pdfRule.src).test('/media'), false)
   for (const [file, digest] of [
     ['baseballos-media-kit.pdf', 'a69350057dfd8c26feb25d26aa1ac3bbdf919ae6bfb5eb8c35e81856a5ce973d'],
     ['baseballos-one-pager.pdf', '6db0fc2501c2b4eff783c06011f6ab8efa30be995875a639cfdd440ba125cc7b'],
   ]) {
+    assert.ok(new RegExp(pdfRule.src).test('/media/' + file))
     const bytes = readFileSync(new URL('../public/media/' + file, import.meta.url))
     assert.equal(createHash('sha256').update(bytes).digest('hex'), digest, file)
   }
