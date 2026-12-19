@@ -1,0 +1,49 @@
+{
+  "origin": "https://baseballos.app",
+  "checked": "2026-12-19T05:44:51.447Z",
+  "layouts": [
+    {
+      "width": 390,
+      "links": [
+        "https://www.mlb.com/schedule",
+        "https://www.mlb.com/gameday/849799",
+        "/share/5775e04b61614841879b6fd14f800c35",
+        "/trust-evidence/coverage.json",
+        "/trust-evidence/usage-review.json",
+        "/methodology",
+        "/how-to-read",
+        "/bullpen",
+        "/history/team/AZ",
+        "/pitcher/722",
+        "/media",
+        "mailto:baseballoshq@gmail.com"
+      ],
+      "axeViolations": 0
+    },
+    {
+      "width": 1440,
+      "links": [
+        "https://www.mlb.com/schedule",
+        "https://www.mlb.com/gameday/849799",
+        "/share/5775e04b61614841879b6fd14f800c35",
+        "/trust-evidence/coverage.json",
+        "/trust-evidence/usage-review.json",
+        "/methodology",
+        "/how-to-read",
+        "/bullpen",
+        "/history/team/AZ",
+        "/pitcher/722",
+        "/media",
+        "mailto:baseballoshq@gmail.com"
+      ],
+      "axeViolations": 0
+    }
+  ],
+  "browserFailureControls": {
+    "loading": true,
+    "unavailableServices": 4,
+    "retainedHistoricalInventory": true,
+    "retainedReview": true
+  },
+  "pass": true
+}

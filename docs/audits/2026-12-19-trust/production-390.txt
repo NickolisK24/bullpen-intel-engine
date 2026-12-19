@@ -1,0 +1,145 @@
+Data & Trust
+
+What’s published, which games you can research, and how to check the evidence behind a bullpen or reliever read.
+
+Platform status
+Baseball calendar
+Offseason
+Current bullpen publication
+Current bullpen availability is unavailable
+Historical research
+Dated team editions available
+Competitive-game processing
+Latest completed slate verified
+
+No competitive game is scheduled today. The offseason calendar explains the pause in games. Publication and processing are checked separately.
+
+MLB schedule for December 19, 2026 (Eastern time). Latest listed final: October 28, 2026.
+
+The publication check withheld the current bullpen read. Its workload age limit protects current availability labels. The historical record remains dated to the games it covers.
+
+Freshness and coverage detail
+
+BaseballOS updates after completed MLB games. A successful check can finish without writing new baseball data.
+
+Latest verified competitive-game date
+October 28, 2026
+Latest system check
+Dec 18, 2026, 8:30 PM ET
+Last verified research-data update
+Dec 16, 2026, 3:20 PM ET
+Last verified dashboard publication
+Dec 18, 2026, 8:32 PM ET
+
+The inventory checked Dec 19, 2026, 12:12 AM ET records new pitching lines and observed writes or corrections to pitches, rosters and transactions. A newer successful run advances the update time when it records new pitching lines. A newer verified edition advances the publication time. An edition can be published after its last represented game.
+
+Data sources and provenance
+
+MLB’s schedule identifies games and their status. Official box scores supply pitching lines, starters and clubs. MLB play-by-play supplies individual pitch events and available measurements. Dated roster responses and transaction records document separate observations of membership and movement.
+
+BaseballOS connects records using MLB game and player IDs. It derives workload totals, rest intervals and availability labels from recorded appearances. Open a team’s history or a reliever’s game log to inspect dates, clubs and underlying games.
+
+MLB schedule
+October 28, 2026 World Series game
+Inspect a dated Arizona edition
+Historical coverage
+
+The review on Dec 19, 2026, 12:12 AM ET matched completed MLB games to recorded pitching populations by game ID, date and competition. Each fraction counts games with matching processing records out of distinct regular-season and postseason finals in the retained MLB calendar.
+
+2023
+
+12 / 2,471
+
+Partial coverage
+
+2024
+
+116 / 2,472
+
+Partial coverage
+
+2025
+
+302 / 2,477
+
+Partial coverage
+
+2026
+
+1,523 / 2,469
+
+Partial coverage
+
+Team bullpen workload
+10,589 team-game splits marked complete
+March 30, 2023 – October 28, 2026
+Reliever appearances
+44,003 relief lines linked to a club and source revision
+March 30, 2023 – October 28, 2026
+Pitch-level research
+8,750 games with current, source-versioned pitch records
+March 30, 2023 – October 28, 2026
+Roster observations
+28,423 dated pitcher records with an observed active-roster status
+September 10, 2026 – December 6, 2026
+Transactions
+672 dated movements linked to a source observation
+September 8, 2026 – September 23, 2026
+Historical publications
+10,174 published or superseded editions with an integrity hash
+July 23, 2026 – October 28, 2026
+
+A date range runs from the first to the last qualifying record. Gaps can occur within it. A game with pitch records can still lack measured velocity, spin or location. Roster observations describe the observed day. Transactions alone cannot establish a continuous roster history.
+
+Inspect the dated coverage inventory
+Data integrity and evidence standards
+
+A represented game date, a source observation and a publication time describe different events. Club workload uses the club credited in that game’s pitching line. Conflicting or unresolved club evidence is excluded from club totals. A missing measurement stays unknown; a recorded zero is a value.
+
+Current reads require a qualified publication. Historical editions retain their original identity and evidence. Later corrections can change a reconciled game record or supersede an edition. Older editions can lack the roster boundary needed to reconstruct the original active bullpen.
+
+How the labels matched next-day usage
+
+Usage Check · Rates withheld for both seasons. A replay of the current records did not reproduce the full original sample in either season. Gaps in game evidence also prevent treating every missing appearance as a day of rest.
+
+The original analysis was computed Nov 26, 2026, 2:42 PM ET. The review on Dec 19, 2026, 12:11 AM ET reconstructed each pitcher-day from regular-season logs. It required an eligible relief role using up to 45 prior days and workload in the previous 14 days. It excluded days with a start. The outcome was a recorded relief appearance on the next calendar day after the workload assessment.
+
+2026 observation period
+
+March 26, 2026 – September 27, 2026
+
+Pitcher-days by label. Each cell shows recorded relief appearances / eligible pitcher-days.
+Label	Original	Replay
+Available	8,837 / 28,600	8,837 / 28,601
+On Watch	3,696 / 13,162	3,696 / 13,163
+Limited	1,961 / 11,098	1,961 / 11,097
+Unavailable	16 / 2,720	16 / 2,720
+
+For 0 of 186 observation dates, every listed final in the observation and lookback period had a completed ingestion record. These counts document the comparison. They cannot establish a qualified season-wide appearance rate.
+
+2025 observation period
+
+March 19, 2025 – September 28, 2025
+
+Pitcher-days by label. Each cell shows recorded relief appearances / eligible pitcher-days.
+Label	Original	Replay
+Available	7,596 / 22,630	8,870 / 28,996
+On Watch	3,245 / 11,331	3,700 / 13,260
+Limited	1,922 / 9,563	2,144 / 11,015
+Unavailable	12 / 1,939	16 / 2,361
+
+For 0 of 194 observation dates, every listed final in the observation and lookback period had a completed ingestion record. These counts document the comparison. They cannot establish a qualified season-wide appearance rate.
+
+Inspect the validation comparison
+Research limitations
+
+Game records show who pitched and what was recorded. They cannot establish bullpen warmups, health, managerial intent or a future appearance. Missing games, conflicting identities and incomplete tracking limit the conclusions a research window supports.
+
+Supporting resources
+Methodology
+How to Read
+Team Bullpens
+Historical team research
+Paul Blackburn’s reliever research
+Media & Press
+Contact BaseballOS

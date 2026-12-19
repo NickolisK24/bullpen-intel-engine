@@ -1,0 +1,101 @@
+DATA & TRUST
+Is this current — and do the labels hold up?
+
+This page keeps the reliability layer behind the bullpen picture: whether the public data is current, which completed games it includes, and how the four availability labels matched what pitchers actually did the next day.
+
+Is the public bullpen picture current?
+NO DATA LOADED
+
+A current bullpen publication is unavailable. Historical games can be researched by team and season.
+
+No completed MLB games are loaded yet.
+
+“Current” means the latest completed-game data is included — not real-time, in-game tracking.
+
+Freshness and coverage detail
+
+Data through is the latest completed MLB date included. Last data update is when new baseball data was successfully written. Last checked is when BaseballOS last ran — a check is not the same as a successful update. BaseballOS updates after completed MLB games, and may withhold or limit a read when coverage is incomplete.
+
+DATA STATUS: DATA UNAVAILABLE
+LAST CHECKED:
+8:30 PM ET
+LAST DATA UPDATE:
+8:33 PM ET
+DATA THROUGH:
+Unavailable
+Unavailable: baseball data through 2026-10-28 is older than the 30-day threshold.
+USAGE CHECK
+How the labels matched next-day usage
+
+After BaseballOS assigned each public workload label, how often did that reliever make a relief appearance the next day? Each rate below is a look back at completed games — descriptive context about what happened, not a claim about future outings or about who a manager will use.
+
+Computed Nov 26, 2026, 2:42 PM ET
+Arms classified Unavailable were used the next day far less often than arms classified Available.
+2026 PRIMARY
+Data through September 27, 2026
+AVAILABLE
+30.9%
+pitched in relief the next day
+Sample: 28,600 pitcher-days
+ON WATCH
+28.1%
+pitched in relief the next day
+Sample: 13,162 pitcher-days
+LIMITED
+17.7%
+pitched in relief the next day
+Sample: 11,098 pitcher-days
+UNAVAILABLE
+0.6%
+pitched in relief the next day
+Sample: 2,720 pitcher-days
+2025 SECONDARY
+Data through September 28, 2025
+AVAILABLE
+33.6%
+pitched in relief the next day
+Sample: 22,630 pitcher-days
+ON WATCH
+28.6%
+pitched in relief the next day
+Sample: 11,331 pitcher-days
+LIMITED
+20.1%
+pitched in relief the next day
+Sample: 9,563 pitcher-days
+UNAVAILABLE
+0.6%
+pitched in relief the next day
+Sample: 1,939 pitcher-days
+This is an observed association with bullpen management behavior, not a physiological proof or causal workload claim. Reverse causality is present: an arm can be Unavailable because he was just used, and managers may sit him the next day for the same reason.
+What these checks do not prove
+•
+The usage labels describe recent workload context. They do not diagnose health.
+•
+No certainty about manager decisions. It cannot see bullpen phones, intent, or final game-day calls.
+•
+A next-day appearance rate is a look back at completed games, not a forecast of whether a pitcher will appear.
+•
+A team state describes a bullpen’s current shape. It is not a ranking.
+•
+When a read cannot be made with confidence, BaseballOS says so instead of guessing.
+Methodology — how reads are formed
+How to Read — what the public labels mean
+Team Bullpens — inspect a team’s live evidence
+Reliever Finder — inspect one reliever
+Compare Bullpens — put two pens side by side
+BASEBALLOS
+
+Public MLB bullpen intelligence — a daily read on which bullpens are fresh, stretched, or vulnerable, and why.
+
+ABOUT
+MEDIA & PRESS
+HOW TO READ
+METHODOLOGY
+DATA & TRUST
+
+BaseballOS is an independent baseball intelligence platform and is not affiliated with or endorsed by Major League Baseball or its clubs.
+
+Data is descriptive and drawn from public sources.
+
+© 2026 BASEBALLOS — ALL RIGHTS RESERVED.

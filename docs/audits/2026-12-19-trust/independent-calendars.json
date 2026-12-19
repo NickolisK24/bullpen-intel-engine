@@ -1,0 +1,42 @@
+[
+  {
+    "year": 2023,
+    "liveFinals": 2471,
+    "archivedFinals": 2471,
+    "calendarMatches": true,
+    "independentlyMatched": 12,
+    "first": "2023-05-27",
+    "last": "2023-09-30",
+    "changedIdentities": []
+  },
+  {
+    "year": 2024,
+    "liveFinals": 2472,
+    "archivedFinals": 2472,
+    "calendarMatches": true,
+    "independentlyMatched": 116,
+    "first": "2024-03-28",
+    "last": "2024-09-29",
+    "changedIdentities": []
+  },
+  {
+    "year": 2025,
+    "liveFinals": 2477,
+    "archivedFinals": 2477,
+    "calendarMatches": true,
+    "independentlyMatched": 302,
+    "first": "2025-03-28",
+    "last": "2025-09-28",
+    "changedIdentities": []
+  },
+  {
+    "year": 2026,
+    "liveFinals": 2469,
+    "archivedFinals": 2469,
+    "calendarMatches": true,
+    "independentlyMatched": 1523,
+    "first": "2026-03-26",
+    "last": "2026-10-28",
+    "changedIdentities": []
+  }
+]

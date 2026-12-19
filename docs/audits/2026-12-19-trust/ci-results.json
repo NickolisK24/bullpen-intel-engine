@@ -1,0 +1,106 @@
+{
+  "public": {
+    "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50448168208",
+    "sha": "72b9af1cb7cd625e3c5f2f152fbd18e82c21b34b",
+    "jobs": {
+      "browser-quality": {
+        "id": 155660062287,
+        "conclusion": "success",
+        "passed": 148,
+        "flaky": 0
+      },
+      "dependency-audit": {
+        "id": 155660062437,
+        "conclusion": "success"
+      },
+      "backend-postgres-tests (shard 1/4)": {
+        "id": 155660062442,
+        "conclusion": "success",
+        "result": "2313 passed, 1 skipped in 567.72s"
+      },
+      "backend-postgres-tests (shard 3/4)": {
+        "id": 155660062448,
+        "conclusion": "success",
+        "result": "3738 passed, 1 skipped in 717.27s"
+      },
+      "backend-collection-accounting": {
+        "id": 155660062456,
+        "conclusion": "success"
+      },
+      "backend-postgres-tests (shard 2/4)": {
+        "id": 155660062473,
+        "conclusion": "success",
+        "result": "2821 passed, 2 skipped in 500.83s"
+      },
+      "postgres-migrations": {
+        "id": 155660062477,
+        "conclusion": "success"
+      },
+      "backend-postgres-tests (shard 4/4)": {
+        "id": 155660062511,
+        "conclusion": "success",
+        "result": "2077 passed in 655.34s"
+      },
+      "frontend-tests": {
+        "id": 155660062556,
+        "conclusion": "success",
+        "tests": 1351,
+        "pass": 1351,
+        "fail": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "private": {
+    "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50448164044",
+    "sha": "d0b07d09aa89abb00cc1edcb4bdc376ab406e077",
+    "jobs": {
+      "dependency-audit": {
+        "id": 155660049918,
+        "conclusion": "success"
+      },
+      "backend-postgres-tests (shard 2/4)": {
+        "id": 155660050138,
+        "conclusion": "success",
+        "result": "2853 passed, 3 skipped in 797.32s"
+      },
+      "browser-quality": {
+        "id": 155660050176,
+        "conclusion": "success",
+        "passed": 148,
+        "flaky": 0
+      },
+      "backend-postgres-tests (shard 1/4)": {
+        "id": 155660050204,
+        "conclusion": "success",
+        "result": "2363 passed, 3 skipped in 840.41s"
+      },
+      "backend-postgres-tests (shard 4/4)": {
+        "id": 155660050231,
+        "conclusion": "success",
+        "result": "2451 passed in 1385.90s"
+      },
+      "postgres-migrations": {
+        "id": 155660050232,
+        "conclusion": "success"
+      },
+      "backend-collection-accounting": {
+        "id": 155660050259,
+        "conclusion": "success"
+      },
+      "backend-postgres-tests (shard 3/4)": {
+        "id": 155660050291,
+        "conclusion": "success",
+        "result": "3775 passed, 4 skipped in 788.38s"
+      },
+      "frontend-tests": {
+        "id": 155660050345,
+        "conclusion": "success",
+        "tests": 1357,
+        "pass": 1357,
+        "fail": 0,
+        "skipped": 0
+      }
+    }
+  }
+}

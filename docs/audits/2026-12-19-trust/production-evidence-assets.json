@@ -1,0 +1,38 @@
+{
+  "trust-evidence/coverage.json": {
+    "status": 200,
+    "mime": "application/json; charset=utf-8",
+    "sha256": "23bff0790e4aec71eaa0882befe7950c98324fd8952a8bae49c671af71ae3ea3",
+    "length": 1647
+  },
+  "trust-evidence/usage-review.json": {
+    "status": 200,
+    "mime": "application/json; charset=utf-8",
+    "sha256": "fcb6089cf0b26b710246d0fd3dee3079af442aa16d0f3dda18436fe0201b7533",
+    "length": 2080
+  },
+  "sitemap.xml": {
+    "status": 200,
+    "mime": "application/xml",
+    "sha256": "acaf75f3b55bedb3219f1f69e4255ad1ac4604769fb2f75a1f07e3779138667d",
+    "length": 43106
+  },
+  "media/baseballos-media-kit.pdf": {
+    "status": 200,
+    "mime": "application/pdf",
+    "sha256": "a69350057dfd8c26feb25d26aa1ac3bbdf919ae6bfb5eb8c35e81856a5ce973d",
+    "length": 1557517
+  },
+  "media/baseballos-one-pager.pdf": {
+    "status": 200,
+    "mime": "application/pdf",
+    "sha256": "6db0fc2501c2b4eff783c06011f6ab8efa30be995875a639cfdd440ba125cc7b",
+    "length": 626915
+  },
+  "https://www.mlb.com/gameday/849799": {
+    "status": 200
+  },
+  "https://www.mlb.com/schedule": {
+    "status": 200
+  }
+}
