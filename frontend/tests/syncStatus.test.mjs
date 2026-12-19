@@ -612,11 +612,10 @@ test('Data & Trust page reuses its sync status request for the trust strip', () 
   // The freshness/sync detail relocated from the Dashboard to the Data & Trust
   // page; it still renders via the shared SyncStatusContent (no duplicate
   // self-fetching <SyncStatus /> instance).
-  assert.ok(dataTrustSource.includes('SyncStatusContent'))
+  assert.equal((dataTrustSource.match(/useFetch\(getSyncStatus\)/g)||[]).length, 1)
   assert.ok(dataTrustSource.includes('getTrustProjection'))
   assert.equal(dataTrustSource.includes('getBullpenDashboard'), false)
-  assert.ok(dataTrustSource.includes('freshnessAuthority={servedFreshness}'))
-  assert.ok(dataTrustSource.includes('is when BaseballOS last ran'))
-  assert.equal(dataTrustSource.includes('sync.data?.data?.latest_game_date'), false)
+  assert.ok(dataTrustSource.includes('freshnessDataThrough(served)'))
+  assert.ok(dataTrustSource.includes('processingStatus(sync,season)'))
   assert.equal(dataTrustSource.includes('<SyncStatus />'), false)
 })

@@ -173,9 +173,9 @@ test('Data & Trust separates public data-through from a newer incomplete checked
   }))
 
   assert.ok(html.includes('June 16, 2026'), 'public data-through date was not rendered')
-  assert.ok(html.includes('DATA STATUS:') || html.includes('Data Status:'))
+  assert.ok(html.includes('Current bullpen publication'))
   assert.ok(html.includes('Current'))
-  assert.ok(html.includes('Current baseball data through 2026-06-16.'))
+  assert.ok(html.includes('Current publication available'))
   assert.equal(html.includes('Baseball data through 2026-06-17 is incomplete and is not publishable as current.'), false)
   assert.equal(html.includes('Latest checked baseball date June 17, 2026 is not publishable yet.'), false)
 })
@@ -239,7 +239,7 @@ test('Data & Trust treats publishable live dashboard freshness as current despit
 
   assert.ok(html.includes('July 5, 2026'), 'public data-through date was not rendered')
   assert.ok(html.includes('Current'))
-  assert.ok(html.includes('Public bullpen data is current through July 5, 2026.'))
+  assert.ok(html.includes('Current publication available'))
   assert.equal(html.includes('Baseball data through 2026-07-05 is incomplete and is not publishable as current.'), false)
   assert.equal(html.includes('Slate coverage validations did not pass.'), false)
 })
@@ -269,8 +269,8 @@ test('Data & Trust limited state still explains incomplete unpublished coverage'
     teamOperationsReadiness: fetchState(null),
   }))
 
-  assert.ok(html.includes('Partial Data'))
-  assert.ok(html.includes('Baseball data through 2026-06-17 is incomplete and is not publishable as current.'))
+  assert.ok(html.includes('Partial publication'))
+  assert.ok(html.includes('Coverage for the represented date is incomplete.'))
 })
 
 test('Data & Trust does not render sync failure details before publication authority resolves', () => {
@@ -291,7 +291,8 @@ test('Data & Trust does not render sync failure details before publication autho
     }),
   }))
 
-  assert.ok(html.includes('Checking data status'))
+  assert.ok(html.includes('Checking publication'))
+  assert.ok(html.includes('Processing failure reported'))
   assert.equal(html.includes('DATA STATUS: DATA UNAVAILABLE'), false)
   assert.equal(html.includes('Data Status:</span> Data Unavailable'), false)
   assert.equal(html.includes(rawException), false)
@@ -311,7 +312,9 @@ test('expired publication reports only the verified historical date', () => {
   assert.match(html, /October 28, 2026/)
   assert.match(html, /href="\/history\/team\/AZ"/)
   assert.doesNotMatch(html, /no data loaded|picture is current\./i)
-  assert.doesNotMatch(expired(null), /October 28, 2026|Arizona’s dated Team History/)
+  assert.match(expired(null), /Latest verified competitive-game date/)
+  assert.match(expired(null), /October 28, 2026/)
+  assert.doesNotMatch(expired(null), /Current publication available|No data loaded/i)
 })
 
 test('an unpublished Boston board preserves club selection and withholds current reads', async () => {
@@ -340,5 +343,20 @@ test('every known club retains its own History link when its current board is wi
     }))
     assert.ok(html.includes(`href="/history/team/${team.team_abbreviation}"`), team.team_abbreviation)
     assert.match(html, /Current bullpen availability is unavailable/)
+  }
+})
+
+test('publication failure and incomplete evidence stay visible independently of historical records', () => {
+  for (const [reason, sync, expected] of [
+    ['dashboard_snapshot_slate_coverage_incomplete', {}, 'Publication withheld for incomplete game evidence'],
+    ['dashboard_snapshot_missing', {status:'failed',sync:{failed_stage:'dashboard_snapshot'}}, 'Latest publication attempt failed'],
+  ]) {
+    const html=render(React.createElement(DataTrustView,{
+      dashboard:fetchState({status:'snapshot_unavailable',reason}),sync:fetchState(sync),
+      archive:fetchState({contract:'team_archive_v1',coverage:{verified:1},rows:[{kind:'edition',href:'/share/a',revision:'a'.repeat(64)}]}),
+    }))
+    assert.ok(html.includes(expected))
+    assert.ok(html.includes('Dated team editions available'))
+    assert.ok(html.includes('Latest verified competitive-game date'))
   }
 })

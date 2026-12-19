@@ -1,0 +1,113 @@
+{
+  "method": "availability_next_day_reliever_v1",
+  "storedAt": "2026-11-26T19:42:59.092049Z",
+  "checked": "2026-12-19T05:11:29.236623+00:00",
+  "windows": [
+    {
+      "season": 2026,
+      "first": "2026-03-26",
+      "last": "2026-09-27",
+      "tiers": [
+        {
+          "label": "Available",
+          "stored": [
+            28600,
+            8837
+          ],
+          "replay": [
+            28601,
+            8837
+          ]
+        },
+        {
+          "label": "On Watch",
+          "stored": [
+            13162,
+            3696
+          ],
+          "replay": [
+            13163,
+            3696
+          ]
+        },
+        {
+          "label": "Limited",
+          "stored": [
+            11098,
+            1961
+          ],
+          "replay": [
+            11097,
+            1961
+          ]
+        },
+        {
+          "label": "Unavailable",
+          "stored": [
+            2720,
+            16
+          ],
+          "replay": [
+            2720,
+            16
+          ]
+        }
+      ],
+      "eligibleFullLookbackDates": 0,
+      "possibleOutcomeDates": 186
+    },
+    {
+      "season": 2025,
+      "first": "2025-03-19",
+      "last": "2025-09-28",
+      "tiers": [
+        {
+          "label": "Available",
+          "stored": [
+            22630,
+            7596
+          ],
+          "replay": [
+            28996,
+            8870
+          ]
+        },
+        {
+          "label": "On Watch",
+          "stored": [
+            11331,
+            3245
+          ],
+          "replay": [
+            13260,
+            3700
+          ]
+        },
+        {
+          "label": "Limited",
+          "stored": [
+            9563,
+            1922
+          ],
+          "replay": [
+            11015,
+            2144
+          ]
+        },
+        {
+          "label": "Unavailable",
+          "stored": [
+            1939,
+            12
+          ],
+          "replay": [
+            2361,
+            16
+          ]
+        }
+      ],
+      "eligibleFullLookbackDates": 0,
+      "possibleOutcomeDates": 194
+    }
+  ]
+}

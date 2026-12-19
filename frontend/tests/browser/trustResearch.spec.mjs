@@ -1,0 +1,15 @@
+import {test,expect} from '@playwright/test'
+test('Trust isolates unavailable live services from the retained research review',async({page})=>{
+  await page.route('**/api/bullpen/trust*',route=>route.fulfill({status:503,contentType:'application/json',body:'{}'}))
+  await page.route('**/api/bullpen/sync/status*',route=>route.fulfill({status:503,contentType:'application/json',body:'{}'}))
+  await page.route('**/api/bullpen/teams/AZ/history/research*',route=>route.fulfill({status:503,contentType:'application/json',body:'{}'}))
+  await page.route('https://statsapi.mlb.com/**',route=>route.abort())
+  await page.goto('/trust')
+  await expect(page.getByText('Publication service unavailable',{exact:true})).toBeVisible()
+  await expect(page.getByText('System check unavailable',{exact:true})).toBeVisible()
+  await expect(page.getByText('Calendar unconfirmed',{exact:true})).toBeVisible()
+  await expect(page.getByText('Archive service unavailable · dated inventory below',{exact:true})).toBeVisible()
+  await expect(page.getByRole('heading',{name:'Historical coverage'})).toBeVisible()
+  await expect(page.getByText(/Rates withheld for both seasons/)).toBeVisible()
+  await expect(page.getByRole('link',{name:'Inspect the dated coverage inventory'})).toHaveAttribute('href','/trust-evidence/coverage.json')
+})

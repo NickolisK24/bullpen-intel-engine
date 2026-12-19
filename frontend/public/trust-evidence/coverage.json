@@ -1,0 +1,69 @@
+{
+  "checked": "2026-12-19 05:12:02.804916+00:00",
+  "seasons": [
+    {
+      "year": 2023,
+      "scheduled": 2471,
+      "matched": 12,
+      "first": "2023-05-27",
+      "last": "2023-09-30",
+      "calendar_revision": "a99e56abb5318b268aa4754b096509b373b9c4db705d423ffcf066020fe4bd2e"
+    },
+    {
+      "year": 2024,
+      "scheduled": 2472,
+      "matched": 116,
+      "first": "2024-03-28",
+      "last": "2024-09-29",
+      "calendar_revision": "c50996cf37533e3210a9d17f0179f53e7e73d4a37c81736d251872c59555a73e"
+    },
+    {
+      "year": 2025,
+      "scheduled": 2477,
+      "matched": 302,
+      "first": "2025-03-28",
+      "last": "2025-09-28",
+      "calendar_revision": "076826146f4357a7bb504b0f86cb70b1c0a8b8029d2f9792650278d158a8914d"
+    },
+    {
+      "year": 2026,
+      "scheduled": 2469,
+      "matched": 1523,
+      "first": "2026-03-26",
+      "last": "2026-10-28",
+      "calendar_revision": "ff5220a1b9e7e97d587827af2d2ce3aec64075162e8028a700705484c22f9177"
+    }
+  ],
+  "team": {
+    "records": 10589,
+    "first": "2023-03-30",
+    "last": "2026-10-28"
+  },
+  "relief": {
+    "records": 44003,
+    "first": "2023-03-30",
+    "last": "2026-10-28"
+  },
+  "pitches": {
+    "records": 8750,
+    "first": "2023-03-30",
+    "last": "2026-10-28"
+  },
+  "rosters": {
+    "records": 28423,
+    "first": "2026-09-10",
+    "last": "2026-12-06"
+  },
+  "transactions": {
+    "records": 672,
+    "first": "2026-09-08",
+    "last": "2026-09-23"
+  },
+  "editions": {
+    "records": 10174,
+    "first": "2026-07-23",
+    "last": "2026-10-28"
+  },
+  "publication": "2026-12-19 01:32:48.820200",
+  "update": "2026-12-16 20:20:07.401206"
+}

@@ -163,7 +163,7 @@ test('Data & Trust leads with the current answer and owns the usage check withou
   const text = visibleText(html)
 
   // The current-data answer precedes the usage check.
-  const currentAnswer = text.indexOf('Is the public bullpen picture current?')
+  const currentAnswer = text.indexOf('Platform status')
   const usageCheck = text.indexOf('How the labels matched next-day usage')
   assert.ok(currentAnswer > -1)
   assert.ok(usageCheck > currentAnswer)

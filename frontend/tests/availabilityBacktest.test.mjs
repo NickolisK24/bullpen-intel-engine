@@ -303,7 +303,8 @@ test('backtest display contains no audited-result literals', () => {
 })
 
 test('Data & Trust renders the backtest and does not duplicate the secondary ERA study', () => {
-  assert.ok(dataTrustSource.includes('AvailabilityBacktestCard'))
+  assert.ok(dataTrustSource.includes('<UsageReview/>'))
+  assert.equal(dataTrustSource.includes('useFetch(getAvailabilityBacktest)'), false)
   assert.equal(dataTrustSource.includes('Secondary Exploratory ERA Study'), false)
   assert.equal(dataTrustSource.includes('FatigueInsightCard'), false)
 })
