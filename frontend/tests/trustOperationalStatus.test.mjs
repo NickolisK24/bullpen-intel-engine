@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { easternDay,processingStatus,summarizeCalendar } from '../src/components/trust/trustStatus.js'
+import { easternDay,processingStatus,summarizeCalendar,latestVerifiedUpdate } from '../src/components/trust/trustStatus.js'
 const season={regularSeasonStartDate:'2026-03-25',postSeasonStartDate:'2026-09-28',postSeasonEndDate:'2026-10-28',
   seasonEndDate:'2026-10-28',offseasonStartDate:'2026-10-29',offSeasonEndDate:'2026-12-31'}
 const game=(day,detailedState='Final',reason)=>({date:day,games:[{gamePk:1,gameType:'W',status:{
@@ -44,4 +44,14 @@ test('calendar inactivity never overrides processing or publication evidence',()
   assert.equal(state({},{}),'Processing status unknown')
   assert.equal(processingStatus({loading:true},winter),'Checking data status')
   assert.equal(processingStatus({data:payload,error:'offline'},winter),'System check unavailable')
+})
+
+test('a failed metadata service, never-synced empty database and zero-write check stay distinct',()=>{
+  assert.equal(processingStatus({data:{status:'never',data:{game_logs:0,latest_game_date:null}}},winter),'No game logs in the checked dataset')
+  assert.equal(processingStatus({data:{status:'metadata_unavailable',data:{game_logs:null,latest_game_date:null}}},winter),'System check unavailable')
+  const older='2026-10-29T00:30:00Z',later='2026-12-19T00:30:00'
+  const run={completed_at:later,status:'success',records_failed:0,errors:0,new_logs_added:1}
+  assert.equal(latestVerifiedUpdate(older,{data:{sync:run}}),later+'Z')
+  assert.equal(latestVerifiedUpdate(older,{data:{sync:{...run,new_logs_added:0}}}),older)
+  assert.equal(latestVerifiedUpdate(older,{data:{sync:{...run,status:'failed'}}}),older)
 })

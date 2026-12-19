@@ -33,7 +33,7 @@ export function summarizeCalendar(today,season,schedule) {
       games.push({...g,day:entry.date})
     }
   }
-  if (games.length!==schedule.totalGames) return unknown
+  if (games.length!==schedule.totalGames || !isDay(season.regularSeasonStartDate) || !isDay(season.seasonEndDate)) return unknown
   const finals=games.filter(g=>['Final','Completed Early'].includes(g.status.detailedState) && g.status.abstractGameState==='Final')
   const latest=finals.map(g=>g.day).sort().at(-1)
   const last=finals.filter(g=>g.day===latest)
@@ -51,7 +51,7 @@ export function summarizeCalendar(today,season,schedule) {
   } else if (isDay(season.offseasonStartDate) && today>=season.offseasonStartDate && today<=season.offSeasonEndDate && !scheduled.length) {
     context='Offseason'
   } else if (today<season.regularSeasonStartDate && !scheduled.length) context='Before the competitive season'
-  else if (today===season.postSeasonEndDate && last.some(g=>g.gameType==='W') && latest===today) context='Postseason schedule completed'
+  else if (today===season.postSeasonEndDate && last.some(g=>g.gameType==='W') && latest===today && scheduled.every(g=>finalIds.has(g.gamePk))) context='Postseason schedule completed'
   else if (today>=season.regularSeasonStartDate && today<=season.seasonEndDate && !scheduled.length) context='Scheduled off-day'
   else if (today>=season.postSeasonStartDate && today<=season.postSeasonEndDate) context='Postseason'
   else if (!isDay(season.regularSeasonStartDate) || !isDay(season.seasonEndDate) || today>season.seasonEndDate) context=unknown.context
@@ -65,10 +65,11 @@ export function processingStatus(sync,calendar) {
   const slate=s.slate_coverage || s.freshness?.slate_coverage
   if (['failed','error'].includes(s.status) || s.errors>0 || s.sync?.records_failed>0 || slate?.games_failed>0) return 'Processing failure reported'
   if (slate?.games_incomplete>0 || slate?.games_unresolved>0 || s.status==='partial') return 'Processing incomplete'
+  if (s.status==='metadata_unavailable') return 'System check unavailable'
+  if (s.data?.game_logs===0 && s.data.latest_game_date===null && ['never','success','ok'].includes(s.status)) return 'No game logs in the checked dataset'
   if (s.status==='running') return 'Processing in progress'
   if (!['success','ok'].includes(s.status)) return 'Processing status unknown'
   if (!calendar?.latest || !s.last_checked || !isDay(s.data?.latest_game_date)) {
-    if (s.data?.game_logs===0 && s.data.latest_game_date===null) return 'No game logs in the checked dataset'
     return 'Processing status unknown'
   }
   if (calendar.latest>s.data.latest_game_date) return calendar.latest===calendar.today ? 'New final games awaiting processing' : 'Completed games awaiting ingestion'
@@ -79,4 +80,19 @@ export function processingStatus(sync,calendar) {
   const checked=new Date(s.last_checked)
   if (!Number.isFinite(checked.getTime()) || easternDay(checked)<calendar.latest) return 'Completion is newer than the recorded system check'
   return 'Latest completed slate verified'
+}
+
+// A completed check without a recorded write cannot advance the evidence clock.
+export function latestVerifiedUpdate(audited, sync) {
+  const candidates = [audited]
+  if (sync?.error || !sync?.data) return audited
+  const data = sync.data
+  for (const run of [data.sync, data.last_successful_sync_run, data.last_completed_game_refresh_run, data.last_morning_full_sync_run]) {
+    if (run?.status !== 'success' || run.errors !== 0 || run.records_failed !== 0 || !(run.new_logs_added > 0)) continue
+    const timestamp = run.completed_at
+    if (typeof timestamp === 'string' && /^\d{4}-\d{2}-\d{2}T/.test(timestamp)) {
+      candidates.push(/(?:Z|[+-]\d{2}:\d{2})$/.test(timestamp) ? timestamp : timestamp + 'Z')
+    }
+  }
+  return candidates.filter(v=>Number.isFinite(Date.parse(v))).sort((a,b)=>Date.parse(b)-Date.parse(a))[0] || null
 }

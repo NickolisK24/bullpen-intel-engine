@@ -4,7 +4,7 @@ import { getTrustProjection, getSyncStatus, getTeamArchive } from '../../utils/a
 import { freshnessDataThrough } from '../dashboard/syncStatusView'
 import { getDataProvenance } from '../bullpen/board/tonightsBullpenBoardView'
 import { ResearchEvidence, UsageReview, coverage, day, instant, heading, linkStyle } from './ResearchEvidence'
-import { processingStatus, readCalendar } from './trustStatus'
+import { processingStatus, readCalendar, latestVerifiedUpdate } from './trustStatus'
 
 const latestReview = coverage.seasons.map(s=>s.last).filter(Boolean).sort().at(-1)
 const fetchCalendar = options => readCalendar(options,latestReview)
@@ -54,7 +54,7 @@ export function DataTrustView({dashboard,sync,calendar={},archive={}}){
   const pub=checkedPublication==='Current publication available' && season?.latest && servedThrough && season.latest>servedThrough
     ? 'Published edition trails the latest final' : checkedPublication
   const archived=archive.data?.contract==='team_archive_v1' && archive.data?.coverage?.verified>0 &&
-    archive.data.rows?.some(r=>r.kind==='edition' && /^\/share\/[a-z\d]+$/.test(r.href) && /^[a-f0-9]{64}$/.test(r.revision))
+    archive.data.rows?.find(r=>r.kind==='edition' && /^\/share\/[a-z\d]+$/.test(r.href) && /^[a-f0-9]{64}$/.test(r.revision))
   const history=dashboard.data?.historical_workload
   const historicalDay=!dashboard.error && history?.snapshot_id>0 && dashboard.data?.reason==='dashboard_snapshot_freshness_fail_closed' ? history.data_through : null
   const latest=[latestReview,historicalDay,processed==='Latest completed slate verified' && season.latest].filter(Boolean).sort().at(-1)
@@ -85,15 +85,19 @@ export function DataTrustView({dashboard,sync,calendar={},archive={}}){
       <dl className="grid gap-3 sm:grid-cols-2">
         <StatusItem name="Latest verified competitive-game date">{day(latest)}</StatusItem>
         <StatusItem name="Latest system check">{instant(sync.data?.last_checked)}{sync.error && ' · latest request failed'}</StatusItem>
-        <StatusItem name="Last verified research-data update">{instant(coverage.update)}</StatusItem>
+        <StatusItem name="Last verified research-data update">{instant(latestVerifiedUpdate(instantISO(coverage.update),sync))}</StatusItem>
         <StatusItem name="Last verified dashboard publication">{instant(latestPublication)}</StatusItem>
       </dl>
-      <p className="mt-3">The inventory checked {instant(coverage.checked)} records new pitching lines and observed writes or corrections to pitches, rosters and transactions. The research update is dated to that review. The publication time also includes a newer edition when the reader verifies one. An edition can be published after its last represented game.</p>
+      <p className="mt-3">The inventory checked {instant(coverage.checked)} records new pitching lines and observed writes or corrections to pitches, rosters and transactions. A newer successful run advances the update time when it records new pitching lines. A newer verified edition advances the publication time. An edition can be published after its last represented game.</p>
     </section>
     <section><h2 className={heading}>Data sources and provenance</h2>
       <p className="mt-2">MLB’s schedule identifies games and their status. Official box scores supply pitching lines, starters and clubs. MLB play-by-play supplies individual pitch events and available measurements. Dated roster responses and transaction records document separate observations of membership and movement.</p>
       <p className="mt-2">BaseballOS connects records using MLB game and player IDs. It derives workload totals, rest intervals and availability labels from recorded appearances. Open a team’s history or a reliever’s game log to inspect dates, clubs and underlying games.</p>
-      <a className={linkStyle} href="https://www.mlb.com/schedule">MLB schedule</a>
+      <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
+        <li><a className={linkStyle} href="https://www.mlb.com/schedule">MLB schedule</a></li>
+        <li><a className={linkStyle} href="https://www.mlb.com/gameday/849799">October 28, 2026 World Series game</a></li>
+        {archived && !archive.error && <li><Link className={linkStyle} to={archived.href}>Inspect a dated Arizona edition</Link></li>}
+      </ul>
     </section>
     <ResearchEvidence/>
     <section><h2 className={heading}>Data integrity and evidence standards</h2>
