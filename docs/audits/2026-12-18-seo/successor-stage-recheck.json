@@ -1,0 +1,129 @@
+{
+  "checkedAt": "2026-12-19T00:25:59.368Z",
+  "origin": "https://baseballos-de0xycmvj-nickolisk24s-projects.vercel.app",
+  "comparedWith": "staged-population-final.json",
+  "expected": 716,
+  "actual": 716,
+  "passed": true,
+  "identicalPageRecords": true,
+  "identicalPages": 716,
+  "controls": [
+    {
+      "path": "/pitcher/999999999",
+      "status": 404,
+      "location": null,
+      "headerRobots": "noindex, follow",
+      "pass": true
+    },
+    {
+      "path": "/pitcher/abc",
+      "status": 404,
+      "location": null,
+      "headerRobots": "noindex, follow",
+      "pass": true
+    },
+    {
+      "path": "/pitcher/0",
+      "status": 404,
+      "location": null,
+      "headerRobots": "noindex, follow",
+      "pass": true
+    },
+    {
+      "path": "/history/team/ZZZ",
+      "status": 404,
+      "location": null,
+      "metaRobots": "noindex,nofollow",
+      "headerRobots": "noindex, follow",
+      "pass": true
+    },
+    {
+      "path": "/history/team/SEA?season=2099",
+      "status": 404,
+      "location": null,
+      "headerRobots": "noindex, follow",
+      "pass": true
+    },
+    {
+      "path": "/history/team/SEA?season=2026&season=2026",
+      "status": 404,
+      "location": null,
+      "headerRobots": "noindex, follow",
+      "pass": true
+    },
+    {
+      "path": "/team/SEA",
+      "status": 308,
+      "location": "/bullpen?view=board&team=SEA&source=share",
+      "headerRobots": "noindex",
+      "pass": true
+    },
+    {
+      "path": "/signin",
+      "status": 200,
+      "location": null,
+      "metaRobots": "noindex,nofollow",
+      "headerRobots": "noindex",
+      "pass": true
+    },
+    {
+      "path": "/admin/product-intelligence",
+      "status": 200,
+      "location": null,
+      "metaRobots": "noindex,nofollow,noarchive",
+      "headerRobots": "noindex",
+      "pass": true
+    },
+    {
+      "path": "/stories",
+      "status": 200,
+      "location": null,
+      "metaRobots": "noindex,follow",
+      "headerRobots": "noindex",
+      "pass": true
+    },
+    {
+      "path": "/share/unknown-publication-control",
+      "status": 404,
+      "location": null,
+      "metaRobots": "noindex,nofollow",
+      "headerRobots": "noindex",
+      "pass": true
+    },
+    {
+      "path": "/pitcher/42",
+      "status": 200,
+      "location": null,
+      "headerRobots": "noindex, follow",
+      "pass": true
+    },
+    {
+      "path": "/bullpen?view=board&team=SEA&team=SEA",
+      "status": 200,
+      "location": null,
+      "headerRobots": "noindex, follow",
+      "pass": true
+    }
+  ],
+  "delivery": {
+    "passed": true,
+    "identicalTo": "closing-edition-delivery.json",
+    "counts": {
+      "controls": 12,
+      "editions": 90,
+      "excluded": 93,
+      "aliases": 30
+    }
+  },
+  "freshInventory": {
+    "teams": 30,
+    "candidates": 741,
+    "qualified": 648,
+    "excluded": 93,
+    "pass_inventory": true
+  },
+  "inventorySha256": "5600be25bb05c9122e0eb6ebf62ca9d32ec5e5f7a4eb396f2800e42afaedf310",
+  "sourceRevision": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76",
+  "deployment": "dpl_CqX4mPaLek1zAGa8t6XC2bsDNgAH",
+  "verificationRevision": "1c217866efde9f155f3e392fd174f423065f6a77"
+}

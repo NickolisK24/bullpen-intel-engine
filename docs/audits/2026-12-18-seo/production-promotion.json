@@ -1,0 +1,68 @@
+{
+  "checkedAt": "2026-12-19T00:49:05.797253+00:00",
+  "stage": "dpl_CqX4mPaLek1zAGa8t6XC2bsDNgAH",
+  "stageRevision": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76",
+  "previous": {
+    "id": "dpl_EgdBD6JWAF3vanBBgpKLDD25r9zE",
+    "revision": "c81ebf71ec1804eba90f0b8a8fafa950a27360a0"
+  },
+  "inventorySha256": "5600be25bb05c9122e0eb6ebf62ca9d32ec5e5f7a4eb396f2800e42afaedf310",
+  "stageUrls": 716,
+  "prepromotionObservation": {
+    "incumbent": {
+      "id": "dpl_EgdBD6JWAF3vanBBgpKLDD25r9zE",
+      "projectId": "prj_qvm25MWSPWz3mivFDTJBdVPCy1dT",
+      "url": "baseballos-ez0rvtfnn-nickolisk24s-projects.vercel.app",
+      "target": "production",
+      "readyState": "READY",
+      "revision": "c81ebf71ec1804eba90f0b8a8fafa950a27360a0"
+    },
+    "stage": {
+      "id": "dpl_CqX4mPaLek1zAGa8t6XC2bsDNgAH",
+      "projectId": "prj_qvm25MWSPWz3mivFDTJBdVPCy1dT",
+      "url": "baseballos-de0xycmvj-nickolisk24s-projects.vercel.app",
+      "target": "production",
+      "readyState": "READY",
+      "revision": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76"
+    },
+    "incumbentSitemapCount": 39,
+    "checkedAt": "2026-12-19T00:03:17.586917+00:00"
+  },
+  "production": {
+    "id": "dpl_CqX4mPaLek1zAGa8t6XC2bsDNgAH",
+    "revision": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76",
+    "checkedAt": "2026-12-19T00:49:20.211132+00:00"
+  },
+  "reader": {
+    "service": "srv-d7qp8na8qa3s73d149sg",
+    "deployment": "dep-dcij5jmgekts73f7mvk0",
+    "status": "live",
+    "revision": "67260234b70f0209f55b45437262867a776a6ec4",
+    "finished": "2026-12-18T13:20:07.725792Z",
+    "recheckedAfterPromotion": true
+  },
+  "productionInvalidRequests": [
+    {
+      "path": "/pitcher/999999999",
+      "status": 404,
+      "bytes": 238,
+      "sha256": "e0dea55e51aee12fe725e7dbe0c58be43dc76d1885fc3f05588869e321096851",
+      "robots": "noindex, follow"
+    },
+    {
+      "path": "/history/team/SEA?season=2099",
+      "status": 404,
+      "bytes": 238,
+      "sha256": "e0dea55e51aee12fe725e7dbe0c58be43dc76d1885fc3f05588869e321096851",
+      "robots": "noindex, follow"
+    }
+  ],
+  "postPromotionInventory": {
+    "teams": 30,
+    "candidates": 741,
+    "qualified": 648,
+    "excluded": 93,
+    "pass_inventory": true
+  },
+  "postPromotionInventorySha256": "5600be25bb05c9122e0eb6ebf62ca9d32ec5e5f7a4eb396f2800e42afaedf310"
+}

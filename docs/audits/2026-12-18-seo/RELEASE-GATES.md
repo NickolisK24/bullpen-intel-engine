@@ -1,5 +1,7 @@
 # BaseballOS release gate verification
 
+**Final production verdict — PASS.** The [production certification report](FINAL-PRODUCTION-CERTIFICATION.md) supersedes the earlier decision recorded below.
+
 **Current production verdict: NO-GO.** Private Actions capacity was restored. On attempt 3 all nine jobs executed on the frozen revision. Six passed and three failed. Production promotion was withheld. [Production release decision and failed checks](PRODUCTION-DECISION.md)
 
 | Component | Exact revision | Deployment or run |

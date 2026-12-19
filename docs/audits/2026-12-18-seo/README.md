@@ -1,5 +1,7 @@
 # BaseballOS technical SEO certification
 
+**Final production verdict — PASS.** The [production certification report](FINAL-PRODUCTION-CERTIFICATION.md) supersedes the earlier decision recorded below.
+
 [Current production decision after private CI executed](PRODUCTION-DECISION.md)
 
 The [release gate follow-up](RELEASE-GATES.md) records the controlled performance comparison, publication refresh, repeated staged certification and latest private CI decision.

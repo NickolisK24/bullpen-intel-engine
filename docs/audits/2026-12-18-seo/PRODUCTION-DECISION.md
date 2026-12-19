@@ -1,5 +1,7 @@
 # Production certification decision · December 18, 2026
 
+**Final production verdict — PASS.** The [production certification report](FINAL-PRODUCTION-CERTIFICATION.md) supersedes the earlier decision recorded below.
+
 **NO-GO. Production certification is incomplete.** Private GitHub Actions capacity was restored. All nine required jobs executed on frozen private revision `839a2d0248f8e3d774e8cb2b0d33c4af90bfca92`. Six passed and three failed. All nine public jobs passed on `4b48ad492b0a6f22cb34296f26f2cd9e468dddff`. [Private attempt 3](https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50400759137/attempts/3) · [Private job timings and conclusions](private-ci-attempt-3.json) · [Public run](public-ci.json)
 
 | Private gate | Hosted result |

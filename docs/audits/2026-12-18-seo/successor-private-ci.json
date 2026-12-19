@@ -1,0 +1,119 @@
+{
+  "conclusion": "success",
+  "headSha": "1c217866efde9f155f3e392fd174f423065f6a77",
+  "jobs": [
+    {
+      "completedAt": "2026-12-19T00:17:19Z",
+      "conclusion": "success",
+      "databaseId": 155556803529,
+      "name": "dependency-audit",
+      "startedAt": "2026-12-19T00:16:50Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556803529",
+      "testSummary": []
+    },
+    {
+      "completedAt": "2026-12-19T00:18:17Z",
+      "conclusion": "success",
+      "databaseId": 155556803827,
+      "name": "backend-collection-accounting",
+      "startedAt": "2026-12-19T00:16:50Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556803827",
+      "testSummary": [
+        "collected node IDs    : 11452",
+        "shard node ID union   : 11452",
+        "missing node IDs      : 0",
+        "duplicated node IDs   : 0",
+        "backend CI shard verification: PASS"
+      ]
+    },
+    {
+      "completedAt": "2026-12-19T00:48:16Z",
+      "conclusion": "success",
+      "databaseId": 155556803899,
+      "name": "backend-postgres-tests (shard 4/4)",
+      "startedAt": "2026-12-19T00:16:48Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556803899",
+      "testSummary": [
+        "2451 passed in 1170.96s (0:19:30)"
+      ]
+    },
+    {
+      "completedAt": "2026-12-19T00:21:17Z",
+      "conclusion": "success",
+      "databaseId": 155556803966,
+      "name": "browser-quality",
+      "startedAt": "2026-12-19T00:16:49Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556803966",
+      "testSummary": [
+        "147 passed (3.8m)"
+      ]
+    },
+    {
+      "completedAt": "2026-12-19T00:27:00Z",
+      "conclusion": "success",
+      "databaseId": 155556803990,
+      "name": "backend-postgres-tests (shard 1/4)",
+      "startedAt": "2026-12-19T00:16:48Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556803990",
+      "testSummary": [
+        "2363 passed, 3 skipped in 557.40s (0:09:17)"
+      ]
+    },
+    {
+      "completedAt": "2026-12-19T00:30:42Z",
+      "conclusion": "success",
+      "databaseId": 155556804002,
+      "name": "backend-postgres-tests (shard 2/4)",
+      "startedAt": "2026-12-19T00:16:50Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556804002",
+      "testSummary": [
+        "2853 passed, 3 skipped in 776.14s (0:12:56)"
+      ]
+    },
+    {
+      "completedAt": "2026-12-19T00:24:27Z",
+      "conclusion": "success",
+      "databaseId": 155556804030,
+      "name": "frontend-tests",
+      "startedAt": "2026-12-19T00:16:50Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556804030",
+      "testSummary": [
+        "# tests 1350",
+        "# pass 1350",
+        "# fail 0",
+        "# skipped 0"
+      ]
+    },
+    {
+      "completedAt": "2026-12-19T00:17:51Z",
+      "conclusion": "success",
+      "databaseId": 155556804037,
+      "name": "postgres-migrations",
+      "startedAt": "2026-12-19T00:16:49Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556804037",
+      "testSummary": []
+    },
+    {
+      "completedAt": "2026-12-19T00:33:51Z",
+      "conclusion": "success",
+      "databaseId": 155556804082,
+      "name": "backend-postgres-tests (shard 3/4)",
+      "startedAt": "2026-12-19T00:16:48Z",
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971/job/155556804082",
+      "testSummary": [
+        "3775 passed, 4 skipped in 959.37s (0:15:59)"
+      ]
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50416811971"
+}

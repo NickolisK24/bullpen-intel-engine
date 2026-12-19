@@ -1,0 +1,29 @@
+{
+  "origin": "https://baseballos.app",
+  "checkedAt": "2026-12-19T00:49:43.955Z",
+  "rows": [
+    {
+      "width": 390,
+      "errors": [],
+      "board": "/bullpen?utm_source=edition&view=board&team=SEA&source=share",
+      "personnelOpenedByKeyboard": true,
+      "workloadTab": "Workload & Deployment",
+      "gameLogOpened": true,
+      "edition": "/share/cae2609260b449e5966ff351449eeb4f",
+      "editionSha256": "642282a52891ab9de6ec345db6269139485ef53b2b409dadc43797e2b6fd88de",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "errors": [],
+      "board": "/bullpen?utm_source=edition&view=board&team=SEA&source=share",
+      "personnelOpenedByKeyboard": true,
+      "workloadTab": "Workload & Deployment",
+      "gameLogOpened": true,
+      "edition": "/share/cae2609260b449e5966ff351449eeb4f",
+      "editionSha256": "642282a52891ab9de6ec345db6269139485ef53b2b409dadc43797e2b6fd88de",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

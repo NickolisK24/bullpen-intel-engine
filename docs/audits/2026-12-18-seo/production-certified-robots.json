@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-19T00:49:20.822632+00:00",
+  "robotsStatus": 200,
+  "robots": "User-agent: *\nDisallow: /posts-bpen-7f3d9c\nDisallow: /admin/\nDisallow: /internal/\nDisallow: /auth/\nDisallow: /signin\n\nSitemap: https://baseballos.app/sitemap.xml\n",
+  "robotsSha256": "2037136cab1f87f4e5ab27bc5ffe1355a8c1ffcee4e7dd8ad4d6575da5edea98",
+  "sitemapSha256": "4675350bbcc2ba139bc44d8ac9c786b58e170dde9f2bf5d21dff841351d69d75",
+  "sitemapUrls": 716,
+  "sitemapAllowedByRobots": 716,
+  "privateDisallowChecks": 2
+}
