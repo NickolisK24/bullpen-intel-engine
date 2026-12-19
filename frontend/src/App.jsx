@@ -8,6 +8,7 @@ import BullpenRoute from './components/bullpen/BullpenRoute'
 import PitcherPage from './components/bullpen/PitcherPage'
 import MatchupPage from './components/bullpen/MatchupPage'
 import SearchPage from './components/search/SearchPage'
+import MediaPress from './components/media/MediaPress'
 import About from './components/about/About'
 import HowToRead from './components/guide/HowToRead'
 import Methodology from './components/methodology/Methodology'
@@ -42,6 +43,7 @@ export const APP_ROUTES = [
   { path: '/search', Component: SearchPage },
   { path: '/stories', Component: Stories },
   { path: '/about', Component: About },
+  { path: '/media', Component: MediaPress },
   { path: '/how-to-read', Component: HowToRead },
   { path: '/methodology', Component: Methodology },
   { path: '/trust', Component: DataTrust },

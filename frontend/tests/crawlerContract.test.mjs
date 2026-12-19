@@ -1,5 +1,6 @@
 import searchIdentities from '../src/generated/search-identities.json' with { type: 'json' }
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import test from 'node:test'
 import { createServer } from 'vite'
@@ -46,7 +47,7 @@ test('crawler-critical resources are real static assets', () => {
   const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1])
   const stablePaths = [
     '/', '/dashboard', '/bullpen', '/search', ...(searchIdentities.stories ? ['/stories'] : []), '/how-to-read',
-    '/methodology', '/trust', '/about',
+    '/methodology', '/trust', '/about', '/media',
   ]
   const entityPaths = searchIdentities.teams.flatMap(team => [
     ...(team.board ? ['/bullpen?view=board&team=' + team.abbr] : []),
@@ -97,7 +98,7 @@ test('crawler-critical paths have explicit MIME contracts and never use the SPA 
 
 test('important static route entries identify themselves without mutable baseball claims', () => {
   const byKey = new Map(ROUTE_ENTRY_METADATA.map(entry => [entry.key, entry]))
-  for (const key of ['dashboard', 'search', 'stories', 'how-to-read', 'methodology', 'trust', 'about']) {
+  for (const key of ['dashboard', 'search', 'stories', 'how-to-read', 'methodology', 'trust', 'about', 'media']) {
     const entry = byKey.get(key)
     const html = renderRouteEntryHtml(entry)
     assert.ok(html.includes(`<title>${entry.title.replaceAll('&', '&amp;')}</title>`))
@@ -124,7 +125,7 @@ test('Vite owns route-entry generation when hosting bypasses package scripts', (
 test('valid direct-entry routes are bounded and invalid parameters reach the site 404', () => {
   const sources = (config.routes || []).map(route => route.src).filter(Boolean)
   for (const source of [
-    '^/dashboard$', '^/bullpen$', '^/search$', '^/stories$', '^/about$',
+    '^/dashboard$', '^/bullpen$', '^/search$', '^/stories$', '^/about$', '^/media$',
     '^/how-to-read$', '^/methodology$', '^/trust$', '^/signin$', '^/auth/verify$',
     '^/pitcher/[1-9][0-9]*$', '^/matchup/[1-9][0-9]*$',
   ]) {
@@ -145,7 +146,7 @@ test('valid direct-entry routes are bounded and invalid parameters reach the sit
 
 test('ordinary slash redirects are permanent while the F-008 share policy remains exact', () => {
   assert.ok((config.routes || []).some(route => (
-    route.src === '^/(dashboard|bullpen|search|stories|tonight|about|how-to-read|methodology|trust|signin|auth/verify)/$'
+    route.src === '^/(dashboard|bullpen|search|stories|tonight|about|media|how-to-read|methodology|trust|signin|auth/verify)/$'
     && route.status === 308
     && route.headers?.Location === '/$1'
   )))
@@ -201,5 +202,18 @@ test('React owns a scoped not-found view rather than redirecting unknown routes 
     assert.doesNotMatch(notFoundSource, /bullpen state|Team State|Arm Read/i)
   } finally {
     await server.close()
+  }
+})
+
+test('press PDFs preserve the supplied documents and keep indexing on the media page', () => {
+  const pdfHeaders = config.headers.find(rule => rule.source === '/media/:filename.pdf').headers
+  assert.equal(pdfHeaders.find(h => h.key === 'Content-Type').value, 'application/pdf')
+  assert.equal(pdfHeaders.find(h => h.key === 'X-Robots-Tag').value, 'noindex')
+  for (const [file, digest] of [
+    ['baseballos-media-kit.pdf', 'a69350057dfd8c26feb25d26aa1ac3bbdf919ae6bfb5eb8c35e81856a5ce973d'],
+    ['baseballos-one-pager.pdf', '6db0fc2501c2b4eff783c06011f6ab8efa30be995875a639cfdd440ba125cc7b'],
+  ]) {
+    const bytes = readFileSync(new URL('../public/media/' + file, import.meta.url))
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), digest, file)
   }
 })

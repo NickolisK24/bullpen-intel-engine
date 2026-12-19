@@ -55,6 +55,7 @@ test('site footer links to the learn and trust pages', () => {
 
   for (const [href, label] of [
     ['/about', 'About'],
+    ['/media', 'Media & Press'],
     ['/how-to-read', 'How to Read'],
     ['/methodology', 'Methodology'],
     ['/trust', 'Data & Trust'],

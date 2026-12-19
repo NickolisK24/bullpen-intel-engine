@@ -77,6 +77,13 @@ export const ROUTE_ENTRY_METADATA = Object.freeze([
     canonical: '/about',
   },
   {
+    key: 'media',
+    path: '/media',
+    title: 'Media & Press | BaseballOS',
+    description: 'Download the official BaseballOS media kit and platform one-pager, explore MLB bullpen research, and contact BaseballOS for interviews or collaborations.',
+    canonical: '/media',
+  },
+  {
     key: 'signin',
     path: '/signin',
     title: 'Sign In | BaseballOS',

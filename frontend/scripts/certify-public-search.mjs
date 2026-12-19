@@ -8,7 +8,7 @@ const [origin, report, inventoryFile] = process.argv.slice(2)
 if (!origin || !report || !inventoryFile) throw new Error('Expected origin, JSON report path and independently collected inventory JSON')
 const production = 'https://baseballos.app'
 const inventory = JSON.parse(await readFile(inventoryFile,'utf8'))
-const expected = new Map(['/','/dashboard','/bullpen','/search','/how-to-read','/methodology','/trust','/about'].map(path => [path,null]))
+const expected = new Map(['/','/dashboard','/bullpen','/search','/how-to-read','/methodology','/trust','/about','/media'].map(path => [path,null]))
 if (inventory.stories) expected.set('/stories',null)
 for (const team of inventory.teams) {
   const preview = await readFile(new URL('../public/team/' + team.abbr + '/index.html',import.meta.url),'utf8')

@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom'
 // click away from the bottom of every page.
 const LEARN_LINKS = [
   { to: '/about', label: 'About' },
+  { to: '/media', label: 'Media & Press' },
   { to: '/how-to-read', label: 'How to Read' },
   { to: '/methodology', label: 'Methodology' },
   { to: '/trust', label: 'Data & Trust' },
