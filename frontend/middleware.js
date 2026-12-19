@@ -13,6 +13,13 @@ export function errorPage(status) {
 export async function researchRequest(request, read = fetch) {
   const url = new URL(request.url)
   const { pathname, searchParams } = url
+  if (pathname === '/media/baseballos-media-kit.pdf' || pathname === '/media/baseballos-one-pager.pdf') {
+    return next({ headers: {
+      'Content-Type': 'application/pdf',
+      'X-Robots-Tag': 'noindex, follow',
+      'X-Content-Type-Options': 'nosniff',
+    } })
+  }
   if (pathname.endsWith('/')) return next()
   if (pathname.startsWith('/team/')) {
     const abbr = pathname.slice(6)
@@ -54,4 +61,5 @@ export async function researchRequest(request, read = fetch) {
 }
 
 export default function middleware(request) { return researchRequest(request) }
-export const config = { matcher: ['/pitcher/:id', '/history/team/:abbr', '/team/:abbr', '/bullpen'] }
+export const config = { matcher: ['/pitcher/:id', '/history/team/:abbr', '/team/:abbr', '/bullpen',
+  '/media/baseballos-media-kit.pdf', '/media/baseballos-one-pager.pdf'] }
