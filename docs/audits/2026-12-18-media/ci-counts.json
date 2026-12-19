@@ -1,0 +1,18 @@
+{
+  "private": {
+    "tests": 1351,
+    "pass": 1351,
+    "fail": 0,
+    "skipped": 0,
+    "playwrightPassed": 147,
+    "playwrightPassedOnRetry": 0
+  },
+  "public": {
+    "tests": 1345,
+    "pass": 1345,
+    "fail": 0,
+    "skipped": 0,
+    "playwrightPassed": 147,
+    "playwrightPassedOnRetry": 0
+  }
+}

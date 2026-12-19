@@ -1,0 +1,41 @@
+{
+  "origin": "https://baseballos.app",
+  "checkedAt": "2026-12-19T04:51:04.111Z",
+  "layouts": [
+    {
+      "width": 390,
+      "overflow": false,
+      "keyboardLinks": 7,
+      "axeViolations": 0,
+      "downloadsVerified": 2,
+      "pdfViewerVerified": 2
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "keyboardLinks": 7,
+      "axeViolations": 0,
+      "downloadsVerified": 2,
+      "pdfViewerVerified": 2
+    }
+  ],
+  "files": [
+    {
+      "path": "/media/baseballos-media-kit.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "robots": "noindex, follow",
+      "sha256": "a69350057dfd8c26feb25d26aa1ac3bbdf919ae6bfb5eb8c35e81856a5ce973d",
+      "bytes": 1557517
+    },
+    {
+      "path": "/media/baseballos-one-pager.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "robots": "noindex, follow",
+      "sha256": "6db0fc2501c2b4eff783c06011f6ab8efa30be995875a639cfdd440ba125cc7b",
+      "bytes": 626915
+    }
+  ],
+  "pass": true
+}

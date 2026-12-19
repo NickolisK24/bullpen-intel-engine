@@ -1,0 +1,41 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "nativeFooterLinksToMedia": 1
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "nativeFooterLinksToMedia": 1
+    },
+    {
+      "path": "/how-to-read",
+      "status": 200,
+      "nativeFooterLinksToMedia": 1
+    },
+    {
+      "path": "/methodology",
+      "status": 200,
+      "nativeFooterLinksToMedia": 1
+    },
+    {
+      "path": "/trust",
+      "status": 200,
+      "nativeFooterLinksToMedia": 1
+    },
+    {
+      "path": "/media",
+      "status": 200,
+      "nativeFooterLinksToMedia": 1
+    }
+  ],
+  "oldSitemapCount": 716,
+  "newSitemapCount": 717,
+  "added": [
+    "https://baseballos.app/media"
+  ],
+  "removed": [],
+  "pdfSitemapURLs": 0
+}

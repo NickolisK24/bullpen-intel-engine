@@ -1,0 +1,189 @@
+{
+  "prior": {
+    "id": "dpl_CqX4mPaLek1zAGa8t6XC2bsDNgAH",
+    "revision": "6cc08ad94cdb9ee0dbd2059294a54da7970e4a76"
+  },
+  "stage": "dpl_6CyzoVtgf1oyTQ6bNf6GYQ361SXn",
+  "revision": "4e30135d9ab5f460eea243c09ae6968763afff4c",
+  "stageUrl": "https://baseballos-jvb5pwkg1-nickolisk24s-projects.vercel.app",
+  "hosted": {
+    "private": {
+      "conclusion": "success",
+      "headSha": "4e30135d9ab5f460eea243c09ae6968763afff4c",
+      "jobs": [
+        {
+          "completedAt": "2026-12-19T04:35:34Z",
+          "conclusion": "success",
+          "databaseId": 155646873041,
+          "name": "dependency-audit",
+          "startedAt": "2026-12-19T04:35:04Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873041"
+        },
+        {
+          "completedAt": "2026-12-19T04:36:09Z",
+          "conclusion": "success",
+          "databaseId": 155646873246,
+          "name": "backend-collection-accounting",
+          "startedAt": "2026-12-19T04:35:04Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873246"
+        },
+        {
+          "completedAt": "2026-12-19T04:48:44Z",
+          "conclusion": "success",
+          "databaseId": 155646873275,
+          "name": "backend-postgres-tests (shard 1/4)",
+          "startedAt": "2026-12-19T04:35:06Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873275"
+        },
+        {
+          "completedAt": "2026-12-19T04:39:28Z",
+          "conclusion": "success",
+          "databaseId": 155646873301,
+          "name": "browser-quality",
+          "startedAt": "2026-12-19T04:35:05Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873301"
+        },
+        {
+          "completedAt": "2026-12-19T04:44:19Z",
+          "conclusion": "success",
+          "databaseId": 155646873306,
+          "name": "frontend-tests",
+          "startedAt": "2026-12-19T04:35:06Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873306"
+        },
+        {
+          "completedAt": "2026-12-19T04:49:17Z",
+          "conclusion": "success",
+          "databaseId": 155646873341,
+          "name": "backend-postgres-tests (shard 3/4)",
+          "startedAt": "2026-12-19T04:35:06Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873341"
+        },
+        {
+          "completedAt": "2026-12-19T04:47:02Z",
+          "conclusion": "success",
+          "databaseId": 155646873416,
+          "name": "backend-postgres-tests (shard 2/4)",
+          "startedAt": "2026-12-19T04:35:04Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873416"
+        },
+        {
+          "completedAt": "2026-12-19T04:50:14Z",
+          "conclusion": "success",
+          "databaseId": 155646873422,
+          "name": "backend-postgres-tests (shard 4/4)",
+          "startedAt": "2026-12-19T04:35:19Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873422"
+        },
+        {
+          "completedAt": "2026-12-19T04:36:00Z",
+          "conclusion": "success",
+          "databaseId": 155646873441,
+          "name": "postgres-migrations",
+          "startedAt": "2026-12-19T04:35:05Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157/job/155646873441"
+        }
+      ],
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/baseballos-sync-v3-execution/actions/runs/50444026157"
+    },
+    "public": {
+      "conclusion": "success",
+      "headSha": "f4de17408e62dfbc7de945eac655ec40d39013d8",
+      "jobs": [
+        {
+          "completedAt": "2026-12-19T04:35:10Z",
+          "conclusion": "success",
+          "databaseId": 155646772369,
+          "name": "dependency-audit",
+          "startedAt": "2026-12-19T04:34:44Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772369"
+        },
+        {
+          "completedAt": "2026-12-19T04:47:21Z",
+          "conclusion": "success",
+          "databaseId": 155646772536,
+          "name": "backend-postgres-tests (shard 2/4)",
+          "startedAt": "2026-12-19T04:34:44Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772536"
+        },
+        {
+          "completedAt": "2026-12-19T04:50:41Z",
+          "conclusion": "success",
+          "databaseId": 155646772566,
+          "name": "backend-postgres-tests (shard 1/4)",
+          "startedAt": "2026-12-19T04:34:47Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772566"
+        },
+        {
+          "completedAt": "2026-12-19T04:42:17Z",
+          "conclusion": "success",
+          "databaseId": 155646772583,
+          "name": "backend-postgres-tests (shard 4/4)",
+          "startedAt": "2026-12-19T04:34:57Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772583"
+        },
+        {
+          "completedAt": "2026-12-19T04:35:36Z",
+          "conclusion": "success",
+          "databaseId": 155646772615,
+          "name": "postgres-migrations",
+          "startedAt": "2026-12-19T04:34:44Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772615"
+        },
+        {
+          "completedAt": "2026-12-19T04:37:58Z",
+          "conclusion": "success",
+          "databaseId": 155646772628,
+          "name": "frontend-tests",
+          "startedAt": "2026-12-19T04:34:44Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772628"
+        },
+        {
+          "completedAt": "2026-12-19T04:37:25Z",
+          "conclusion": "success",
+          "databaseId": 155646772637,
+          "name": "browser-quality",
+          "startedAt": "2026-12-19T04:34:44Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772637"
+        },
+        {
+          "completedAt": "2026-12-19T04:35:49Z",
+          "conclusion": "success",
+          "databaseId": 155646772640,
+          "name": "backend-collection-accounting",
+          "startedAt": "2026-12-19T04:34:45Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772640"
+        },
+        {
+          "completedAt": "2026-12-19T04:48:05Z",
+          "conclusion": "success",
+          "databaseId": 155646772641,
+          "name": "backend-postgres-tests (shard 3/4)",
+          "startedAt": "2026-12-19T04:34:45Z",
+          "status": "completed",
+          "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432/job/155646772641"
+        }
+      ],
+      "status": "completed",
+      "url": "https://github.com/NickolisK24/bullpen-intel-engine/actions/runs/50444026432"
+    }
+  }
+}
